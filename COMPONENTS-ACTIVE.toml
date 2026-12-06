@@ -1968,3 +1968,99 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["sigmaos-iw"]
+
+[[component]]
+name = "SigmaOS-iso"
+description = "ISO 9660 tool — info/list/extract/create/mount (xorriso+isoinfo)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iso.git"
+engine = "iso_images"
+category = "storage"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-iso"]
+
+[[component]]
+name = "SigmaOS-fs-admin"
+description = "Filesystem admin — tune2fs/dumpe2fs/fsck per detected fs."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fs-admin.git"
+engine = "filesystem_admin"
+category = "filesystems"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-fs-admin"]
+
+[[component]]
+name = "SigmaOS-easy-rsa"
+description = "easy-rsa-style PKI — init CA, issue/revoke certs."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-easy-rsa.git"
+engine = "pki"
+category = "security"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-pki"]
+
+[[component]]
+name = "SigmaOS-lftp"
+description = "lftp mirror/transfer helper — get/put/ls/mirror."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lftp.git"
+engine = "file_transfer"
+category = "networking"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-lftp"]
+
+[[component]]
+name = "SigmaOS-axel"
+description = "Accelerated download — axel/aria2c multi-connection."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-axel.git"
+engine = "downloads"
+category = "networking"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-axel"]
+
+[[component]]
+name = "SigmaOS-ftp"
+description = "FTP server manager — proftpd/vsftpd/pure-ftpd status/config."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ftp.git"
+engine = "ftp_server"
+category = "networking"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-ftp"]
+
+[[component]]
+name = "SigmaOS-ncat"
+description = "ncat/nc listener+client helper — send/recv/exec/ssl."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ncat.git"
+engine = "netcat"
+category = "networking"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-ncat"]
+
+[[component]]
+name = "SigmaOS-mosh"
+description = "mosh mobile shell helper — connect/server/info."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mosh.git"
+engine = "remote_shell"
+category = "networking"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-mosh"]

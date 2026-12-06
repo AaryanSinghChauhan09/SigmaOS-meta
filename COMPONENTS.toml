@@ -44270,3 +44270,91 @@ language = "toml"
 inspirations = "local component"
 visibility = "public"
 depends_on = []
+
+[[component]]
+name = "SigmaOS-iso"
+description = "ISO 9660 tool — info/list/extract/create/mount (xorriso+isoinfo)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iso"
+engine = "iso_images"
+category = "Storage"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-fs-admin"
+description = "Filesystem admin — tune2fs/dumpe2fs/fsck per detected fs."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fs-admin"
+engine = "filesystem_admin"
+category = "Filesystems"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-easy-rsa"
+description = "easy-rsa-style PKI — init CA, issue/revoke certs."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-easy-rsa"
+engine = "pki"
+category = "Security"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-lftp"
+description = "lftp mirror/transfer helper — get/put/ls/mirror."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lftp"
+engine = "file_transfer"
+category = "Networking"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-axel"
+description = "Accelerated download — axel/aria2c multi-connection."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-axel"
+engine = "downloads"
+category = "Networking"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ftp"
+description = "FTP server manager — proftpd/vsftpd/pure-ftpd status/config."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ftp"
+engine = "ftp_server"
+category = "Networking"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ncat"
+description = "ncat/nc listener+client helper — send/recv/exec/ssl."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ncat"
+engine = "netcat"
+category = "Networking"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-mosh"
+description = "mosh mobile shell helper — connect/server/info."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mosh"
+engine = "remote_shell"
+category = "Networking"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
