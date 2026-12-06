@@ -40409,3 +40409,3061 @@ language = "bash"
 inspirations = "native linux tooling"
 visibility = "public"
 depends_on = []
+
+[[component]]
+name = "SigmaOS-ab-boot"
+description = "ab boot component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ab-boot"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-agent-skills"
+description = "Agent skills registry — install/list/remove SKILL.md packs."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-skills"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ai-skills"
+description = "AI/ML skills registry — install/list/remove SKILL.md packs."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ai-skills"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-alpm"
+description = "Arch Linux Package Management library: vercmp version comparison, repo/sync database parsing, dependency resolution primitives, and transaction planning for SigmaOS pacman"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alpm"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-analytics"
+description = "Event aggregation and analytics with counters, histograms, and persistence"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-analytics"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-android-studio2"
+description = "Android Studio IDE compatibility layer for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-android-studio2"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ansible-bootstrap"
+description = "Ansible-based configuration bootstrap for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ansible-bootstrap"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-apache-flink"
+description = "Apache Flink service manager."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apache-flink"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-apache-superset"
+description = "Apache Superset analytics integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apache-superset"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-app-env"
+description = "app env component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-app-env"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-app-manager"
+description = "Application and desktop entry management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-app-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-app-store2"
+description = "App Store app store compatibility layer for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-app-store2"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-application-apis-2"
+description = "Application APIs 2 component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-application-apis-2"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-archive-manager"
+description = "Archive create/extract/list — tar/tar.gz/tgz/tar.bz2/tar.xz/tar.zst/zip/7z with format auto-detection (file-roller-style CLI)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archive-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-asp"
+description = "SigmaOS asp component - Arch build server/abs tooling wrapper"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-asp"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-atomic-root"
+description = "Immutable root filesystem with A/B boot slot management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-atomic-root"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-audio-mixer"
+description = "Audio device and mixer manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audio-mixer"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-audit-manager"
+description = "Security audit event logging"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audit-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-aurutils"
+description = "AUR helper utilities for SigmaOS. Provides search, install, update, and remove operations for Arch User Repository packages. Inspired by Arch Linux aurutils."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aurutils"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-backup-manager"
+description = "Backup job and restore point management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-backup-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-basic"
+description = "BASIC interpreter and legacy program runner for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-basic"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-battery-manager"
+description = "Battery monitoring and power management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-battery-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-battlenet"
+description = "Battle.net client launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-battlenet"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-betteroffice-docs"
+description = "betteroffice docs component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-docs"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-betteroffice-sheets"
+description = "betteroffice sheets component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-sheets"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-bi-analytics"
+description = "bi analytics component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bi-analytics"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-bigdata"
+description = "bigdata component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bigdata"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-bin-cache"
+description = "bin cache component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bin-cache"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-bluetoothd"
+description = "Bluetooth device manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bluetoothd"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-bootctl"
+description = "Bootloader control and management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bootctl"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-brave"
+description = "Brave browser integration and launcher profile manager in Rust"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-brave"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-bsd-ports"
+description = "BSD ports/pkgsrc tree manager — categories, search, info, outdated, status."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-ports"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-btrfs-subvols"
+description = "btrfs subvols component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs-subvols"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-bugtracker"
+description = "SigmaOS bugtracker component - SigmaOS bug tracking and issue management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bugtracker"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-build-manager"
+description = "Build system management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-build-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-cache"
+description = "Cache manager — ~/.cache/pacman/journal/thumbs size report and --apply-gated cleaning."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cache"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-cgroup-manager"
+description = "cgroup v2 resource control management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cgroup-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-changelog"
+description = "SigmaOS changelog management for rolling releases"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-changelog"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-checkupdates"
+description = "Check for available package updates without installing. Inspired by Arch Linux checkupdates from pacman-contrib."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-checkupdates"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-chromium-integration"
+description = "Chromium browser integration manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-chromium-integration"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-cluster"
+description = "Distributed node registry, heartbeat tracking, and deterministic leader election for SigmaOS clusters."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cluster"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-codexcli"
+description = "OpenAI Codex CLI integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-codexcli"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-compress"
+description = "Single-file compression — gz/xz/zst/bz2/lz4 compress/decompress with magic detection."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-compress"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-config-system"
+description = "SigmaOS declarative configuration system"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-config-system"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-container-runtime"
+description = "OCI container runtime: image unpacking plans, container config generation, namespace/cgroup setup specs, and lifecycle state machine for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-container-runtime"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-craft"
+description = "craft component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-creative-tools-complete"
+description = "Creative tools suite manager — installs/checks the creative suite via sigmaos-pm."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-creative-tools-complete"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-crewai"
+description = "CrewAI multi-agent orchestration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-crewai"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-crossover"
+description = "CrossOver application compatibility bottle manager for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-crossover"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-cryptomator"
+description = "Cryptomator vault management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cryptomator"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-dbearer"
+description = "Database client toolkit: connection-string parsing, query result modeling, and migration management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dbearer"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-debtap"
+description = "Dependency analysis and visualization. Analyze package dependencies, find circular dependencies, identify orphans, and explain package relationships. Inspired by Arch Linux debtap."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debtap"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-deskgap"
+description = "SigmaOS DeskGap — desktop app framework using system WebView"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deskgap"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-devtools"
+description = "Arch devtools port — chroot builds, db-update, commitpkg"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-devtools"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-disk-encryption"
+description = "Disk encryption management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-disk-encryption"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-disk-usage"
+description = "Directory size scanner — ranked du output, human sizes, bars, JSON (baobab/GNOME-disks-style, read-only)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-disk-usage"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-display"
+description = "Display manager — wlr-randr/xrandr outputs, brightness via sysfs backlight, DPMS power, mirror."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-display"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-dkms"
+description = "dkms component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dkms"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-dnf"
+description = "Universal DNF wrapper for SigmaOS. Delegates to the system's dnf/yum while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Reads /etc/os-release to select the correct Fedora / RHEL / CentOS mirrors."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dnf"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-dns"
+description = "DNS configuration and diagnostics — resolvectl/systemd-resolved wrapper: status, current servers, global set/reset, test resolution."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dns"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-dns-manager"
+description = "DNS resolver configuration and caching"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dns-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-dos"
+description = "dos component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dos"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-downgrade"
+description = "Package downgrade tool for SigmaOS. Allows downgrading packages to previous versions using the package cache or remote archives. Inspired by Arch Linux downgrade."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-downgrade"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-driver-framework"
+description = "Driver registration, compatible-ID device matching, and probe/bind/remove lifecycle for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-driver-framework"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-eda"
+description = "eda component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-eda"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-efi-boot"
+description = "Unified EFI boot entry manager with generation-aware ordering"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-efi-boot"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-elasticsearch"
+description = "Elasticsearch/OpenSearch service manager."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-elasticsearch"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-electrobun"
+description = "SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-electrobun"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-element"
+description = "Element/Matrix client config manager (rooms, servers, env-var tokens) in Rust"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-element"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-email"
+description = "email component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-email"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-emerge"
+description = "Gentoo emerge wrapper for SigmaOS. Delegates to the system's emerge (Portage) while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Honors USE flags via the system's make.conf."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emerge"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-excel"
+description = "Spreadsheet application launcher (libreoffice/localc/gnumeric)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-excel"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-expac"
+description = "Package query tool for SigmaOS. Extracts information from package databases using custom format strings. Inspired by Arch Linux expac."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-expac"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-fail2ban"
+description = "SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fail2ban"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-firmware-hub"
+description = "firmware hub component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-firmware-hub"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-flatpak-manager2"
+description = "Flatpak Manager flatpak manager compatibility layer for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-manager2"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-flet"
+description = "Flet Python Flutter UI framework integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flet"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-free-file-sync"
+description = "FreeFileSync folder synchronization for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-free-file-sync"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-freedos"
+description = "FreeDOS compatibility environment for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-freedos"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-fstrim"
+description = "TRIM/discard management for SSDs"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fstrim"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-fyne"
+description = "SigmaOS Fyne — Go-based cross-platform GUI toolkit"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fyne"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-generations"
+description = "generations component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-generations"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-genfstab"
+description = "genfstab component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-genfstab"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ggplot2"
+description = "SigmaOS ggplot2 — grammar of graphics declarative plotting"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ggplot2"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-git-gui"
+description = "Terminal git client session and repository manager for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-git-gui"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-gog"
+description = "GOG Galaxy client launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gog"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-gpui"
+description = "GPUI GPU-accelerated Rust UI framework integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gpui"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-grafana-loki"
+description = "Grafana Loki log aggregation service manager."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grafana-loki"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-gtk-rs"
+description = "Rust GTK4 bindings and widget integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-rs"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-gtk4"
+description = "SigmaOS GTK4 — modern GTK4 UI toolkit integration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gtk4"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-gui-frameworks"
+description = "GUI frameworks detector — GTK/Qt/SDL/GLFW via pkg-config."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gui-frameworks"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-gui-frameworks-complete"
+description = "GUI frameworks detector (extended view)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gui-frameworks-complete"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-gui-toolkit"
+description = "GUI toolkit detector — GTK/Qt/SDL/GLFW via pkg-config."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gui-toolkit"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-hibernation"
+description = "Suspend-to-disk setup and control — swap/resume readiness, guided hibernate setup, systemctl hibernate/suspend wrapper."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hibernation"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-hostnamectl"
+description = "System hostname and identity management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hostnamectl"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ide-manager"
+description = "IDE and editor configuration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ide-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-idea"
+description = "JetBrains IDE launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-idea"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-iloveapi"
+description = "SigmaOS iLoveAPI — API client and testing component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iloveapi"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-iloveimg"
+description = "SigmaOS iLoveIMG — Image processing component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iloveimg"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ilovesign"
+description = "SigmaOS iLoveSign — Digital signature component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ilovesign"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-imgui"
+description = "Dear ImGui immediate-mode GUI integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-imgui"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-init-openrc"
+description = "OpenRC init system component for SigmaOS. Provides /etc/init.d/ service scripts for SigmaOS services and sets the default runlevel to boot. The installer can select this init system via the TUI."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-init-openrc"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-init-runit"
+description = "runit init system component for SigmaOS. Provides service scripts for SigmaOS services."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-init-runit"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-input-manager"
+description = "Input device manager for keyboard, mouse, touchpad"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-input-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-install"
+description = "SigmaOS installer — Btrfs layout with selectable session, bootloader, kernel, display manager, and theme"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-install"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-installer-config"
+description = "installer config component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-installer-config"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-integrity"
+description = "File integrity checker — sha256 manifest create/verify/status (AIDE-lite)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-integrity"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-jails"
+description = "SigmaOS Jails — lightweight process, filesystem, and capability isolation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-jails"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-javafx"
+description = "JavaFX rich client GUI framework integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-javafx"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-keepass"
+description = "KeePass password database management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-keepass"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-kernel-install"
+description = "Kernel+initramfs installer: /boot layout, versioned images, retention policy, bootloader entry generation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-install"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-key-manager"
+description = "Encryption key lifecycle management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-key-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-keyboard-manager"
+description = "XKB keyboard layout management via localectl — list layouts/variants, show current, set layout (GNOME Settings/Debian keyboard-configuration-style)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-keyboard-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-kvm"
+description = "SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kvm"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-kvm-more"
+description = "KVM extended VM management — info, internal snapshots, stats."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kvm-more"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-libadwaita"
+description = "SigmaOS libadwaita — GNOME modern UI library integration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libadwaita"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-linux-mint"
+description = "SigmaOS Linux Mint — reference integration and compatibility layer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-mint"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-live-media"
+description = "live media component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-live-media"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-live-usb-builder"
+description = "Live USB image creation and device flashing tool for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-live-usb-builder"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-local-ai"
+description = "local ai component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-local-ai"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-local-send"
+description = "LocalSend file transfer management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-local-send"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-locale-manager"
+description = "Locale manager for SigmaOS."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-locale-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-localectl"
+description = "localectl component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-localectl"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-logrotate"
+description = "SigmaOS component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logrotate"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-lookerstudio"
+description = "Looker Studio report and datasource connector for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lookerstudio"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-lsinitcpio"
+description = "Initramfs (cpio newc) inspector: list contents, modes, sizes; extract files; verify integrity — companion to sigmaos-mkinitcpio"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lsinitcpio"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-luks"
+description = "LUKS disk encryption helpers for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-luks"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-mac-pkgs"
+description = "SigmaOS macOS package set"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mac-pkgs"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-mail-manager"
+description = "Email client configuration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mail-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-makechrootpkg"
+description = "Clean-chroot package builder: chroot spec, bind-mount plan, makepkg execution plan, cleanup — inspired by chroot build isolation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-makechrootpkg"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-microphone"
+description = "Microphone/input-device management — wpctl source list/select/volume/mute (GNOME Settings input panel-style)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-microphone"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-mint-drawing"
+description = "Drawing Tool for SigmaOS SigmaOS-native component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drawing"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-mint-drivers"
+description = "Driver manager component for SigmaOS SigmaOS-native component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drivers"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-mint-editor"
+description = "Text Editor for SigmaOS SigmaOS-native component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-editor"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-mint-encryption-tool"
+description = "Encryption tool for SigmaOS SigmaOS-native component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-encryption-tool"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-mkinitcpio-conf"
+description = "SigmaOS mkinitcpio-conf component - mkinitcpio configuration management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ml-dl"
+description = "ml dl component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ml-dl"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-mongodb-compass"
+description = "MongoDB Compass GUI launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mongodb-compass"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-monologue"
+description = "monologue component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-monologue"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-monomer"
+description = "SigmaOS Monomer — cross-platform Haskell-inspired declarative GUI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-monomer"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ms-dos"
+description = "MS-DOS legacy runtime compatibility layer for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ms-dos"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ms-powerbi"
+description = "MS PowerBI semantic model and report bridge for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ms-powerbi"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-music-production-complete"
+description = "Music production suite manager."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-music-production-complete"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-namcap"
+description = "Package checker for SigmaOS. Analyzes built packages for common mistakes and policy violations. Inspired by Arch Linux namcap."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-namcap"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-nativephp"
+description = "SigmaOS NativePHP — desktop app runtime for PHP"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nativephp"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-neovim"
+description = "Neovim launcher with SigmaOS config-dir support."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-neovim"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-netcat"
+description = "SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-netcat"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-network-manager2"
+description = "Network Manager network manager compatibility layer for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network-manager2"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-news"
+description = "SigmaOS news component - SigmaOS news feed and announcement management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-news"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-nfs"
+description = "NFS helpers — server exports/status, client mounts, export-line generator, mount/unmount."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nfs"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-nicegui"
+description = "NiceGUI web-based Python UI framework integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nicegui"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-nodegui"
+description = "SigmaOS NodeGUI — Node.js native Qt desktop GUI framework"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nodegui"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-nodejs"
+description = "Node.js runtime helper — version/which/run/list."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nodejs"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-notebooks"
+description = "notebooks component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-notebooks"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-notepadpp"
+description = "Notepad++ text editor integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-notepadpp"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-nwjs"
+description = "NW.js desktop web runtime integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nwjs"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-office-suites-complete"
+description = "Office suites manager."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-office-suites-complete"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-openpgpkey"
+description = "openpgpkey component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openpgpkey"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-owe"
+description = "owe component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-owe"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-paccache"
+description = "Clean pacman package cache. Removes old package versions while keeping recent ones for rollback. Inspired by Arch Linux paccache."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-paccache"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pacdiff"
+description = "Compare pacnew/pacsave files with original configs. Interactive merge tool for package upgrade configuration files. Inspired by Arch Linux pacdiff."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacdiff"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-package-builder"
+description = "Package building and bundling"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-package-builder"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-package-manager2"
+description = "Package Manager package manager compatibility layer for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager2"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-paclist"
+description = "List installed packages by repository. Filter by repo, foreign, explicit, dependencies, or orphans. Inspired by Arch Linux paclist."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-paclist"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pacman-conf"
+description = "Pacman configuration management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-conf"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pacman-key"
+description = "GPG key management for pacman packages. Initialize keyring, manage keys, and verify package signatures. Inspired by Arch Linux pacman-key."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-key"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pacman-keyring"
+description = "pacman keyring component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-keyring"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pacsearch"
+description = "Enhanced package search with pretty output. Search by name, description, or files with colorized results. Inspired by Arch Linux pacsearch."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacsearch"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pacstrap"
+description = "pacstrap component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacstrap"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pf-firewall"
+description = "SigmaOS PF Firewall — declarative stateful packet filter and default-deny network policy engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pf-firewall"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-photino"
+description = "SigmaOS Photino — web-based lightweight desktop shell"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-photino"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pipewire-studio"
+description = "pipewire studio component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pipewire-studio"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pkg-core"
+description = "SigmaOS package_manager component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-core"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pkg-solver"
+description = "pkg solver component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-solver"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pkgfile-speedup"
+description = "SigmaOS pkgfile-speedup component - pacman package file lookup speedup service"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgfile-speedup"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pkgsrc"
+description = "NetBSD pkgsrc wrapper for SigmaOS. Bootstraps pkgsrc from the official NetBSD master site and provides pkgsrc‑style installs (pkgin install <pkg>) while tracking installs in the SigmaOS solver DB. Intended for advanced users who want a pkgsrc‑based package manager on non‑glibc systems (e.g., Alpine musl)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgsrc"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pkgstats"
+description = "Package statistics and reporting. Show package counts, sizes, repository distribution, orphans, and updates. Export statistics in various formats. Inspired by Arch Linux pkgstats."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgstats"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-platform"
+description = "platform component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-platform"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pledge-caps"
+description = "Declarative capability-based privilege reduction"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pledge-caps"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pockets"
+description = "pockets component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pockets"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ports"
+description = "ports component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ports"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ports-tree"
+description = "ports tree component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ports-tree"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-printer"
+description = "SigmaOS component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printer"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-privilege-manager"
+description = "SigmaOS sigmaos-privilege-manager component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-privilege-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-process-monitor"
+description = "Process viewer — CPU/mem top snapshots, htop/btop launcher, pstree, kill, filter."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-process-monitor"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-prometheus"
+description = "Prometheus monitoring service manager."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-prometheus"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-proton"
+description = "Proton/Steam Play integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-proton"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-provision-owner"
+description = "SigmaOS first-boot provisioning — keyboard, user account, hostname, and timezone setup"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-provision-owner"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-proxy-manager"
+description = "System proxy configuration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-proxy-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-psutil"
+description = "SigmaOS system resource monitoring tool with CPU, memory, and disk information"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-psutil"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pyqt"
+description = "PyQt desktop application runtime"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pyqt"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pyside"
+description = "PySide6 Qt for Python integration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pyside"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pytorch"
+description = "PyTorch model lifecycle management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pytorch"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pywebview"
+description = "pywebview lightweight Python webview wrapper"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pywebview"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-qt"
+description = "SigmaOS Qt GUI toolkit integration — runtime detection and environment management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-qt"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-quick-launcher"
+description = "Application launcher"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-quick-launcher"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-r"
+description = "R language support component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-r"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-r-lang"
+description = "R statistical computing environment for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-r-lang"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-raven"
+description = "Raven sandboxed application environment for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-raven"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-reactos"
+description = "ReactOS compatibility runtime for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-reactos"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-rebuild"
+description = "rebuild component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-rebuild-db"
+description = "SigmaOS rebuild-db component - SigmaOS rebuild database tool for dependency tracking"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-db"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-recovery-system"
+description = "SigmaOS system recovery and rollback system"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-recovery-system"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-refresh"
+description = "Factory-defaults refresher — copy shipped defaults to ~/.config with backups."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-refresh"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-remote"
+description = "Remote access helper — sshd status, sessions, tailscale, Wake-on-LAN."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-remote"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-repo-add"
+description = "Add packages to a local pacman repository. Build repository database and manage local packages. Inspired by Arch Linux repo-add."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repo-add"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-repo-conf"
+description = "repo conf component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repo-conf"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-repo-delta"
+description = "Generate binary delta packages between repository package versions. Inspired by Arch Linux repo-delta."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repo-delta"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-repo-remove"
+description = "Remove packages from a local pacman repository. Manage local repository database. Inspired by Arch Linux repo-remove."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repo-remove"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-resource"
+description = "Resource limits inspector — ulimit display/set, cgroup v2 limits, per-user process counts."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-resource"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-restart"
+description = "Component restarter — user/system unit + process fallback for shell/bar/pipewire etc."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-restart"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-sandbox"
+description = "SigmaOS sigmaos-sandbox component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sandbox"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-scikit-learn"
+description = "scikit-learn ML pipeline management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-scikit-learn"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-sciter"
+description = "Sciter embeddable HTML/CSS/JS UI engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sciter"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-sdl2"
+description = "SigmaOS SDL2 windowing/input layer integration — runtime detection and environment management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sdl2"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-search"
+description = "System search — unified fd/ripgrep/plocate CLI: files by name, content search, locate index, update."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-search"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-sec-audit"
+description = "sec audit component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sec-audit"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-seccomp"
+description = "Seccomp syscall filter profile management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-seccomp"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-secureboot"
+description = "Secure Boot enrolment and EFI binary signing for installed SigmaOS systems"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-secureboot"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-security-hardening"
+description = "SigmaOS security hardening system"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-sensor-manager"
+description = "Hardware sensor monitoring"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sensor-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-service-discovery"
+description = "Service discovery (mDNS/zeroconf) for SigmaOS."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-service-discovery"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-settings-manager"
+description = "System-wide settings management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-settings-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-shell-config"
+description = "shell config component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shell-config"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-shiny"
+description = "Shiny interactive web app runtime"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shiny"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-sigma-sh"
+description = "Rescue shell with builtins (ls, ps, mem, reboot, launch) for boot debugging"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-sh"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-sigma-sys"
+description = "Userspace syscall shim standardizing memory, IPC, and I/O across SigmaOS components"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-sys"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-site"
+description = "site component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-site"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-skyvia"
+description = "Skyvia cloud data integration and backup for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-skyvia"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-snapshot-manager"
+description = "BTRFS snapshot lifecycle management with Command, Factory, Singleton patterns"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-snapshot-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-speedtest"
+description = "speedtest component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-speedtest"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-sql"
+description = "SQL query engine and schema management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sql"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-stall"
+description = "Stall/hang detector — PSI pressure, D-state processes, IO pressure."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stall"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-state-archive"
+description = "SigmaOS system state backup/restore — timestamped compressed archives with rotation."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-state-archive"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-statsmodels"
+description = "Statsmodels statistical model management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-statsmodels"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-swap-manager"
+description = "SigmaOS sigmaos-swap-manager component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-swap-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-sys-declare"
+description = "Declarative system configuration with diff-and-apply"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sys-declare"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-sysctl"
+description = "Kernel runtime parameter management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sysctl"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-syslog"
+description = "SigmaOS system logging daemon with severity levels and facility codes"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-syslog"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-system-monitor2"
+description = "System Monitor system monitor compatibility layer for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-monitor2"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-system-profile"
+description = "Declarative whole-system profile composing all component configs"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-profile"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-system-service-2"
+description = "SigmaOS sigmaos-system-service-2 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-2"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-system-service-3"
+description = "SigmaOS sigmaos-system-service-3 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-3"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-system-service-4"
+description = "SigmaOS sigmaos-system-service-4 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-4"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-sysupdate"
+description = "System update manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sysupdate"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-task-automation"
+description = "Task automation — systemd .path units: run commands on file/dir change."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-task-automation"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-tensorflow"
+description = "TensorFlow model lifecycle management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tensorflow"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-theme-pack"
+description = "Theme manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-pack"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-timer2"
+description = "Systemd timer manager — list/status/create/run/enable user timers."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-timer2"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-timesync"
+description = "Time synchronization service (NTP-style)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-timesync"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-timezone-manager"
+description = "SigmaOS sigmaos-timezone-manager component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-timezone-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-tkinter"
+description = "Tkinter Python GUI toolkit integration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tkinter"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-toggle"
+description = "Hardware feature toggles — Wi-Fi/BT/WWAN/airplane via rfkill+nmcli/bluetoothctl."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-toggle"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-trial"
+description = "Trial-period tracker for components/features."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-trial"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-trim"
+description = "SSD TRIM/discard management — fstrim wrapper for all or single mounts, fstrim.timer status/enable (util-linux/GNOME Disks-style)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-trim"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ttfx"
+description = "ttfx component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ttfx"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-udevd"
+description = "Device event daemon and rule engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-udevd"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-update-system"
+description = "SigmaOS rolling release update system"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-update-system"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-uptime"
+description = "SigmaOS system uptime monitoring tool with human-readable and JSON output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uptime"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-user-daemon-2"
+description = "SigmaOS sigmaos-user-daemon-2 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-daemon-2"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-voice"
+description = "Voice & speech — speech-dispatcher TTS: say/voices/volume/rate/modules."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-voice"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-vpn-manager"
+description = "VPN profile and connection management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vpn-manager"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-wails"
+description = "Desktop application bridge: JSON-RPC-style message envelopes, call registry, and event dispatch between native backend and webview frontend for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wails"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-wayland-portal"
+description = "Sandboxed desktop portal for file chooser, notifications, and screen capture"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wayland-portal"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-web-developer-tools"
+description = "Browser devtools suite launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-web-developer-tools"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-web-proxy"
+description = "SigmaOS sigmaos-web-proxy component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-web-proxy"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-webcam"
+description = "Webcam management — V4L2 device discovery, capability info, snapshot capture via fswebcam."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-webcam"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-welcome"
+description = "SigmaOS welcome/cheatsheet — shows the welcome screen once per user"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-welcome"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-wiki-client"
+description = "SigmaOS wiki-client component - SigmaOS wiki documentation management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-client"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-wiki-hub"
+description = "wiki hub component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-hub"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-winboat"
+description = "WinBoat Windows application container runtime for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-winboat"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-wine"
+description = "Wine compatibility wrapper management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wine"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-xbps"
+description = "Void Linux xbps wrapper for SigmaOS. Delegates to the system's xbps‑install / xbps‑remove while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xbps"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-xtask"
+description = "Build runner and QEMU orchestrator for SigmaOS kernel and userspace"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xtask"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-zen"
+description = "Zen Browser launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zen"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-zfs-integration"
+description = "zfs integration component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zfs-integration"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-zfs-snapshots"
+description = "zfs snapshots component for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zfs-snapshots"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-zypper"
+description = "openSUSE / SUSE zypper wrapper for SigmaOS. Delegates to the system's zypper while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Reads /etc/os-release to select the correct SUSE repository."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zypper"
+engine = "unknown"
+category = "Unclassified"
+language = "bash"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
