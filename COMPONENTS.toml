@@ -3163,7 +3163,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-module"
-description = "Kernel module component for SigmaOS"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-module"
 engine = "kernel_core"
 category = "System Services"
@@ -3295,7 +3295,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-headers"
-description = "Kernel headers component for SigmaOS"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-headers"
 engine = "kernel_core"
 category = "System Services"
@@ -3724,7 +3724,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-apis"
-description = "Kernel APIs component for SigmaOS"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-apis"
 engine = "kernel_core"
 category = "System Services"
@@ -4076,7 +4076,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd-units"
-description = "Systemd units component for SigmaOS"
+description = "Consolidated into SigmaOS-systemd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-units"
 engine = "system_core"
 category = "System Services"
@@ -5869,7 +5869,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-call"
-description = "Kernel call component for SigmaOS"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-call"
 engine = "kernel_core"
 category = "System Services"
@@ -6155,7 +6155,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd-integration"
-description = "Systemd integration component for SigmaOS"
+description = "Consolidated into SigmaOS-systemd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-integration"
 engine = "systemd_integration"
 category = "System Services"
@@ -6166,7 +6166,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-optimization"
-description = "Kernel optimization component for SigmaOS"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-optimization"
 engine = "kernel_optimization"
 category = "System Services"
@@ -6672,7 +6672,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd-service-manager"
-description = "Systemd service manager for SigmaOS"
+description = "Consolidated into SigmaOS-systemd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-service-manager"
 engine = "service_manager"
 category = "Utilities"
@@ -6705,7 +6705,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman-db-updater"
-description = "Pacman database updater for SigmaOS"
+description = "Consolidated into SigmaOS-pkgs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-db-updater"
 engine = "package_manager"
 category = "Package Management"
@@ -6749,7 +6749,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd-presets"
-description = "Systemd presets for SigmaOS"
+description = "Consolidated into SigmaOS-systemd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-presets"
 engine = "systemd_presets"
 category = "System Services"
@@ -6815,7 +6815,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman-color"
-description = "Colorized pacman for SigmaOS"
+description = "Consolidated into SigmaOS-pkgs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-color"
 engine = "package_manager"
 category = "Package Management"
@@ -6848,7 +6848,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd-service"
-description = "Systemd service for SigmaOS"
+description = "Consolidated into SigmaOS-systemd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-service"
 engine = "systemd_service"
 category = "System Services"
@@ -6936,7 +6936,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman-frontend"
-description = "Pacman frontend for SigmaOS"
+description = "Consolidated into SigmaOS-pkgs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-frontend"
 engine = "package_manager"
 category = "Package Management"
@@ -7013,7 +7013,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman-alternatives"
-description = "Pacman alternatives for SigmaOS"
+description = "Consolidated into SigmaOS-pkgs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-alternatives"
 engine = "package_manager"
 category = "Package Management"
@@ -7926,7 +7926,7 @@ depends_on = ["SigmaOS-filesystem", "SigmaOS-packages", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-builder"
-description = "Kernel build profile and config manager"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-builder"
 engine = "kernel_builder"
 category = "System Services"
@@ -17276,7 +17276,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-modules"
-description = "Kernel module registry: deps, topo load order, refcounted unload for SigmaOS"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-modules"
 engine = "common_lib"
 category = "Kernel"
@@ -17474,7 +17474,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-systemd-compat"
-description = "systemd compatibility layer with service management, unit file parsing, target management, journal logging, and cgroup support"
+description = "Consolidated into SigmaOS-systemd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-compat"
 engine = "Rust"
 category = "Init System"
@@ -23194,7 +23194,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-genoffice-sheets"
-description = "genoffice sheets component"
+description = "Consolidated into SigmaOS-office."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-sheets"
 engine = "component"
 category = "Components"
@@ -24622,7 +24622,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-parameter"
-description = "kernel parameter component"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-parameter"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -24633,7 +24633,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-version"
-description = "kernel version component"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-version"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -24886,7 +24886,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-timer"
-description = "kernel timer component"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-timer"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -24952,7 +24952,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-threads"
-description = "kernel threads component"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-threads"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -24963,7 +24963,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-preemption"
-description = "kernel preemption component"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-preemption"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -25018,7 +25018,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-semaphores"
-description = "kernel semaphores component"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-semaphores"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -25051,7 +25051,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-signals"
-description = "kernel signals component"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-signals"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -25139,7 +25139,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-swap"
-description = "kernel swap component"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-swap"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -25183,7 +25183,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-security-hooks"
-description = "kernel security hooks component"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-security-hooks"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -25348,7 +25348,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-panic-handler"
-description = "kernel panic handler"
+description = "Consolidated into SigmaOS-kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-panic-handler"
 engine = "kernel_subsystem"
 category = "Kernel"
