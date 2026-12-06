@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS Microbenchmark & Latency Compatibility Tool
 //! Measures microsecond and nanosecond dispatch latencies for kernel syscalls,
 //! IPC message throughput, CapabilityToken verification overhead, and memory scrubbing.

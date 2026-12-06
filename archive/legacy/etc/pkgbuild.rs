@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS PKGBUILD System - Arch Linux Inspired
 // Implements PKGBUILD-style package building similar to Arch's makepkg
 

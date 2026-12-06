@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Cross-Compilation Support
 // Multi-architecture build support inspired by Arch Linux's multilib and
 // cross-compilation toolchains

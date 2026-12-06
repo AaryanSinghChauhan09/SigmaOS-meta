@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 #![allow(unused_variables)]
 //! SigmaOS XBPS Compatibility Layer
 //! XBPS compatibility for Void Linux

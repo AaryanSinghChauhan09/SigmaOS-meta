@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Design Patterns Implementation
 // Implements Factory, Strategy, Observer, Command patterns inspired by Arch Linux
 

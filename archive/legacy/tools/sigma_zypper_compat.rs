@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 #![allow(unused_variables)]
 //! SigmaOS Zypper Compatibility Layer
 //! Zypper compatibility for openSUSE/SUSE

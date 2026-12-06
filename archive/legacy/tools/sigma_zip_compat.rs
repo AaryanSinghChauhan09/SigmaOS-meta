@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 #![allow(unused_variables)]
 //! SigmaOS Zip Compatibility
 //! Zip archive creation and extraction (zip command)

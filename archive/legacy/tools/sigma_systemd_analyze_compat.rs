@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS Systemd-Analyze Compatibility
 //! Boot time analysis (systemd-analyze command)
 //! Zero external dependencies

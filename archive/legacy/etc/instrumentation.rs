@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Instrumentation & Observability
 // Implements logging, metrics, tracing, and observability features
 

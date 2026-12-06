@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Mirror Selector - Arch Linux Inspired
 // Implements mirror selection similar to Arch's reflector
 

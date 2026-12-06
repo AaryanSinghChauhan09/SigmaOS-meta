@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Package Hooks - Arch Linux Inspired
 // Implements pacman hooks for package management events
 

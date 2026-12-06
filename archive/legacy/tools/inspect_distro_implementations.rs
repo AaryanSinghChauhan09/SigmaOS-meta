@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS Distro Implementation Inspection Tool (Native Rust)
 //! Audits Linux & BSD distribution inspired abstractions across `src/` without Python.
 

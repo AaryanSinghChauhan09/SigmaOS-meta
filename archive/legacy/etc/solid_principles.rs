@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS SOLID Principles Implementation
 // Demonstrates Single Responsibility, Open/Closed, Liskov Substitution,
 // Interface Segregation, and Dependency Inversion principles

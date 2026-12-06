@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS Process-Local DNS Cache
 //! Provides isolated network address caches per process compartment,
 //! inspired by FreeBSD jails and OpenBSD's pledge/unveil restrictions.

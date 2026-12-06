@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS Secure Zero-on-Free Allocator Helper
 //! Implements strict memory scrubbing and zeroing guarantees on deallocation,
 //! inspired by OpenBSD's hardened security-first memory allocators (omalloc).

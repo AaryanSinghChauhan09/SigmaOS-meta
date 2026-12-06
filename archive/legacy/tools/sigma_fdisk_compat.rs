@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS Fdisk Compatibility
 //! Disk partitioning (fdisk command)
 //! Zero external dependencies

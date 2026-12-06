@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS User Manager - Arch Linux Inspired
 // Implements user and group management similar to Arch's useradd/usermod/groupadd
 

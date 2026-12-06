@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 #![allow(unused_variables)]
 //! SigmaOS Wc Compatibility
 //! Word, line, byte, and character count (wc command)

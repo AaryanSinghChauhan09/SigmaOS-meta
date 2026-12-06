@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Cross-Distribution Unifier Engine (sigma_distro_unifier)
 // Unifies packaging, dependency mapping, and init systems across:
 // - Arch Linux / Omarchy (ALPM, PKGBUILD)

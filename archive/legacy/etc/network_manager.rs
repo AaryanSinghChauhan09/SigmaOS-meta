@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Network Manager - Arch Linux Inspired
 // Implements netctl-style network configuration and management
 

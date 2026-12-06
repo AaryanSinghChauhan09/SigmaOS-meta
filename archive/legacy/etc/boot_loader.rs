@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Boot Loader - Arch Linux Inspired
 // Implements systemd-boot and GRUB-style boot loader management
 

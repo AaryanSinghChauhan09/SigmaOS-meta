@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Engineering Framework — AAA Testing, Component Isolation,
 // Specification-Driven Development, and Support/Update Programs
 // Implements remaining quality principles in one cohesive module.

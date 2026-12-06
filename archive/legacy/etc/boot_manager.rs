@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Boot Process Manager - Arch Linux Inspired
 // Implements mkinitcpio-style initramfs generation and boot process management
 

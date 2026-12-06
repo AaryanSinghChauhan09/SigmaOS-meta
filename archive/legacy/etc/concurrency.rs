@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Concurrency & Resource Management
 // Race-free design, safe concurrency, memory discipline, resource limits
 

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 #![cfg_attr(target_os = "none", no_std)]
 #![allow(dead_code, non_snake_case)]
 

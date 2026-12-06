@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Package Signing Infrastructure - Arch Linux Inspired
 // Implements PGP-based package signing following Arch's security model
 

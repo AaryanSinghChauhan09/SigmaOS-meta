@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 #![allow(unused_variables)]
 //! SigmaOS Wget Compatibility
 //! Network file download (wget command)

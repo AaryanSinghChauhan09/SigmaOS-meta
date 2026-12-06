@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Configuration Management - Arch Linux Inspired
 // Simple, text-based configuration system following Arch's KISS principle
 

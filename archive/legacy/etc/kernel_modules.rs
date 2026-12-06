@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Kernel Module Manager - Arch Linux Inspired
 // Implements kernel module management similar to Arch's modprobe and lsmod
 

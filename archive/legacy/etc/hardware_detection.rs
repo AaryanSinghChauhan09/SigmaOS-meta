@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Hardware Detection - Arch Linux Inspired
 // Implements hardware detection similar to Arch's hwdetect
 

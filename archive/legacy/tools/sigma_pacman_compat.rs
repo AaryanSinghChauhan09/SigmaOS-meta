@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Arch Linux Pacman & AUR Helper Compatibility Utility (sigma_pacman_compat)
 // Clean-room representation of Arch Linux's core package utility suite (pacman, yay, paru)
 

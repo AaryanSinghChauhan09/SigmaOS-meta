@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Rolling Release System - Arch Linux Inspired
 // Implements rolling release update mechanisms following Arch's philosophy
 

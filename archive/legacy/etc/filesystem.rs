@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Filesystem Manager - Arch Linux Inspired
 // Implements filesystem management similar to Arch's mkfs and mount tools
 

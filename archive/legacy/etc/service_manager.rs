@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Service Manager - Arch Linux Inspired
 // Implements systemd-style service management with Arch's simplicity
 

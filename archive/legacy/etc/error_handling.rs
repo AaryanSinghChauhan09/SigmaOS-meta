@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS Error Handling & Defensive Programming
 // Implements robust error handling, fail-fast systems, and defensive programming
 

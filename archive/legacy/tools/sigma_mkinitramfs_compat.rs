@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Clean-Room CLI Compatibility Tool for Initramfs Binary Generation
 // (mkinitramfs / mkinitcpio / dracut)
 // tools/sigma_mkinitramfs_compat.rs

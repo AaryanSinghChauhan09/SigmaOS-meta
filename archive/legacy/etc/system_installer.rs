@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS System Installer - Arch Linux Inspired
 // Implements Arch-style installation system similar to archinstall
 
