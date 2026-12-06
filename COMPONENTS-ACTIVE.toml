@@ -384,15 +384,15 @@ provides = ["component"]
 
 [[component]]
 name = "SigmaOS-refresh"
-description = "Refresh manager for SigmaOS system and application refresh operations"
+description = "Factory-defaults refresher — copy defaults to ~/.config with backups."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-refresh.git"
 engine = "refresh"
 category = "system"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-refresh"]
 
 [[component]]
 name = "SigmaOS-integrity"
