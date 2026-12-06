@@ -156,15 +156,15 @@ provides = ["component"]
 
 [[component]]
 name = "SigmaOS-cron"
-description = "Cron daemon + scheduler: jobs, specs, schedules"
+description = "Crontab manager — list/edit/add/remove entries, system cron.d inspection."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cron.git"
 engine = "cron"
 category = "system"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmacronmanager2", "sigmacron"]
+provides = ["sigmaos-cron"]
 
 [[component]]
 name = "SigmaOS-cache"
@@ -180,15 +180,15 @@ provides = ["sigmacachemanager2", "sigmacache"]
 
 [[component]]
 name = "SigmaOS-logrotation"
-description = "Log rotation manager for SigmaOS system logs"
+description = "Log rotation — logrotate status/dry-run/rotate + journal vacuum."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logrotation.git"
 engine = "logrotation"
 category = "system"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-logrotate"]
 
 [[component]]
 name = "SigmaOS-command"
@@ -324,27 +324,27 @@ provides = ["component"]
 
 [[component]]
 name = "SigmaOS-hardware"
-description = "Hardware manager for SigmaOS hardware detection and management"
+description = "Hardware inventory — system summary, USB/PCI trees, battery health."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hardware.git"
 engine = "hardware"
 category = "hardware"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-hardware"]
 
 [[component]]
 name = "SigmaOS-cleaner"
-description = "System cleaner for SigmaOS disk and cache cleanup"
+description = "Safe disk cleaner — space report; cleanup gated behind --apply."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cleaner.git"
 engine = "cleaner"
 category = "system"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-cleaner"]
 
 [[component]]
 name = "SigmaOS-toggle"
@@ -408,15 +408,15 @@ provides = ["sigmaintegritymanager2", "sigmaintegrity"]
 
 [[component]]
 name = "SigmaOS-display"
-description = "Display output manager (modes, connectors, state)"
+description = "Display manager — wlr-randr/xrandr outputs, brightness, DPMS, mirror."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-display.git"
 engine = "display"
 category = "Display"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmadisplaymanager"]
+provides = ["sigmaos-display"]
 
 [[component]]
 name = "SigmaOS-package-updates"
@@ -432,15 +432,15 @@ provides = ["sigmapackageupdates"]
 
 [[component]]
 name = "SigmaOS-backup-tool"
-description = "System backup tool (full/incremental/differential, encryption, scheduling)"
+description = "Backup helper — restic/borg wrapper: init/backup/snapshots/forget."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-backup-tool.git"
 engine = "backup-tool"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmabackup"]
+provides = ["sigmaos-backup"]
 
 [[component]]
 name = "SigmaOS-jails"
@@ -456,15 +456,15 @@ provides = ["sigmajails"]
 
 [[component]]
 name = "SigmaOS-process-monitor"
-description = "Process monitor (states, CPU usage, lookup by name/state)"
+description = "Process viewer — CPU/mem top, htop/btop launcher, pstree, kill."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-process-monitor.git"
 engine = "process-monitor"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmaprocessmonitor", "sigmaprocess"]
+provides = ["sigmaos-processes"]
 
 [[component]]
 name = "SigmaOS-bsd-ports"
@@ -516,63 +516,63 @@ provides = ["sigma3d"]
 
 [[component]]
 name = "SigmaOS-archive-manager"
-description = "Archive management (create, extract, compress; tar/zip formats)"
+description = "Archive manager — tar/zip/7z create/extract/list with magic-byte detection."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archive-manager.git"
 engine = "archive-manager"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmaarchivemanager"]
+provides = ["sigmaos-archive"]
 
 [[component]]
 name = "SigmaOS-webcam"
-description = "Webcam management (V4L2 discovery, capture, camera control)"
+description = "Webcam tool — V4L2 device discovery and fswebcam capture."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-webcam.git"
 engine = "webcam"
 category = "Desktop"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmawebcam"]
+provides = ["sigmaos-webcam"]
 
 [[component]]
 name = "SigmaOS-perf-monitor"
-description = "Performance monitoring & profiling (metrics, profiles, bottleneck detection)"
+description = "Performance monitor — CPU/mem/GPU/temp/top-procs, --json output."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-perf-monitor.git"
 engine = "perf-monitor"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmaperformancemonitor"]
+provides = ["sigmaos-perf"]
 
 [[component]]
 name = "SigmaOS-search"
-description = "System search & indexing (file/content search, index management)"
+description = "Unified file search — fd/ripgrep/plocate CLI."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-search.git"
 engine = "search"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmasearch"]
+provides = ["sigmaos-search"]
 
 [[component]]
 name = "SigmaOS-snap"
-description = "Snap package management (sandboxed apps, channels, store)"
+description = "Snap package manager wrapper — snap list/find/install/remove/refresh."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-snap.git"
 engine = "snap"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmasnap"]
+provides = ["sigmaos-snap"]
 
 [[component]]
 name = "SigmaOS-word-processor"
@@ -600,15 +600,15 @@ provides = ["sigmasystemmonitor"]
 
 [[component]]
 name = "SigmaOS-sigma-power"
-description = "Power management settings (profiles, brightness, power saving)"
+description = "Power profile manager — powerprofilesctl, battery/AC status, thermal pressure."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-power.git"
 engine = "sigma-power"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmapower", "sigmapowermanager"]
+provides = ["sigmaos-power"]
 
 [[component]]
 name = "SigmaOS-pdf"
@@ -624,15 +624,15 @@ provides = ["sigmapdf"]
 
 [[component]]
 name = "SigmaOS-sound"
-description = "Audio management (devices, volume, routing; PulseAudio/PipeWire-inspired)"
+description = "PipeWire/PulseAudio volume control — wpctl device table, volume/mute/route, pactl fallback."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sound.git"
 engine = "sound"
 category = "Desktop"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmasound"]
+provides = ["sigmaos-sound"]
 
 [[component]]
 name = "SigmaOS-file-manager"
@@ -672,15 +672,15 @@ provides = ["sigmaservicemanager3"]
 
 [[component]]
 name = "SigmaOS-microphone"
-description = "Microphone management (ALSA/PulseAudio input devices, capture)"
+description = "Microphone/input-device management — wpctl source list/select/volume/mute."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-microphone.git"
 engine = "microphone"
 category = "Desktop"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmamicrophone"]
+provides = ["sigmaos-mic"]
 
 [[component]]
 name = "SigmaOS-voice"
@@ -696,15 +696,15 @@ provides = ["sigmavoice"]
 
 [[component]]
 name = "SigmaOS-disk-usage"
-description = "Disk usage analysis (df/du-style filesystem monitoring, space reporting)"
+description = "Disk usage analyzer — ranked du scanner with --bar/--json (baobab-style)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-disk-usage.git"
 engine = "disk-usage"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmadiskusage"]
+provides = ["sigmaos-disk-usage"]
 
 [[component]]
 name = "SigmaOS-security-audit"
@@ -768,15 +768,15 @@ provides = ["sigmaeffect"]
 
 [[component]]
 name = "SigmaOS-light"
-description = "Lighting and color management: light sources, brightness, color temperature, scenes"
+description = "Display color temperature / night light — hyprsunset/gammastep/redshift."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-light.git"
 engine = "light"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmalight"]
+provides = ["sigmaos-light"]
 
 [[component]]
 name = "SigmaOS-security-core"
@@ -852,27 +852,27 @@ provides = ["sigmastorage", "sigmadiskmanager"]
 
 [[component]]
 name = "SigmaOS-keyboard-manager"
-description = "Keyboard/input management: layouts, keybindings, input methods, shortcuts"
+description = "XKB layout manager via localectl — list/current/set/options."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-keyboard-manager.git"
 engine = "keyboard-manager"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmakeyboardmanager"]
+provides = ["sigmaos-keyboard"]
 
 [[component]]
 name = "SigmaOS-hibernation"
-description = "Hibernation/suspend-to-disk management: power states, hibernation images, resume"
+description = "Suspend/hibernate/resume helpers with resume= kernel-arg checks."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hibernation.git"
 engine = "hibernation"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmahibernation"]
+provides = ["sigmaos-hibernation"]
 
 [[component]]
 name = "SigmaOS-design"
@@ -888,15 +888,15 @@ provides = ["sigmadesign"]
 
 [[component]]
 name = "SigmaOS-driver-manager"
-description = "Driver management: installation, updates, detection, hardware compatibility"
+description = "GPU driver detection and installation helper (ubuntu-drivers/pop style)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-driver-manager.git"
 engine = "driver-manager"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmadrivermanager"]
+provides = ["sigmaos-driver-manager"]
 
 [[component]]
 name = "SigmaOS-package-manager2"
@@ -984,15 +984,15 @@ provides = ["sigmarecovery"]
 
 [[component]]
 name = "SigmaOS-fs"
-description = "System filesystem manager: mounts, fs types, mount states"
+description = "Filesystem manager — mount inspection, fsck/scrub suggestions, mount units."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fs.git"
 engine = "vfs_core"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmafs"]
+provides = ["sigmaos-fs"]
 
 [[component]]
 name = "SigmaOS-craft-grid"
@@ -1044,27 +1044,27 @@ provides = ["sigmanic"]
 
 [[component]]
 name = "SigmaOS-auditd"
-description = "System audit daemon: events, severity, type/pid filtering"
+description = "Audit framework helper — auditctl/ausearch inspection and file watches."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-auditd.git"
 engine = "security"
 category = "Security"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmait"]
+provides = ["sigmaos-auditd"]
 
 [[component]]
 name = "SigmaOS-defrag"
-description = "Disk defragmentation: jobs, extents, free-space consolidation"
+description = "Filesystem-aware defrag/optimize — btrfs balance, f2fs, ext4 hints."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-defrag.git"
 engine = "storage"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-defrag"]
 
 [[component]]
 name = "SigmaOS-craft-film"
@@ -1152,15 +1152,15 @@ provides = ["sigmamq"]
 
 [[component]]
 name = "SigmaOS-printing"
-description = "Printer management: printers, jobs, queues, discovery"
+description = "CUPS printer management — status/jobs/add/cancel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printing.git"
 engine = "printing"
 category = "Desktop"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmaprinter"]
+provides = ["sigmaos-printing"]
 
 [[component]]
 name = "SigmaOS-craft-print"
@@ -1212,27 +1212,27 @@ provides = ["sigmacad"]
 
 [[component]]
 name = "SigmaOS-container"
-description = "Container manager: create/start/stop/pause, limits"
+description = "Container runtime helper — podman/docker ps/images/run/stop/logs/exec."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-container.git"
 engine = "container"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmacontainer"]
+provides = ["sigmaos-container"]
 
 [[component]]
 name = "SigmaOS-crypto"
-description = "Cryptography: keys, volumes, lock/unlock, types"
+description = "Disk encryption — LUKS status/info/open/close via cryptsetup+lsblk."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-crypto.git"
 engine = "security"
 category = "Security"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmacrypto"]
+provides = ["sigmaos-crypto"]
 
 [[component]]
 name = "SigmaOS-firewall"
@@ -1284,60 +1284,60 @@ provides = ["sigmaparted"]
 
 [[component]]
 name = "SigmaOS-virtualization"
-description = "Virtualization: VM lifecycle, hypervisor, disks, networks, snapshots"
+description = "VM management — virsh/qemu-img domains, disks, snapshots."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-virtualization.git"
 engine = "virtualization"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmavirtualizationmanager", "sigmavirtualization"]
+provides = ["sigmaos-virt"]
 
 [[component]]
 name = "SigmaOS-system-info"
-description = "System information: OS name/version, kernel, hostname, uptime"
+description = "System information display — OS/kernel/CPU/RAM/disk/session/GPU/theme (fastfetch-style)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-info.git"
 engine = "system"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmasysteminfo"]
+provides = ["sigmaos-info"]
 
 [[component]]
 name = "SigmaOS-trim"
-description = "SigmaOS SigmaOS-trim component"
+description = "fstrim wrapper — filesystem trim status and execution."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-trim.git"
 engine = "trim"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-trim"]
 
 [[component]]
 name = "SigmaOS-nfs"
-description = "SigmaOS SigmaOS-nfs component"
+description = "NFS helpers — exports, client mounts, mount/unmount."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nfs.git"
 engine = "nfs"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-nfs"]
 
 [[component]]
 name = "SigmaOS-dns"
-description = "SigmaOS SigmaOS-dns component"
+description = "DNS resolver management — systemd-resolved status/domains/search."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dns.git"
 engine = "dns"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-dns"]

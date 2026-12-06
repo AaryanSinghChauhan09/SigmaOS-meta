@@ -257,11 +257,11 @@ depends_on = ["SigmaOS-packages", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-backup-tool"
-description = "Backup / restore with manifest & verification"
+description = "Backup helper — restic/borg wrapper."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-backup-tool"
 engine = "backup"
 category = "Utilities"
-language = "shell"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
@@ -2525,11 +2525,11 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-system-info"
-description = "System info component for SigmaOS"
+description = "System information display — OS/kernel/CPU/RAM/disk/session/GPU/theme (fastfetch-style)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-info"
 engine = "system_core"
 category = "System Services"
-language = "unknown"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
@@ -3174,11 +3174,11 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-driver-manager"
-description = "Validated device-driver registration, exact PCI matching, and in-memory lifecycle state"
+description = "GPU driver detection and installation helper."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-driver-manager"
 engine = "driver_manager"
 category = "Drivers & Hardware"
-language = "rust"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
@@ -4296,11 +4296,11 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-virtualization"
-description = "Virtualization component for SigmaOS"
+description = "VM management — virsh/qemu-img."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-virtualization"
 engine = "common_lib"
 category = "Developer Tools"
-language = "unknown"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
@@ -5264,11 +5264,11 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-hardware"
-description = "Hardware component for SigmaOS"
+description = "Hardware inventory — summary, USB/PCI, battery."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hardware"
 engine = "common_lib"
 category = "Developer Tools"
-language = "unknown"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
@@ -8916,11 +8916,11 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-container"
-description = "Part of SigmaOS architecture: SigmaOS-container"
+description = "Container runtime helper — podman/docker."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-container"
 engine = "common_lib"
 category = "Developer Tools"
-language = "rust"
+language = "bash"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
@@ -8960,11 +8960,11 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-crypto"
-description = "Cryptographic primitives and libraries for the SigmaOS project."
+description = "Disk encryption — LUKS status/info/open/close."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-crypto"
 engine = "common_lib"
 category = "Developer Tools"
-language = "rust"
+language = "bash"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
@@ -9048,11 +9048,11 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-fs"
-description = "SigmaOS filesystem abstractions and VFS layer"
+description = "Filesystem manager — mounts, fsck hints, mount units."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fs"
 engine = "vfs_core"
 category = "System Services"
-language = "rust"
+language = "bash"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
@@ -9367,11 +9367,11 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-printing"
-description = "Printing system and printer management for the SigmaOS project."
+description = "CUPS printer management — status/jobs/add/cancel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printing"
 engine = "printing"
 category = "Drivers & Hardware"
-language = "rust"
+language = "bash"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
@@ -11827,11 +11827,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-auditd"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Audit framework helper — auditctl/ausearch."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-auditd"
 engine = "security"
 category = "Security"
-language = "rust"
+language = "bash"
 visibility = "public"
 depends_on = []
 
@@ -16542,11 +16542,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-sigma-power"
-description = "SigmaOS sigma-power - modular Rust crate for the SigmaOS system"
+description = "Power profile manager — powerprofilesctl, battery/AC."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-power"
 engine = "sigmaos_component"
 category = "System Services"
-language = "makefile"
+language = "bash"
 visibility = "public"
 depends_on = []
 
@@ -29542,33 +29542,33 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-cleaner"
-description = "System cleaner + secure file shredder extracted from SigmaOS-system"
+description = "Safe disk cleaner — report; --apply gated cleanup."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cleaner"
 engine = "common_lib"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-runtime-support"]
 
 [[component]]
 name = "SigmaOS-cron"
-description = "Cron daemon and scheduled task engine extracted from SigmaOS-system"
+description = "Crontab manager — list/edit/add/remove."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cron"
 engine = "common_lib"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-component-core"]
 
 [[component]]
 name = "SigmaOS-defrag"
-description = "Filesystem defragmentation manager extracted from SigmaOS-system"
+description = "Filesystem-aware defrag/optimize."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-defrag"
 engine = "common_lib"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = []
@@ -29586,11 +29586,11 @@ depends_on = ["SigmaOS-runtime-support"]
 
 [[component]]
 name = "SigmaOS-logrotation"
-description = "Log rotation manager extracted from SigmaOS-system"
+description = "Log rotation — logrotate + journal vacuum."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logrotation"
 engine = "common_lib"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = []
@@ -35193,11 +35193,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-light"
-description = "SigmaOS integration for Light theme: package management, config deployment, and CLI helpers."
+description = "Display color temperature / night light."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-light"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "Light theme"
 visibility = "public"
 depends_on = []
