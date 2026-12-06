@@ -11757,11 +11757,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-arp"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Neighbor table inspector — ip neigh with filters."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-arp"
 engine = "network_tool"
 category = "Networking"
-language = "rust"
+language = "bash"
 visibility = "public"
 depends_on = []
 
@@ -15222,11 +15222,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-iptables"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Firewall manager — nftables/iptables ruleset view + gated mutations."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iptables"
 engine = "network"
 category = "Networking"
-language = "rust"
+language = "bash"
 visibility = "public"
 depends_on = []
 
@@ -16633,11 +16633,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-sshfs"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SSH filesystem mount helper — mount/umount/list."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sshfs"
 engine = "filesystem"
 category = "Filesystems"
-language = "rust"
+language = "bash"
 visibility = "public"
 depends_on = []
 

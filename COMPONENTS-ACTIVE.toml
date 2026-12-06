@@ -1464,3 +1464,39 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["sigmaos-mpc"]
+
+[[component]]
+name = "SigmaOS-iptables"
+description = "Firewall manager — nftables/iptables ruleset view + gated mutations."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iptables.git"
+engine = "iptables"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-iptables"]
+
+[[component]]
+name = "SigmaOS-sshfs"
+description = "SSH filesystem mount helper — mount/umount/list."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sshfs.git"
+engine = "sshfs"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-sshfs"]
+
+[[component]]
+name = "SigmaOS-arp"
+description = "Neighbor table inspector — ip neigh with filters."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-arp.git"
+engine = "arp"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-arp"]
