@@ -70,7 +70,7 @@ depends_on = ["SigmaOS-filesystem", "SigmaOS-kernel", "SigmaOS-security"]
 
 [[component]]
 name = "SigmaOS-desktop"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = "Wayland compositor shell & desktop primitives"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-desktop"
 engine = "desktop_core"
 category = "Desktop/UI"
@@ -257,7 +257,7 @@ depends_on = ["SigmaOS-packages", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-backup-tool"
-description = "Consolidated into SigmaOS-update (update suite)."
+description = "Backup helper — restic/borg wrapper."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-backup-tool"
 engine = "backup"
 category = "Utilities"
@@ -2382,7 +2382,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-file-manager"
-description = "Consolidated into SigmaOS-file-manager-system (file_system suite)."
+description = "File manager component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-file-manager"
 engine = "file_manager"
 category = "Utilities"
@@ -6419,7 +6419,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-timeshift"
-description = "Consolidated into SigmaOS-update (update suite)."
+description = "System snapshot and restore tool using rsync-style and Btrfs snapshot modes,"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-timeshift"
 engine = "snapshot"
 category = "Utilities"
@@ -12235,7 +12235,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-ani"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-ani"
 engine = "creative_suite"
 category = "Office"
@@ -12256,7 +12256,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-craft-art"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-art"
 engine = "creative_suite"
 category = "Office"
@@ -12267,7 +12267,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-cad"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-cad"
 engine = "image_graphics"
 category = "Graphics"
@@ -12278,7 +12278,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-craftlibs"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-craftlibs"
 engine = "creative_suite"
 category = "Office"
@@ -12289,7 +12289,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-deck"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-deck"
 engine = "creative_suite"
 category = "Office"
@@ -12311,7 +12311,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-effect"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-effect"
 engine = "creative_suite"
 category = "Office"
@@ -12322,7 +12322,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-fig"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-fig"
 engine = "creative_suite"
 category = "Office"
@@ -12333,7 +12333,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-film"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-film"
 engine = "creative_suite"
 category = "Office"
@@ -12344,7 +12344,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-font"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-font"
 engine = "internationalization"
 category = "i18n"
@@ -12355,7 +12355,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-grid"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-grid"
 engine = "creative_suite"
 category = "Office"
@@ -12398,7 +12398,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-photo"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-photo"
 engine = "image_graphics"
 category = "Graphics"
@@ -12409,7 +12409,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-print"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "SigmaOS craft print component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-print"
 engine = "printing"
 category = "Printing"
@@ -12431,7 +12431,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-vector"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "SigmaOS component SigmaOS-craft-vector"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-vector"
 engine = "scientific"
 category = "Science"
