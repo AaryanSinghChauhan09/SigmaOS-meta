@@ -1536,3 +1536,63 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["sigmaos-masscan"]
+
+[[component]]
+name = "SigmaOS-tmux"
+description = "tmux session manager — ls/new/attach/kill/send/capture."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tmux.git"
+engine = "tmux"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-tmux"]
+
+[[component]]
+name = "SigmaOS-scrot"
+description = "Screenshot tool — grim/slurp, scrot, maim, import backends."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-scrot.git"
+engine = "scrot"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-scrot"]
+
+[[component]]
+name = "SigmaOS-pandoc"
+description = "Document converter — pandoc wrapper, format presets, batch."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pandoc.git"
+engine = "pandoc"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-pandoc"]
+
+[[component]]
+name = "SigmaOS-xinput"
+description = "X11 input device manager — list/props/set/enable."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xinput.git"
+engine = "xinput"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-xinput"]
+
+[[component]]
+name = "SigmaOS-dunst"
+description = "Notification daemon control — dunstctl count/list/dismiss/pause."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dunst.git"
+engine = "dunst"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-dunst"]
