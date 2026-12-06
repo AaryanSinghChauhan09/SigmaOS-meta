@@ -1308,3 +1308,99 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["sigmaos-ananicy"]
+
+[[component]]
+name = "SigmaOS-pci"
+description = "PCI/USB device inspector — tree, drivers, class filters."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pci.git"
+engine = "pci"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-pci"]
+
+[[component]]
+name = "SigmaOS-vmstat"
+description = "vmstat wrapper — one-shot/watch/io/mem views."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vmstat.git"
+engine = "vmstat"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-vmstat"]
+
+[[component]]
+name = "SigmaOS-gnupg"
+description = "GnuPG wrapper — keys, sign, verify, encrypt, export."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gnupg.git"
+engine = "gnupg"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-gpg"]
+
+[[component]]
+name = "SigmaOS-lynis"
+description = "Lynis audit runner — report/suggestions/history."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lynis.git"
+engine = "lynis"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-lynis"]
+
+[[component]]
+name = "SigmaOS-tcpdump"
+description = "Packet capture helper — presets, ring buffer, pcap read."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tcpdump.git"
+engine = "tcpdump"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-tcpdump"]
+
+[[component]]
+name = "SigmaOS-anacron"
+description = "Anacron-style missed-job scheduler on stamp files."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-anacron.git"
+engine = "anacron"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-anacron"]
+
+[[component]]
+name = "SigmaOS-nvtop"
+description = "GPU monitor — nvtop/nvidia-smi/sysfs fallback."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nvtop.git"
+engine = "nvtop"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-nvtop"]
+
+[[component]]
+name = "SigmaOS-speedtest-cli"
+description = "Speed test — speedtest-cli/curl/latency fallbacks."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-speedtest-cli.git"
+engine = "speedtest-cli"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-speedtest"]

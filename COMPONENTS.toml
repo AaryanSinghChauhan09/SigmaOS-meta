@@ -10238,11 +10238,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-anacron"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Anacron-style missed-job scheduler on stamp files."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-anacron"
 engine = "service_daemon"
 category = "System Services"
-language = "rust"
+language = "bash"
 visibility = "public"
 depends_on = []
 
@@ -16117,11 +16117,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-pci"
-description = "SigmaOS SigmaOS-pci"
+description = "PCI/USB device inspector — tree, drivers, class filters."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pci"
 engine = "hardware_driver"
 category = "Device Drivers"
-language = "rust"
+language = "bash"
 visibility = "public"
 depends_on = []
 
@@ -16987,11 +16987,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-vmstat"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "vmstat wrapper — one-shot/watch/io/mem views."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vmstat"
 engine = "system_monitor"
 category = "System Utilities"
-language = "rust"
+language = "bash"
 visibility = "public"
 depends_on = []
 
@@ -23689,11 +23689,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-nvtop"
-description = "SigmaOS SigmaOS-nvtop component"
+description = "GPU monitor — nvtop/nvidia-smi/sysfs fallback."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nvtop"
 engine = "component"
 category = "Components"
-language = "rust"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = []
@@ -34113,11 +34113,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gnupg"
-description = "SigmaOS integration for GnuPG: package management, config deployment, and CLI helpers."
+description = "GnuPG wrapper — keys, sign, verify, encrypt, export."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gnupg"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "GnuPG"
 visibility = "public"
 depends_on = []
@@ -37033,11 +37033,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-lynis"
-description = "SigmaOS integration for Lynis security audit: package management, config deployment, and CLI helpers."
+description = "Lynis audit runner — report/suggestions/history."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lynis"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "Lynis security audit"
 visibility = "public"
 depends_on = []
@@ -37583,11 +37583,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-speedtest-cli"
-description = "SigmaOS integration for speedtest-cli: package management, config deployment, and CLI helpers."
+description = "Speed test — speedtest-cli/curl/latency fallbacks."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-speedtest-cli"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "speedtest-cli"
 visibility = "public"
 depends_on = []
@@ -38593,11 +38593,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-tcpdump"
-description = "SigmaOS integration for tcpdump: package management, config deployment, and CLI helpers."
+description = "Packet capture helper — presets, ring buffer, pcap read."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tcpdump"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "tcpdump"
 visibility = "public"
 depends_on = []
