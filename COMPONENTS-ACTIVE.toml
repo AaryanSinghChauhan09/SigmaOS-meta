@@ -1200,3 +1200,39 @@ inspirations = ["native"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-dns"]
+
+[[component]]
+name = "SigmaOS-tlp"
+description = "TLP power-management wrapper — service control, config, stats."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tlp.git"
+engine = "tlp"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-tlp"]
+
+[[component]]
+name = "SigmaOS-powertop"
+description = "powerTOP wrapper — measure/calibrate/auto-tune."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-powertop.git"
+engine = "powertop"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-powertop"]
+
+[[component]]
+name = "SigmaOS-earlyoom"
+description = "earlyoom OOM-daemon wrapper — status/logs/config/control."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-earlyoom.git"
+engine = "earlyoom"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-earlyoom"]
