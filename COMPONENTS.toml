@@ -2646,7 +2646,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-restore"
-description = "Restore component for SigmaOS"
+description = "Consolidated into SigmaOS-backup-tool (sigmaos-backup restore)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-restore"
 engine = "common_lib"
 category = "Developer Tools"
@@ -8905,11 +8905,11 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-config"
-description = "Versioned configuration schemas, profiles, defaults, themes, and migrations"
+description = "Config inspector — locate/show/edit/diff SigmaOS configs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-config"
 engine = "theme_engine"
 category = "Desktop/UI"
-language = "unknown"
+language = "bash"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]

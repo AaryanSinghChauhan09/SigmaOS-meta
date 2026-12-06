@@ -204,7 +204,7 @@ provides = ["component"]
 
 [[component]]
 name = "SigmaOS-updatemanager2"
-description = "Update manager (second implementation) for SigmaOS package and system updates"
+description = "Consolidated into SigmaOS-userland sigmaos-updater."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-updatemanager2.git"
 engine = "updatemanager2"
 category = "system"
@@ -216,27 +216,27 @@ provides = ["component"]
 
 [[component]]
 name = "SigmaOS-stall"
-description = "Stall detector for SigmaOS process and system monitoring"
+description = "Stall/hang detector — PSI pressure, D-state processes."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stall.git"
 engine = "stall"
 category = "system"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-stall"]
 
 [[component]]
 name = "SigmaOS-remote"
-description = "Remote management and control for SigmaOS"
+description = "Remote access helper — sshd/tailscale status, WoL."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-remote.git"
 engine = "remote"
 category = "system"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-remote"]
 
 [[component]]
 name = "SigmaOS-device"
@@ -252,7 +252,7 @@ provides = ["sigmaos-device"]
 
 [[component]]
 name = "SigmaOS-monitoring2"
-description = "System monitor (second implementation) for SigmaOS metrics and observability"
+description = "Consolidated into SigmaOS-perf-monitor / SigmaOS-system-monitor."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-monitoring2.git"
 engine = "monitoring2"
 category = "monitoring"
@@ -264,27 +264,27 @@ provides = ["component"]
 
 [[component]]
 name = "SigmaOS-restart"
-description = "Restart manager for SigmaOS system and service restarts"
+description = "Component restarter — units + process fallback."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-restart.git"
 engine = "restart"
 category = "system"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-restart"]
 
 [[component]]
 name = "SigmaOS-config"
-description = "Configuration manager for SigmaOS system and application settings"
+description = "Config inspector — locate/show/edit/diff SigmaOS configs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-config.git"
 engine = "config"
 category = "system"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmaconfigmanager", "sigmaconfig"]
+provides = ["sigmaos-config"]
 
 [[component]]
 name = "SigmaOS-resource"
@@ -300,7 +300,7 @@ provides = ["sigmaos-resource"]
 
 [[component]]
 name = "SigmaOS-restore"
-description = "Restore manager for SigmaOS backup and restore operations"
+description = "Consolidated into SigmaOS-backup-tool (sigmaos-backup restore)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-restore.git"
 engine = "restore"
 category = "system"
@@ -360,19 +360,19 @@ provides = ["sigmaos-toggle"]
 
 [[component]]
 name = "SigmaOS-launch"
-description = "Launch manager for SigmaOS application and service launching"
+description = "Application launcher — XDG desktop-file search and launch."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-launch.git"
 engine = "launch"
 category = "system"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-launch"]
 
 [[component]]
 name = "SigmaOS-kernel-manager"
-description = "Kernel manager for SigmaOS kernel operations and management"
+description = "Covered by SigmaOS-userland sigmaos-kernel-manager."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-manager.git"
 engine = "kernel-manager"
 category = "kernel"
@@ -420,7 +420,7 @@ provides = ["sigmaos-display"]
 
 [[component]]
 name = "SigmaOS-package-updates"
-description = "Package update checker (severity, sources, auto-update policy)"
+description = "Consolidated into SigmaOS-userland sigmaos-updater."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-package-updates.git"
 engine = "package-updates"
 category = "System Services"
@@ -660,7 +660,7 @@ provides = ["sigmantp"]
 
 [[component]]
 name = "SigmaOS-servicemanager3"
-description = "Service management (start/stop, enable/disable, status, dependencies)"
+description = "Consolidated into SigmaOS-systemd (Rust component)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-servicemanager3.git"
 engine = "servicemanager3"
 category = "System Services"
@@ -720,7 +720,7 @@ provides = ["sigmasecurityaudit"]
 
 [[component]]
 name = "SigmaOS-filesystem-manager"
-description = "Filesystem management (create, mount, format, health monitoring)"
+description = "Consolidated into SigmaOS-fs (sigmaos-fs)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-filesystem-manager.git"
 engine = "filesystem-manager"
 category = "System Services"
