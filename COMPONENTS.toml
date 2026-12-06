@@ -576,7 +576,7 @@ depends_on = ["SigmaOS-desktop", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-screen-saver"
-description = "Lock screen & idle screensaver"
+description = "Consolidated into SigmaOS-screensaver."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screen-saver"
 engine = "screensaver"
 category = "Desktop/UI"
@@ -8707,7 +8707,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-bar_widgets"
-description = "A Rust status-bar widget state model. The crate exposes widget positions and interaction metadata, widget configuration and visibility state, and a manager for organizing widgets in left, center, and right groups."
+description = "Consolidated into SigmaOS-bar-widgets."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bar_widgets"
 engine = "plugin_registry"
 category = "Utilities"
@@ -8751,7 +8751,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-boot_config"
-description = "A Rust model for boot-menu settings, kernel parameters, and boot entries. It formats command-line parameters and generates GRUB-style configuration text in memory."
+description = "Consolidated into SigmaOS-boot-config."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-boot_config"
 engine = "kernel_core"
 category = "System Services"
@@ -8784,7 +8784,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-browser_handoff"
-description = "A Rust state model for browser choice and URL handoff. It represents default/custom browser selection, reports handoff outcomes, stores URLs deferred when no browser is configured, and provides host extraction helpers."
+description = "Consolidated into SigmaOS-browser-handoff."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-browser_handoff"
 engine = "configurator"
 category = "System Services"
@@ -9429,7 +9429,7 @@ visibility = "public"
 depends_on = ["SigmaOS-theme-engine", "SigmaOS-compositor"]
 [[component]]
 name = "SigmaOS-github-action"
-description = "Reusable GitHub Actions workflows for SigmaOS repositories"
+description = "Consolidated into SigmaOS-Github-Action."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-github-action"
 engine = "unknown"
 category = "Developer Tools"
@@ -9438,7 +9438,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-GTK-plus"
-description = "GTK+ application suite integration for SigmaOS"
+description = "Consolidated into SigmaOS-gtk-plus."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-plus"
 engine = "unknown"
 category = "Desktop/UI"
@@ -9456,7 +9456,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-nodejs-binary"
-description = "Pre-built Node.js binary distribution with version management for SigmaOS"
+description = "Consolidated into SigmaOS-Node.js-Binary."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nodejs-binary"
 engine = "unknown"
 category = "Developer Tools"
@@ -9577,7 +9577,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-active-directory"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Consolidated into SigmaOS-activedirectory."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-active-directory"
 engine = "directory_service"
 category = "User Management"
@@ -15876,7 +15876,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-Node-js-Binary"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Consolidated into SigmaOS-Node.js-Binary."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-Node-js-Binary"
 engine = "language_runtime"
 category = "Languages"
@@ -25844,7 +25844,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-night-light"
-description = " night light"
+description = "Consolidated into SigmaOS-nightlight."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-night-light"
 engine = "desktop"
 category = "Desktop"
@@ -35423,7 +35423,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-screenshot"
-description = "SigmaOS integration for SigmaOS screenshot: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-screen-shot."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screenshot"
 engine = "app_integration"
 category = "Applications"
@@ -36943,7 +36943,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-kdeconnect"
-description = "KDE Connect device manager — devices/ping/rpc."
+description = "Consolidated into SigmaOS-kde-connect."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect"
 engine = "app_integration"
 category = "Applications"
@@ -37143,7 +37143,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-network-manager-applet"
-description = "SigmaOS integration for NM applet: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-networkmanager-applet."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network-manager-applet"
 engine = "app_integration"
 category = "Applications"
@@ -37633,7 +37633,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-stickynotes"
-description = "SigmaOS integration for Sticky Notes: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-sticky-notes."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stickynotes"
 engine = "app_integration"
 category = "Applications"
