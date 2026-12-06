@@ -480,15 +480,15 @@ provides = ["sigmaports"]
 
 [[component]]
 name = "SigmaOS-task-automation"
-description = "Task automation & scheduling (tasks, commands, run counts)"
+description = "Task automation — systemd .path units: run commands on file/dir change."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-task-automation.git"
 engine = "task-automation"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmaautomation"]
+provides = ["sigmaos-automate"]
 
 [[component]]
 name = "SigmaOS-clipboard-manager"
