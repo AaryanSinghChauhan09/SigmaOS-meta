@@ -22842,11 +22842,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-brightnessctl"
-description = "SigmaOS SigmaOS-brightnessctl component"
+description = "Backlight control — brightnessctl wrapper + sysfs fallback."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-brightnessctl"
 engine = "component"
 category = "Components"
-language = "rust"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = []
@@ -36353,11 +36353,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-masscan"
-description = "SigmaOS integration for masscan scanner: package management, config deployment, and CLI helpers."
+description = "Fast port scanner — masscan wrapper, rate-limited, banner grab."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-masscan"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "SigmaOS-masscan"
 visibility = "public"
 depends_on = []
@@ -36523,11 +36523,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-smbclient"
-description = "SigmaOS integration for Samba smbclient: package management, config deployment, and CLI helpers."
+description = "SMB client helper — shares/ls/get/put/shell via smbclient."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-smbclient"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "SigmaOS-smbclient"
 visibility = "public"
 depends_on = []

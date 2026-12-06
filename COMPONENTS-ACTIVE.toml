@@ -1500,3 +1500,39 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["sigmaos-arp"]
+
+[[component]]
+name = "SigmaOS-brightnessctl"
+description = "Backlight control — brightnessctl wrapper + sysfs fallback."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-brightnessctl.git"
+engine = "brightnessctl"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-brightness"]
+
+[[component]]
+name = "SigmaOS-smbclient"
+description = "SMB client helper — shares/ls/get/put/shell via smbclient."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-smbclient.git"
+engine = "smbclient"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-smb"]
+
+[[component]]
+name = "SigmaOS-masscan"
+description = "Fast port scanner — masscan wrapper, rate-limited, banner grab."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-masscan.git"
+engine = "masscan"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-masscan"]
