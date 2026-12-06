@@ -1860,3 +1860,111 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["sigmaos-fonts"]
+
+[[component]]
+name = "SigmaOS-netdiag"
+description = "Network path diagnostics — ping/mtr/trace/tcping/arping/fping."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-netdiag.git"
+engine = "network_diagnostics"
+category = "networking"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-netdiag"]
+
+[[component]]
+name = "SigmaOS-ethtool"
+description = "Ethernet interface diagnostics — link, driver, stats, offload."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ethtool.git"
+engine = "network_interfaces"
+category = "networking"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-ethtool"]
+
+[[component]]
+name = "SigmaOS-socat"
+description = "socat relay helper — TCP/UDP/exec/file/pipe relays."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-socat.git"
+engine = "network_relay"
+category = "networking"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-socat"]
+
+[[component]]
+name = "SigmaOS-tftp"
+description = "TFTP client helper — get/put/list via tftp-hpa."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tftp.git"
+engine = "file_transfer"
+category = "networking"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-tftp"]
+
+[[component]]
+name = "SigmaOS-acme"
+description = "ACME certificate manager — certbot/acme.sh issue/renew/list."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-acme.git"
+engine = "tls_certificates"
+category = "security"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-acme"]
+
+[[component]]
+name = "SigmaOS-iperf"
+description = "iperf3 bandwidth test helper — server/client/udp/reverse."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iperf.git"
+engine = "network_benchmark"
+category = "networking"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-iperf"]
+
+[[component]]
+name = "SigmaOS-nethogs"
+description = "Per-process network bandwidth monitor."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nethogs.git"
+engine = "bandwidth_monitor"
+category = "monitoring"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-nethogs"]
+
+[[component]]
+name = "SigmaOS-vnstat"
+description = "Network traffic accounting — summary/daily/monthly/live."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vnstat.git"
+engine = "bandwidth_accounting"
+category = "monitoring"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-vnstat"]
+
+[[component]]
+name = "SigmaOS-iw"
+description = "Wireless interface info — scan/link/signal/channels."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iw.git"
+engine = "wireless"
+category = "networking"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-iw"]
