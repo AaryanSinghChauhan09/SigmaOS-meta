@@ -17097,11 +17097,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-zellij"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Zellij session manager — ls/new/attach/kill/action."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zellij"
 engine = "terminal_multiplexer"
 category = "Terminal"
-language = "rust"
+language = "bash"
 visibility = "public"
 depends_on = []
 
@@ -22996,11 +22996,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-cliphist"
-description = "SigmaOS SigmaOS-cliphist component"
+description = "Clipboard history — cliphist list/search/copy-back."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cliphist"
 engine = "component"
 category = "Components"
-language = "rust"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = []
@@ -24380,11 +24380,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-wl-clipboard"
-description = "SigmaOS SigmaOS-wl-clipboard component"
+description = "Wayland clipboard manager — wl-copy/paste/persist wrapper."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wl-clipboard"
 engine = "component"
 category = "Components"
-language = "rust"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = []
@@ -31940,11 +31940,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-mako"
-description = "SigmaOS integration for mako notifications: package management, config deployment, and CLI helpers."
+description = "Mako notification daemon control — makoctl wrapper."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mako"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "mako notifications"
 visibility = "public"
 depends_on = []
@@ -32920,11 +32920,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-screen"
-description = "SigmaOS integration for GNU screen: package management, config deployment, and CLI helpers."
+description = "GNU screen session manager — ls/new/attach/kill/hardcopy."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screen"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "GNU screen"
 visibility = "public"
 depends_on = []

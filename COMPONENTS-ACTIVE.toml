@@ -1596,3 +1596,63 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["sigmaos-dunst"]
+
+[[component]]
+name = "SigmaOS-wl-clipboard"
+description = "Wayland clipboard manager — wl-copy/paste/persist wrapper."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wl-clipboard.git"
+engine = "wl-clipboard"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-wlclip"]
+
+[[component]]
+name = "SigmaOS-cliphist"
+description = "Clipboard history — cliphist list/search/copy-back."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cliphist.git"
+engine = "cliphist"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-cliphist"]
+
+[[component]]
+name = "SigmaOS-zellij"
+description = "Zellij session manager — ls/new/attach/kill/action."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zellij.git"
+engine = "zellij"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-zellij"]
+
+[[component]]
+name = "SigmaOS-screen"
+description = "GNU screen session manager — ls/new/attach/kill/hardcopy."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screen.git"
+engine = "screen"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-screen"]
+
+[[component]]
+name = "SigmaOS-mako"
+description = "Mako notification daemon control — makoctl wrapper."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mako.git"
+engine = "mako"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-mako"]
