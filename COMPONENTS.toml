@@ -170,6 +170,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-power-manager"
 description = "Pure Rust policy for lid-close and idle-timeout decisions; delegates hardware actions to integration backends"
+note = "Consolidated into SigmaOS-sigma-power"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-power-manager"
 engine = "power_manager"
 category = "System Services"
@@ -280,6 +281,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-NVIDIA"
 description = "NVIDIA prime / offload GPU management"
+note = "Consolidated into SigmaOS-driver-manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-NVIDIA"
 engine = "driver_manager"
 category = "Drivers & Hardware"
@@ -808,6 +810,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-simple-scan"
 description = "Scanner (SANE) frontend"
+note = "Consolidated into SigmaOS-printing"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-simple-scan"
 engine = "scanner"
 category = "Drivers & Hardware"
@@ -929,6 +932,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-bluetooth-tool"
 description = "Bluetooth pairing CLI/GUI (blueberry/blueferry)"
+note = "Consolidated into SigmaOS-bluetooth"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth-tool"
 engine = "bluetooth"
 category = "Drivers & Hardware"
@@ -939,12 +943,12 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-network-discovery"
-description = "Discover hosts & services on the LAN"
+description = "Network discovery — mDNS browse/resolve, ARP-scan, SSDP."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network-discovery"
-engine = "net_discovery"
+engine = "network_discovery"
 category = "Network"
-language = "shell"
-inspirations = "None"
+language = "bash"
+inspirations = "native linux tooling"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 
@@ -2317,6 +2321,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-nvidia-prime-applet"
 description = "Nvidia prime applet component for SigmaOS"
+note = "Consolidated into SigmaOS-driver-manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nvidia-prime-applet"
 engine = "driver_manager"
 category = "Drivers & Hardware"
@@ -2603,6 +2608,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-update-manager"
 description = "Update manager component for SigmaOS"
+note = "Consolidated into SigmaOS-update"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-update-manager"
 engine = "update_checker"
 category = "Package Management"
@@ -3054,6 +3060,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-power-utility"
 description = "Power utility component for SigmaOS"
+note = "Consolidated into SigmaOS-sigma-power"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-power-utility"
 engine = "power_manager"
 category = "System Services"
@@ -3252,6 +3259,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-power-integration"
 description = "Power integration component for SigmaOS"
+note = "Consolidated into SigmaOS-sigma-power"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-power-integration"
 engine = "power_manager"
 category = "System Services"
@@ -3978,6 +3986,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-security-monitor"
 description = "Security monitor component for SigmaOS"
+note = "Consolidated into SigmaOS-auditd"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-security-monitor"
 engine = "security_core"
 category = "Security"
@@ -3989,6 +3998,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-vulnerability-scanner"
 description = "Vulnerability scanner component for SigmaOS"
+note = "Consolidated into SigmaOS-lynis"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vulnerability-scanner"
 engine = "scanner"
 category = "Drivers & Hardware"
@@ -6002,6 +6012,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-update-service"
 description = "Update service component for SigmaOS"
+note = "Consolidated into SigmaOS-update"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-update-service"
 engine = "update_checker"
 category = "Package Management"
@@ -6188,12 +6199,12 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-btrfs"
-description = "Btrfs filesystem component for SigmaOS"
+description = "Btrfs filesystem manager — subvolumes, snapshots, scrub, balance."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs"
 engine = "filesystem"
 category = "System Services"
-language = "shell"
-inspirations = "None"
+language = "bash"
+inspirations = "native linux tooling"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 
@@ -6222,6 +6233,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-keyserver"
 description = "GPG keyserver component for SigmaOS"
+note = "Consolidated into SigmaOS-gnupg"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-keyserver"
 engine = "security"
 category = "Security"
@@ -6266,6 +6278,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-repo-mirror"
 description = "Repository mirror component for SigmaOS"
+note = "Consolidated into SigmaOS-mirror"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repo-mirror"
 engine = "mirror_manager"
 category = "Utilities"
@@ -6375,12 +6388,12 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-efi-manager"
-description = "EFI manager component for SigmaOS"
+description = "EFI boot entry manager via efibootmgr."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-efi-manager"
-engine = "efi_manager"
+engine = "bootloader"
 category = "Utilities"
-language = "shell"
-inspirations = "None"
+language = "bash"
+inspirations = "native linux tooling"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 
@@ -6430,18 +6443,19 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-system-adjustments"
-description = "System adjustments component for SigmaOS"
+description = "Kernel sysctl manager — get/set/persist/profiles."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-adjustments"
-engine = "config_manager"
+engine = "system_tuning"
 category = "Utilities"
-language = "shell"
-inspirations = "None"
+language = "bash"
+inspirations = "native linux tooling"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-mirror-manager"
 description = "Repository mirrors component for SigmaOS"
+note = "Consolidated into SigmaOS-mirror"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mirror-manager"
 engine = "mirror_manager"
 category = "Utilities"
@@ -6585,6 +6599,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-icon-themes"
 description = "Icon themes component for SigmaOS"
+note = "Consolidated into SigmaOS-theme-manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-icon-themes"
 engine = "theme_manager"
 category = "Desktop/UI"
@@ -6650,12 +6665,12 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-auto-mounter"
-description = "Auto-mounter for SigmaOS"
+description = "Automount manager — fstab entries + udisksctl mounts."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-auto-mounter"
-engine = "auto_mounter"
+engine = "storage"
 category = "Utilities"
-language = "shell"
-inspirations = "None"
+language = "bash"
+inspirations = "native linux tooling"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 
@@ -6716,18 +6731,19 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-grub-configurator"
-description = "GRUB configurator for SigmaOS"
+description = "GRUB bootloader manager — entries, default, cmdline params."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grub-configurator"
 engine = "bootloader"
 category = "System Services"
-language = "shell"
-inspirations = "None"
+language = "bash"
+inspirations = "native linux tooling"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-system-look"
 description = "System look and feel for SigmaOS"
+note = "Consolidated into SigmaOS-theme-manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-look"
 engine = "system_config"
 category = "System Services"
@@ -6804,12 +6820,12 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-fonts"
-description = "Fonts component for SigmaOS"
+description = "Fontconfig manager — list, install, remove, refresh font cache."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fonts"
-engine = "font_manager"
+engine = "fonts"
 category = "Utilities"
-language = "shell"
-inspirations = "None"
+language = "bash"
+inspirations = "native linux tooling"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 
@@ -6948,6 +6964,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-icon-manager"
 description = "Icon set for SigmaOS"
+note = "Consolidated into SigmaOS-theme-manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-icon-manager"
 engine = "icon_manager"
 category = "Utilities"
@@ -7036,6 +7053,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-system-updater"
 description = "System updater for SigmaOS"
+note = "Consolidated into SigmaOS-update"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-updater"
 engine = "update_manager"
 category = "Utilities"
@@ -7080,6 +7098,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-packages-full"
 description = "Full packages list for SigmaOS"
+note = "Consolidated into SigmaOS-pkgs"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-packages-full"
 engine = "package_manager"
 category = "Package Management"
@@ -7091,6 +7110,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-system-cleaner"
 description = "System cleaner for SigmaOS"
+note = "Consolidated into SigmaOS-cleaner"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-cleaner"
 engine = "cleaner"
 category = "Utilities"
@@ -7234,6 +7254,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-scanner-manager"
 description = "Scanner manager for SigmaOS"
+note = "Consolidated into SigmaOS-printing"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-scanner-manager"
 engine = "scanner_manager"
 category = "Utilities"
@@ -7278,6 +7299,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-updater-scheduler"
 description = "Updater scheduler for SigmaOS"
+note = "Consolidated into SigmaOS-update"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-updater-scheduler"
 engine = "updater_scheduler"
 category = "Utilities"
@@ -7333,6 +7355,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-power-supplier"
 description = "Power supplier manager for SigmaOS"
+note = "Consolidated into SigmaOS-sigma-power"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-power-supplier"
 engine = "power_supplier"
 category = "Utilities"
@@ -7365,12 +7388,12 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-uninstaller"
-description = "Uninstaller for SigmaOS"
+description = "Package removal helper — preview, orphans, autoremove, search."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uninstaller"
-engine = "uninstaller"
+engine = "package_manager"
 category = "Utilities"
-language = "shell"
-inspirations = "None"
+language = "bash"
+inspirations = "native linux tooling"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 
@@ -7509,6 +7532,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-directory-manager"
 description = "Directory manager for SigmaOS"
+note = "Consolidated into SigmaOS-file-manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-directory-manager"
 engine = "directory_manager"
 category = "Utilities"
@@ -7531,6 +7555,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-link-manager"
 description = "Link manager for SigmaOS"
+note = "Consolidated into SigmaOS-file-manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-link-manager"
 engine = "link_manager"
 category = "Utilities"
@@ -7553,6 +7578,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-wifi-manager"
 description = "WiFi manager for SigmaOS"
+note = "Consolidated into SigmaOS-wifi"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wifi-manager"
 engine = "wifi_manager"
 category = "Utilities"
@@ -7564,6 +7590,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-bluetooth-setup"
 description = "Bluetooth setup for SigmaOS"
+note = "Consolidated into SigmaOS-bluetooth-manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth-setup"
 engine = "bluetooth_setup"
 category = "Drivers & Hardware"
@@ -7684,12 +7711,12 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-modules-loader"
-description = "Modules loader for SigmaOS"
+description = "Kernel module manager — list/avail/info/load/unload/deps."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-modules-loader"
-engine = "modules_loader"
+engine = "kernel_modules"
 category = "Utilities"
-language = "shell"
-inspirations = "None"
+language = "bash"
+inspirations = "native linux tooling"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 
@@ -39348,102 +39375,3 @@ language = "rust"
 inspirations = "omacom/sigmaos-pkgs"
 visibility = "public"
 depends_on = ["SigmaOS-userland"]
-
-[[component]]
-name = "SigmaOS-uninstaller"
-description = "Package removal helper — preview, orphans, autoremove, search."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uninstaller"
-engine = "package_manager"
-category = "Package manager integration"
-language = "bash"
-inspirations = "native linux tooling"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-network-discovery"
-description = "Network discovery — mDNS browse/resolve, ARP-scan, SSDP."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network-discovery"
-engine = "network_discovery"
-category = "Network tools"
-language = "bash"
-inspirations = "native linux tooling"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-system-adjustments"
-description = "Kernel sysctl manager — get/set/persist/profiles."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-adjustments"
-engine = "system_tuning"
-category = "System tools"
-language = "bash"
-inspirations = "native linux tooling"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-efi-manager"
-description = "EFI boot entry manager via efibootmgr."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-efi-manager"
-engine = "bootloader"
-category = "Boot tools"
-language = "bash"
-inspirations = "native linux tooling"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-btrfs"
-description = "Btrfs filesystem manager — subvolumes, snapshots, scrub, balance."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs"
-engine = "filesystem"
-category = "Storage tools"
-language = "bash"
-inspirations = "native linux tooling"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-modules-loader"
-description = "Kernel module manager — list/avail/info/load/unload/deps."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-modules-loader"
-engine = "kernel_modules"
-category = "Kernel tools"
-language = "bash"
-inspirations = "native linux tooling"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-auto-mounter"
-description = "Automount manager — fstab entries + udisksctl mounts."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-auto-mounter"
-engine = "storage"
-category = "Storage tools"
-language = "bash"
-inspirations = "native linux tooling"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-grub-configurator"
-description = "GRUB bootloader manager — entries, default, cmdline params."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grub-configurator"
-engine = "bootloader"
-category = "Boot tools"
-language = "bash"
-inspirations = "native linux tooling"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-fonts"
-description = "Fontconfig manager — list, install, remove, refresh font cache."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fonts"
-engine = "fonts"
-category = "Desktop tools"
-language = "bash"
-inspirations = "native linux tooling"
-visibility = "public"
-depends_on = []
