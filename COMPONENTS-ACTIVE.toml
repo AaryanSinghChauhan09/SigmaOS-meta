@@ -375,15 +375,15 @@ provides = ["sigmaos-processes"]
 
 [[component]]
 name = "SigmaOS-bsd-ports"
-description = "BSD ports tree manager (port build states, categories)"
+description = "BSD ports/pkgsrc tree manager — categories/search/info/outdated/status."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-ports.git"
 engine = "bsd-ports"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmaports"]
+provides = ["sigmaos-ports"]
 
 [[component]]
 name = "SigmaOS-task-automation"
