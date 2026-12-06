@@ -36253,7 +36253,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-kde-connect"
-description = "SigmaOS integration for KDE Connect: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-kdeconnect (sigmaos-kdeconnect CLI)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kde-connect"
 engine = "app_integration"
 category = "Applications"
@@ -36943,7 +36943,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-kdeconnect"
-description = "Consolidated into SigmaOS-kde-connect."
+description = "KDE Connect device manager — devices/ping/rpc via kdeconnect-cli."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect"
 engine = "app_integration"
 category = "Applications"
