@@ -180,7 +180,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-installer"
-description = "Covered by SigmaOS-ISO installer payload (sigmaos-install + sigmaos-calamares)."
+description = "Consolidated into SigmaOS-install."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-installer"
 engine = "installer"
 category = "Utilities"
