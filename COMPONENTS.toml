@@ -13725,7 +13725,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-duplicity"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Consolidated into SigmaOS-backup-tool."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-duplicity"
 engine = "storage"
 category = "Storage"
@@ -21764,7 +21764,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-gnupg"
-description = "SigmaOS component repository"
+description = "Consolidated into SigmaOS-pkgs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gnupg"
 engine = "component"
 category = "Components"
@@ -22006,7 +22006,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-iptables"
-description = "SigmaOS component repository"
+description = "Consolidated into SigmaOS-pkgs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-iptables"
 engine = "component"
 category = "Components"
@@ -22226,7 +22226,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-nftables"
-description = "SigmaOS component repository"
+description = "Consolidated into SigmaOS-pkgs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-nftables"
 engine = "component"
 category = "Components"
@@ -22545,7 +22545,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-tmux"
-description = "SigmaOS component repository"
+description = "Consolidated into SigmaOS-pkgs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tmux"
 engine = "component"
 category = "Components"
@@ -23815,7 +23815,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-pciutils"
-description = "SigmaOS SigmaOS-pciutils component"
+description = "Consolidated into SigmaOS-pci."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pciutils"
 engine = "component"
 category = "Components"
@@ -25426,7 +25426,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-clipboard-sync"
-description = " clipboard sync"
+description = "Consolidated into SigmaOS-cliphist."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard-sync"
 engine = "desktop"
 category = "Desktop"
@@ -28716,7 +28716,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-restic"
-description = "Restic"
+description = "Consolidated into SigmaOS-backup-tool."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-restic"
 engine = "backup"
 category = "Backup"
@@ -31700,7 +31700,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-wavemon-ng"
-description = "SigmaOS integration for wavemon WiFi monitor: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-wavemon."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wavemon-ng"
 engine = "app_integration"
 category = "Applications"
@@ -31740,7 +31740,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-zenmap"
-description = "SigmaOS integration for Zenmap GUI scanner: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-nmap."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zenmap"
 engine = "app_integration"
 category = "Applications"
@@ -33230,7 +33230,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-ffmpegthumbs"
-description = "SigmaOS integration for ffmpegthumbs: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-ffmpegthumbnailer."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpegthumbs"
 engine = "app_integration"
 category = "Applications"
@@ -34153,7 +34153,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gvfs-afc"
-description = "SigmaOS integration for gvfs AFC backend: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-gvfs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-afc"
 engine = "app_integration"
 category = "Applications"
@@ -34163,7 +34163,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gvfs-goa"
-description = "SigmaOS integration for gvfs GNOME Online Accounts: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-gvfs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-goa"
 engine = "app_integration"
 category = "Applications"
@@ -34173,7 +34173,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gvfs-gphoto2"
-description = "SigmaOS integration for gvfs camera backend: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-gvfs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-gphoto2"
 engine = "app_integration"
 category = "Applications"
@@ -34183,7 +34183,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gvfs-mtp"
-description = "SigmaOS integration for gvfs MTP backend: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-gvfs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-mtp"
 engine = "app_integration"
 category = "Applications"
@@ -34193,7 +34193,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gvfs-nfs"
-description = "SigmaOS integration for gvfs NFS backend: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-gvfs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-nfs"
 engine = "app_integration"
 category = "Applications"
@@ -34203,7 +34203,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gvfs-smb"
-description = "SigmaOS integration for gvfs SMB backend: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-gvfs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-smb"
 engine = "app_integration"
 category = "Applications"
@@ -34673,7 +34673,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-clipboard-history"
-description = "SigmaOS integration for Clipboard history: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-cliphist."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard-history"
 engine = "app_integration"
 category = "Applications"
@@ -34873,7 +34873,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-brightness"
-description = "SigmaOS integration for SigmaOS brightness: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-brightnessctl."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-brightness"
 engine = "app_integration"
 category = "Applications"
@@ -35673,7 +35673,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-wayvnc-server"
-description = "SigmaOS integration for WayVNC server: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-wayvnc."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wayvnc-server"
 engine = "app_integration"
 category = "Applications"
@@ -36263,7 +36263,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-kdeconnect-gui"
-description = "SigmaOS integration for KDE Connect GUI: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-kdeconnect."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect-gui"
 engine = "app_integration"
 category = "Applications"
@@ -36483,7 +36483,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-remmina-vnc"
-description = "SigmaOS integration for Remmina VNC: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-remmina."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-remmina-vnc"
 engine = "app_integration"
 category = "Applications"
@@ -36533,7 +36533,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-sshfs-manager"
-description = "SigmaOS integration for SSHFS Manager: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-sshfs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sshfs-manager"
 engine = "app_integration"
 category = "Applications"
@@ -36953,7 +36953,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-kdeconnectd"
-description = "SigmaOS integration for KDE Connect daemon: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-kdeconnect."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnectd"
 engine = "app_integration"
 category = "Applications"
