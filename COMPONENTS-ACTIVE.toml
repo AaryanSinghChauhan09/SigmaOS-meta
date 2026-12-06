@@ -144,15 +144,15 @@ provides = ["hub-runtime", "fleet-orchestration"]
 
 [[component]]
 name = "SigmaOS-compress"
-description = "Compression manager (gzip/bzip2/xz/zstd) for SigmaOS filesystem and backup operations"
+description = "Single-file compression — gz/xz/zst/bz2/lz4 with magic detection."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-compress.git"
 engine = "compress"
 category = "storage"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-compress"]
 
 [[component]]
 name = "SigmaOS-cron"
@@ -168,15 +168,15 @@ provides = ["sigmaos-cron"]
 
 [[component]]
 name = "SigmaOS-cache"
-description = "Cache manager + system cache daemon: entries, TTL, eviction"
+description = "Cache manager — size report and --apply-gated cleaning."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cache.git"
 engine = "cache"
 category = "storage"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmacachemanager2", "sigmacache"]
+provides = ["sigmaos-cache"]
 
 [[component]]
 name = "SigmaOS-logrotation"
@@ -396,15 +396,15 @@ provides = ["component"]
 
 [[component]]
 name = "SigmaOS-integrity"
-description = "Integrity manager + file integrity daemon: records, hashes"
+description = "File integrity checker — sha256 manifest create/verify/status."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-integrity.git"
 engine = "integrity"
 category = "security"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["sigmaintegritymanager2", "sigmaintegrity"]
+provides = ["sigmaos-integrity"]
 
 [[component]]
 name = "SigmaOS-display"
@@ -828,15 +828,15 @@ provides = ["sigmafont"]
 
 [[component]]
 name = "SigmaOS-timer2"
-description = "Timer and alarm management: countdown timers, alarms, scheduling"
+description = "Systemd timer manager — list/status/create/run user timers."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-timer2.git"
 engine = "timer2"
 category = "System Services"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmatimer"]
+provides = ["sigmaos-timer"]
 
 [[component]]
 name = "SigmaOS-storage"
@@ -1128,15 +1128,15 @@ provides = ["sigmamonitor"]
 
 [[component]]
 name = "SigmaOS-http"
-description = "HTTP server: connections, methods, request processing"
+description = "HTTP server helper — serve/status/stop/LAN url."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-http.git"
 engine = "network"
 category = "Network"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmahttp"]
+provides = ["sigmaos-http"]
 
 [[component]]
 name = "SigmaOS-zeromq"

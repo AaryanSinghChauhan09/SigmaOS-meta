@@ -15082,11 +15082,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-http"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "HTTP server helper — serve/status/stop/LAN url."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-http"
 engine = "protocol_lib"
 category = "Networking"
-language = "rust"
+language = "bash"
 visibility = "public"
 depends_on = []
 
