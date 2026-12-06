@@ -1656,3 +1656,63 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["sigmaos-mako"]
+
+[[component]]
+name = "SigmaOS-lightdm"
+description = "LightDM control — status/config/sessions/greeter/restart."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lightdm.git"
+engine = "lightdm"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-lightdm"]
+
+[[component]]
+name = "SigmaOS-greetd"
+description = "greetd control — status/sessions/config/restart."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-greetd.git"
+engine = "greetd"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-greetd"]
+
+[[component]]
+name = "SigmaOS-remmina"
+description = "Remmina connection manager — list/connect/new profiles."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-remmina.git"
+engine = "remmina"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-remmina"]
+
+[[component]]
+name = "SigmaOS-wayvnc"
+description = "wayvnc VNC server control — start/stop/status/config."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wayvnc.git"
+engine = "wayvnc"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-wayvnc"]
+
+[[component]]
+name = "SigmaOS-kdeconnect"
+description = "KDE Connect device manager — devices/ping/rpc."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect.git"
+engine = "kdeconnect"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-kdeconnect"]

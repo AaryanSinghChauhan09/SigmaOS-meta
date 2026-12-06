@@ -15442,11 +15442,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-lightdm"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "LightDM control — status/config/sessions/greeter/restart."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lightdm"
 engine = "display_manager"
 category = "Display Manager"
-language = "rust"
+language = "bash"
 visibility = "public"
 depends_on = []
 
@@ -16390,11 +16390,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-remmina"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Remmina connection manager — list/connect/new profiles."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-remmina"
 engine = "remote_desktop"
 category = "Remote Access"
-language = "rust"
+language = "bash"
 visibility = "public"
 depends_on = []
 
@@ -31720,11 +31720,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-wayvnc"
-description = "SigmaOS integration for WayVNC Wayland VNC: package management, config deployment, and CLI helpers."
+description = "wayvnc VNC server control — start/stop/status/config."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wayvnc"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "WayVNC Wayland VNC"
 visibility = "public"
 depends_on = []
@@ -34133,11 +34133,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-greetd"
-description = "SigmaOS integration for greetd display manager: package management, config deployment, and CLI helpers."
+description = "greetd control — status/sessions/config/restart."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-greetd"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "greetd display manager"
 visibility = "public"
 depends_on = []
@@ -36943,11 +36943,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-kdeconnect"
-description = "SigmaOS integration for KDE Connect: package management, config deployment, and CLI helpers."
+description = "KDE Connect device manager — devices/ping/rpc."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "KDE Connect"
 visibility = "public"
 depends_on = []
