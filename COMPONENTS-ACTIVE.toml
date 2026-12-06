@@ -192,15 +192,15 @@ provides = ["sigmaos-logrotate"]
 
 [[component]]
 name = "SigmaOS-command"
-description = "Command executor and shell integration for SigmaOS"
+description = "Command runner/dispatcher — run with env/cwd/timeout, which, missing-handler."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-command.git"
 engine = "command"
 category = "system"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-command"]
 
 [[component]]
 name = "SigmaOS-updatemanager2"

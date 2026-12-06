@@ -29597,11 +29597,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-command"
-description = "Helper command manager extracted from SigmaOS-system"
+description = "Command runner/dispatcher — run with env/cwd/timeout, which, missing-handler."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-command"
 engine = "common_lib"
 category = "Developer Tools"
-language = "rust"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = []
