@@ -23139,11 +23139,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ffmpegthumbnailer"
-description = "SigmaOS SigmaOS-ffmpegthumbnailer component"
+description = "Video thumbnail generator — single/batch/sprite."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpegthumbnailer"
 engine = "component"
 category = "Components"
-language = "rust"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = []
@@ -23837,11 +23837,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-plocate"
-description = "SigmaOS SigmaOS-plocate component"
+description = "plocate/mlocate filename DB wrapper — update/query/which."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plocate"
 engine = "component"
 category = "Components"
-language = "rust"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = []
@@ -31690,11 +31690,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-wavemon"
-description = "SigmaOS integration for wavemon WiFi monitor: package management, config deployment, and CLI helpers."
+description = "Wi-Fi link monitor — iw-based signal/bitrate watch."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wavemon"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "wavemon WiFi monitor"
 visibility = "public"
 depends_on = []
@@ -33410,11 +33410,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-mpc"
-description = "SigmaOS integration for mpc MPD client: package management, config deployment, and CLI helpers."
+description = "MPD client wrapper — transport/volume/playlist/search."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mpc"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "mpc MPD client"
 visibility = "public"
 depends_on = []
@@ -37993,11 +37993,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-yt-dlp"
-description = "SigmaOS integration for yt-dlp: package management, config deployment, and CLI helpers."
+description = "yt-dlp wrapper — video/audio/info/playlist downloads."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-yt-dlp"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "yt-dlp"
 visibility = "public"
 depends_on = []

@@ -1404,3 +1404,63 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["sigmaos-speedtest"]
+
+[[component]]
+name = "SigmaOS-wavemon"
+description = "Wi-Fi link monitor — iw-based signal/bitrate watch."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wavemon.git"
+engine = "wavemon"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-wavemon"]
+
+[[component]]
+name = "SigmaOS-plocate"
+description = "plocate/mlocate filename DB wrapper — update/query/which."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plocate.git"
+engine = "plocate"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-plocate"]
+
+[[component]]
+name = "SigmaOS-yt-dlp"
+description = "yt-dlp wrapper — video/audio/info/playlist downloads."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-yt-dlp.git"
+engine = "yt-dlp"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-ytdlp"]
+
+[[component]]
+name = "SigmaOS-ffmpegthumbnailer"
+description = "Video thumbnail generator — single/batch/sprite."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpegthumbnailer.git"
+engine = "ffmpegthumbnailer"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-ffmpegthumb"]
+
+[[component]]
+name = "SigmaOS-mpc"
+description = "MPD client wrapper — transport/volume/playlist/search."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mpc.git"
+engine = "mpc"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-mpc"]
