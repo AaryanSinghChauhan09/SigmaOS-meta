@@ -88,17 +88,6 @@ depends_on = ["SigmaOS-kernel", "SigmaOS-system"]
 provides = ["wayland-compositor", "desktop-shell"]
 
 [[component]]
-name = "SigmaOS-installer"
-description = "Graphical live installer (partition, copy, bootloader) — engine/layout/executor/config"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-installer"
-engine = "rust"
-category = "Desktop"
-language = "rust"
-visibility = "public"
-depends_on = ["SigmaOS-ISO", "SigmaOS-system"]
-provides = ["installer-engine", "partitioning", "bootloader-install", "sigmainstaller"]
-
-[[component]]
 name = "SigmaOS-system-tools"
 description = "System tools: sigmaos-* shell toolchain (snapshot, update, provision-owner, doctor, install, sigpkg) and desktop utilities"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-tools"
@@ -119,28 +108,6 @@ language = "rust"
 visibility = "public"
 depends_on = ["SigmaOS-kernel"]
 provides = ["vfs", "journaling", "zero-copy-io"]
-
-[[component]]
-name = "SigmaOS-packages"
-description = "Validated package catalog, deterministic dependency planning, and installed-package metadata inventory"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-packages"
-engine = "rust"
-category = "System Services"
-language = "rust"
-visibility = "public"
-depends_on = ["SigmaOS-system"]
-provides = ["package-catalog", "dependency-planning", "package-metadata"]
-
-[[component]]
-name = "SigmaOS-hub"
-description = "Hub service component: fleet orchestration runtime backing the connector's sigma_hub.sh"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hub"
-engine = "rust"
-category = "Core Infrastructure"
-language = "rust"
-visibility = "public"
-depends_on = ["SigmaOS"]
-provides = ["hub-runtime", "fleet-orchestration"]
 
 [[component]]
 name = "SigmaOS-compress"
@@ -203,18 +170,6 @@ depends_on = []
 provides = ["sigmaos-command"]
 
 [[component]]
-name = "SigmaOS-updatemanager2"
-description = "Consolidated into SigmaOS-userland sigmaos-updater."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-updatemanager2.git"
-engine = "updatemanager2"
-category = "system"
-language = "rust"
-inspirations = ["native"]
-visibility = "public"
-depends_on = []
-provides = ["component"]
-
-[[component]]
 name = "SigmaOS-stall"
 description = "Stall/hang detector — PSI pressure, D-state processes."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stall.git"
@@ -251,18 +206,6 @@ depends_on = []
 provides = ["sigmaos-device"]
 
 [[component]]
-name = "SigmaOS-monitoring2"
-description = "Consolidated into SigmaOS-perf-monitor / SigmaOS-system-monitor."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-monitoring2.git"
-engine = "monitoring2"
-category = "monitoring"
-language = "rust"
-inspirations = ["native"]
-visibility = "public"
-depends_on = []
-provides = ["component"]
-
-[[component]]
 name = "SigmaOS-restart"
 description = "Component restarter — units + process fallback."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-restart.git"
@@ -297,18 +240,6 @@ inspirations = ["native"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-resource"]
-
-[[component]]
-name = "SigmaOS-restore"
-description = "Consolidated into SigmaOS-backup-tool (sigmaos-backup restore)."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-restore.git"
-engine = "restore"
-category = "system"
-language = "rust"
-inspirations = ["native"]
-visibility = "private"
-depends_on = []
-provides = ["component"]
 
 [[component]]
 name = "SigmaOS-menu"
@@ -371,18 +302,6 @@ depends_on = []
 provides = ["sigmaos-launch"]
 
 [[component]]
-name = "SigmaOS-kernel-manager"
-description = "Covered by SigmaOS-userland sigmaos-kernel-manager."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-manager.git"
-engine = "kernel-manager"
-category = "kernel"
-language = "rust"
-inspirations = ["native"]
-visibility = "public"
-depends_on = []
-provides = ["component"]
-
-[[component]]
 name = "SigmaOS-refresh"
 description = "Factory-defaults refresher — copy defaults to ~/.config with backups."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-refresh.git"
@@ -417,18 +336,6 @@ inspirations = ["native"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-display"]
-
-[[component]]
-name = "SigmaOS-package-updates"
-description = "Consolidated into SigmaOS-userland sigmaos-updater."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-package-updates.git"
-engine = "package-updates"
-category = "System Services"
-language = "rust"
-inspirations = ["native"]
-visibility = "public"
-depends_on = []
-provides = ["sigmapackageupdates"]
 
 [[component]]
 name = "SigmaOS-backup-tool"
@@ -575,18 +482,6 @@ depends_on = []
 provides = ["sigmaos-snap"]
 
 [[component]]
-name = "SigmaOS-word-processor"
-description = "Word processing system (documents, paragraphs, text formatting)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-word-processor.git"
-engine = "word-processor"
-category = "Desktop"
-language = "rust"
-inspirations = ["native"]
-visibility = "public"
-depends_on = []
-provides = ["sigmaword"]
-
-[[component]]
 name = "SigmaOS-system-monitor"
 description = "System monitoring (CPU, memory, disk, network, temperature)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-monitor.git"
@@ -659,18 +554,6 @@ depends_on = []
 provides = ["sigmantp"]
 
 [[component]]
-name = "SigmaOS-servicemanager3"
-description = "Consolidated into SigmaOS-systemd (Rust component)."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-servicemanager3.git"
-engine = "servicemanager3"
-category = "System Services"
-language = "rust"
-inspirations = ["native"]
-visibility = "public"
-depends_on = []
-provides = ["sigmaservicemanager3"]
-
-[[component]]
 name = "SigmaOS-microphone"
 description = "Microphone/input-device management — wpctl source list/select/volume/mute."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-microphone.git"
@@ -717,18 +600,6 @@ inspirations = ["native"]
 visibility = "public"
 depends_on = []
 provides = ["sigmasecurityaudit"]
-
-[[component]]
-name = "SigmaOS-filesystem-manager"
-description = "Consolidated into SigmaOS-fs (sigmaos-fs)."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-filesystem-manager.git"
-engine = "filesystem-manager"
-category = "System Services"
-language = "rust"
-inspirations = ["native"]
-visibility = "public"
-depends_on = []
-provides = ["sigmafilesystemmanager"]
 
 [[component]]
 name = "SigmaOS-scanner-backend"
@@ -873,18 +744,6 @@ inspirations = ["native"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-hibernation"]
-
-[[component]]
-name = "SigmaOS-design"
-description = "Design system: tokens, UI components, variants, theming"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-design.git"
-engine = "design"
-category = "Graphics"
-language = "rust"
-inspirations = ["native"]
-visibility = "public"
-depends_on = []
-provides = ["sigmadesign"]
 
 [[component]]
 name = "SigmaOS-driver-manager"

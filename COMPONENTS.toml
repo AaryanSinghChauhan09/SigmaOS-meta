@@ -81,7 +81,7 @@ depends_on = ["SigmaOS-filesystem", "SigmaOS-kernel", "SigmaOS-network", "SigmaO
 
 [[component]]
 name = "SigmaOS-packages"
-description = "Validated package catalog, deterministic dependency planning, and installed-package metadata inventory; does not install packages or verify artifact bytes"
+description = "Consolidated into SigmaOS-pkgs (354-recipe overlay pipeline)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-packages"
 engine = "pkg_core"
 category = "Package Management"
@@ -180,7 +180,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-installer"
-description = "Graphical live installer (partition, copy, bootloader)"
+description = "Covered by SigmaOS-ISO installer payload (sigmaos-install + sigmaos-calamares)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-installer"
 engine = "installer"
 category = "Utilities"
@@ -15112,7 +15112,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-hub"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Consolidated into SigmaOS connector (scripts/sigma_hub.sh in this repo)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hub"
 engine = "unknown"
 category = "Unclassified"
