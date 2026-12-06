@@ -1207,6 +1207,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-Github-Action"
 description = "CI GitHub Actions collection"
+note = "Consolidated into SigmaOS-meta"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-Github-Action"
 engine = "plugin_registry"
 category = "Utilities"
@@ -6962,6 +6963,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-support"
 description = "Support component for SigmaOS"
+note = "Consolidated into SigmaOS-meta"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-support"
 engine = "support_system"
 category = "System Services"
@@ -6973,6 +6975,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-community-portal"
 description = "Community component for SigmaOS"
+note = "Consolidated into SigmaOS-meta"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-community-portal"
 engine = "community_portal"
 category = "Utilities"
@@ -7062,6 +7065,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-faq-system"
 description = "FAQ system for SigmaOS"
+note = "Consolidated into SigmaOS-meta"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-faq-system"
 engine = "faq_system"
 category = "System Services"
@@ -7131,6 +7135,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-issue-tracker"
 description = "Bug tracker for SigmaOS"
+note = "Consolidated into SigmaOS-meta"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-issue-tracker"
 engine = "issue_tracker"
 category = "Utilities"
@@ -40388,6 +40393,17 @@ name = "SigmaOS-snap"
 description = "Snap package manager wrapper — search, install, remove, refresh."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-snap"
 engine = "package_manager"
+category = "System"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-meta"
+description = "Connector/control-plane repo — component registry, hub scripts, fleet audits."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-meta"
+engine = "connector"
 category = "System"
 language = "bash"
 inspirations = "native linux tooling"
