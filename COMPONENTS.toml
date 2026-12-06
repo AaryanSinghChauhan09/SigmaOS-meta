@@ -33893,11 +33893,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-ananicy-cpp"
-description = "SigmaOS integration for ananicy auto-nice: package management, config deployment, and CLI helpers."
+description = "ananicy-cpp wrapper — auto-nice daemon status/rules/logs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ananicy-cpp"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "ananicy auto-nice"
 visibility = "public"
 depends_on = []
@@ -37013,11 +37013,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-lm-sensors"
-description = "SigmaOS integration for lm_sensors: package management, config deployment, and CLI helpers."
+description = "lm-sensors wrapper — temps/fans/volts per chip."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lm-sensors"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "lm_sensors"
 visibility = "public"
 depends_on = []

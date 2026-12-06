@@ -1284,3 +1284,27 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["sigmaos-haveged"]
+
+[[component]]
+name = "SigmaOS-lm-sensors"
+description = "lm-sensors wrapper — temps/fans/volts per chip."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lm-sensors.git"
+engine = "lm-sensors"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-sensors"]
+
+[[component]]
+name = "SigmaOS-ananicy-cpp"
+description = "ananicy-cpp wrapper — auto-nice daemon status/rules/logs."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ananicy-cpp.git"
+engine = "ananicy-cpp"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-ananicy"]
