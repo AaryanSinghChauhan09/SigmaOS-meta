@@ -1236,3 +1236,51 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["sigmaos-earlyoom"]
+
+[[component]]
+name = "SigmaOS-solaar"
+description = "Logitech device manager — solaar wrapper: status/list/battery/pair."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-solaar.git"
+engine = "solaar"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-solaar"]
+
+[[component]]
+name = "SigmaOS-auto-cpufreq"
+description = "auto-cpufreq wrapper — daemon status, freq stats, monitor."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-auto-cpufreq.git"
+engine = "auto-cpufreq"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-cpufreq"]
+
+[[component]]
+name = "SigmaOS-gamemode"
+description = "Feral GameMode wrapper — dbus status/start/stop, gamemoderun."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gamemode.git"
+engine = "gamemode"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-gamemode"]
+
+[[component]]
+name = "SigmaOS-haveged"
+description = "haveged entropy-daemon wrapper — status/pool/logs/control."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-haveged.git"
+engine = "haveged"
+category = "system"
+language = "bash"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-haveged"]

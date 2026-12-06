@@ -23172,11 +23172,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-gamemode"
-description = "SigmaOS SigmaOS-gamemode component"
+description = "Feral GameMode wrapper — dbus status/start/stop, gamemoderun."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gamemode"
 engine = "component"
 category = "Components"
-language = "rust"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = []
@@ -33923,11 +33923,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-auto-cpufreq"
-description = "SigmaOS integration for auto-cpufreq governor: package management, config deployment, and CLI helpers."
+description = "auto-cpufreq wrapper — daemon status, freq stats, monitor."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-auto-cpufreq"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "auto-cpufreq governor"
 visibility = "public"
 depends_on = []
@@ -36793,11 +36793,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-haveged"
-description = "SigmaOS integration for haveged RNG: package management, config deployment, and CLI helpers."
+description = "haveged entropy-daemon wrapper — status/pool/logs/control."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-haveged"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "haveged RNG"
 visibility = "public"
 depends_on = []
@@ -37523,11 +37523,11 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-solaar"
-description = "SigmaOS integration for Solaar Logitech: package management, config deployment, and CLI helpers."
+description = "Logitech device manager — solaar wrapper: status/list/battery/pair."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-solaar"
 engine = "app_integration"
 category = "Applications"
-language = "shell"
+language = "bash"
 inspirations = "Solaar Logitech"
 visibility = "public"
 depends_on = []
