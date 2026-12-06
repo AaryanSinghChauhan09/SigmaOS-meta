@@ -5275,11 +5275,11 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-device"
-description = "Device component for SigmaOS"
+description = "Device manager — USB/PCI list/info, driver unbind/bind."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-device"
 engine = "dev_tools"
 category = "Developer Tools"
-language = "unknown"
+language = "bash"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]

@@ -240,15 +240,15 @@ provides = ["component"]
 
 [[component]]
 name = "SigmaOS-device"
-description = "Device manager: devices, events, states, search"
+description = "Device manager — USB/PCI list/info, driver unbind/bind."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-device.git"
 engine = "device"
 category = "hardware"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["sigmadevicemanager2", "sigmadevice"]
+provides = ["sigmaos-device"]
 
 [[component]]
 name = "SigmaOS-monitoring2"
@@ -288,15 +288,15 @@ provides = ["sigmaconfigmanager", "sigmaconfig"]
 
 [[component]]
 name = "SigmaOS-resource"
-description = "Resource manager for SigmaOS CPU, memory, and I/O resource management"
+description = "Resource limits — ulimit, cgroup v2, per-user process counts."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-resource.git"
 engine = "resource"
 category = "system"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-resource"]
 
 [[component]]
 name = "SigmaOS-restore"
@@ -348,15 +348,15 @@ provides = ["sigmaos-cleaner"]
 
 [[component]]
 name = "SigmaOS-toggle"
-description = "Toggle manager for SigmaOS feature and setting toggles"
+description = "Hardware feature toggles — Wi-Fi/BT/WWAN/airplane via rfkill."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-toggle.git"
 engine = "toggle"
 category = "system"
-language = "rust"
+language = "bash"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-toggle"]
 
 [[component]]
 name = "SigmaOS-launch"
