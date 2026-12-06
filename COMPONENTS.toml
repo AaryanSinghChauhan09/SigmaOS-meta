@@ -39348,3 +39348,102 @@ language = "rust"
 inspirations = "omacom/sigmaos-pkgs"
 visibility = "public"
 depends_on = ["SigmaOS-userland"]
+
+[[component]]
+name = "SigmaOS-uninstaller"
+description = "Package removal helper — preview, orphans, autoremove, search."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uninstaller"
+engine = "package_manager"
+category = "Package manager integration"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-network-discovery"
+description = "Network discovery — mDNS browse/resolve, ARP-scan, SSDP."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network-discovery"
+engine = "network_discovery"
+category = "Network tools"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-system-adjustments"
+description = "Kernel sysctl manager — get/set/persist/profiles."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-adjustments"
+engine = "system_tuning"
+category = "System tools"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-efi-manager"
+description = "EFI boot entry manager via efibootmgr."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-efi-manager"
+engine = "bootloader"
+category = "Boot tools"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-btrfs"
+description = "Btrfs filesystem manager — subvolumes, snapshots, scrub, balance."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs"
+engine = "filesystem"
+category = "Storage tools"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-modules-loader"
+description = "Kernel module manager — list/avail/info/load/unload/deps."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-modules-loader"
+engine = "kernel_modules"
+category = "Kernel tools"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-auto-mounter"
+description = "Automount manager — fstab entries + udisksctl mounts."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-auto-mounter"
+engine = "storage"
+category = "Storage tools"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-grub-configurator"
+description = "GRUB bootloader manager — entries, default, cmdline params."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grub-configurator"
+engine = "bootloader"
+category = "Boot tools"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-fonts"
+description = "Fontconfig manager — list, install, remove, refresh font cache."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fonts"
+engine = "fonts"
+category = "Desktop tools"
+language = "bash"
+inspirations = "native linux tooling"
+visibility = "public"
+depends_on = []
