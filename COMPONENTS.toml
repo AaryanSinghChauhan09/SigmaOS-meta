@@ -106,7 +106,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-plymouth"
-description = "Boot splash / plymouth theme manager"
+description = "Scaffold stub consolidated into SigmaOS-theme-manager (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plymouth"
 engine = "plymouth"
 category = "System Services"
@@ -114,6 +114,8 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-theme-manager"
+archived = true
 
 [[component]]
 name = "SigmaOS-systemd"
@@ -911,7 +913,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-stick"
-description = "Write ISOs to USB with hash verification"
+description = "Scaffold stub consolidated into SigmaOS-usb (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stick"
 engine = "image_writer"
 category = "Utilities"
@@ -919,10 +921,12 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-usb"
+archived = true
 
 [[component]]
 name = "SigmaOS-wine-installer"
-description = "Wine prefix setup & Windows app installer"
+description = "Scaffold stub consolidated into SigmaOS-wine (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wine-installer"
 engine = "wine_installer"
 category = "Utilities"
@@ -930,6 +934,8 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-wine"
+archived = true
 
 [[component]]
 name = "SigmaOS-vpn-pia"
@@ -1518,7 +1524,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-try-windows"
-description = "Try SigmaOS from Windows (WSL/boot)"
+description = "Scaffold stub consolidated into SigmaOS-windows-vm (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-try-windows"
 engine = "try_live"
 category = "Utilities"
@@ -1526,6 +1532,8 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-windows-vm"
+archived = true
 
 [[component]]
 name = "SigmaOS-website"
@@ -11298,13 +11306,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-appimage-toolbox"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-appimage (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-appimage-toolbox"
 engine = "image_graphics"
 category = "Graphics"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-appimage"
+archived = true
 
 [[component]]
 name = "SigmaOS-appimage-tools"
@@ -16633,13 +16643,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-live-iso"
-description = "SigmaOS Live ISO Generation & Media Creation"
+description = "Scaffold stub consolidated into SigmaOS-ISO (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-live-iso"
 engine = "release_tool"
 category = "DevOps"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-ISO"
+archived = true
 
 [[component]]
 name = "SigmaOS-llvm"
@@ -25055,7 +25067,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-libusb"
-description = "SigmaOS SigmaOS-libusb component"
+description = "Scaffold stub consolidated into SigmaOS-usb (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libusb"
 engine = "component"
 category = "Components"
@@ -25063,6 +25075,8 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-usb"
+archived = true
 
 [[component]]
 name = "SigmaOS-libxkbcommon"
