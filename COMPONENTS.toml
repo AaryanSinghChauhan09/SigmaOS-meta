@@ -26,19 +26,18 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-filesystem"
-description = "Virtual filesystem layer, journaling & zero-copy paths"
+description = "Filesystem metadata journal — append-only WAL, CRC-32 records, commit/abort transactions, crash-recovery replay; complements SigmaOS-vfs"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-filesystem"
 engine = "vfs_core"
 category = "System Services"
 language = "rust"
 inspirations = "None"
-visibility = "private"
+visibility = "public"
 depends_on = ["SigmaOS-kernel"]
-note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-network"
-description = "Networking stack: TCP/IP, TLS, mDNS discovery"
+description = "Consolidated into SigmaOS-networking (working alternative; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network"
 engine = "net_core"
 category = "Network"
@@ -46,7 +45,7 @@ language = "rust"
 inspirations = "None"
 visibility = "private"
 depends_on = ["SigmaOS-kernel"]
-note = "Declared component; repository not yet published to GitHub."
+consolidated_into = "SigmaOS-networking"
 
 [[component]]
 name = "SigmaOS-security"

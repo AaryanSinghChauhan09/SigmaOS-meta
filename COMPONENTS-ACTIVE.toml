@@ -54,9 +54,9 @@ depends_on = ["SigmaOS-kernel"]
 provides = ["init", "service-management"]
 
 [[component]]
-name = "SigmaOS-network"
-description = "Networking stack: TCP/IP, TLS, mDNS discovery"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network"
+name = "SigmaOS-networking"
+description = "Networking stack: addr/conn/dns modules, TCP/IP helpers, protocol implementations"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-networking"
 engine = "rust"
 category = "System Services"
 language = "rust"
