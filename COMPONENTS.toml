@@ -10310,111 +10310,111 @@ consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-cline"
-description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-herdr (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-cline"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-codex"
-description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-herdr (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-codex"
 engine = "text_editor"
 category = "Text Editors"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-command"
-description = "Scaffold stub consolidated into SigmaOS-tools-command-code (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-herdr (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-command"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-tools-command-code"
 
 [[component]]
 name = "SigmaOS-agent-crewai"
-description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-herdr (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-crewai"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-deepseek"
-description = "Scaffold stub consolidated into SigmaOS-tools-deepseek-coder (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-herdr (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-deepseek"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-tools-deepseek-coder"
 
 [[component]]
 name = "SigmaOS-agent-hermes"
-description = "Scaffold stub consolidated into SigmaOS-tools-hermes-agent (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-herdr (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-hermes"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-tools-hermes-agent"
 
 [[component]]
 name = "SigmaOS-agent-langchain"
-description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-herdr (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-langchain"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-openclaw"
-description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-herdr (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-openclaw"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-policy"
-description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-auth-agents (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-policy"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-runtime"
-description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-herdr (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-runtime"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-dev-tools"
 
@@ -10452,12 +10452,12 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ahci"
-description = "Scaffold stub consolidated into SigmaOS-storage (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-kernel (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ahci"
 engine = "hardware_driver"
 category = "Device Drivers"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-storage"
 
@@ -11139,12 +11139,12 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-apache-data"
-description = "Scaffold stub consolidated into SigmaOS-web-server (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apache-data"
 engine = "web_server"
 category = "Web Services"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-web-server"
 
@@ -16558,34 +16558,34 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-elementaryos"
-description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-elementaryos"
 engine = "messaging"
 category = "Messaging"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-endeavouros"
-description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-endeavouros"
 engine = "messaging"
 category = "Messaging"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-fedora"
-description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-fedora"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-linux"
 
@@ -16601,12 +16601,12 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-kali"
-description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-kali"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-linux"
 
@@ -16633,67 +16633,67 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-parrot"
-description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-parrot"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-qubes"
-description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-qubes"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-reactos"
-description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-reactos"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-redoxos"
-description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-redoxos"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-slackware"
-description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-slackware"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-suse"
-description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-suse"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-linux"
 
@@ -24905,37 +24905,37 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-minix"
-description = "Scaffold stub consolidated into SigmaOS-kernel (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-kernel (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-minix"
 engine = "component"
 category = "Components"
 language = "rust"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-kernel"
 
 [[component]]
 name = "SigmaOS-kernel-reactos"
-description = "Scaffold stub consolidated into SigmaOS-kernel (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-kernel (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-reactos"
 engine = "component"
 category = "Components"
 language = "rust"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-kernel"
 
 [[component]]
 name = "SigmaOS-kernel-xnu"
-description = "Scaffold stub consolidated into SigmaOS-kernel (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-kernel (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-xnu"
 engine = "component"
 category = "Components"
 language = "rust"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-kernel"
 
@@ -25079,13 +25079,13 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-lfs"
-description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-lfs"
 engine = "component"
 category = "Components"
 language = "rust"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-linux"
 
