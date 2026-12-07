@@ -218,13 +218,13 @@ provides = ["update-evaluator", "snapshot-orchestrator", "rollback-engine", "bac
 # SUITE 8: FILE MANAGEMENT & LOCAL SHARING
 # ==============================================================================
 [suites.file_system]
-canonical = "SigmaOS-file-manager-system"
+canonical = "SigmaOS-file-manager"
 category = "File Management"
 tier = 3
 description = "Consolidated file management platform supporting dual-pane browsing, bulk regex renaming, note drafting, and zero-config local LAN file sharing."
 upstream = ["https://github.com/linuxmint/nemo", "https://github.com/linuxmint/warpinator", "https://github.com/linuxmint/bulky"]
 consolidates = [
-    "SigmaOS-file-manager",
+    "SigmaOS-file-manager-system",
     "SigmaOS-file-associations",
     "SigmaOS-file-writer",
     "SigmaOS-nemo",
