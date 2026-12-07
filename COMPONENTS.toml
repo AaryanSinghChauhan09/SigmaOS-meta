@@ -44272,9 +44272,9 @@ visibility = "public"
 depends_on = []
 
 [[component]]
-name = "SigmaOS-iso"
+name = "SigmaOS-iso9660"
 description = "ISO 9660 tool — info/list/extract/create/mount (xorriso+isoinfo)."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iso"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iso9660"
 engine = "iso_images"
 category = "Storage"
 language = "bash"

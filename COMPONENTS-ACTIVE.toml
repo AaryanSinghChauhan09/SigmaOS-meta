@@ -1970,9 +1970,9 @@ depends_on = []
 provides = ["sigmaos-iw"]
 
 [[component]]
-name = "SigmaOS-iso"
+name = "SigmaOS-iso9660"
 description = "ISO 9660 tool — info/list/extract/create/mount (xorriso+isoinfo)."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iso.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iso9660.git"
 engine = "iso_images"
 category = "storage"
 language = "bash"
