@@ -12840,16 +12840,6 @@ depends_on = []
 note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
-name = "SigmaOS-bsd-desktop"
-description = "SigmaOS component: SigmaOS-bsd-desktop"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-desktop"
-engine = "desktop_env"
-category = "Desktop Environment"
-language = "rust"
-visibility = "public"
-depends_on = []
-
-[[component]]
 name = "SigmaOS-bsd-dragonfly"
 description = "SigmaOS component: SigmaOS-bsd-dragonfly"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-dragonfly"
@@ -16566,33 +16556,36 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-elementaryos"
-description = "SigmaOS component SigmaOS-linux-elementaryos"
+description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-elementaryos"
 engine = "messaging"
 category = "Messaging"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-endeavouros"
-description = "SigmaOS component SigmaOS-linux-endeavouros"
+description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-endeavouros"
 engine = "messaging"
 category = "Messaging"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-fedora"
-description = "SigmaOS component SigmaOS-linux-fedora"
+description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-fedora"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-gentoo"
@@ -16606,13 +16599,14 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-kali"
-description = "SigmaOS component: SigmaOS-linux-kali"
+description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-kali"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-linux-from-scratch"
@@ -16637,63 +16631,69 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-parrot"
-description = "SigmaOS component: SigmaOS-linux-parrot"
+description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-parrot"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-qubes"
-description = "SigmaOS component: SigmaOS-linux-qubes"
+description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-qubes"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-reactos"
-description = "SigmaOS component: SigmaOS-linux-reactos"
+description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-reactos"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-redoxos"
-description = "SigmaOS component: SigmaOS-linux-redoxos"
+description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-redoxos"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-slackware"
-description = "SigmaOS component: SigmaOS-linux-slackware"
+description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-slackware"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-suse"
-description = "SigmaOS component: SigmaOS-linux-suse"
+description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-suse"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-linux-ubuntu"
@@ -24454,17 +24454,6 @@ visibility = "public"
 depends_on = []
 
 [[component]]
-name = "SigmaOS-bsd-fury"
-description = "SigmaOS BSD Fury - Realtime scheduling and high-performance BSD variant"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-fury"
-engine = "component"
-category = "Components"
-language = "rust"
-inspirations = "None"
-visibility = "public"
-depends_on = []
-
-[[component]]
 name = "SigmaOS-bsd-ghost"
 description = "SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-ghost"
@@ -24476,75 +24465,9 @@ visibility = "public"
 depends_on = []
 
 [[component]]
-name = "SigmaOS-bsd-hardened"
-description = "SigmaOS BSD Hardened - Security-hardened BSD with ASLR and canary verification"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-hardened"
-engine = "component"
-category = "Components"
-language = "rust"
-inspirations = "None"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-bsd-karma"
-description = "SigmaOS BSD Karma - Community-driven BSD with package reputation scoring"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-karma"
-engine = "component"
-category = "Components"
-language = "rust"
-inspirations = "None"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-bsd-liberty"
-description = "SigmaOS BSD Liberty - Freedom-focused BSD with libre software policy enforcement"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-liberty"
-engine = "component"
-category = "Components"
-language = "rust"
-inspirations = "None"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-bsd-midnight"
-description = "SigmaOS BSD Midnight - Desktop-oriented BSD with dark theme management"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-midnight"
-engine = "component"
-category = "Components"
-language = "rust"
-inspirations = "None"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-bsd-nomad"
-description = "SigmaOS BSD Nomad - Portable BSD for live USB environments"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-nomad"
-engine = "component"
-category = "Components"
-language = "rust"
-inspirations = "None"
-visibility = "public"
-depends_on = []
-
-[[component]]
 name = "SigmaOS-bsd-open"
 description = "SigmaOS BSD component - Rust implementation"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-open"
-engine = "component"
-category = "Components"
-language = "rust"
-inspirations = "None"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-bsd-star"
-description = "SigmaOS BSD Star - Astronomy and science BSD with precision timer support"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-star"
 engine = "component"
 category = "Components"
 language = "rust"
@@ -24633,50 +24556,6 @@ inspirations = "None"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-
-[[component]]
-name = "SigmaOS-dos-basic"
-description = "SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dos-basic"
-engine = "component"
-category = "Components"
-language = "rust"
-inspirations = "None"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-dos-free"
-description = "FreeDOS compatibility and real-mode execution bridge for SigmaOS"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dos-free"
-engine = "component"
-category = "Components"
-language = "rust"
-inspirations = "None"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-dos-ms"
-description = "MS-DOS execution and interrupt vector bridge for SigmaOS"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dos-ms"
-engine = "component"
-category = "Components"
-language = "rust"
-inspirations = "None"
-visibility = "public"
-depends_on = []
-
-[[component]]
-name = "SigmaOS-dos-reactos"
-description = "SigmaOS DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dos-reactos"
-engine = "component"
-category = "Components"
-language = "rust"
-inspirations = "None"
-visibility = "public"
-depends_on = []
 
 [[component]]
 name = "SigmaOS-efivar"
@@ -25024,7 +24903,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-minix"
-description = "Minix 3 multiserver and reincarnation server integration for SigmaOS"
+description = "Scaffold stub consolidated into SigmaOS-kernel (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-minix"
 engine = "component"
 category = "Components"
@@ -25032,10 +24911,11 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-kernel"
 
 [[component]]
 name = "SigmaOS-kernel-reactos"
-description = "ReactOS NT-compatible kernel architecture integration for SigmaOS"
+description = "Scaffold stub consolidated into SigmaOS-kernel (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-reactos"
 engine = "component"
 category = "Components"
@@ -25043,10 +24923,11 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-kernel"
 
 [[component]]
 name = "SigmaOS-kernel-xnu"
-description = "Apple XNU Mach and BSD hybrid kernel architecture integration for SigmaOS"
+description = "Scaffold stub consolidated into SigmaOS-kernel (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-xnu"
 engine = "component"
 category = "Components"
@@ -25054,6 +24935,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-kernel"
 
 [[component]]
 name = "SigmaOS-krb5"
@@ -25195,7 +25077,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-lfs"
-description = "SigmaOS Linux LFS - Linux From Scratch build orchestrator"
+description = "Scaffold stub consolidated into SigmaOS-linux (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-lfs"
 engine = "component"
 category = "Components"
@@ -25203,6 +25085,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-linux"
 
 [[component]]
 name = "SigmaOS-mangohud"
