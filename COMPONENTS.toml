@@ -46362,3 +46362,135 @@ inspirations = "None"
 visibility = "public"
 depends_on = []
 provides = []
+
+[[component]]
+name = "SigmaOS-bsd-desktop"
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-desktop"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+visibility = "private"
+depends_on = []
+consolidated_into = "SigmaOS-userland"
+
+[[component]]
+name = "SigmaOS-bsd-fury"
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-fury"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+visibility = "private"
+depends_on = []
+consolidated_into = "SigmaOS-userland"
+
+[[component]]
+name = "SigmaOS-bsd-hardened"
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-hardened"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+visibility = "private"
+depends_on = []
+consolidated_into = "SigmaOS-userland"
+
+[[component]]
+name = "SigmaOS-bsd-karma"
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-karma"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+visibility = "private"
+depends_on = []
+consolidated_into = "SigmaOS-userland"
+
+[[component]]
+name = "SigmaOS-bsd-liberty"
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-liberty"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+visibility = "private"
+depends_on = []
+consolidated_into = "SigmaOS-userland"
+
+[[component]]
+name = "SigmaOS-bsd-midnight"
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-midnight"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+visibility = "private"
+depends_on = []
+consolidated_into = "SigmaOS-userland"
+
+[[component]]
+name = "SigmaOS-bsd-nomad"
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-nomad"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+visibility = "private"
+depends_on = []
+consolidated_into = "SigmaOS-userland"
+
+[[component]]
+name = "SigmaOS-bsd-star"
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-star"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+visibility = "private"
+depends_on = []
+consolidated_into = "SigmaOS-userland"
+
+[[component]]
+name = "SigmaOS-dos-basic"
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dos-basic"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+visibility = "private"
+depends_on = []
+consolidated_into = "SigmaOS-userland"
+
+[[component]]
+name = "SigmaOS-dos-free"
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dos-free"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+visibility = "private"
+depends_on = []
+consolidated_into = "SigmaOS-userland"
+
+[[component]]
+name = "SigmaOS-dos-ms"
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dos-ms"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+visibility = "private"
+depends_on = []
+consolidated_into = "SigmaOS-userland"
+
+[[component]]
+name = "SigmaOS-dos-reactos"
+description = "Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dos-reactos"
+engine = "unknown"
+category = "Unclassified"
+language = "rust"
+visibility = "private"
+depends_on = []
+consolidated_into = "SigmaOS-userland"
