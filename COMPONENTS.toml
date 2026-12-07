@@ -11909,6 +11909,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-electron"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "Electron-like desktop application framework with window and process management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-electron"
 engine = "gui_toolkit"
@@ -12007,6 +12008,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-flutter"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "Flutter desktop and embedded UI runtime for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flutter"
 engine = "language_runtime"
@@ -19278,6 +19280,7 @@ inspirations = "None"
 
 [[component]]
 name = "SigmaOS-openclaw"
+note = "Consolidated into SigmaOS-dev-tools (template stub; repo archived, reversible)."
 description = "OpenClaw AI agent compatibility layer for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openclaw"
 engine = "Rust"
@@ -19559,6 +19562,7 @@ inspirations = "None"
 
 [[component]]
 name = "SigmaOS-airbyte"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "Airbyte data integration compatibility layer for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-airbyte"
 engine = "app_integration"
@@ -19583,6 +19587,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-tableau"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "Tableau data visualization compatibility layer for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tableau"
 engine = "app_integration"
@@ -19616,6 +19621,7 @@ inspirations = "None"
 
 [[component]]
 name = "SigmaOS-knime"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "KNIME data analytics compatibility layer for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-knime"
 engine = "app_integration"
@@ -19650,6 +19656,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-sas"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "SAS statistical software compatibility layer for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sas"
 engine = "app_integration"
@@ -19661,6 +19668,7 @@ inspirations = "None"
 
 [[component]]
 name = "SigmaOS-ms-access"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "MS Access database compatibility layer for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ms-access"
 engine = "app_integration"
@@ -19672,6 +19680,7 @@ inspirations = "None"
 
 [[component]]
 name = "SigmaOS-ms-excel"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "MS Excel spreadsheet compatibility layer for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ms-excel"
 engine = "app_integration"
@@ -20805,6 +20814,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-avalonia"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "Avalonia platform compatibility layer for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-avalonia"
 engine = "Rust"
@@ -20828,6 +20838,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kivy"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "Kivy platform compatibility layer for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kivy"
 engine = "Rust"
@@ -21647,6 +21658,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-compose-multiplatform"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "compose-multiplatform platform GUI toolkit component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-compose-multiplatform"
 engine = "gui_toolkit"
@@ -21658,6 +21670,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-elm-ui"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "elm-ui platform GUI toolkit component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-elm-ui"
 engine = "gui_toolkit"
@@ -24965,6 +24978,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-libreoffice-base"
+note = "Consolidated into SigmaOS-office (template stub; repo archived, reversible)."
 description = "In-memory relational database with schema, rows, queries, and CSV export"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-base"
 engine = "component"
@@ -24976,6 +24990,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-libreoffice-calc"
+note = "Consolidated into SigmaOS-office (template stub; repo archived, reversible)."
 description = "LibreOffice Calc spreadsheet engine & A1 formula solver for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-calc"
 engine = "component"
@@ -24987,6 +25002,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-libreoffice-draw"
+note = "Consolidated into SigmaOS-office (template stub; repo archived, reversible)."
 description = "Vector drawing document engine with layers, styles, and SVG export"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-draw"
 engine = "component"
@@ -24998,6 +25014,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-libreoffice-impress"
+note = "Consolidated into SigmaOS-office (template stub; repo archived, reversible)."
 description = "Presentation slide engine with layouts, notes, transitions, and HTML export"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-impress"
 engine = "component"
@@ -25009,6 +25026,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-libreoffice-math"
+note = "Consolidated into SigmaOS-office (template stub; repo archived, reversible)."
 description = "Formula and equation editor with expression parser and evaluator"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-math"
 engine = "component"
@@ -25020,6 +25038,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-libreoffice-writer"
+note = "Consolidated into SigmaOS-office (template stub; repo archived, reversible)."
 description = "LibreOffice Writer ODF document processor & markdown export engine for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-writer"
 engine = "component"
@@ -39620,8 +39639,8 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-openboard"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "SigmaOS integration for OpenBoard whiteboard: package management, config deployment, and CLI helpers."
-note = "Consolidated into SigmaOS-launch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openboard"
 engine = "app_integration"
 category = "Applications"
@@ -41371,8 +41390,8 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-bigquery"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "SigmaOS integration for BigQuery CLI: package management, config deployment, and CLI helpers."
-note = "Consolidated into SigmaOS-launch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bigquery"
 engine = "app_integration"
 category = "Applications"
@@ -41415,8 +41434,8 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-databricks"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "SigmaOS integration for Databricks CLI: package management, config deployment, and CLI helpers."
-note = "Consolidated into SigmaOS-launch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-databricks"
 engine = "app_integration"
 category = "Applications"
@@ -41437,8 +41456,8 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-fivetran"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "SigmaOS integration for Fivetran CLI: package management, config deployment, and CLI helpers."
-note = "Consolidated into SigmaOS-launch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fivetran"
 engine = "app_integration"
 category = "Applications"
@@ -41462,8 +41481,8 @@ archived = true
 
 [[component]]
 name = "SigmaOS-google-colab"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "SigmaOS integration for Google Colab local: package management, config deployment, and CLI helpers."
-note = "Consolidated into SigmaOS-launch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-google-colab"
 engine = "app_integration"
 category = "Applications"
@@ -41484,8 +41503,8 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-hadoop"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "SigmaOS integration for Apache Hadoop: package management, config deployment, and CLI helpers."
-note = "Consolidated into SigmaOS-launch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hadoop"
 engine = "app_integration"
 category = "Applications"
@@ -41666,8 +41685,8 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-scala"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "SigmaOS integration for Scala CLI: package management, config deployment, and CLI helpers."
-note = "Consolidated into SigmaOS-launch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-scala"
 engine = "app_integration"
 category = "Applications"
@@ -41688,8 +41707,8 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-snowflake"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "SigmaOS integration for Snowflake CLI: package management, config deployment, and CLI helpers."
-note = "Consolidated into SigmaOS-launch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-snowflake"
 engine = "app_integration"
 category = "Applications"
@@ -42294,6 +42313,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-basic"
+note = "Consolidated into SigmaOS-dev-tools (template stub; repo archived, reversible)."
 description = "BASIC interpreter and legacy program runner for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-basic"
 engine = "unknown"
@@ -42606,6 +42626,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-crossover"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "CrossOver application compatibility bottle manager for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-crossover"
 engine = "unknown"
@@ -42918,6 +42939,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-flet"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "Flet Python Flutter UI framework integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flet"
 engine = "unknown"
@@ -42929,6 +42951,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-free-file-sync"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "FreeFileSync folder synchronization for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-free-file-sync"
 engine = "unknown"
@@ -42940,6 +42963,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-freedos"
+note = "Consolidated into SigmaOS-userland (template stub; repo archived, reversible)."
 description = "FreeDOS compatibility environment for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-freedos"
 engine = "unknown"
@@ -43196,6 +43220,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-imgui"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "Dear ImGui immediate-mode GUI integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-imgui"
 engine = "unknown"
@@ -43284,6 +43309,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-javafx"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "JavaFX rich client GUI framework integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-javafx"
 engine = "unknown"
@@ -43464,6 +43490,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-lookerstudio"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "Looker Studio report and datasource connector for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lookerstudio"
 engine = "unknown"
@@ -43642,6 +43669,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-ms-dos"
+note = "Consolidated into SigmaOS-userland (template stub; repo archived, reversible)."
 description = "MS-DOS legacy runtime compatibility layer for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ms-dos"
 engine = "unknown"
@@ -43653,6 +43681,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ms-powerbi"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "MS PowerBI semantic model and report bridge for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ms-powerbi"
 engine = "unknown"
@@ -43754,6 +43783,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-nicegui"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "NiceGUI web-based Python UI framework integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nicegui"
 engine = "unknown"
@@ -43800,6 +43830,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-notepadpp"
+note = "Consolidated into SigmaOS-dev-tools (template stub; repo archived, reversible)."
 description = "Notepad++ text editor integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-notepadpp"
 engine = "unknown"
@@ -43811,6 +43842,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-nwjs"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "NW.js desktop web runtime integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nwjs"
 engine = "unknown"
@@ -44288,6 +44320,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-raven"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "Raven sandboxed application environment for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-raven"
 engine = "unknown"
@@ -44299,6 +44332,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-reactos"
+note = "Consolidated into SigmaOS-userland (template stub; repo archived, reversible)."
 description = "ReactOS compatibility runtime for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-reactos"
 engine = "unknown"
@@ -44618,6 +44652,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-skyvia"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "Skyvia cloud data integration and backup for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-skyvia"
 engine = "unknown"
@@ -45089,6 +45124,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-winboat"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
 description = "WinBoat Windows application container runtime for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-winboat"
 engine = "unknown"
@@ -46353,6 +46389,7 @@ provides = ["bandwidth-accounting"]
 
 [[component]]
 name = "SigmaOS-ydata-profiling"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "ydata-profiling automated dataset profiling for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ydata-profiling.git"
 engine = "component"
