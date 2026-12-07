@@ -59,7 +59,7 @@ depends_on = ["SigmaOS-kernel"]
 
 [[component]]
 name = "SigmaOS-system"
-description = "Init, service manager, system orchestration, and advisory PSI-based memory-pressure policy"
+description = "Consolidated into SigmaOS-init (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system"
 engine = "system_core"
 category = "System Services"
@@ -518,7 +518,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-panel"
-description = "Taskbar / panel applet host"
+description = "Consolidated into SigmaOS-panels (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-panel"
 engine = "panel"
 category = "Desktop/UI"
@@ -663,7 +663,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-file-manager-system"
-description = "File manager (nemo-style, tabs, extensions)"
+description = "Consolidated into SigmaOS-file-manager (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-file-manager-system"
 engine = "file_manager"
 category = "Utilities"
@@ -2663,7 +2663,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-backup"
-description = "Backup component for SigmaOS"
+description = "Consolidated into SigmaOS-backup-tool (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-backup"
 engine = "backup"
 category = "Utilities"
@@ -8560,7 +8560,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-activemq"
-description = "This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-activemq."
+description = "Consolidated into SigmaOS-msg-queues (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-activemq"
 engine = "common_lib"
 category = "Developer Tools"
@@ -9265,7 +9265,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-launcher"
-description = "SigmaOS application launcher and quick access"
+description = "Consolidated into SigmaOS-quick-launcher (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-launcher"
 engine = "common_lib"
 category = "Developer Tools"
@@ -9309,7 +9309,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-logging"
-description = "SigmaOS structured logging and observability framework"
+description = "Consolidated into SigmaOS-journald (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logging"
 engine = "logging"
 category = "System Services"
@@ -9451,7 +9451,7 @@ canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-window-manager"
-description = "Tiling and stacking window manager for SigmaOS managing workspaces, focus, layouts, and keybindings"
+description = "Consolidated into SigmaOS-window-management-library (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager"
 engine = "window_manager"
 category = "Desktop/UI"
@@ -9461,7 +9461,7 @@ visibility = "public"
 depends_on = ["SigmaOS-compositor"]
 [[component]]
 name = "SigmaOS-settings"
-description = "System settings UI for SigmaOS with panels for display, sound, network, privacy, and accessibility"
+description = "Consolidated into SigmaOS-settings-manager (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-settings"
 engine = "settings"
 category = "Desktop/UI"
@@ -9499,7 +9499,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-herdr-runtime"
-description = "Runtime agent and live coding environment for SigmaOS"
+description = "Consolidated into SigmaOS-herdr (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-herdr-runtime"
 engine = "unknown"
 category = "Developer Tools"
@@ -9599,7 +9599,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-accessibility-platform"
-description = "Accessibility platform: screen reader, magnifier, on-screen keyboard, Orca"
+description = "Consolidated into SigmaOS-accessibility (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-platform"
 engine = "accessibility"
 category = "Accessibility"
@@ -9609,7 +9609,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-accessibility-tool"
-description = "Accessibility tools: screen reader, magnifier, on-screen keyboard, Orca integration"
+description = "Consolidated into SigmaOS-accessibility (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-tool"
 engine = "accessibility"
 category = "Accessibility"
@@ -11472,7 +11472,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-release-promotion"
-description = "SigmaOS arch-release-promotion component (Arch Linux inspired)"
+description = "Consolidated into SigmaOS-release-engineering (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-release-promotion"
 engine = "build_ci"
 category = "DevOps"
@@ -11940,7 +11940,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-authentication"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Consolidated into SigmaOS-auth-agents (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-authentication"
 engine = "security"
 category = "Security"
@@ -14877,7 +14877,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-encryption"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Consolidated into SigmaOS-mint-encryption-tool (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-encryption"
 engine = "security"
 category = "Security"
@@ -15124,7 +15124,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-hardware-matrix"
-description = "Hardware compatibility database: GPU, WiFi, BT, audio, suspend/resume validation"
+description = "Consolidated into SigmaOS-hardware (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-matrix"
 engine = "network"
 category = "Networking"
@@ -15806,7 +15806,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-maintenance"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Consolidated into SigmaOS-cleaner (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-maintenance"
 engine = "meta_concept"
 category = "Documentation"
@@ -15856,7 +15856,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-media-codecs"
-description = "Media codec support: GStreamer plugins, FFmpeg, hardware decode, codec licensing"
+description = "Consolidated into SigmaOS-video-codec-libraries (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-media-codecs"
 engine = "text_editor"
 category = "Text Editors"
@@ -15876,7 +15876,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-migration"
-description = "System migration: import from other distros, data transfer, dual-boot setup"
+description = "Consolidated into SigmaOS-configuration-migration (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-migration"
 engine = "meta_concept"
 category = "Documentation"
@@ -16109,7 +16109,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-pantheon"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Consolidated into SigmaOS-desktop-environment (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pantheon"
 engine = "desktop_env"
 category = "Desktop Environment"
@@ -16179,7 +16179,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-permissions"
-description = "App permission model: network, filesystem, camera, microphone, notification access"
+description = "Consolidated into SigmaOS-application-permission-management (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-permissions"
 engine = "access_control"
 category = "Security"
@@ -16229,7 +16229,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-policy"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Consolidated into SigmaOS-polkit (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-policy"
 engine = "meta_concept"
 category = "Documentation"
@@ -16594,7 +16594,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-sigma-system"
-description = "GitHub repository has no published branch; component scope remains unclassified."
+description = "Consolidated into SigmaOS-init (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-system"
 engine = "sigmaos_component"
 category = "System Services"
@@ -16838,7 +16838,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-telemetry"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Consolidated into SigmaOS-metrics-collection (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-telemetry"
 engine = "debugging"
 category = "Debugging"
@@ -17149,7 +17149,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-zeromq"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Consolidated into SigmaOS-msg-queues (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zeromq"
 engine = "messaging"
 category = "Messaging"
@@ -44319,7 +44319,7 @@ depends_on = []
 # ── Local checkouts registered 2026-12-07 (previously unregistered) ──
 [[component]]
 name = "SigmaOS-GTK-"
-description = "GitHub repository has no published branch; component scope remains unclassified."
+description = "Consolidated into SigmaOS-gtk4 (stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-.git"
 engine = "component"
 category = "Unclassified"
