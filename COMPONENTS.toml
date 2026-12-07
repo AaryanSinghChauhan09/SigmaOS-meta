@@ -117,7 +117,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd"
-description = "Service unit manager (start/enable/mask/status)"
+description = "Scaffold stub consolidated into SigmaOS-service-files (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd"
 engine = "unit_manager"
 category = "System Services"
@@ -125,6 +125,8 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-service-files"
+archived = true
 
 [[component]]
 name = "SigmaOS-session-manager"
@@ -208,7 +210,7 @@ depends_on = ["SigmaOS-filesystem", "SigmaOS-packages", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-software-manager"
-description = "GUI/CLI software store (search, install, remove)"
+description = "Scaffold stub consolidated into SigmaOS-app-manager (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-software-manager"
 engine = "software_manager"
 category = "Package Management"
@@ -216,6 +218,8 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-common", "SigmaOS-packages", "SigmaOS-system"]
+consolidated_into = "SigmaOS-app-manager"
+archived = true
 
 [[component]]
 name = "SigmaOS-update"
@@ -2174,7 +2178,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-mintstick"
-description = "Mint stick component for SigmaOS"
+description = "Scaffold stub consolidated into SigmaOS-ISO (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mintstick"
 engine = "image_writer"
 category = "Utilities"
@@ -2182,6 +2186,8 @@ language = "unknown"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-ISO"
+archived = true
 
 [[component]]
 name = "SigmaOS-nemo"
@@ -7241,7 +7247,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-system-monitor"
-description = "System monitor for SigmaOS"
+description = "Scaffold stub consolidated into SigmaOS-perf-monitor (stub removal 2026-12-08)."
 note = "Consolidated into SigmaOS-perf-monitor"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-monitor"
 engine = "monitor"
@@ -7250,6 +7256,8 @@ language = "c"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-perf-monitor"
+archived = true
 
 [[component]]
 name = "SigmaOS-faq"
@@ -9384,7 +9392,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-compositor"
-description = "Display compositor (Wayland-based) for the SigmaOS project."
+description = "Scaffold stub consolidated into SigmaOS-desktop-environment (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-compositor"
 engine = "desktop_lib"
 category = "Desktop/UI"
@@ -9392,6 +9400,8 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-desktop-environment"
+archived = true
 
 [[component]]
 name = "SigmaOS-config"
@@ -9794,7 +9804,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-mintlocale"
-description = "Part of SigmaOS multi-repository architecture."
+description = "Scaffold stub consolidated into SigmaOS-locale-manager (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mintlocale"
 engine = "locale_manager"
 category = "System Services"
@@ -9802,6 +9812,8 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-locale-manager"
+archived = true
 
 [[component]]
 name = "SigmaOS-mintupdate"
@@ -10552,13 +10564,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-alertmanager"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-alerting (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alertmanager"
 engine = "debugging"
 category = "Debugging"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-alerting"
+archived = true
 
 [[component]]
 name = "SigmaOS-alias"
@@ -11294,23 +11308,27 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-appimage-tools"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-appimage (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-appimage-tools"
 engine = "image_graphics"
 category = "Graphics"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-appimage"
+archived = true
 
 [[component]]
 name = "SigmaOS-appimaged"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-appimage (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-appimaged"
 engine = "image_graphics"
 category = "Graphics"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-appimage"
+archived = true
 
 [[component]]
 name = "SigmaOS-apple-music-dl"
@@ -12841,13 +12859,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-cadvisor"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-metrics-collection (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cadvisor"
 engine = "observability"
 category = "Debugging"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-metrics-collection"
+archived = true
 
 [[component]]
 name = "SigmaOS-cairo-dock"
@@ -13234,13 +13254,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-access-control"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-data-sharing (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-access-control"
 engine = "data_engineering"
 category = "Data Engineering"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-data-sharing"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-accessibility"
@@ -13308,13 +13330,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-backup-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-data-protection (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-backup-engine"
 engine = "storage"
 category = "Storage"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-data-protection"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-binning"
@@ -13524,13 +13548,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-definition"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-data-catalog (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-definition"
 engine = "init_system"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-data-catalog"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-deletion"
@@ -13600,13 +13626,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-display-check"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-data-validation (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-display-check"
 engine = "data_engineering"
 category = "Data Engineering"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-erasure"
@@ -13805,23 +13833,27 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-monitoring"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-data-reliability (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-monitoring"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-data-reliability"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-monitoring-check"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-data-validation (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-monitoring-check"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-privacy-engine"
@@ -13965,13 +13997,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-quality-monitoring"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-data-reliability (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-quality-monitoring"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-data-reliability"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-quality-optimization"
@@ -14041,13 +14075,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-recovery-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-data-protection (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-recovery-engine"
 engine = "data_engineering"
 category = "Data Engineering"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-data-protection"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-redo"
@@ -14084,13 +14120,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-registry"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-data-catalog (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-registry"
 engine = "build_ci"
 category = "DevOps"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-data-catalog"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-relevance"
@@ -14181,23 +14219,27 @@ archived = true
 
 [[component]]
 name = "SigmaOS-data-session-check"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-data-validation (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-session-check"
 engine = "user_management"
 category = "User Management"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-session-check-engine"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-data-validation (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-session-check-engine"
 engine = "user_management"
 category = "User Management"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-sharding"
@@ -15806,13 +15848,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-first-boot"
-description = "SigmaOS Post-Installation & First-Boot Wizard"
+description = "Scaffold stub consolidated into SigmaOS-systemd-firstboot (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-first-boot"
 engine = "boot"
 category = "Boot"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-systemd-firstboot"
+archived = true
 
 [[component]]
 name = "SigmaOS-gcc"
@@ -17118,13 +17162,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-plymouth-themes"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-theme-manager (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plymouth-themes"
 engine = "boot_theme"
 category = "Boot"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-theme-manager"
+archived = true
 
 [[component]]
 name = "SigmaOS-podman"
@@ -17416,13 +17462,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-secure-boot"
-description = "Secure Boot integration: UEFI shim, signed kernel, lockdown, TPM2"
+description = "Scaffold stub consolidated into SigmaOS-secureboot (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-secure-boot"
 engine = "boot"
 category = "Boot"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-secureboot"
+archived = true
 
 [[component]]
 name = "SigmaOS-sendmail"
@@ -24700,7 +24748,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gsettings-desktop-schemas"
-description = "SigmaOS SigmaOS-gsettings-desktop-schemas component"
+description = "Scaffold stub consolidated into SigmaOS-gtk4 (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gsettings-desktop-schemas"
 engine = "component"
 category = "Components"
@@ -24708,6 +24756,8 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-gtk4"
+archived = true
 
 [[component]]
 name = "SigmaOS-hunspell"
@@ -25095,7 +25145,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-networkmanager-applet"
-description = "SigmaOS SigmaOS-networkmanager-applet component"
+description = "Scaffold stub consolidated into SigmaOS-network-config (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-networkmanager-applet"
 engine = "component"
 category = "Components"
@@ -25103,6 +25153,8 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-network-config"
+archived = true
 
 [[component]]
 name = "SigmaOS-networkmanager-openvpn"
