@@ -368,9 +368,9 @@ cmd_upgrade() {
                 mkdir -p "$path/$(dirname "$f")"; cp "$tmp/$f" "$path/$f"
             fi
         done
-        # non-rust components still get a generic tests/ dir marker
+        # non-rust components get a neutral tests/ marker, not a .rs file
         if [[ $is_rust -eq 0 && ! -d "$path/tests" && ! -d "$path/test" ]]; then
-            mkdir -p "$path/tests"; printf '// Integration tests for %s\n' "$name" > "$path/tests/integration_test.rs"
+            mkdir -p "$path/tests"; : > "$path/tests/.gitkeep"
         fi
         rm -rf "$tmp"
         if [[ -d "$path/.git" ]]; then
