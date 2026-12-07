@@ -44358,3 +44358,700 @@ language = "bash"
 inspirations = "native linux tooling"
 visibility = "public"
 depends_on = []
+
+# ── Local checkouts registered 2026-12-07 (previously unregistered) ──
+[[component]]
+name = "SigmaOS-GTK-"
+description = "GitHub repository has no published branch; component scope remains unclassified."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-ISO-Wiki"
+description = "Wiki content repository for the SigmaOS ISO handbook."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ISO-Wiki.git"
+engine = "component"
+category = "Unclassified"
+language = "shell"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-acme"
+description = "ACME certificate manager — certbot/acme.sh issue/renew/list."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-acme.git"
+engine = "component"
+category = "Unclassified"
+language = "bash"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = ["tls-certificates"]
+
+[[component]]
+name = "SigmaOS-core-feature-58"
+description = "SigmaOS sigmaos-core-feature-58 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-core-feature-58.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-core-feature-59"
+description = "SigmaOS sigmaos-core-feature-59 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-core-feature-59.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-core-feature-6"
+description = "SigmaOS sigmaos-core-feature-6 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-core-feature-6.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-core-feature-60"
+description = "SigmaOS sigmaos-core-feature-60 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-core-feature-60.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-core-feature-61"
+description = "SigmaOS sigmaos-core-feature-61 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-core-feature-61.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-core-feature-62"
+description = "SigmaOS sigmaos-core-feature-62 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-core-feature-62.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-core-feature-63"
+description = "SigmaOS sigmaos-core-feature-63 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-core-feature-63.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-core-feature-64"
+description = "SigmaOS sigmaos-core-feature-64 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-core-feature-64.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-core-feature-65"
+description = "SigmaOS sigmaos-core-feature-65 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-core-feature-65.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-core-feature-66"
+description = "SigmaOS sigmaos-core-feature-66 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-core-feature-66.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-data-wrangling"
+description = "SigmaOS-data-wrangling component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-deb-to-pkg"
+description = "Converts .deb binary packages into Arch-compatible PKGBUILD + pacman packages, enabling Debian applications to run on SigmaOS."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deb-to-pkg.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = ["sigmaos-dpkg"]
+provides = ["debian-package-conversion", "deb-to-arch-compat"]
+
+[[component]]
+name = "SigmaOS-debian-app-runner"
+description = "Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation, app installation, and sandboxed launch."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-app-runner.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = ["sigmaos-debian-compat"]
+provides = ["debian-chroot-runner", "debian-native-exec"]
+
+[[component]]
+name = "SigmaOS-debian-compat"
+description = "Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = ["debian-app-compat", "lsb-compat", "multiarch-paths"]
+
+[[component]]
+name = "SigmaOS-ethtool"
+description = "Ethernet interface diagnostics — link, driver, stats, offload."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ethtool.git"
+engine = "component"
+category = "Unclassified"
+language = "bash"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = ["network-interfaces"]
+
+[[component]]
+name = "SigmaOS-iperf"
+description = "iperf3 bandwidth test helper — server/client/udp/reverse."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iperf.git"
+engine = "component"
+category = "Unclassified"
+language = "bash"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = ["network-benchmark"]
+
+[[component]]
+name = "SigmaOS-layer-2"
+description = "SigmaOS sigmaos-layer-2 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-layer-3"
+description = "SigmaOS sigmaos-layer-3 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-3.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-layer-4"
+description = "SigmaOS sigmaos-layer-4 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-4.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-layer-5"
+description = "SigmaOS sigmaos-layer-5 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-5.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-layer-6"
+description = "SigmaOS sigmaos-layer-6 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-6.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-layer-7"
+description = "SigmaOS sigmaos-layer-7 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-layer-8"
+description = "SigmaOS sigmaos-layer-8 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-8.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-netdiag"
+description = "Network path diagnostics — ping/mtr/trace/tcping/arping/fping."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-netdiag.git"
+engine = "component"
+category = "Unclassified"
+language = "bash"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = ["network-diagnostics"]
+
+[[component]]
+name = "SigmaOS-nethogs"
+description = "Per-process network bandwidth monitor."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nethogs.git"
+engine = "component"
+category = "Unclassified"
+language = "bash"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = ["bandwidth-monitor"]
+
+[[component]]
+name = "SigmaOS-rl-probe-2207"
+description = "System resource/load probe for workload pre-flight checks."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rl-probe-2207.git"
+engine = "component"
+category = "Unclassified"
+language = "source"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = ["resource_probe"]
+
+[[component]]
+name = "SigmaOS-socat"
+description = "socat relay helper — TCP/UDP/exec/file/pipe relays."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-socat.git"
+engine = "component"
+category = "Unclassified"
+language = "bash"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = ["network-relay"]
+
+[[component]]
+name = "SigmaOS-system-feature-34"
+description = "SigmaOS sigmaos-system-feature-34 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature-34.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-system-feature-53"
+description = "SigmaOS sigmaos-system-feature-53 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature-53.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-system-feature-54"
+description = "SigmaOS sigmaos-system-feature-54 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature-54.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-system-feature-55"
+description = "SigmaOS sigmaos-system-feature-55 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature-55.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-system-feature-56"
+description = "SigmaOS sigmaos-system-feature-56 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature-56.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-system-feature-57"
+description = "SigmaOS sigmaos-system-feature-57 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature-57.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-system-feature-58"
+description = "SigmaOS sigmaos-system-feature-58 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature-58.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-system-feature-59"
+description = "SigmaOS sigmaos-system-feature-59 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature-59.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-system-feature-6"
+description = "SigmaOS sigmaos-system-feature-6 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature-6.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-system-feature-60"
+description = "SigmaOS sigmaos-system-feature-60 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature-60.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-system-feature-61"
+description = "SigmaOS sigmaos-system-feature-61 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-feature-61.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-tftp"
+description = "TFTP client helper — get/put/list via tftp-hpa."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tftp.git"
+engine = "component"
+category = "Unclassified"
+language = "bash"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = ["file-transfer"]
+
+[[component]]
+name = "SigmaOS-theme-set"
+description = "Native theme-set CLI and .theme palette engine for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-set.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = ["theme-set", "palette-engine"]
+
+[[component]]
+name = "SigmaOS-user-feature-10"
+description = "SigmaOS sigmaos-user-feature-10 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-10.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-user-feature-11"
+description = "SigmaOS sigmaos-user-feature-11 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-11.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-user-feature-32"
+description = "SigmaOS sigmaos-user-feature-32 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-32.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-user-feature-51"
+description = "SigmaOS sigmaos-user-feature-51 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-51.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-user-feature-52"
+description = "SigmaOS sigmaos-user-feature-52 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-52.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-user-feature-54"
+description = "SigmaOS sigmaos-user-feature-54 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-54.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-user-feature-55"
+description = "SigmaOS sigmaos-user-feature-55 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-55.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-user-feature-56"
+description = "SigmaOS sigmaos-user-feature-56 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-56.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-user-feature-58"
+description = "SigmaOS sigmaos-user-feature-58 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-58.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-user-feature-59"
+description = "SigmaOS sigmaos-user-feature-59 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-59.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-user-feature-6"
+description = "SigmaOS sigmaos-user-feature-6 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-6.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-user-feature-60"
+description = "SigmaOS sigmaos-user-feature-60 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-60.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-user-feature-61"
+description = "SigmaOS sigmaos-user-feature-61 component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-feature-61.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
+
+[[component]]
+name = "SigmaOS-vnstat"
+description = "Network traffic accounting — summary/daily/monthly/live."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vnstat.git"
+engine = "component"
+category = "Unclassified"
+language = "bash"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = ["bandwidth-accounting"]
+
+[[component]]
+name = "SigmaOS-ydata-profiling"
+description = "ydata-profiling automated dataset profiling for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ydata-profiling.git"
+engine = "component"
+category = "Unclassified"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+provides = []
