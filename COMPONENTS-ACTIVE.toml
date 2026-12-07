@@ -418,7 +418,7 @@ category = "Graphics"
 language = "rust"
 inspirations = ["native"]
 visibility = "private"
-depends_on = []
+depends_on = ["SigmaOS-system"]
 provides = ["sigma3d"]
 
 [[component]]
@@ -2050,7 +2050,7 @@ category = "networking"
 language = "bash"
 inspirations = ["native"]
 visibility = "private"
-depends_on = []
+depends_on = ["ncat"]
 provides = ["sigmaos-ncat"]
 
 [[component]]
@@ -2062,5 +2062,5 @@ category = "networking"
 language = "bash"
 inspirations = ["native"]
 visibility = "private"
-depends_on = []
+depends_on = ["mosh"]
 provides = ["sigmaos-mosh"]
