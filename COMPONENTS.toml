@@ -641,7 +641,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-draw"
-description = "Consolidated into SigmaOS-craft-vector (thin scaffold/placeholder; stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-craft-core (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-draw"
 engine = "draw"
 category = "Creative"
@@ -649,7 +649,7 @@ language = "shell"
 inspirations = "None"
 visibility = "private"
 depends_on = ["SigmaOS-system"]
-consolidated_into = "SigmaOS-craft-vector"
+consolidated_into = "SigmaOS-craft-core"
 [[component]]
 name = "SigmaOS-spreadsheet"
 description = " spreadsheet component for SigmaOS"
@@ -17047,14 +17047,14 @@ depends_on = []
 consolidated_into = "SigmaOS-libreoffice-calc"
 [[component]]
 name = "SigmaOS-openoffice-draw"
-description = "Consolidated into SigmaOS-craft-vector (thin scaffold/placeholder; stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-craft-core (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-draw"
 engine = "image_graphics"
 category = "Graphics"
 language = "rust"
 visibility = "private"
 depends_on = []
-consolidated_into = "SigmaOS-craft-vector"
+consolidated_into = "SigmaOS-craft-core"
 [[component]]
 name = "SigmaOS-openoffice-impress"
 description = " openoffice impress component for SigmaOS"
@@ -45299,7 +45299,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-draw2"
-description = "Consolidated into SigmaOS-craft-vector (thin scaffold/placeholder; stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-craft-core (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-draw2"
 engine = "unknown"
 category = "Unclassified"
