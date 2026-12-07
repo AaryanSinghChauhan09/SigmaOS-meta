@@ -777,7 +777,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-reel"
-description = "Vertical short-video reel player"
+description = "Scaffold stub consolidated into SigmaOS-player (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-reel"
 engine = "reel"
 category = "Creative"
@@ -785,10 +785,11 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-player"
 
 [[component]]
 name = "SigmaOS-stream"
-description = "IPTV / m3u stream player"
+description = "Scaffold stub consolidated into SigmaOS-player (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stream"
 engine = "stream_player"
 category = "Network"
@@ -796,6 +797,7 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-player"
 
 [[component]]
 name = "SigmaOS-radio-stream"
@@ -1397,7 +1399,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-Node.js-Binary"
-description = "Node.js binary distribution manager"
+description = "Node.js binary distribution manager — version resolution (.nvmrc/.node-version/engines), official dist URLs, local store, SHA-256 verification"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-Node.js-Binary"
 engine = "node_binary"
 category = "Developer Tools"
@@ -1625,7 +1627,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-translations"
-description = "Translation catalogue manager"
+description = "Scaffold stub consolidated into SigmaOS-guide-translations (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-translations"
 engine = "translations"
 category = "Documentation"
@@ -1633,6 +1635,7 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-guide-translations"
 
 [[component]]
 name = "SigmaOS-wiki-extra"
@@ -8749,7 +8752,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-docs"
-description = "User manual, installation, troubleshooting, architecture, and release guides"
+description = "Scaffold stub consolidated into SigmaOS-guide-docs (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-docs"
 engine = "documentation"
 category = "Documentation"
@@ -8757,6 +8760,7 @@ language = "markdown"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-guide-docs"
 
 [[component]]
 name = "SigmaOS-nvme"
@@ -9306,7 +9310,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-bulk-renamer"
-description = "SigmaOS component: SigmaOS-bulk-renamer (Inspiration: https://github.com/linuxmint/bulky)"
+description = "Scaffold stub consolidated into SigmaOS-renamer-bulk (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bulk-renamer"
 engine = "bulk_renamer"
 category = "Utilities"
@@ -9314,6 +9318,7 @@ language = "python"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-renamer-bulk"
 
 [[component]]
 name = "SigmaOS-cinnamon-menus"
@@ -10294,113 +10299,124 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-agent-cli"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-cli"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-cline"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-cline"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-codex"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-codex"
 engine = "text_editor"
 category = "Text Editors"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-command"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-tools-command-code (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-command"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-tools-command-code"
 
 [[component]]
 name = "SigmaOS-agent-crewai"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-crewai"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-deepseek"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-tools-deepseek-coder (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-deepseek"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-tools-deepseek-coder"
 
 [[component]]
 name = "SigmaOS-agent-hermes"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-tools-hermes-agent (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-hermes"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-tools-hermes-agent"
 
 [[component]]
 name = "SigmaOS-agent-langchain"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-langchain"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-openclaw"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-openclaw"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-policy"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-policy"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-agent-runtime"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-dev-tools (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-runtime"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
 
 [[component]]
 name = "SigmaOS-aggregate"
@@ -16933,14 +16949,14 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-Node-js-Binary"
-description = " Node js Binary component for SigmaOS"
+description = "Consolidated into SigmaOS-Node.js-Binary (case-variant duplicate; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-Node-js-Binary"
 engine = "language_runtime"
 category = "Languages"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
+consolidated_into = "SigmaOS-Node.js-Binary"
 
 [[component]]
 name = "SigmaOS-office-integration"
@@ -45396,7 +45412,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-draw2"
-description = "Vector drawing app alternate component"
+description = "Scaffold stub consolidated into SigmaOS-draw (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-draw2"
 engine = "unknown"
 category = "Unclassified"
@@ -45404,6 +45420,7 @@ language = "python"
 inspirations = "local component"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-draw"
 
 [[component]]
 name = "SigmaOS-fantasi"
@@ -45484,7 +45501,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-install2"
-description = "Alternate installer (ubiquity-style)"
+description = "Scaffold stub consolidated into SigmaOS-install (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-install2"
 engine = "unknown"
 category = "Unclassified"
@@ -45492,6 +45509,7 @@ language = "python"
 inspirations = "local component"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-install"
 
 [[component]]
 name = "SigmaOS-kernel-cluster"
