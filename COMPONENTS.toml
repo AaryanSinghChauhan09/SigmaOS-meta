@@ -1466,7 +1466,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-GTK"
-description = "GTK integration scaffold; planned build patches and theming glue"
+description = "GTK native toolkit integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-GTK"
 engine = "gtk_lib"
 category = "Developer Tools"
@@ -10440,7 +10440,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-airflow"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-airflow — minimal DAG runner for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-airflow"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -10641,7 +10641,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-altair"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Altair declarative chart specification management for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-altair"
 engine = "unknown"
 category = "Unclassified"
@@ -11330,7 +11330,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-apt"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Universal APT wrapper for SigmaOS. Reads system.toml [package_manager] and delegates to the system's apt-get while recording the installation in the SigmaOS solver DB. Supports apt-get install, remove, and search actions."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt"
 engine = "package_manager"
 category = "Package Management"
@@ -11510,7 +11510,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-aptitude"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "aptitude-style package marking CLI with persistent mark database"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aptitude"
 engine = "package_manager"
 category = "Package Management"
@@ -11648,7 +11648,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-build-system"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS package build system — build orchestration and packaging pipeline (DevOps)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-build-system"
 engine = "build_ci"
 category = "DevOps"
@@ -11909,7 +11909,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-flutter"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Flutter desktop and embedded UI runtime for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flutter"
 engine = "language_runtime"
 category = "Languages"
@@ -12458,7 +12458,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-audacity"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Audacity audio editor integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audacity"
 engine = "media_player"
 category = "Multimedia"
@@ -12468,7 +12468,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-audit-log"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Structured security audit logging with tamper-evident chaining"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audit-log"
 engine = "security"
 category = "Security"
@@ -12532,7 +12532,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-aurweb"
-description = "No GitHub description is set; component scope remains unclassified. (upstream: archlinux/aurweb)"
+description = "aurweb component: real implementation with passing tests."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aurweb"
 engine = "package_helper"
 category = "Package Management"
@@ -12911,7 +12911,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-ani"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Craft 2D/3D animation studio for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-ani"
 engine = "creative_suite"
 category = "Office"
@@ -12933,7 +12933,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-craft-art"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Craft digital painting and illustration studio for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-art"
 engine = "creative_suite"
 category = "Office"
@@ -12944,7 +12944,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-cad"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Craft CAD drafting and engineering studio for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-cad"
 engine = "image_graphics"
 category = "Graphics"
@@ -12955,7 +12955,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-craftlibs"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Craft shared media and geometry libraries for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-craftlibs"
 engine = "creative_suite"
 category = "Office"
@@ -12966,7 +12966,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-deck"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Craft presentation deck builder for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-deck"
 engine = "creative_suite"
 category = "Office"
@@ -12988,7 +12988,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-effect"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Craft visual effects and compositing engine for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-effect"
 engine = "creative_suite"
 category = "Office"
@@ -12999,7 +12999,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-fig"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Craft collaborative vector design canvas for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-fig"
 engine = "creative_suite"
 category = "Office"
@@ -13010,7 +13010,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-film"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Craft non-linear video editing studio for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-film"
 engine = "creative_suite"
 category = "Office"
@@ -13021,7 +13021,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-font"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Craft typography and font editor for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-font"
 engine = "internationalization"
 category = "i18n"
@@ -13032,7 +13032,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-grid"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Craft layout and grid publishing system for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-grid"
 engine = "creative_suite"
 category = "Office"
@@ -13075,7 +13075,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-photo"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Craft raster photo retouching studio for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-photo"
 engine = "image_graphics"
 category = "Graphics"
@@ -13108,7 +13108,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-vector"
-description = "SigmaOS component SigmaOS-craft-vector"
+description = "Craft SVG and Bezier vector studio for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-vector"
 engine = "scientific"
 category = "Science"
@@ -15768,7 +15768,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ffmpeg"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "FFmpeg media processing integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpeg"
 engine = "media_player"
 category = "Multimedia"
@@ -16964,7 +16964,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-pamac"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "pamac component: real implementation with passing tests."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pamac"
 engine = "package_manager"
 category = "Package Management"
@@ -16974,7 +16974,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-pamac-aur"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "pamac-aur component: real implementation with passing tests."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pamac-aur"
 engine = "package_manager"
 category = "Package Management"
@@ -17301,7 +17301,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-reflector"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Mirror reflector service for SigmaOS with latency-based mirror ranking"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-reflector"
 engine = "mirror_tool"
 category = "Package Management"
@@ -17677,7 +17677,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-sys"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-sys — shared syscall/ABI abstraction layer."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sys"
 engine = "unknown"
 category = "Unclassified"
@@ -17794,7 +17794,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-terminal-emulator"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "VT/ANSI terminal parser, cell grid model, and terminal emulator engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-emulator"
 engine = "shell"
 category = "Shell"
@@ -18037,7 +18037,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-workspace"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-workspace — Cargo workspace consolidation for core components."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-workspace"
 engine = "workspace_manager"
 category = "Desktop"
@@ -18047,7 +18047,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-wpa-supplicant"
-description = "GitHub repository has no published branch; component scope remains unclassified."
+description = "SigmaOS Wi-Fi supplicant integration — WPA/WPA2/WPA3 client management (Networking)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wpa-supplicant"
 engine = "wireless_daemon"
 category = "Networking"
@@ -18110,7 +18110,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-zfs"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "ZFS dataset and snapshot manager — SigmaOS-native wrapper around zfs/zpool for datasets, snapshots, and rollback."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zfs"
 engine = "filesystem"
 category = "Filesystems"
@@ -18120,7 +18120,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-zfs-progs"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Low-level ZFS wrapper — allowlisted zfs/zpool passthrough with dataset-name validation and convenience summaries."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zfs-progs"
 engine = "filesystem"
 category = "Filesystems"
@@ -22630,7 +22630,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-rust"
-description = "SigmaOS component repository"
+description = "Rust toolchain manifest parsing, channel/profile/target resolution, and toolchain discovery for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rust"
 engine = "component"
 category = "Components"
@@ -35849,7 +35849,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-aria2"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aria2"
 engine = "network_tool"
 category = "Networking"
@@ -35859,7 +35859,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-i3"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS integration for i3 window manager: package management, config deployment, and CLI helpers."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-i3"
 engine = "window_manager"
 category = "Window Manager"
@@ -41945,7 +41945,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-doctor"
-description = "System diagnostics — health checks across SigmaOS components and services."
+description = "SigmaOS system diagnostics — checks boot/session, display, network, audio, disk, and update health with plain-language results and safe next steps."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-doctor"
 engine = "diagnostics"
 category = "System"
