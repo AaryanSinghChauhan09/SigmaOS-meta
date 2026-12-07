@@ -7,7 +7,7 @@
 version = "1.0.0"
 updated = "2026-12-08"
 description = "Target federation plan for SigmaOS; live registry coverage is checked by scripts/audit_consolidation.py"
-status = "in-progress; 238 duplicate/scaffold repos consolidated+archived (2026-12-04 suite wave: craft-*/genoffice-*/betteroffice-*/rdbms-*/gtk/onlyoffice + 40 numbered-family duplicates; 2026-12-07/08 stub sweep: 105 emacs-*, 27 app/tool integrations -> launch, 19 DE/system, 11 data-*, misc canonicals). Local stub-signature scan is clean — remaining registry entries without GitHub repos are marked 'not yet published' (planned declarations). ~90 real-code constituents still need per-repo port review."
+status = "in-progress; 300+ duplicate/scaffold repos consolidated+archived (2026-12-04 suite wave: craft-*/genoffice-*/betteroffice-*/rdbms-*/gtk/onlyoffice + 40 numbered-family duplicates; 2026-12-07/08 stub sweep: 105 emacs-*, 27 app/tool integrations -> launch, 19 DE/system, 11 data-*, misc canonicals). Local stub-signature scan is clean — remaining registry entries without GitHub repos are marked 'not yet published' (planned declarations). ~90 real-code constituents still need per-repo port review."
 governance = "SigmaOS Architecture Authority"
 
 # ==============================================================================
@@ -315,10 +315,10 @@ provides = ["repl-auditor", "agent-orchestrator", "ai-inference-adapter", "scint
 # SUITE 13: DOCUMENTATION & USER GUIDANCE
 # ==============================================================================
 [suites.documentation]
-canonical = "SigmaOS-guide-docs"
+canonical = "SigmaOS-api-documentation"
 category = "Documentation"
 tier = 5
-description = "Consolidated documentation portal compiling developer handbooks, installation runbooks, translation catalogues, and troubleshooting guides."
+description = "Consolidated documentation portal compiling developer handbooks, installation runbooks, translation catalogues, and troubleshooting guides. Canonical implemented in SigmaOS-api-documentation (guide-docs scaffold archived)."
 upstream = ["https://github.com/linuxmint/mintdoc"]
 consolidates = [
     "SigmaOS-guide-developer",
