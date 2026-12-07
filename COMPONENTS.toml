@@ -641,15 +641,15 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-draw"
-description = "Simple raster drawing app"
+description = "Consolidated into SigmaOS-craft-vector (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-draw"
 engine = "draw"
 category = "Creative"
 language = "shell"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
-
+consolidated_into = "SigmaOS-craft-vector"
 [[component]]
 name = "SigmaOS-spreadsheet"
 description = " spreadsheet component for SigmaOS"
@@ -777,25 +777,25 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-reel"
-description = "Scaffold stub consolidated into SigmaOS-player (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-tools-reel (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-reel"
 engine = "reel"
 category = "Creative"
 language = "shell"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-player"
 
 [[component]]
 name = "SigmaOS-stream"
-description = "Scaffold stub consolidated into SigmaOS-player (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-player (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stream"
 engine = "stream_player"
 category = "Network"
 language = "shell"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-player"
 
@@ -995,26 +995,26 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-LAN-fileshare"
-description = "Warpinator-style LAN send/receive"
+description = "Consolidated into SigmaOS-samba (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-LAN-fileshare"
 engine = "lan_share"
 category = "Network"
 language = "shell"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
-
+consolidated_into = "SigmaOS-samba"
 [[component]]
 name = "SigmaOS-ssh-port-forward-plugin"
-description = "SSH port-forward manager plugin"
+description = "Consolidated into SigmaOS-ssh-server (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ssh-port-forward-plugin"
 engine = "ssh_forward"
 category = "Network"
 language = "shell"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
-
+consolidated_into = "SigmaOS-ssh-server"
 [[component]]
 name = "SigmaOS-domain-blocker"
 description = "Block domains system-wide via /etc/hosts"
@@ -1184,15 +1184,15 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-dots-configuration"
-description = "Dotfiles manager (dots-style)"
+description = "Consolidated into SigmaOS-dots (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dots-configuration"
 engine = "dots"
 category = "Utilities"
 language = "shell"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
-
+consolidated_into = "SigmaOS-dots"
 [[component]]
 name = "SigmaOS-forum-themes"
 description = "Community forum theme pack"
@@ -1376,15 +1376,15 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-JS-interpreter"
-description = "Embedded JS interpreter (cjs/mullion)"
+description = "Consolidated into SigmaOS-nodejs (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-JS-interpreter"
 engine = "js_interpreter"
 category = "Developer Tools"
 language = "shell"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
-
+consolidated_into = "SigmaOS-nodejs"
 [[component]]
 name = "SigmaOS-mozjs"
 description = "SpiderMonkey (mozjs) build wrapper"
@@ -1524,15 +1524,15 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-try"
-description = "Try SigmaOS in a container/VM"
+description = "Consolidated into SigmaOS-ISO (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-try"
 engine = "try_live"
 category = "Utilities"
 language = "shell"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
-
+consolidated_into = "SigmaOS-ISO"
 [[component]]
 name = "SigmaOS-try-windows"
 description = "Scaffold stub consolidated into SigmaOS-windows-vm (stub removal 2026-12-08)."
@@ -1559,15 +1559,15 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-guide-docs"
-description = "Aggregate documentation build"
+description = "Consolidated into SigmaOS-api-documentation (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-guide-docs"
 engine = "docs_site"
 category = "Documentation"
 language = "shell"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
-
+consolidated_into = "SigmaOS-api-documentation"
 [[component]]
 name = "SigmaOS-guide-developer"
 description = "Developer guide"
@@ -1581,15 +1581,15 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-guide-installation"
-description = "Installation guide validator and partition recipe generator for SigmaOS"
+description = "Consolidated into SigmaOS-api-documentation (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-guide-installation"
 engine = "docs_site"
 category = "Documentation"
 language = "shell"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
-
+consolidated_into = "SigmaOS-api-documentation"
 [[component]]
 name = "SigmaOS-guide-troubleshooting"
 description = " guide troubleshooting component for SigmaOS"
@@ -1616,38 +1616,38 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-guide-translations"
-description = "Translation guide & tooling"
+description = "Consolidated into SigmaOS-locale-manager (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-guide-translations"
 engine = "translations"
 category = "Documentation"
 language = "shell"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
-
+consolidated_into = "SigmaOS-locale-manager"
 [[component]]
 name = "SigmaOS-translations"
-description = "Scaffold stub consolidated into SigmaOS-guide-translations (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-locale-manager (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-translations"
 engine = "translations"
 category = "Documentation"
 language = "shell"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-guide-translations"
 
 [[component]]
 name = "SigmaOS-wiki-extra"
-description = "Supplementary wiki content"
+description = "Consolidated into SigmaOS-api-documentation (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-extra"
 engine = "docs_site"
 category = "Documentation"
 language = "shell"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
-
+consolidated_into = "SigmaOS-api-documentation"
 [[component]]
 name = "SigmaOS-welcome-screen"
 description = "First-run welcome screen"
@@ -8629,15 +8629,15 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-gtk-plus"
-description = "SigmaOS GTK+ application suite - Bluetooth manager and media player"
+description = "Consolidated into SigmaOS-gtk4 (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-plus"
 engine = "gtk_apps"
 category = "Utilities"
 language = "rust"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
-
+consolidated_into = "SigmaOS-gtk4"
 [[component]]
 name = "SigmaOS-sign"
 description = "SigmaOS digital signature and code signing tool"
@@ -8752,13 +8752,13 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-docs"
-description = "Scaffold stub consolidated into SigmaOS-guide-docs (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-api-documentation (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-docs"
 engine = "documentation"
 category = "Documentation"
 language = "markdown"
 inspirations = "None"
-visibility = "public"
+visibility = "private"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-guide-docs"
 
@@ -9310,12 +9310,12 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-bulk-renamer"
-description = "Scaffold stub consolidated into SigmaOS-renamer-bulk (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-renamer-bulk (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bulk-renamer"
 engine = "bulk_renamer"
 category = "Utilities"
 language = "python"
-visibility = "public"
+visibility = "private"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-renamer-bulk"
@@ -16538,14 +16538,14 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-cachy"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Consolidated into SigmaOS-kernel (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-cachy"
 engine = "distro_reference"
 category = "Linux"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
-
+consolidated_into = "SigmaOS-kernel"
 [[component]]
 name = "SigmaOS-linux-debian"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -17037,24 +17037,24 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-openoffice-calc"
-description = " openoffice calc component for SigmaOS"
+description = "Consolidated into SigmaOS-libreoffice-calc (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-calc"
 engine = "office"
 category = "Office"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
-
+consolidated_into = "SigmaOS-libreoffice-calc"
 [[component]]
 name = "SigmaOS-openoffice-draw"
-description = " openoffice draw component for SigmaOS"
+description = "Consolidated into SigmaOS-craft-vector (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-draw"
 engine = "image_graphics"
 category = "Graphics"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-vector"
 [[component]]
 name = "SigmaOS-openoffice-impress"
 description = " openoffice impress component for SigmaOS"
@@ -17068,14 +17068,14 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-openoffice-math"
-description = " openoffice math component for SigmaOS"
+description = "Consolidated into SigmaOS-office (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-math"
 engine = "office"
 category = "Office"
 language = "rust"
-visibility = "public"
+visibility = "private"
 depends_on = []
-
+consolidated_into = "SigmaOS-office"
 [[component]]
 name = "SigmaOS-openoffice-writer"
 description = " openoffice writer component for SigmaOS"
@@ -39631,15 +39631,16 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-openvpn"
-description = "SigmaOS integration for OpenVPN: package management, config deployment, and CLI helpers."
+description = "Consolidated into SigmaOS-networkmanager-openvpn (thin scaffold/placeholder; stub removal 2026-12-07)."
 note = "Consolidated into SigmaOS-launch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openvpn"
 engine = "app_integration"
 category = "Applications"
 language = "shell"
 inspirations = "OpenVPN"
-visibility = "public"
+visibility = "private"
 depends_on = []
+consolidated_into = "SigmaOS-networkmanager-openvpn"
 [[component]]
 name = "SigmaOS-pinecone"
 description = "SigmaOS integration for Pinecone: package management, config deployment, and CLI helpers."
@@ -44263,7 +44264,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-r"
-description = "R language support component for SigmaOS"
+description = "R package management — DESCRIPTION parser, dependency resolution, library layout"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-r"
 engine = "unknown"
 category = "Unclassified"
@@ -45297,13 +45298,13 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-draw2"
-description = "Scaffold stub consolidated into SigmaOS-draw (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-craft-vector (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-draw2"
 engine = "unknown"
 category = "Unclassified"
 language = "python"
 inspirations = "local component"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-draw"
 
@@ -45386,13 +45387,13 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-install2"
-description = "Scaffold stub consolidated into SigmaOS-install (stub removal 2026-12-08)."
+description = "Consolidated into SigmaOS-install (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-install2"
 engine = "unknown"
 category = "Unclassified"
 language = "python"
 inspirations = "local component"
-visibility = "public"
+visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-install"
 
@@ -45783,15 +45784,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tailscale"
-description = "SigmaOS integration component"
+description = "Consolidated into SigmaOS-vpn-manager (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tailscale"
 engine = "unknown"
 category = "Unclassified"
 language = "toml"
 inspirations = "local component"
-visibility = "public"
+visibility = "private"
 depends_on = []
-
+consolidated_into = "SigmaOS-vpn-manager"
 [[component]]
 name = "SigmaOS-talend"
 description = "SigmaOS integration component"
@@ -45948,15 +45949,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-wireguard"
-description = "SigmaOS integration component"
+description = "Consolidated into SigmaOS-vpn-manager (thin scaffold/placeholder; stub removal 2026-12-07)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wireguard"
 engine = "unknown"
 category = "Unclassified"
 language = "toml"
 inspirations = "local component"
-visibility = "public"
+visibility = "private"
 depends_on = []
-
+consolidated_into = "SigmaOS-vpn-manager"
 [[component]]
 name = "SigmaOS-write"
 description = "write component for SigmaOS"
