@@ -61,7 +61,7 @@ depends_on = ["SigmaOS-kernel"]
 
 [[component]]
 name = "SigmaOS-system"
-description = "Consolidated into SigmaOS-init (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-init (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system"
 engine = "system_core"
 category = "System Services"
@@ -69,6 +69,8 @@ language = "rust"
 inspirations = "None"
 visibility = "private"
 depends_on = ["SigmaOS-filesystem", "SigmaOS-kernel", "SigmaOS-security"]
+consolidated_into = "SigmaOS-init"
+archived = true
 
 [[component]]
 name = "SigmaOS-desktop"
@@ -533,7 +535,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-panel"
-description = "Consolidated into SigmaOS-panels (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-panels (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-panel"
 engine = "panel"
 category = "Desktop/UI"
@@ -541,6 +543,8 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-common", "SigmaOS-desktop", "SigmaOS-system"]
+consolidated_into = "SigmaOS-panels"
+archived = true
 
 [[component]]
 name = "SigmaOS-menus"
@@ -555,7 +559,7 @@ depends_on = ["SigmaOS-common", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-indicator-sound"
-description = "Consolidated into SigmaOS-player (multimedia suite)."
+description = "Consolidated into SigmaOS-player (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-indicator-sound"
 engine = "indicator_sound"
 category = "Desktop/UI"
@@ -563,6 +567,8 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-desktop", "SigmaOS-system"]
+consolidated_into = "SigmaOS-player"
+archived = true
 
 [[component]]
 name = "SigmaOS-tray-icon"
@@ -682,7 +688,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-file-manager-system"
-description = "Consolidated into SigmaOS-file-manager (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-file-manager (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-file-manager-system"
 engine = "file_manager"
 category = "Utilities"
@@ -690,6 +696,8 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-filesystem", "SigmaOS-system"]
+consolidated_into = "SigmaOS-file-manager"
+archived = true
 
 [[component]]
 name = "SigmaOS-file-writer"
@@ -2751,7 +2759,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-backup"
-description = "Consolidated into SigmaOS-backup-tool (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-backup-tool (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-backup"
 engine = "backup"
 category = "Utilities"
@@ -2759,6 +2767,8 @@ language = "unknown"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-backup-tool"
+archived = true
 
 [[component]]
 name = "SigmaOS-restore"
@@ -8993,7 +9003,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-activemq"
-description = "Consolidated into SigmaOS-msg-queues (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-msg-queues (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-activemq"
 engine = "common_lib"
 category = "Developer Tools"
@@ -9001,6 +9011,8 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-msg-queues"
+archived = true
 
 [[component]]
 name = "SigmaOS-activity-log"
@@ -9748,7 +9760,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-launcher"
-description = "Consolidated into SigmaOS-quick-launcher (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-quick-launcher (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-launcher"
 engine = "common_lib"
 category = "Developer Tools"
@@ -9756,6 +9768,8 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-quick-launcher"
+archived = true
 
 [[component]]
 name = "SigmaOS-linuxmint"
@@ -9795,7 +9809,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-logging"
-description = "Consolidated into SigmaOS-journald (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-journald (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logging"
 engine = "logging"
 category = "System Services"
@@ -9803,6 +9817,8 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-journald"
+archived = true
 
 [[component]]
 name = "SigmaOS-mintdrivers"
@@ -9947,7 +9963,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-window-manager"
-description = "Consolidated into SigmaOS-window-management-library (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-window-management-library (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager"
 engine = "window_manager"
 category = "Desktop/UI"
@@ -9955,9 +9971,12 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-compositor"]
+consolidated_into = "SigmaOS-window-management-library"
+archived = true
+
 [[component]]
 name = "SigmaOS-settings"
-description = "Consolidated into SigmaOS-settings-manager (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-settings-manager (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-settings"
 engine = "settings"
 category = "Desktop/UI"
@@ -9965,6 +9984,9 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-desktop", "SigmaOS-system"]
+consolidated_into = "SigmaOS-settings-manager"
+archived = true
+
 [[component]]
 name = "SigmaOS-app-framework"
 description = "Shared library for SigmaOS desktop applications providing widgets, layout primitives, theming, accessibility, and IPC"
@@ -9999,13 +10021,16 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-herdr-runtime"
-description = "Consolidated into SigmaOS-herdr (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-herdr (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-herdr-runtime"
 engine = "unknown"
 category = "Developer Tools"
 language = "unknown"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-herdr"
+archived = true
+
 [[component]]
 name = "SigmaOS-nodejs-binary"
 description = " nodejs binary component for SigmaOS"
@@ -10104,23 +10129,27 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-accessibility-platform"
-description = "Consolidated into SigmaOS-accessibility (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-accessibility (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-platform"
 engine = "accessibility"
 category = "Accessibility"
 language = "unknown"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-accessibility"
+archived = true
 
 [[component]]
 name = "SigmaOS-accessibility-tool"
-description = "Consolidated into SigmaOS-accessibility (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-accessibility (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-tool"
 engine = "accessibility"
 category = "Accessibility"
 language = "unknown"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-accessibility"
+archived = true
 
 [[component]]
 name = "SigmaOS-action-center"
@@ -12091,13 +12120,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-release-promotion"
-description = "Consolidated into SigmaOS-release-engineering (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-release-engineering (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-release-promotion"
 engine = "build_ci"
 category = "DevOps"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-release-engineering"
+archived = true
 
 [[component]]
 name = "SigmaOS-repro-status"
@@ -12595,13 +12626,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-authentication"
-description = "Consolidated into SigmaOS-auth-agents (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-auth-agents (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-authentication"
 engine = "security"
 category = "Security"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-auth-agents"
+archived = true
 
 [[component]]
 name = "SigmaOS-autossh"
@@ -13099,13 +13132,15 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-libs"
-description = " craft libs component for SigmaOS"
+description = "Consolidated into SigmaOS-craft-core (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-libs"
 engine = "creative_suite"
 category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 
 [[component]]
 name = "SigmaOS-craft-light"
@@ -15783,13 +15818,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-encryption"
-description = "Consolidated into SigmaOS-mint-encryption-tool (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-mint-encryption-tool (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-encryption"
 engine = "security"
 category = "Security"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-mint-encryption-tool"
+archived = true
 
 [[component]]
 name = "SigmaOS-engrampa"
@@ -16044,13 +16081,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-hardware-matrix"
-description = "Consolidated into SigmaOS-hardware (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-hardware (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-matrix"
 engine = "network"
 category = "Networking"
 language = "unknown"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-hardware"
+archived = true
 
 [[component]]
 name = "SigmaOS-http"
@@ -16762,13 +16801,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-maintenance"
-description = "Consolidated into SigmaOS-cleaner (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-cleaner (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-maintenance"
 engine = "meta_concept"
 category = "Documentation"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-cleaner"
+archived = true
 
 [[component]]
 name = "SigmaOS-make"
@@ -16814,13 +16855,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-media-codecs"
-description = "Consolidated into SigmaOS-video-codec-libraries (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-video-codec-libraries (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-media-codecs"
 engine = "text_editor"
 category = "Text Editors"
 language = "unknown"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-video-codec-libraries"
+archived = true
 
 [[component]]
 name = "SigmaOS-micro"
@@ -16835,13 +16878,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-migration"
-description = "Consolidated into SigmaOS-configuration-migration (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-configuration-migration (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-migration"
 engine = "meta_concept"
 category = "Documentation"
 language = "unknown"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-configuration-migration"
+archived = true
 
 [[component]]
 name = "SigmaOS-mkinitcpio-archiso"
@@ -17078,13 +17123,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-pantheon"
-description = "Consolidated into SigmaOS-desktop-environment (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-desktop-environment (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pantheon"
 engine = "desktop_env"
 category = "Desktop Environment"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-desktop-environment"
+archived = true
 
 [[component]]
 name = "SigmaOS-papirus"
@@ -17152,13 +17199,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-permissions"
-description = "Consolidated into SigmaOS-application-permission-management (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-application-permission-management (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-permissions"
 engine = "access_control"
 category = "Security"
 language = "unknown"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-application-permission-management"
+archived = true
 
 [[component]]
 name = "SigmaOS-plank"
@@ -17207,13 +17256,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-policy"
-description = "Consolidated into SigmaOS-polkit (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-polkit (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-policy"
 engine = "meta_concept"
 category = "Documentation"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-polkit"
+archived = true
 
 [[component]]
 name = "SigmaOS-polkit"
@@ -17325,13 +17376,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-rdbms-dbearer"
-description = "Consolidated into SigmaOS-database (database suite)."
+description = "Consolidated into SigmaOS-database (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-dbearer"
 engine = "database"
 category = "Databases"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-database"
+archived = true
 
 [[component]]
 name = "SigmaOS-readelf"
@@ -17592,13 +17645,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-sigma-system"
-description = "Consolidated into SigmaOS-init (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-init (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-system"
 engine = "sigmaos_component"
 category = "System Services"
 language = "unknown"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-init"
+archived = true
 
 [[component]]
 name = "SigmaOS-signstar"
@@ -17852,13 +17907,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-telemetry"
-description = "Consolidated into SigmaOS-metrics-collection (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-metrics-collection (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-telemetry"
 engine = "debugging"
 category = "Debugging"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-metrics-collection"
+archived = true
 
 [[component]]
 name = "SigmaOS-telnet"
@@ -17925,43 +17982,51 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tools-command-code"
-description = "Consolidated into SigmaOS-dev-tools (developer_tools suite)."
+description = "Consolidated into SigmaOS-dev-tools (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-command-code"
 engine = "text_editor"
 category = "Text Editors"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
+archived = true
 
 [[component]]
 name = "SigmaOS-tools-deepseek-coder"
-description = "Consolidated into SigmaOS-dev-tools (developer_tools suite)."
+description = "Consolidated into SigmaOS-dev-tools (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-deepseek-coder"
 engine = "text_editor"
 category = "Text Editors"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
+archived = true
 
 [[component]]
 name = "SigmaOS-tools-hermes-agent"
-description = "Consolidated into SigmaOS-dev-tools (developer_tools suite)."
+description = "Consolidated into SigmaOS-dev-tools (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hermes-agent"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
+archived = true
 
 [[component]]
 name = "SigmaOS-tools-notepadpp"
-description = "Consolidated into SigmaOS-dev-tools (developer_tools suite)."
+description = "Consolidated into SigmaOS-dev-tools (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-notepadpp"
 engine = "text_editor"
 category = "Text Editors"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
+archived = true
 
 [[component]]
 name = "SigmaOS-tu-bylaws"
@@ -18179,13 +18244,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-zeromq"
-description = "Consolidated into SigmaOS-msg-queues (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-msg-queues (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zeromq"
 engine = "messaging"
 category = "Messaging"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-msg-queues"
+archived = true
 
 [[component]]
 name = "SigmaOS-zettlr"
@@ -43064,7 +43131,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-gpui"
-description = "GPUI GPU-accelerated Rust UI framework integration for SigmaOS"
+description = "Consolidated into SigmaOS-gpui-kit (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gpui"
 engine = "unknown"
 category = "Unclassified"
@@ -43072,6 +43139,8 @@ language = "rust"
 inspirations = "local component"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-gpui-kit"
+archived = true
 
 [[component]]
 name = "SigmaOS-grafana-loki"
@@ -43086,7 +43155,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-gtk-rs"
-description = "Rust GTK4 bindings and widget integration for SigmaOS"
+description = "Consolidated into SigmaOS-gtk4 (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-rs"
 engine = "unknown"
 category = "Unclassified"
@@ -43094,6 +43163,8 @@ language = "rust"
 inspirations = "local component"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-gtk4"
+archived = true
 
 [[component]]
 name = "SigmaOS-gtk4"
@@ -43402,7 +43473,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-linux-mint"
-description = "SigmaOS Linux Mint — reference integration and compatibility layer"
+description = "Consolidated into SigmaOS-linux-userland (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-mint"
 engine = "unknown"
 category = "Unclassified"
@@ -43410,6 +43481,8 @@ language = "rust"
 inspirations = "local component"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-linux-userland"
+archived = true
 
 [[component]]
 name = "SigmaOS-live-media"
@@ -44301,7 +44374,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-r-lang"
-description = "R statistical computing environment for SigmaOS"
+description = "Consolidated into SigmaOS-r (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-r-lang"
 engine = "unknown"
 category = "Unclassified"
@@ -44309,6 +44382,8 @@ language = "rust"
 inspirations = "local component"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-r"
+archived = true
 
 [[component]]
 name = "SigmaOS-raven"
@@ -44785,7 +44860,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-system-service-2"
-description = "SigmaOS sigmaos-system-service-2 component"
+description = "Consolidated into SigmaOS-system-service (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-2"
 engine = "unknown"
 category = "Unclassified"
@@ -44793,6 +44868,8 @@ language = "rust"
 inspirations = "local component"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-system-service"
+archived = true
 
 [[component]]
 name = "SigmaOS-system-service-3"
@@ -44809,7 +44886,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-system-service-4"
-description = "SigmaOS sigmaos-system-service-4 component"
+description = "Consolidated into SigmaOS-system-service (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-4"
 engine = "unknown"
 category = "Unclassified"
@@ -44817,6 +44894,8 @@ language = "rust"
 inspirations = "local component"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-system-service"
+archived = true
 
 [[component]]
 name = "SigmaOS-sysupdate"
@@ -46089,7 +46168,7 @@ depends_on = []
 # ── Local checkouts registered 2026-12-07 (previously unregistered) ──
 [[component]]
 name = "SigmaOS-GTK-"
-description = "Consolidated into SigmaOS-gtk4 (stub removal 2026-12-07)."
+description = "Consolidated into SigmaOS-gtk4 (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-.git"
 engine = "component"
 category = "Unclassified"
@@ -46098,6 +46177,8 @@ inspirations = "None"
 visibility = "public"
 depends_on = []
 provides = ["component"]
+consolidated_into = "SigmaOS-gtk4"
+archived = true
 
 [[component]]
 name = "SigmaOS-ISO-Wiki"
