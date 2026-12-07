@@ -81,7 +81,7 @@ depends_on = ["SigmaOS-filesystem", "SigmaOS-kernel", "SigmaOS-network", "SigmaO
 
 [[component]]
 name = "SigmaOS-packages"
-description = "Consolidated into SigmaOS-pkgs (354-recipe overlay pipeline)."
+description = " packages component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-packages"
 engine = "pkg_core"
 category = "Package Management"
@@ -148,7 +148,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-display-manager"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = " display manager component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-display-manager"
 engine = "greeter"
 category = "Desktop/UI"
@@ -159,7 +159,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-greeter"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = "Slick login greeter with user list & a11y"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-greeter"
 engine = "greeter"
 category = "Desktop/UI"
@@ -182,7 +182,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-installer"
-description = "Consolidated into SigmaOS-install."
+description = " installer component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-installer"
 engine = "installer"
 category = "Utilities"
@@ -226,7 +226,7 @@ depends_on = ["SigmaOS-common", "SigmaOS-packages", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-upgrade"
-description = "Consolidated into SigmaOS-update (update suite)."
+description = " upgrade component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade"
 engine = "upgrade"
 category = "Package Management"
@@ -237,7 +237,7 @@ depends_on = ["SigmaOS-packages", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-upgrade-info"
-description = "Consolidated into SigmaOS-update (update suite)."
+description = " upgrade info component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade-info"
 engine = "upgrade"
 category = "Package Management"
@@ -248,7 +248,7 @@ depends_on = ["SigmaOS-packages", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-upgrade-legacy"
-description = "Consolidated into SigmaOS-update (update suite)."
+description = "Legacy upgrade path for older releases"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade-legacy"
 engine = "upgrade"
 category = "Package Management"
@@ -293,7 +293,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-packages-kit"
-description = "Consolidated into SigmaOS-packages (alpm suite)."
+description = "apt/dpkg transaction kit (aptkit-style)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-packages-kit"
 engine = "sources_manager"
 category = "Package Management"
@@ -304,7 +304,7 @@ depends_on = ["SigmaOS-common", "SigmaOS-packages", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-packages-tools"
-description = "Consolidated into SigmaOS-packages (alpm suite)."
+description = "Package install/remove CLI (captain/gdebi-style)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-packages-tools"
 engine = "sources_manager"
 category = "Package Management"
@@ -315,7 +315,7 @@ depends_on = ["SigmaOS-common", "SigmaOS-packages", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-apturl"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "apt:// URL handler"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apturl"
 engine = "sources_manager"
 category = "Package Management"
@@ -394,7 +394,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-desktop-configuration"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = " desktop configuration component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-configuration"
 engine = "configurator"
 category = "System Services"
@@ -496,7 +496,7 @@ depends_on = ["SigmaOS-desktop-environment"]
 
 [[component]]
 name = "SigmaOS-desktop-library"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = "Shared desktop library (settings, icons, xapp glue)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-library"
 engine = "desktop_lib"
 category = "Desktop/UI"
@@ -585,7 +585,7 @@ depends_on = ["SigmaOS-desktop", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-screen-saver"
-description = "Consolidated into SigmaOS-screensaver."
+description = " screen saver component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screen-saver"
 engine = "screensaver"
 category = "Desktop/UI"
@@ -629,7 +629,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-spreadsheet"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = " spreadsheet component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-spreadsheet"
 engine = "spreadsheet"
 category = "Creative"
@@ -674,7 +674,7 @@ depends_on = ["SigmaOS-filesystem", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-file-writer"
-description = "Consolidated into SigmaOS-file-manager-system (file_system suite)."
+description = "Minimal distraction-free text writer"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-file-writer"
 engine = "file_writer"
 category = "Creative"
@@ -696,7 +696,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-renamer-bulk"
-description = "Consolidated into SigmaOS-file-manager-system (file_system suite)."
+description = "Bulk regex renamer with live preview"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-renamer-bulk"
 engine = "bulk_renamer"
 category = "Utilities"
@@ -707,7 +707,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-renamer-file"
-description = "Consolidated into SigmaOS-file-manager-system (file_system suite)."
+description = "Single & batch file renamer (pyRenamer-style)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-renamer-file"
 engine = "bulk_renamer"
 category = "Utilities"
@@ -740,7 +740,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-player-library"
-description = "Consolidated into SigmaOS-player (multimedia suite)."
+description = "Media playlist / metadata library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-player-library"
 engine = "media_player"
 category = "Creative"
@@ -751,7 +751,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-reel"
-description = "Consolidated into SigmaOS-player (multimedia suite)."
+description = "Vertical short-video reel player"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-reel"
 engine = "reel"
 category = "Creative"
@@ -762,7 +762,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-stream"
-description = "Consolidated into SigmaOS-player (multimedia suite)."
+description = "IPTV / m3u stream player"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stream"
 engine = "stream_player"
 category = "Network"
@@ -773,7 +773,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-radio-stream"
-description = "Consolidated into SigmaOS-player (multimedia suite)."
+description = "Internet radio streamer"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-radio-stream"
 engine = "stream_player"
 category = "Network"
@@ -784,7 +784,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-screen-shot"
-description = "Consolidated into SigmaOS-screen-recorder (screen suite)."
+description = "Screenshot tool (area, window, full)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screen-shot"
 engine = "screenshot"
 category = "Utilities"
@@ -963,7 +963,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-LAN-fileshare"
-description = "Consolidated into SigmaOS-file-manager-system (file_system suite)."
+description = "Warpinator-style LAN send/receive"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-LAN-fileshare"
 engine = "lan_share"
 category = "Network"
@@ -996,7 +996,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-theme-color"
-description = "Consolidated into SigmaOS-theming-native (theming suite)."
+description = "Palette / accent colour engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-color"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -1007,7 +1007,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-cursor"
-description = "Consolidated into SigmaOS-theming-native (theming suite)."
+description = " theme cursor component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-cursor"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -1018,7 +1018,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-icon"
-description = "Consolidated into SigmaOS-theming-native (theming suite)."
+description = "Icon theme pack (mint-x/y/l)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-icon"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -1029,7 +1029,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-y"
-description = "Consolidated into SigmaOS-theming-native (theming suite)."
+description = "Mint-Y GTK theme"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-y"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -1040,7 +1040,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-gtk"
-description = "Consolidated into SigmaOS-theming-native (theming suite)."
+description = "SigmaOS integration for GTK3 theme settings: package management, config deployment, and CLI helpers."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-gtk"
 engine = "app_integration"
 category = "Desktop/UI"
@@ -1051,7 +1051,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-desktop-environment"
-description = "Consolidated into SigmaOS-theming-native (theming suite)."
+description = "Desktop-shell theme (Cinnamon-style)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-desktop-environment"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -1062,7 +1062,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-mdm"
-description = "Consolidated into SigmaOS-theming-native (theming suite)."
+description = "Greeter (MDM) theme pack"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-mdm"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -1073,7 +1073,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-marketplace"
-description = "Consolidated into SigmaOS-theming-native (theming suite)."
+description = " theme marketplace component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-marketplace"
 engine = "theme_marketplace"
 category = "Desktop/UI"
@@ -1084,7 +1084,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-registry"
-description = "Consolidated into SigmaOS-theming-native (theming suite)."
+description = " theme registry component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry"
 engine = "theme_marketplace"
 category = "Desktop/UI"
@@ -1095,7 +1095,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-sync"
-description = "Consolidated into SigmaOS-theming-native (theming suite)."
+description = " theme sync component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-sync"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -1106,7 +1106,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-support"
-description = "Consolidated into SigmaOS-theming-native (theming suite)."
+description = "libadwaita/GTK theme bridge"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-support"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -1331,7 +1331,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-audio-tuner"
-description = "Consolidated into SigmaOS-player (multimedia suite)."
+description = " audio tuner component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audio-tuner"
 engine = "audio_tuner"
 category = "System Services"
@@ -1444,7 +1444,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-desktop-portal"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = "XDG desktop portal backend (screenshot, files)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-portal"
 engine = "desktop_portal"
 category = "System Services"
@@ -1534,7 +1534,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-guide-developer"
-description = "Consolidated into SigmaOS-guide-docs (documentation suite)."
+description = "Developer guide"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-guide-developer"
 engine = "docs_site"
 category = "Documentation"
@@ -1545,7 +1545,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-guide-installation"
-description = "Consolidated into SigmaOS-guide-docs (documentation suite)."
+description = "Installation guide validator and partition recipe generator for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-guide-installation"
 engine = "docs_site"
 category = "Documentation"
@@ -1556,7 +1556,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-guide-troubleshooting"
-description = "Consolidated into SigmaOS-guide-docs (documentation suite)."
+description = " guide troubleshooting component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-guide-troubleshooting"
 engine = "docs_site"
 category = "Documentation"
@@ -1567,7 +1567,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-guide-user"
-description = "Consolidated into SigmaOS-guide-docs (documentation suite)."
+description = " guide user component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-guide-user"
 engine = "docs_site"
 category = "Documentation"
@@ -1578,7 +1578,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-guide-translations"
-description = "Consolidated into SigmaOS-guide-docs (documentation suite)."
+description = "Translation guide & tooling"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-guide-translations"
 engine = "translations"
 category = "Documentation"
@@ -1722,7 +1722,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-cinnamon-control-center"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = "Cinnamon control center component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-control-center"
 engine = "configurator"
 category = "System Services"
@@ -1733,7 +1733,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-cinnamon-desktop"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = "Cinnamon desktop component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-desktop"
 engine = "desktop_core"
 category = "Desktop/UI"
@@ -1744,7 +1744,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-cinnamon-screensaver"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = "Cinnamon screensaver component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-screensaver"
 engine = "screensaver"
 category = "Desktop/UI"
@@ -1755,7 +1755,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-cinnamon-session"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = " cinnamon session component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-session"
 engine = "session_manager"
 category = "System Services"
@@ -1920,7 +1920,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-gdebi"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = " gdebi component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gdebi"
 engine = "common_lib"
 category = "Developer Tools"
@@ -2052,7 +2052,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-mintbackup"
-description = "Consolidated into SigmaOS-update (update suite)."
+description = " mintbackup component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mintbackup"
 engine = "backup"
 category = "Utilities"
@@ -2140,7 +2140,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-nemo"
-description = "Consolidated into SigmaOS-file-manager-system (file_system suite)."
+description = "Nemo file manager component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nemo"
 engine = "sysadmin"
 category = "System Services"
@@ -2417,7 +2417,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-package-manager"
-description = "Consolidated into SigmaOS-packages (alpm suite)."
+description = " package manager component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager"
 engine = "sources_manager"
 category = "Package Management"
@@ -2674,7 +2674,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-restore"
-description = "Consolidated into SigmaOS-backup-tool (sigmaos-backup restore)."
+description = " restore component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-restore"
 engine = "common_lib"
 category = "Developer Tools"
@@ -3192,7 +3192,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-module"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel module component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-module"
 engine = "kernel_core"
 category = "System Services"
@@ -3325,7 +3325,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-headers"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel headers component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-headers"
 engine = "kernel_core"
 category = "System Services"
@@ -3677,7 +3677,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-theme-engine"
-description = "Consolidated into SigmaOS-theming-native (theming suite)."
+description = "Theme engine component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-engine"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -3754,7 +3754,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-apis"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel apis component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-apis"
 engine = "kernel_core"
 category = "System Services"
@@ -4112,7 +4112,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd-units"
-description = "Consolidated into SigmaOS-systemd."
+description = " systemd units component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-units"
 engine = "system_core"
 category = "System Services"
@@ -5895,7 +5895,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-call"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel call component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-call"
 engine = "kernel_core"
 category = "System Services"
@@ -6149,7 +6149,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman"
-description = "Consolidated into SigmaOS-packages (alpm suite)."
+description = "Universal Pacman wrapper for SigmaOS. Delegates to the system's pacman while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Generates /etc/pacman.d/sigmaos.conf with core/extra mirrors if needed."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman"
 engine = "pkg_manager"
 category = "Package Management"
@@ -6160,7 +6160,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd-integration"
-description = "Consolidated into SigmaOS-systemd."
+description = " systemd integration component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-integration"
 engine = "systemd_integration"
 category = "System Services"
@@ -6171,7 +6171,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-optimization"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel optimization component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-optimization"
 engine = "kernel_optimization"
 category = "System Services"
@@ -6422,7 +6422,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-cinnamon"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = "Cinnamon desktop component for SigmaOS SigmaOS-native component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon"
 engine = "desktop_env"
 category = "Desktop/UI"
@@ -6694,7 +6694,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd-service-manager"
-description = "Consolidated into SigmaOS-systemd."
+description = " systemd service manager component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-service-manager"
 engine = "service_manager"
 category = "Utilities"
@@ -6728,7 +6728,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman-db-updater"
-description = "Consolidated into SigmaOS-pkgs."
+description = " pacman db updater component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-db-updater"
 engine = "package_manager"
 category = "Package Management"
@@ -6773,7 +6773,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd-presets"
-description = "Consolidated into SigmaOS-systemd."
+description = " systemd presets component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-presets"
 engine = "systemd_presets"
 category = "System Services"
@@ -6840,7 +6840,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman-color"
-description = "Consolidated into SigmaOS-pkgs."
+description = " pacman color component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-color"
 engine = "package_manager"
 category = "Package Management"
@@ -6873,7 +6873,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd-service"
-description = "Consolidated into SigmaOS-systemd."
+description = " systemd service component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-service"
 engine = "systemd_service"
 category = "System Services"
@@ -6964,7 +6964,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman-frontend"
-description = "Consolidated into SigmaOS-pkgs."
+description = " pacman frontend component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-frontend"
 engine = "package_manager"
 category = "Package Management"
@@ -7043,7 +7043,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman-alternatives"
-description = "Consolidated into SigmaOS-pkgs."
+description = " pacman alternatives component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-alternatives"
 engine = "package_manager"
 category = "Package Management"
@@ -7977,7 +7977,7 @@ depends_on = ["SigmaOS-filesystem", "SigmaOS-packages", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-builder"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel builder component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-builder"
 engine = "kernel_builder"
 category = "System Services"
@@ -8219,7 +8219,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-thingy"
-description = "Consolidated into SigmaOS-file-manager-system (file_system suite)."
+description = " thingy component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-thingy"
 engine = "thingy"
 category = "Utilities"
@@ -8307,7 +8307,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-desktop-session"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = "Graphical session lifecycle, compositor selection, environment, and readiness"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-session"
 engine = "desktop_session"
 category = "Desktop/UI"
@@ -8714,7 +8714,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-audio"
-description = "Consolidated into SigmaOS-player (multimedia suite)."
+description = "An evolving Rust audio library exposing AudioManager and modules for audio graphs, codec and driver abstractions, ALSA/PipeWire related types, podcast data, editing effects, and audio routing."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audio"
 engine = "audio_tuner"
 category = "System Services"
@@ -8758,7 +8758,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-bar_widgets"
-description = "Consolidated into SigmaOS-bar-widgets."
+description = " bar_widgets component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bar_widgets"
 engine = "plugin_registry"
 category = "Utilities"
@@ -8802,7 +8802,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-boot_config"
-description = "Consolidated into SigmaOS-boot-config."
+description = " boot_config component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-boot_config"
 engine = "kernel_core"
 category = "System Services"
@@ -8835,7 +8835,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-browser_handoff"
-description = "Consolidated into SigmaOS-browser-handoff."
+description = " browser_handoff component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-browser_handoff"
 engine = "configurator"
 category = "System Services"
@@ -8857,7 +8857,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-cinnamon-menus"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = "Part of SigmaOS multi-repository architecture."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-menus"
 engine = "menus"
 category = "Desktop/UI"
@@ -8868,7 +8868,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-cinnamon-settings-daemon"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = "Part of SigmaOS multi-repository architecture."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-settings-daemon"
 engine = "configurator"
 category = "System Services"
@@ -8879,7 +8879,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-cinnamon-themes"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = "Part of SigmaOS multi-repository architecture."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-themes"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -9342,7 +9342,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-mintupdate"
-description = "Consolidated into SigmaOS-update (update suite)."
+description = " mintupdate component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mintupdate"
 engine = "update_checker"
 category = "Package Management"
@@ -9441,7 +9441,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-tools"
-description = "Consolidated into SigmaOS-dev-tools (developer_tools suite)."
+description = " tools component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools"
 engine = "installer"
 category = "Utilities"
@@ -9481,7 +9481,7 @@ visibility = "public"
 depends_on = ["SigmaOS-theme-engine", "SigmaOS-compositor"]
 [[component]]
 name = "SigmaOS-github-action"
-description = "Consolidated into SigmaOS-Github-Action."
+description = " github action component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-github-action"
 engine = "unknown"
 category = "Developer Tools"
@@ -9490,7 +9490,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-GTK-plus"
-description = "Consolidated into SigmaOS-gtk-plus."
+description = " GTK plus component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-plus"
 engine = "unknown"
 category = "Desktop/UI"
@@ -9508,7 +9508,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-nodejs-binary"
-description = "Consolidated into SigmaOS-Node.js-Binary."
+description = " nodejs binary component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nodejs-binary"
 engine = "unknown"
 category = "Developer Tools"
@@ -9629,7 +9629,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-active-directory"
-description = "Consolidated into SigmaOS-activedirectory."
+description = " active directory component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-active-directory"
 engine = "directory_service"
 category = "User Management"
@@ -9899,7 +9899,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ai-assistant"
-description = "Consolidated into SigmaOS-dev-tools (developer_tools suite)."
+description = " ai assistant component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ai-assistant"
 engine = "scientific"
 category = "Science"
@@ -9909,7 +9909,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ai-governance"
-description = "Consolidated into SigmaOS-dev-tools (developer_tools suite)."
+description = " ai governance component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ai-governance"
 engine = "scientific"
 category = "Science"
@@ -9919,7 +9919,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ai-models"
-description = "Consolidated into SigmaOS-dev-tools (developer_tools suite)."
+description = " ai models component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ai-models"
 engine = "scientific"
 category = "Science"
@@ -10089,7 +10089,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-alpm-go"
-description = "Consolidated into SigmaOS-packages (alpm suite)."
+description = " alpm go component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-go"
 engine = "compiler_toolchain"
 category = "Compilers"
@@ -10099,7 +10099,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-alpm-hooks"
-description = "Consolidated into SigmaOS-packages (alpm suite)."
+description = " alpm hooks component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-hooks"
 engine = "package_manager"
 category = "Package Management"
@@ -10109,7 +10109,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-alpm-python"
-description = "Consolidated into SigmaOS-packages (alpm suite)."
+description = " alpm python component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-python"
 engine = "language_runtime"
 category = "Languages"
@@ -10130,7 +10130,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-alpm-rust"
-description = "Consolidated into SigmaOS-packages (alpm suite)."
+description = " alpm rust component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-rust"
 engine = "language_runtime"
 category = "Languages"
@@ -10810,7 +10810,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-cache"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "apt-cache package index: PackageRecord store with search/show queries."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cache"
 engine = "package_manager"
 category = "Package Management"
@@ -10820,7 +10820,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-cdrom"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "APT CD-ROM source manager: probe .disk/info discs, emit sources.list lines, list suites (apt-cdrom-inspired)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cdrom"
 engine = "package_manager"
 category = "Package Management"
@@ -10830,7 +10830,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-config"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "apt.conf-style scoped config parser (Dir::Etc:: keys, lists, comments) with get/set/dump."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-config"
 engine = "package_manager"
 category = "Package Management"
@@ -10840,7 +10840,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-extracttemplates"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-extracttemplates"
 engine = "package_manager"
 category = "Package Management"
@@ -10850,7 +10850,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-file"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "Debian Contents-index parser + file-to-package search (apt-file-inspired): owners(), search(), files_of()."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-file"
 engine = "package_manager"
 category = "Package Management"
@@ -10860,7 +10860,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-ftparchive"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "Debian Packages/Release index generator: sorted deb822 stanzas + Release checksums (apt-ftparchive-inspired)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-ftparchive"
 engine = "package_manager"
 category = "Package Management"
@@ -10870,7 +10870,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-get"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "apt-get command parser (update/install/remove/upgrade) with dry-run + error model."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-get"
 engine = "package_manager"
 category = "Package Management"
@@ -10880,7 +10880,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-key"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "GPG keyring fingerprint manager: add/remove/list keys, trust levels (apt-key-inspired)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-key"
 engine = "package_manager"
 category = "Package Management"
@@ -10890,7 +10890,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-listbugs"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "debian-bugs/apt-listbugs parser: severity-tagged bug entries, tags, at_least/has_serious filters."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-listbugs"
 engine = "package_manager"
 category = "Package Management"
@@ -10900,7 +10900,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-listchanges"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "Debian changelog/news entry parser: header, metadata, urgency levels, bulleted changes (apt-listchanges-inspired)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-listchanges"
 engine = "package_manager"
 category = "Package Management"
@@ -10910,7 +10910,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-mark"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "Package mark-state database (auto/manual/hold) with file persistence, SigmaOS-native component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-mark"
 engine = "package_manager"
 category = "Package Management"
@@ -10920,7 +10920,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-show-source"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "Debian Sources-index parser: source stanzas, Files checksums, Binaries list, source_of_binary lookup."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-show-source"
 engine = "package_manager"
 category = "Package Management"
@@ -10930,7 +10930,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-show-versions"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "Debian [epoch:]upstream[-revision] version parser + policy-exact verrevcmp ordering + apt-show-versions report parser."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-show-versions"
 engine = "package_manager"
 category = "Package Management"
@@ -10940,7 +10940,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-sortpkgs"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "Debian Packages-file deb822 stanza parser and deterministic sorter (apt-sortpkgs-inspired)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-sortpkgs"
 engine = "package_manager"
 category = "Package Management"
@@ -10950,7 +10950,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-transport-https"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) + method descriptor."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-transport-https"
 engine = "package_manager"
 category = "Package Management"
@@ -10960,7 +10960,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-transport-tor"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "Tor/onion APT transport: .onion host detection, v3 onion validation, tor://+https:// URI parse, proxy-required descriptor."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-transport-tor"
 engine = "package_manager"
 category = "Package Management"
@@ -10970,7 +10970,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-utils"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = "apt preferences/pinning parser: Package/Pin/Pin-Priority stanzas, glob matching, best-rule selection."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-utils"
 engine = "package_manager"
 category = "Package Management"
@@ -11536,7 +11536,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-backgrounds"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux backgrounds component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-backgrounds"
 engine = "messaging"
 category = "Messaging"
@@ -11546,7 +11546,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-bashrc"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux bashrc component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bashrc"
 engine = "shell"
 category = "Shell"
@@ -11556,7 +11556,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-bitdefender"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux bitdefender component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bitdefender"
 engine = "messaging"
 category = "Messaging"
@@ -11566,7 +11566,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-bitwarden"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux bitwarden component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bitwarden"
 engine = "messaging"
 category = "Messaging"
@@ -11576,7 +11576,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-bootstrap"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux bootstrap component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bootstrap"
 engine = "boot"
 category = "Boot"
@@ -11586,7 +11586,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-branding"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux branding component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-branding"
 engine = "messaging"
 category = "Messaging"
@@ -11596,7 +11596,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-build"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux build component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-build"
 engine = "build_ci"
 category = "DevOps"
@@ -11606,7 +11606,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-bzr"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux bzr component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bzr"
 engine = "vcs"
 category = "Version Control"
@@ -11616,7 +11616,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-cairo"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux cairo component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cairo"
 engine = "system_library"
 category = "System Libraries"
@@ -11626,7 +11626,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-cgit"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux cgit component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cgit"
 engine = "messaging"
 category = "Messaging"
@@ -11636,7 +11636,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-checksec"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux checksec component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-checksec"
 engine = "messaging"
 category = "Messaging"
@@ -11646,7 +11646,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-ci"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux ci component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ci"
 engine = "build_ci"
 category = "DevOps"
@@ -11656,7 +11656,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-circleci"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux circleci component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-circleci"
 engine = "build_ci"
 category = "DevOps"
@@ -11666,7 +11666,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-clamav"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux clamav component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-clamav"
 engine = "messaging"
 category = "Messaging"
@@ -11676,7 +11676,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-clang"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux clang component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-clang"
 engine = "compiler_toolchain"
 category = "Compilers"
@@ -11686,7 +11686,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-codecs"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux codecs component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-codecs"
 engine = "text_editor"
 category = "Text Editors"
@@ -11696,7 +11696,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-compile"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux compile component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-compile"
 engine = "messaging"
 category = "Messaging"
@@ -11706,7 +11706,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-config"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux config component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-config"
 engine = "cloud_provider"
 category = "Cloud"
@@ -11716,7 +11716,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-configs"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux configs component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-configs"
 engine = "cloud_provider"
 category = "Cloud"
@@ -11726,7 +11726,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-cryptsetup"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux cryptsetup component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cryptsetup"
 engine = "messaging"
 category = "Messaging"
@@ -11736,7 +11736,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-repro"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux repro component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-repro"
 engine = "messaging"
 category = "Messaging"
@@ -12298,7 +12298,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-animation"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = " craft animation component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-animation"
 engine = "creative_suite"
 category = "Office"
@@ -12418,7 +12418,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-libs"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = " craft libs component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-libs"
 engine = "creative_suite"
 category = "Office"
@@ -13677,7 +13677,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-desktop-app-platform"
-description = "Consolidated into SigmaOS-desktop-environment (desktop suite)."
+description = "Desktop app platform: .desktop entries, MIME, launcher, tray, clipboard integration"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-app-platform"
 engine = "app_framework"
 category = "Applications"
@@ -13707,7 +13707,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-dpkg"
-description = "Consolidated into SigmaOS-daemon-apt (apt suite)."
+description = " dpkg component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg"
 engine = "package_manager"
 category = "Package Management"
@@ -13777,7 +13777,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-duplicity"
-description = "Consolidated into SigmaOS-backup-tool."
+description = " duplicity component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-duplicity"
 engine = "storage"
 category = "Storage"
@@ -14947,7 +14947,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-file-associations"
-description = "Consolidated into SigmaOS-file-manager-system (file_system suite)."
+description = "MIME type registry and file association manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-file-associations"
 engine = "desktop_config"
 category = "Desktop"
@@ -14987,7 +14987,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-genoffice"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = "SigmaOS office-document suite meta-component — docs, HTML, Markdown, PDF, sheets, slides"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice"
 engine = "office"
 category = "Office"
@@ -15063,7 +15063,7 @@ consolidated_into = "SigmaOS-office"
 archived = true
 [[component]]
 name = "SigmaOS-genoffice-tests"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = " genoffice tests component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-tests"
 engine = "office"
 category = "Office"
@@ -15164,7 +15164,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-hub"
-description = "Consolidated into SigmaOS connector (scripts/sigma_hub.sh in this repo)."
+description = " hub component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hub"
 engine = "unknown"
 category = "Unclassified"
@@ -15535,7 +15535,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-arch"
-description = "Consolidated into SigmaOS-packages (alpm suite)."
+description = " linux arch component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-arch"
 engine = "messaging"
 category = "Messaging"
@@ -15928,7 +15928,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-Node-js-Binary"
-description = "Consolidated into SigmaOS-Node.js-Binary."
+description = " Node js Binary component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-Node-js-Binary"
 engine = "language_runtime"
 category = "Languages"
@@ -15938,7 +15938,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-office-integration"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = " office integration component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-office-integration"
 engine = "office"
 category = "Office"
@@ -15948,7 +15948,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-office-interop"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = "Office interoperability: ODF, OOXML, PDF import/export, font compatibility"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-office-interop"
 engine = "office"
 category = "Office"
@@ -15958,7 +15958,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-office-packaging"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = " office packaging component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-office-packaging"
 engine = "office"
 category = "Office"
@@ -15968,7 +15968,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-office-tests"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = " office tests component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-office-tests"
 engine = "office"
 category = "Office"
@@ -15978,7 +15978,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-office-web"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = "Offline-first web office suite (Docs, Sheets, Slides, Kanban, CRM, Invoices, Notes) with embedded Rust HTTP server, PWA bundler, and snapshot recovery."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-office-web"
 engine = "office"
 category = "Office"
@@ -15999,7 +15999,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-openoffice-base"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = " openoffice base component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-base"
 engine = "office"
 category = "Office"
@@ -16009,7 +16009,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-openoffice-calc"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = " openoffice calc component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-calc"
 engine = "office"
 category = "Office"
@@ -16019,7 +16019,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-openoffice-draw"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = " openoffice draw component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-draw"
 engine = "image_graphics"
 category = "Graphics"
@@ -16029,7 +16029,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-openoffice-impress"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = " openoffice impress component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-impress"
 engine = "office"
 category = "Office"
@@ -16039,7 +16039,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-openoffice-math"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = " openoffice math component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-math"
 engine = "office"
 category = "Office"
@@ -16049,7 +16049,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-openoffice-writer"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = " openoffice writer component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-writer"
 engine = "office"
 category = "Office"
@@ -16059,7 +16059,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-package-signing"
-description = "Consolidated into SigmaOS-packages (alpm suite)."
+description = "Package signature generation and verification with key management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-package-signing"
 engine = "package_manager"
 category = "Package Management"
@@ -17318,7 +17318,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-modules"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel modules component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-modules"
 engine = "common_lib"
 category = "Kernel"
@@ -17516,7 +17516,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-systemd-compat"
-description = "Consolidated into SigmaOS-systemd."
+description = " systemd compat component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-compat"
 engine = "Rust"
 category = "Init System"
@@ -18562,7 +18562,7 @@ inspirations = "None"
 
 [[component]]
 name = "SigmaOS-dbeaver"
-description = "Consolidated into SigmaOS-database (database suite)."
+description = "DBeaver connection config reader and writer in Rust"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dbeaver"
 engine = "app_integration"
 category = "Dev Tools"
@@ -21410,7 +21410,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-aide"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux aide component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-aide"
 engine = "component"
 category = "Components"
@@ -21421,7 +21421,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-alsa"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux alsa component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-alsa"
 engine = "component"
 category = "Components"
@@ -21432,7 +21432,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-apparmor"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux apparmor component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-apparmor"
 engine = "component"
 category = "Components"
@@ -21443,7 +21443,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-archiso"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux archiso component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-archiso"
 engine = "component"
 category = "Components"
@@ -21454,7 +21454,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-artwork"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux artwork component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-artwork"
 engine = "component"
 category = "Components"
@@ -21465,7 +21465,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-atril"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux atril component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-atril"
 engine = "component"
 category = "Components"
@@ -21476,7 +21476,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-audit"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux audit component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-audit"
 engine = "component"
 category = "Components"
@@ -21487,7 +21487,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-avast"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux avast component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-avast"
 engine = "component"
 category = "Components"
@@ -21498,7 +21498,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-build-scripts"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux build scripts component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-build-scripts"
 engine = "component"
 category = "Components"
@@ -21509,7 +21509,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-cvs"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux cvs component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cvs"
 engine = "component"
 category = "Components"
@@ -21520,7 +21520,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-darcs"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux darcs component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-darcs"
 engine = "component"
 category = "Components"
@@ -21531,7 +21531,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-denyhosts"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux denyhosts component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-denyhosts"
 engine = "component"
 category = "Components"
@@ -21542,7 +21542,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-docker"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux docker component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-docker"
 engine = "component"
 category = "Components"
@@ -21553,7 +21553,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-dotfiles"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux dotfiles component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-dotfiles"
 engine = "component"
 category = "Components"
@@ -21564,7 +21564,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-drone"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux drone component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-drone"
 engine = "component"
 category = "Components"
@@ -21575,7 +21575,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-ecryptfs"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux ecryptfs component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ecryptfs"
 engine = "component"
 category = "Components"
@@ -21586,7 +21586,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-emacs"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux emacs component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-emacs"
 engine = "component"
 category = "Components"
@@ -21597,7 +21597,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-enpass"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux enpass component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-enpass"
 engine = "component"
 category = "Components"
@@ -21608,7 +21608,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-evince"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux evince component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-evince"
 engine = "component"
 category = "Components"
@@ -21619,7 +21619,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-evm"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux evm component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-evm"
 engine = "component"
 category = "Components"
@@ -21630,7 +21630,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-exiftool"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux exiftool component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-exiftool"
 engine = "component"
 category = "Components"
@@ -21641,7 +21641,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-fail2ban"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux fail2ban component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fail2ban"
 engine = "component"
 category = "Components"
@@ -21652,7 +21652,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-fossil"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux fossil component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fossil"
 engine = "component"
 category = "Components"
@@ -21663,7 +21663,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-freetype"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux freetype component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-freetype"
 engine = "component"
 category = "Components"
@@ -21674,7 +21674,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-freshclam"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux freshclam component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-freshclam"
 engine = "component"
 category = "Components"
@@ -21685,7 +21685,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-fscrypt"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux fscrypt component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fscrypt"
 engine = "component"
 category = "Components"
@@ -21696,7 +21696,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-gcc"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux gcc component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gcc"
 engine = "component"
 category = "Components"
@@ -21707,7 +21707,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-gd"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux gd component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gd"
 engine = "component"
 category = "Components"
@@ -21718,7 +21718,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-ghostscript"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux ghostscript component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ghostscript"
 engine = "component"
 category = "Components"
@@ -21729,7 +21729,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-git"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux git component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-git"
 engine = "component"
 category = "Components"
@@ -21740,7 +21740,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-gitea"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux gitea component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitea"
 engine = "component"
 category = "Components"
@@ -21751,7 +21751,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-github"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux github component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-github"
 engine = "component"
 category = "Components"
@@ -21762,7 +21762,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-github-actions"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux github actions component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-github-actions"
 engine = "component"
 category = "Components"
@@ -21773,7 +21773,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-gitlab"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux gitlab component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitlab"
 engine = "component"
 category = "Components"
@@ -21784,7 +21784,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-gitlab-runner"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux gitlab runner component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitlab-runner"
 engine = "component"
 category = "Components"
@@ -21795,7 +21795,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-gitolite"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux gitolite component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitolite"
 engine = "component"
 category = "Components"
@@ -21806,7 +21806,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-gnupg"
-description = "Consolidated into SigmaOS-pkgs."
+description = " archlinux gnupg component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gnupg"
 engine = "component"
 category = "Components"
@@ -21817,7 +21817,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-go"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux go component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-go"
 engine = "component"
 category = "Components"
@@ -21828,7 +21828,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-graphicsmagick"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux graphicsmagick component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-graphicsmagick"
 engine = "component"
 category = "Components"
@@ -21839,7 +21839,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-grsec"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux grsec component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-grsec"
 engine = "component"
 category = "Components"
@@ -21850,7 +21850,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-gst-rpi"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux gst rpi component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gst-rpi"
 engine = "component"
 category = "Components"
@@ -21861,7 +21861,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-gst-vaapi"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux gst vaapi component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gst-vaapi"
 engine = "component"
 category = "Components"
@@ -21872,7 +21872,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-gst-vdpau"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux gst vdpau component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gst-vdpau"
 engine = "component"
 category = "Components"
@@ -21883,7 +21883,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-gstreamer0.10"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux gstreamer0.10 component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gstreamer0.10"
 engine = "component"
 category = "Components"
@@ -21894,7 +21894,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-gstreamer1"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux gstreamer1 component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gstreamer1"
 engine = "component"
 category = "Components"
@@ -21905,7 +21905,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-hardening"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux hardening component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hardening"
 engine = "component"
 category = "Components"
@@ -21916,7 +21916,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-hardware"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux hardware component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hardware"
 engine = "component"
 category = "Components"
@@ -21927,7 +21927,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-harfbuzz"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux harfbuzz component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-harfbuzz"
 engine = "component"
 category = "Components"
@@ -21938,7 +21938,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-haskell"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux haskell component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-haskell"
 engine = "component"
 category = "Components"
@@ -21949,7 +21949,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-hg"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux hg component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hg"
 engine = "component"
 category = "Components"
@@ -21960,7 +21960,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-hsm-keyring"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux hsm keyring component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hsm-keyring"
 engine = "component"
 category = "Components"
@@ -21971,7 +21971,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-icons"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux icons component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-icons"
 engine = "component"
 category = "Components"
@@ -21982,7 +21982,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-ima"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux ima component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ima"
 engine = "component"
 category = "Components"
@@ -21993,7 +21993,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-imagemagick"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux imagemagick component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-imagemagick"
 engine = "component"
 category = "Components"
@@ -22004,7 +22004,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-initialize"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux initialize component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-initialize"
 engine = "component"
 category = "Components"
@@ -22015,7 +22015,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-initramfs"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux initramfs component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-initramfs"
 engine = "component"
 category = "Components"
@@ -22026,7 +22026,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-install"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux install component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-install"
 engine = "component"
 category = "Components"
@@ -22037,7 +22037,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-install-scripts"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux install scripts component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-install-scripts"
 engine = "component"
 category = "Components"
@@ -22048,7 +22048,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-iptables"
-description = "Consolidated into SigmaOS-pkgs."
+description = " archlinux iptables component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-iptables"
 engine = "component"
 category = "Components"
@@ -22059,7 +22059,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-keyring"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux keyring component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-keyring"
 engine = "component"
 category = "Components"
@@ -22070,7 +22070,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-kvm"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux kvm component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-kvm"
 engine = "component"
 category = "Components"
@@ -22081,7 +22081,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-landlock"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux landlock component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-landlock"
 engine = "component"
 category = "Components"
@@ -22092,7 +22092,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-lastpass"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux lastpass component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lastpass"
 engine = "component"
 category = "Components"
@@ -22103,7 +22103,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-libav"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux libav component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-libav"
 engine = "component"
 category = "Components"
@@ -22114,7 +22114,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-link"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux link component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-link"
 engine = "component"
 category = "Components"
@@ -22125,7 +22125,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-llvm"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux llvm component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-llvm"
 engine = "component"
 category = "Components"
@@ -22136,7 +22136,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-lockdown"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux lockdown component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lockdown"
 engine = "component"
 category = "Components"
@@ -22147,7 +22147,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-logos"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux logos component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-logos"
 engine = "component"
 category = "Components"
@@ -22158,7 +22158,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-luks"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux luks component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-luks"
 engine = "component"
 category = "Components"
@@ -22169,7 +22169,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-lxc"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux lxc component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lxc"
 engine = "component"
 category = "Components"
@@ -22180,7 +22180,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-lxd"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux lxd component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lxd"
 engine = "component"
 category = "Components"
@@ -22191,7 +22191,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-m-codecs"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux m codecs component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-m-codecs"
 engine = "component"
 category = "Components"
@@ -22202,7 +22202,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-makepkg"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux makepkg component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-makepkg"
 engine = "component"
 category = "Components"
@@ -22213,7 +22213,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-mascot"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux mascot component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mascot"
 engine = "component"
 category = "Components"
@@ -22224,7 +22224,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-mcafee"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux mcafee component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mcafee"
 engine = "component"
 category = "Components"
@@ -22235,7 +22235,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-mcomix"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux mcomix component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mcomix"
 engine = "component"
 category = "Components"
@@ -22246,7 +22246,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-mediainfo"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux mediainfo component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mediainfo"
 engine = "component"
 category = "Components"
@@ -22257,7 +22257,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-mirrorlist"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux mirrorlist component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mirrorlist"
 engine = "component"
 category = "Components"
@@ -22268,7 +22268,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-nftables"
-description = "Consolidated into SigmaOS-pkgs."
+description = " archlinux nftables component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-nftables"
 engine = "component"
 category = "Components"
@@ -22279,7 +22279,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-node"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux node component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-node"
 engine = "component"
 category = "Components"
@@ -22290,7 +22290,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-norton"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux norton component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-norton"
 engine = "component"
 category = "Components"
@@ -22301,7 +22301,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-nvimrc"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux nvimrc component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-nvimrc"
 engine = "component"
 category = "Components"
@@ -22312,7 +22312,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-okular"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux okular component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-okular"
 engine = "component"
 category = "Components"
@@ -22323,7 +22323,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-opencv"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux opencv component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-opencv"
 engine = "component"
 category = "Components"
@@ -22334,7 +22334,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-oss"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux oss component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-oss"
 engine = "component"
 category = "Components"
@@ -22345,7 +22345,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-pacman"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux pacman component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-pacman"
 engine = "component"
 category = "Components"
@@ -22356,7 +22356,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-pass"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux pass component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-pass"
 engine = "component"
 category = "Components"
@@ -22367,7 +22367,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-patch"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux patch component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-patch"
 engine = "component"
 category = "Components"
@@ -22378,7 +22378,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-pax"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux pax component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-pax"
 engine = "component"
 category = "Components"
@@ -22389,7 +22389,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-php"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux php component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-php"
 engine = "component"
 category = "Components"
@@ -22400,7 +22400,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-portsentry"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux portsentry component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-portsentry"
 engine = "component"
 category = "Components"
@@ -22411,7 +22411,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-profile"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux profile component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-profile"
 engine = "component"
 category = "Components"
@@ -22422,7 +22422,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-rkhunter"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux rkhunter component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-rkhunter"
 engine = "component"
 category = "Components"
@@ -22433,7 +22433,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-screen"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux screen component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-screen"
 engine = "component"
 category = "Components"
@@ -22444,7 +22444,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-selinux"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux selinux component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-selinux"
 engine = "component"
 category = "Components"
@@ -22455,7 +22455,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-settings"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux settings component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-settings"
 engine = "component"
 category = "Components"
@@ -22466,7 +22466,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-snort"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux snort component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-snort"
 engine = "component"
 category = "Components"
@@ -22477,7 +22477,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-sophos"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux sophos component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-sophos"
 engine = "component"
 category = "Components"
@@ -22488,7 +22488,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-svn"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux svn component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-svn"
 engine = "component"
 category = "Components"
@@ -22499,7 +22499,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-themes-gnome"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux themes gnome component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-gnome"
 engine = "component"
 category = "Components"
@@ -22510,7 +22510,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-themes-kde"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux themes kde component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-kde"
 engine = "component"
 category = "Components"
@@ -22521,7 +22521,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-themes-lxde"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux themes lxde component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-lxde"
 engine = "component"
 category = "Components"
@@ -22532,7 +22532,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-themes-lxqt"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux themes lxqt component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-lxqt"
 engine = "component"
 category = "Components"
@@ -22543,7 +22543,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-themes-mate"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux themes mate component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-mate"
 engine = "component"
 category = "Components"
@@ -22554,7 +22554,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-themes-slim"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux themes slim component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-slim"
 engine = "component"
 category = "Components"
@@ -22565,7 +22565,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-themes-xfce"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux themes xfce component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-xfce"
 engine = "component"
 category = "Components"
@@ -22576,7 +22576,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-thumbnailer"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux thumbnailer component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-thumbnailer"
 engine = "component"
 category = "Components"
@@ -22587,7 +22587,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-tmux"
-description = "Consolidated into SigmaOS-pkgs."
+description = " archlinux tmux component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tmux"
 engine = "component"
 category = "Components"
@@ -22598,7 +22598,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-tomoyo"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux tomoyo component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tomoyo"
 engine = "component"
 category = "Components"
@@ -22609,7 +22609,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-tpm"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux tpm component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm"
 engine = "component"
 category = "Components"
@@ -22620,7 +22620,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-tpm2-abrmd"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux tpm2 abrmd component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm2-abrmd"
 engine = "component"
 category = "Components"
@@ -22631,7 +22631,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-tpm2-pkcs11"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux tpm2 pkcs11 component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm2-pkcs11"
 engine = "component"
 category = "Components"
@@ -22642,7 +22642,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-tpm2-tools"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux tpm2 tools component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm2-tools"
 engine = "component"
 category = "Components"
@@ -22653,7 +22653,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-tripwire"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux tripwire component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tripwire"
 engine = "component"
 category = "Components"
@@ -22664,7 +22664,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-truecrypt"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux truecrypt component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-truecrypt"
 engine = "component"
 category = "Components"
@@ -22675,7 +22675,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-tweak-tool"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux tweak tool component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tweak-tool"
 engine = "component"
 category = "Components"
@@ -22686,7 +22686,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-vagrant"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux vagrant component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-vagrant"
 engine = "component"
 category = "Components"
@@ -22697,7 +22697,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-veracrypt"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux veracrypt component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-veracrypt"
 engine = "component"
 category = "Components"
@@ -22708,7 +22708,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-vimrc"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux vimrc component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-vimrc"
 engine = "component"
 category = "Components"
@@ -22719,7 +22719,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-vlc"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux vlc component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-vlc"
 engine = "component"
 category = "Components"
@@ -22730,7 +22730,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-wallpaper"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux wallpaper component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-wallpaper"
 engine = "component"
 category = "Components"
@@ -22741,7 +22741,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-workflows"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux workflows component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-workflows"
 engine = "component"
 category = "Components"
@@ -22752,7 +22752,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-yama"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux yama component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-yama"
 engine = "component"
 category = "Components"
@@ -22763,7 +22763,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-zathura"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux zathura component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-zathura"
 engine = "component"
 category = "Components"
@@ -22774,7 +22774,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-zshrc"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux zshrc component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-zshrc"
 engine = "component"
 category = "Components"
@@ -23236,7 +23236,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-genoffice-sheets"
-description = "Consolidated into SigmaOS-office."
+description = "genoffice sheets component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-sheets"
 engine = "component"
 category = "Components"
@@ -23753,7 +23753,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-onlyoffice"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = "SigmaOS integration for ONLYOFFICE editors: package management, config deployment, and CLI helpers."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice"
 engine = "component"
 category = "Components"
@@ -23857,7 +23857,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-pciutils"
-description = "Consolidated into SigmaOS-pci."
+description = " pciutils component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pciutils"
 engine = "component"
 category = "Components"
@@ -23924,7 +23924,7 @@ consolidated_into = "SigmaOS-database"
 archived = true
 [[component]]
 name = "SigmaOS-rdbms-duckdb"
-description = "Consolidated into SigmaOS-database (database suite)."
+description = "SigmaOS DuckDB in-process analytics RDBMS component - Rust implementation with AAA tests"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-duckdb"
 engine = "component"
 category = "Components"
@@ -24664,7 +24664,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-parameter"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel parameter component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-parameter"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -24675,7 +24675,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-version"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel version component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-version"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -24928,7 +24928,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-timer"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel timer component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-timer"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -24994,7 +24994,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-threads"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel threads component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-threads"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -25005,7 +25005,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-preemption"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel preemption component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-preemption"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -25060,7 +25060,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-semaphores"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel semaphores component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-semaphores"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -25093,7 +25093,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-signals"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel signals component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-signals"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -25181,7 +25181,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-swap"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel swap component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-swap"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -25225,7 +25225,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-security-hooks"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel security hooks component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-security-hooks"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -25390,7 +25390,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-panic-handler"
-description = "Consolidated into SigmaOS-kernel."
+description = " kernel panic handler component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-panic-handler"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -25468,7 +25468,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-clipboard-sync"
-description = "Consolidated into SigmaOS-cliphist."
+description = " clipboard sync component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard-sync"
 engine = "desktop"
 category = "Desktop"
@@ -25886,7 +25886,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-night-light"
-description = "Consolidated into SigmaOS-nightlight."
+description = "night light"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-night-light"
 engine = "desktop"
 category = "Desktop"
@@ -28759,7 +28759,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-restic"
-description = "Consolidated into SigmaOS-backup-tool."
+description = " restic component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-restic"
 engine = "backup"
 category = "Backup"
@@ -31948,7 +31948,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-wavemon-ng"
-description = "Consolidated into SigmaOS-wavemon."
+description = " wavemon ng component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wavemon-ng"
 engine = "app_integration"
 category = "Applications"
@@ -31990,7 +31990,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-zenmap"
-description = "Consolidated into SigmaOS-nmap."
+description = " zenmap component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zenmap"
 engine = "app_integration"
 category = "Applications"
@@ -33625,7 +33625,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-ffmpegthumbs"
-description = "Consolidated into SigmaOS-ffmpegthumbnailer."
+description = " ffmpegthumbs component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpegthumbs"
 engine = "app_integration"
 category = "Applications"
@@ -34303,7 +34303,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-tss2"
-description = "Consolidated into SigmaOS-pkgs (pkgbuilds/ recipe overlay)."
+description = " archlinux tss2 component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tss2"
 engine = "component"
 category = "Components"
@@ -34627,7 +34627,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gvfs-afc"
-description = "Consolidated into SigmaOS-gvfs."
+description = " gvfs afc component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-afc"
 engine = "app_integration"
 category = "Applications"
@@ -34637,7 +34637,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gvfs-goa"
-description = "Consolidated into SigmaOS-gvfs."
+description = " gvfs goa component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-goa"
 engine = "app_integration"
 category = "Applications"
@@ -34647,7 +34647,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gvfs-gphoto2"
-description = "Consolidated into SigmaOS-gvfs."
+description = " gvfs gphoto2 component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-gphoto2"
 engine = "app_integration"
 category = "Applications"
@@ -34657,7 +34657,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gvfs-mtp"
-description = "Consolidated into SigmaOS-gvfs."
+description = " gvfs mtp component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-mtp"
 engine = "app_integration"
 category = "Applications"
@@ -34667,7 +34667,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gvfs-nfs"
-description = "Consolidated into SigmaOS-gvfs."
+description = " gvfs nfs component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-nfs"
 engine = "app_integration"
 category = "Applications"
@@ -34677,7 +34677,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gvfs-smb"
-description = "Consolidated into SigmaOS-gvfs."
+description = " gvfs smb component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-smb"
 engine = "app_integration"
 category = "Applications"
@@ -35189,7 +35189,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-clipboard-history"
-description = "Consolidated into SigmaOS-cliphist."
+description = " clipboard history component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard-history"
 engine = "app_integration"
 category = "Applications"
@@ -35408,7 +35408,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-brightness"
-description = "Consolidated into SigmaOS-brightnessctl."
+description = " brightness component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-brightness"
 engine = "app_integration"
 category = "Applications"
@@ -36011,7 +36011,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-screenshot"
-description = "Consolidated into SigmaOS-screen-shot."
+description = " screenshot component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screenshot"
 engine = "app_integration"
 category = "Applications"
@@ -36285,7 +36285,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-wayvnc-server"
-description = "Consolidated into SigmaOS-wayvnc."
+description = " wayvnc server component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wayvnc-server"
 engine = "app_integration"
 category = "Applications"
@@ -36922,7 +36922,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-kde-connect"
-description = "Consolidated into SigmaOS-kdeconnect (sigmaos-kdeconnect CLI)."
+description = "KDE Connect device pairing for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kde-connect"
 engine = "app_integration"
 category = "Applications"
@@ -36932,7 +36932,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-kdeconnect-gui"
-description = "Consolidated into SigmaOS-kdeconnect."
+description = " kdeconnect gui component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect-gui"
 engine = "app_integration"
 category = "Applications"
@@ -37172,7 +37172,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-remmina-vnc"
-description = "Consolidated into SigmaOS-remmina."
+description = " remmina vnc component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-remmina-vnc"
 engine = "app_integration"
 category = "Applications"
@@ -37225,7 +37225,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-sshfs-manager"
-description = "Consolidated into SigmaOS-sshfs."
+description = " sshfs manager component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sshfs-manager"
 engine = "app_integration"
 category = "Applications"
@@ -37684,7 +37684,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-kdeconnectd"
-description = "Consolidated into SigmaOS-kdeconnect."
+description = " kdeconnectd component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnectd"
 engine = "app_integration"
 category = "Applications"
@@ -37890,7 +37890,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-network-manager-applet"
-description = "Consolidated into SigmaOS-networkmanager-applet."
+description = " network manager applet component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network-manager-applet"
 engine = "app_integration"
 category = "Applications"
@@ -38425,7 +38425,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-stickynotes"
-description = "Consolidated into SigmaOS-sticky-notes."
+description = " stickynotes component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stickynotes"
 engine = "app_integration"
 category = "Applications"
