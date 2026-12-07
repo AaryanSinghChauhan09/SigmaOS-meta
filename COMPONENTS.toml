@@ -429,7 +429,7 @@ depends_on = ["SigmaOS-common", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-system-admin"
-description = "System administration toolkit (services, disks, logs)"
+description = "Scaffold stub consolidated into SigmaOS-system-service (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-admin"
 engine = "sysadmin"
 category = "System Services"
@@ -437,6 +437,8 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-common", "SigmaOS-system"]
+consolidated_into = "SigmaOS-system-service"
+archived = true
 
 [[component]]
 name = "SigmaOS-troubleshooting-tool"
@@ -1753,7 +1755,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-cinnamon-control-center"
-description = "Cinnamon control center component for SigmaOS"
+description = "Scaffold stub consolidated into SigmaOS-desktop-environment (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-control-center"
 engine = "configurator"
 category = "System Services"
@@ -1761,6 +1763,8 @@ language = "unknown"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-desktop-environment"
+archived = true
 
 [[component]]
 name = "SigmaOS-cinnamon-desktop"
@@ -9506,7 +9510,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-desklet-manager"
-description = "SigmaOS desklet manager for desktop widgets and applets"
+description = "Scaffold stub consolidated into SigmaOS-desktop-environment (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-desklet-manager"
 engine = "desktop_core"
 category = "Desktop/UI"
@@ -9514,6 +9518,8 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-desktop-environment"
+archived = true
 
 [[component]]
 name = "SigmaOS-distro"
@@ -10118,13 +10124,15 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-action-center"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-notifications (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-action-center"
 engine = "desktop_app"
 category = "Desktop"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-notifications"
+archived = true
 
 [[component]]
 name = "SigmaOS-active-directory"
@@ -12762,13 +12770,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-brightness-control"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-brightnessctl (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-brightness-control"
 engine = "system_tool"
 category = "System Utilities"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-brightnessctl"
+archived = true
 
 [[component]]
 name = "SigmaOS-broot"
