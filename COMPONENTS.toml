@@ -10452,13 +10452,14 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ahci"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-storage (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ahci"
 engine = "hardware_driver"
 category = "Device Drivers"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-storage"
 
 [[component]]
 name = "SigmaOS-ai-assistant"
@@ -11138,13 +11139,14 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-apache-data"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "Scaffold stub consolidated into SigmaOS-web-server (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apache-data"
 engine = "web_server"
 category = "Web Services"
 language = "rust"
 visibility = "public"
 depends_on = []
+consolidated_into = "SigmaOS-web-server"
 
 [[component]]
 name = "SigmaOS-apache-exporter"
