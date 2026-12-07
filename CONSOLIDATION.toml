@@ -328,3 +328,17 @@ consolidates = [
     "SigmaOS-guide-user"
 ]
 provides = ["man-pages", "info-pages", "doc-catalog", "translation-matrix"]
+
+# ==============================================================================
+# SUITE 14: SOFTWARE HUB & APP DISTRIBUTION
+# ==============================================================================
+[suites.software_hub]
+canonical = "SigmaOS-app-store2"
+category = "Software Management"
+tier = 4
+description = "Consolidated application discovery and distribution — curated catalog, faceted search, one-click install, reviews, and privacy/permission badges."
+upstream = []
+consolidates = [
+    "SigmaOS-app-center"
+]
+provides = ["app-store-client", "app-catalog", "install-manager", "privacy-badges"]
