@@ -5433,7 +5433,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-event"
-description = "Event component for SigmaOS"
+description = "Typed pub/sub EventBus with wildcard topics, unsubscribe, bounded history; publish/repl/stats CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-event"
 engine = "common_lib"
 category = "Developer Tools"
@@ -5973,7 +5973,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-array"
-description = "Array component for SigmaOS"
+description = "Growable SigmaArray container with capacity instrumentation; interactive CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-array"
 engine = "common_lib"
 category = "Developer Tools"
@@ -26578,7 +26578,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-mutexes"
-description = "mutexes component"
+description = "Mutex primitives — SigmaMutex with try_lock/lock_timeout + named MutexRegistry; stress/timeout/try CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mutexes"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -26589,7 +26589,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-rwlocks"
-description = "rwlocks component"
+description = "Writer-preferring reader/writer lock over std::sync::RwLock; stress/try CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rwlocks"
 engine = "kernel_subsystem"
 category = "Kernel"
