@@ -14523,6 +14523,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-docker"
+note = "Covered by SigmaOS-container-runtime + SigmaOS-containers (OCI); no separate repo required."
 description = "Docker-compatible container platform with image, container, build, compose, and volume management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-docker"
 engine = "virtualization"
@@ -14530,7 +14531,6 @@ category = "Virtualization"
 language = "rust"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-documentation"
@@ -17265,6 +17265,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-podman"
+note = "Covered by SigmaOS-container-runtime + SigmaOS-containers (OCI); no separate repo required."
 description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-podman"
 engine = "virtualization"
@@ -17272,7 +17273,6 @@ category = "Virtualization"
 language = "rust"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-policy"
@@ -18082,6 +18082,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-virtualbox"
+note = "Covered by SigmaOS-virtualization (libvirt/QEMU domain manager); no separate repo required."
 description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-virtualbox"
 engine = "virtualization"
@@ -18089,7 +18090,6 @@ category = "Virtualization"
 language = "rust"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-vit"
@@ -18126,6 +18126,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-vlc"
+note = "Covered by SigmaOS-player (mpv-backed video player); no separate repo required."
 description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vlc"
 engine = "media_player"
@@ -18133,7 +18134,6 @@ category = "Multimedia"
 language = "rust"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-vmstat"
