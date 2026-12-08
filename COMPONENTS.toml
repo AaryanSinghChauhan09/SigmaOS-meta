@@ -13157,7 +13157,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-libs"
-description = "Craft shared libraries (RGBA color etc.) — suite constituent/alias of SigmaOS-craft-core; real implementation, repo live"
+description = "Consolidated into SigmaOS-craft-core (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-libs"
 engine = "creative_suite"
 category = "Office"
@@ -13165,6 +13165,7 @@ language = "rust"
 visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
+archived = true
 
 [[component]]
 name = "SigmaOS-craft-light"
