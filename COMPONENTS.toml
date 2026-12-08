@@ -12706,14 +12706,13 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-awk"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "AWK interpreter: pattern-action rules, BEGIN/END, fields, arrays, regex match, C-style and for-in loops, print/printf with redirects."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-awk"
 engine = "system_tool"
 category = "System Utilities"
 language = "rust"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-awn"
