@@ -46537,3 +46537,25 @@ language = "rust"
 visibility = "private"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
+
+[[component]]
+name = "SigmaOS-arch-install-scripts"
+description = "Arch install scripts port — guided install planning (disk layout, pacstrap, users, mirrors)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-arch-install-scripts"
+engine = "installer"
+category = "System Installation"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = ["SigmaOS-pacman-contrib"]
+
+[[component]]
+name = "SigmaOS-rebuilderd"
+description = "rebuilderd port — distributed reproducible-build orchestration (worker model, build queue, pkg status)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuilderd"
+engine = "build_system"
+category = "Developer Tools"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = ["SigmaOS-dev-tools"]
