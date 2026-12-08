@@ -42321,11 +42321,11 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-basic"
-note = "Consolidated into SigmaOS-dev-tools (template stub; repo archived, reversible)."
-description = "BASIC interpreter and legacy program runner for SigmaOS"
+note = "Working classic-BASIC interpreter (lexer/parser/evaluator) + sigmaos-basic CLI; 23 tests."
+description = "Classic-BASIC interpreter (lexer/parser/evaluator) and sigmaos-basic runner for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-basic"
-engine = "unknown"
-category = "Unclassified"
+engine = "rust"
+category = "dos"
 language = "rust"
 inspirations = "local component"
 visibility = "public"
