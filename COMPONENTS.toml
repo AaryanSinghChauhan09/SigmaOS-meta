@@ -3104,7 +3104,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gradient-generator"
-description = "Gradient generator component for SigmaOS"
+description = "Real SVG/CSS gradient generator — color stops, linear/radial, svg/css/stops CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gradient-generator"
 engine = "common_lib"
 category = "Developer Tools"
@@ -3886,7 +3886,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-terminal-themes"
-description = "Terminal themes component for SigmaOS"
+description = "Terminal theme parser/editor — sectioned & flat formats, get/set/list/info CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-themes"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -6280,7 +6280,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-tool-call"
-description = "Tool call component for SigmaOS"
+description = "Pluggable tool registry — Tool trait, dispatch, builtins (echo/env/time/uuid), call accounting"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tool-call"
 engine = "common_lib"
 category = "Developer Tools"
@@ -19419,7 +19419,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-arc-browser"
-description = "Arc browser compatibility layer for SigmaOS"
+description = "Backend-dispatch CLI for web browsers (firefox/google-chrome/chromium) with argv0 compat"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-arc-browser"
 engine = "Rust"
 category = "Browser"
