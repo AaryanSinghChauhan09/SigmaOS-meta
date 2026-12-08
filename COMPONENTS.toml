@@ -11267,6 +11267,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-app-center"
+note = "Consolidated into SigmaOS-app-store2 (suite 14; repo archived)."
 description = "SigmaOS Curated Application Discovery & Store GUI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-app-center"
 engine = "app_store"
@@ -44796,6 +44797,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-system-service-2"
+note = "Consolidated into SigmaOS-system-service (generated duplicate; repo archived)."
 description = "Consolidated into SigmaOS-system-service (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-2"
 engine = "unknown"
@@ -44809,6 +44811,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-system-service-3"
+note = "Consolidated into SigmaOS-system-service (scaffold stub; repo archived)."
 description = "Scaffold stub consolidated into SigmaOS-system-service (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-3"
 engine = "unknown"
@@ -45403,6 +45406,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-indicator-sound2"
+note = "Consolidated into SigmaOS-player (alias chain resolved; repo archived)."
 description = "Sound indicator alternate component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-indicator-sound2"
 engine = "unknown"
@@ -45780,6 +45784,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-session-manager2"
+note = "Consolidated into SigmaOS-session-manager (alias; repo archived)."
 description = "Session save/restore"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-session-manager2"
 engine = "unknown"
