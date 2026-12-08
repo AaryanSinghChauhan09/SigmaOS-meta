@@ -2064,3 +2064,99 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = ["mosh"]
 provides = ["sigmaos-mosh"]
+
+[[component]]
+name = "SigmaOS-units"
+description = "Physical-unit converter: GNU-units-style length/mass/temp/data/time/speed/pressure/energy conversion, unit search, alias table"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-units.git"
+engine = "unit_converter"
+category = "utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-units"]
+
+[[component]]
+name = "SigmaOS-pv"
+description = "Pipe progress monitor: rate, ETA, percentage through stdin/stdout with human-readable stats"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pv.git"
+engine = "pipe_monitor"
+category = "utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-pv"]
+
+[[component]]
+name = "SigmaOS-findutils"
+description = "File search and argument batching: find predicates, xargs batching, locate database"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-findutils.git"
+engine = "find_utils"
+category = "utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-find", "sigmaos-xargs", "sigmaos-locate", "sigmaos-updatedb"]
+
+[[component]]
+name = "SigmaOS-grep"
+description = "Pattern search: grep/egrep/fgrep with -i -n -v -r -l -c -w -x -A -B -C -F -o"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grep.git"
+engine = "text_search"
+category = "utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-grep", "sigmaos-egrep", "sigmaos-fgrep"]
+
+[[component]]
+name = "SigmaOS-patch"
+description = "Unified diff parsing and application: hunks, fuzz offsets, file create/delete"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-patch.git"
+engine = "diff_patch"
+category = "utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-patch"]
+
+[[component]]
+name = "SigmaOS-run-parts"
+description = "Run-parts: execute scripts in a directory in lexical order with LSB status conventions"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-run-parts.git"
+engine = "init_helper"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-run-parts"]
+
+[[component]]
+name = "SigmaOS-start-stop-daemon"
+description = "Start/stop/status/restart daemons via pidfiles with background exec and TERM/KILL escalation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-start-stop-daemon.git"
+engine = "init_helper"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-start-stop-daemon"]
+
+[[component]]
+name = "SigmaOS-ucf"
+description = "Conffile update tool: three-way merge of .ucf-old/.ucf-new/.ucf-dist with keep/new/merge/force actions"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ucf.git"
+engine = "conffile_mgr"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-ucf"]
