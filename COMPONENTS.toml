@@ -9826,7 +9826,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-logging"
-description = "Consolidated into SigmaOS-journald (archived duplicate)."
+description = "SigmaOS logging: RFC3164 syslog parser, kernel dmesg ring buffer, in-memory log manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logging"
 engine = "logging"
 category = "System Services"
@@ -9834,8 +9834,6 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
-consolidated_into = "SigmaOS-journald"
-archived = true
 
 [[component]]
 name = "SigmaOS-mintdrivers"
@@ -15843,15 +15841,13 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-encryption"
-description = "Consolidated into SigmaOS-mint-encryption-tool (archived duplicate)."
+description = "AEAD encryption primitives (ChaCha20-Poly1305, AES-256-GCM, PBKDF2) and volume/key management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-encryption"
 engine = "security"
 category = "Security"
 language = "rust"
 visibility = "public"
 depends_on = []
-consolidated_into = "SigmaOS-mint-encryption-tool"
-archived = true
 
 [[component]]
 name = "SigmaOS-engrampa"
@@ -46660,3 +46656,99 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-dev-tools"]
+
+[[component]]
+name = "SigmaOS-units"
+description = "Physical-unit converter: GNU-units-style length/mass/temp/data/time/speed/pressure/energy conversion, unit search, alias table"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-units.git"
+engine = "unit_converter"
+category = "Utilities"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-units"]
+
+[[component]]
+name = "SigmaOS-pv"
+description = "Pipe progress monitor: rate, ETA, percentage through stdin/stdout with human-readable stats"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pv.git"
+engine = "pipe_monitor"
+category = "Utilities"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-pv"]
+
+[[component]]
+name = "SigmaOS-findutils"
+description = "File search and argument batching: find predicates, xargs batching, locate database"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-findutils.git"
+engine = "find_utils"
+category = "Utilities"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-find", "sigmaos-xargs", "sigmaos-locate", "sigmaos-updatedb"]
+
+[[component]]
+name = "SigmaOS-grep"
+description = "Pattern search: grep/egrep/fgrep with -i -n -v -r -l -c -w -x -A -B -C -F -o"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grep.git"
+engine = "text_search"
+category = "Utilities"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-grep", "sigmaos-egrep", "sigmaos-fgrep"]
+
+[[component]]
+name = "SigmaOS-patch"
+description = "Unified diff parsing and application: hunks, fuzz offsets, file create/delete"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-patch.git"
+engine = "diff_patch"
+category = "Utilities"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-patch"]
+
+[[component]]
+name = "SigmaOS-run-parts"
+description = "Run-parts: execute scripts in a directory in lexical order with LSB status conventions"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-run-parts.git"
+engine = "init_helper"
+category = "System"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-run-parts"]
+
+[[component]]
+name = "SigmaOS-start-stop-daemon"
+description = "Start/stop/status/restart daemons via pidfiles with background exec and TERM/KILL escalation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-start-stop-daemon.git"
+engine = "init_helper"
+category = "System"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-start-stop-daemon"]
+
+[[component]]
+name = "SigmaOS-ucf"
+description = "Conffile update tool: three-way merge of .ucf-old/.ucf-new/.ucf-dist with keep/new/merge/force actions"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ucf.git"
+engine = "conffile_mgr"
+category = "System"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-ucf"]
