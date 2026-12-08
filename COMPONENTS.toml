@@ -46785,3 +46785,75 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["sigmaos-bc", "sigmaos-dc"]
+
+[[component]]
+name = "SigmaOS-dnsutils"
+description = "DNS resolver toolkit: dig/host/nslookup over real DNS wire protocol (RFC 1035 UDP, name compression, PTR reverse)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dnsutils.git"
+engine = "network"
+category = "Network"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["dig", "host", "nslookup", "sigmaos-dns"]
+
+[[component]]
+name = "SigmaOS-whois"
+description = "WHOIS client: TCP port-43 queries with IANA TLD referral chain and field extraction"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-whois.git"
+engine = "network"
+category = "Network"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["whois", "sigmaos-whois"]
+
+[[component]]
+name = "SigmaOS-needrestart"
+description = "needrestart-style scan: deleted shared libs in /proc maps, stale processes, kernel/module freshness"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-needrestart.git"
+engine = "system"
+category = "System"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-needrestart", "needrestart"]
+
+[[component]]
+name = "SigmaOS-debconf"
+description = "debconf wire protocol (frontend/backend), selections database, .templates parser, communicate/get/set CLIs"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debconf.git"
+engine = "config"
+category = "System"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-debconf-communicate", "debconf-get-selections", "debconf-set-selections"]
+
+[[component]]
+name = "SigmaOS-debootstrap"
+description = "Base-system builder: Packages index resolution, dependency closure, .deb fetch/extract, apt sources"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debootstrap.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-debootstrap"]
+
+[[component]]
+name = "SigmaOS-dialog"
+description = "Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox over crossterm, whiptail-compatible CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dialog.git"
+engine = "ui"
+category = "User Interface"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["dialog", "whiptail", "sigmaos-dialog"]

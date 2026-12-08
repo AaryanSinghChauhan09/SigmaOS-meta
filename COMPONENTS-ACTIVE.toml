@@ -2208,3 +2208,75 @@ inspirations = ["native"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-bc", "sigmaos-dc", "bc", "dc"]
+
+[[component]]
+name = "SigmaOS-dnsutils"
+description = "DNS resolver toolkit: dig/host/nslookup over real DNS wire protocol"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dnsutils.git"
+engine = "network"
+category = "network"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["dig", "host", "nslookup", "sigmaos-dns"]
+
+[[component]]
+name = "SigmaOS-whois"
+description = "WHOIS client: TCP port-43 with IANA TLD referral chain"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-whois.git"
+engine = "network"
+category = "network"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["whois", "sigmaos-whois"]
+
+[[component]]
+name = "SigmaOS-needrestart"
+description = "needrestart-style scan: deleted libs, stale processes, kernel freshness"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-needrestart.git"
+engine = "system"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-needrestart", "needrestart"]
+
+[[component]]
+name = "SigmaOS-debconf"
+description = "debconf protocol, selections store, templates parser"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debconf.git"
+engine = "config"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-debconf-communicate", "debconf-get-selections", "debconf-set-selections"]
+
+[[component]]
+name = "SigmaOS-debootstrap"
+description = "Base-system builder: Packages resolution, deb fetch/extract"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debootstrap.git"
+engine = "packaging"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-debootstrap"]
+
+[[component]]
+name = "SigmaOS-dialog"
+description = "Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dialog.git"
+engine = "ui"
+category = "desktop"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["dialog", "whiptail", "sigmaos-dialog"]
