@@ -46773,3 +46773,15 @@ category = "Text Processing"
 language = "rust"
 visibility = "public"
 depends_on = []
+
+[[component]]
+name = "SigmaOS-bc"
+description = "Arbitrary-precision calculator: bc language interpreter (vars, arrays, functions, control flow, ibase/obase) and dc stack language with GNU-compatible scale/radix semantics and -l math library"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bc.git"
+engine = "calc"
+category = "Userland"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-bc", "sigmaos-dc"]

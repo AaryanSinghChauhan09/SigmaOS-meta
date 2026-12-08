@@ -2196,3 +2196,15 @@ inspirations = ["native"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-sed", "sed"]
+
+[[component]]
+name = "SigmaOS-bc"
+description = "Arbitrary-precision calculator: bc interpreter + dc stack language, GNU-compatible scale/ibase/obase, -l math library"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bc.git"
+engine = "calc"
+category = "userland"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-bc", "sigmaos-dc", "bc", "dc"]
