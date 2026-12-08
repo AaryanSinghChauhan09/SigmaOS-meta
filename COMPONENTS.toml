@@ -46269,7 +46269,7 @@ category = "Unclassified"
 language = "rust"
 inspirations = "None"
 visibility = "public"
-depends_on = ["sigmaos-dpkg"]
+depends_on = ["SigmaOS-dpkg"]
 provides = ["debian-package-conversion", "deb-to-arch-compat"]
 
 [[component]]
@@ -46281,7 +46281,7 @@ category = "Unclassified"
 language = "rust"
 inspirations = "None"
 visibility = "public"
-depends_on = ["sigmaos-debian-compat"]
+depends_on = ["SigmaOS-debian-compat"]
 provides = ["debian-chroot-runner", "debian-native-exec"]
 
 [[component]]
@@ -46763,3 +46763,13 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["sigmaos-man", "sigmaos-mandb", "sigmaos-whatis", "sigmaos-apropos"]
+
+[[component]]
+name = "SigmaOS-sed"
+description = "sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches, in-place edit"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sed"
+engine = "text_processing"
+category = "Text Processing"
+language = "rust"
+visibility = "public"
+depends_on = []

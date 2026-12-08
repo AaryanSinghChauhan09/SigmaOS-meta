@@ -2184,3 +2184,15 @@ inspirations = ["native"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-awk", "awk"]
+
+[[component]]
+name = "SigmaOS-sed"
+description = "sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches, in-place edit"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sed.git"
+engine = "text_processing"
+category = "text"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-sed", "sed"]
