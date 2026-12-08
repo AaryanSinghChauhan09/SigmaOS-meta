@@ -129,7 +129,7 @@ engine = "cron"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-cron"]
 
@@ -153,7 +153,7 @@ engine = "logrotation"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-logrotate"]
 
@@ -165,7 +165,7 @@ engine = "command"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-command"]
 
@@ -189,7 +189,7 @@ engine = "remote"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-remote"]
 
@@ -201,7 +201,7 @@ engine = "device"
 category = "hardware"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-device"]
 
@@ -213,7 +213,7 @@ engine = "restart"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-restart"]
 
@@ -225,7 +225,7 @@ engine = "config"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-config"]
 
@@ -249,7 +249,7 @@ engine = "menu"
 category = "desktop"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["component"]
 
@@ -261,7 +261,7 @@ engine = "hardware"
 category = "hardware"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-hardware"]
 
@@ -273,7 +273,7 @@ engine = "cleaner"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-cleaner"]
 
@@ -285,7 +285,7 @@ engine = "toggle"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-toggle"]
 
@@ -297,7 +297,7 @@ engine = "launch"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-launch"]
 
@@ -345,7 +345,7 @@ engine = "backup-tool"
 category = "System Services"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-backup"]
 
@@ -417,7 +417,7 @@ engine = "3d-renderer"
 category = "Graphics"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigma3d"]
 
@@ -489,7 +489,7 @@ engine = "system-monitor"
 category = "System Services"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmasystemmonitor"]
 
@@ -501,7 +501,7 @@ engine = "sigma-power"
 category = "System Services"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-power"]
 
@@ -537,7 +537,7 @@ engine = "file-manager"
 category = "Desktop"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmafilemanager"]
 
@@ -549,7 +549,7 @@ engine = "ntp"
 category = "System Services"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmantp"]
 
@@ -621,7 +621,7 @@ engine = "craft-craftlibs"
 category = "System Services"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmacraftlibs"]
 
@@ -633,7 +633,7 @@ engine = "craft-effect"
 category = "Graphics"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaeffect"]
 
@@ -669,7 +669,7 @@ engine = "network-manager2"
 category = "Network"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmanetwork"]
 
@@ -681,7 +681,7 @@ engine = "craft-vector"
 category = "Graphics"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmavector"]
 
@@ -693,7 +693,7 @@ engine = "craft-font"
 category = "Graphics"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmafont"]
 
@@ -705,7 +705,7 @@ engine = "timer2"
 category = "System Services"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-timer"]
 
@@ -717,7 +717,7 @@ engine = "storage"
 category = "storage"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmastorage", "sigmadiskmanager"]
 
@@ -753,7 +753,7 @@ engine = "driver-manager"
 category = "System Services"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-driver-manager"]
 
@@ -801,7 +801,7 @@ engine = "systemd-fsck"
 category = "System Services"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmascheduledfsck"]
 
@@ -825,7 +825,7 @@ engine = "common_lib"
 category = "System Services"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaacpi"]
 
@@ -837,7 +837,7 @@ engine = "common_lib"
 category = "System Services"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmarecovery"]
 
@@ -849,7 +849,7 @@ engine = "vfs_core"
 category = "System Services"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-fs"]
 
@@ -861,7 +861,7 @@ engine = "creative_suite"
 category = "Office"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmagrid"]
 
@@ -885,7 +885,7 @@ engine = "network"
 category = "Network"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmadhcp"]
 
@@ -909,7 +909,7 @@ engine = "security"
 category = "Security"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-auditd"]
 
@@ -921,7 +921,7 @@ engine = "storage"
 category = "System Services"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-defrag"]
 
@@ -933,7 +933,7 @@ engine = "creative_suite"
 category = "Office"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmafilm"]
 
@@ -945,7 +945,7 @@ engine = "creative_suite"
 category = "Office"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaani"]
 
@@ -957,7 +957,7 @@ engine = "creative_suite"
 category = "Office"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaphoto"]
 
@@ -969,7 +969,7 @@ engine = "creative_suite"
 category = "Office"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmadeck"]
 
@@ -981,7 +981,7 @@ engine = "monitoring"
 category = "System Services"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmamonitor"]
 
@@ -993,7 +993,7 @@ engine = "network"
 category = "Network"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-http"]
 
@@ -1005,7 +1005,7 @@ engine = "messaging"
 category = "Network"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmamq"]
 
@@ -1017,7 +1017,7 @@ engine = "printing"
 category = "Desktop"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-printing"]
 
@@ -1029,7 +1029,7 @@ engine = "creative_suite"
 category = "Office"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaprint2"]
 
@@ -1041,7 +1041,7 @@ engine = "creative_suite"
 category = "Office"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmafig"]
 
@@ -1053,7 +1053,7 @@ engine = "creative_suite"
 category = "Office"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaart"]
 
@@ -1065,7 +1065,7 @@ engine = "creative_suite"
 category = "Office"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmacad"]
 
@@ -1077,7 +1077,7 @@ engine = "container"
 category = "System Services"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-container"]
 
@@ -1089,7 +1089,7 @@ engine = "security"
 category = "Security"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-crypto"]
 
@@ -1101,7 +1101,7 @@ engine = "network"
 category = "Network"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmafirewallmanager2", "sigmafirewall"]
 
@@ -1113,7 +1113,7 @@ engine = "backup"
 category = "System Services"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmatimeshift"]
 
@@ -1125,7 +1125,7 @@ engine = "init"
 category = "System Services"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmasystemd"]
 
@@ -1137,7 +1137,7 @@ engine = "storage"
 category = "System Services"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaparted"]
 
@@ -1149,7 +1149,7 @@ engine = "virtualization"
 category = "System Services"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-virt"]
 
@@ -1161,7 +1161,7 @@ engine = "system"
 category = "System Services"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-info"]
 
@@ -1209,7 +1209,7 @@ engine = "tlp"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-tlp"]
 
@@ -1221,7 +1221,7 @@ engine = "powertop"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-powertop"]
 
@@ -1233,7 +1233,7 @@ engine = "earlyoom"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-earlyoom"]
 
@@ -1245,7 +1245,7 @@ engine = "solaar"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-solaar"]
 
@@ -1257,7 +1257,7 @@ engine = "auto-cpufreq"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-cpufreq"]
 
@@ -1269,7 +1269,7 @@ engine = "gamemode"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-gamemode"]
 
@@ -1281,7 +1281,7 @@ engine = "haveged"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-haveged"]
 
@@ -1293,7 +1293,7 @@ engine = "lm-sensors"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-sensors"]
 
@@ -1305,7 +1305,7 @@ engine = "ananicy-cpp"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-ananicy"]
 
@@ -1317,7 +1317,7 @@ engine = "pci"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-pci"]
 
@@ -1329,7 +1329,7 @@ engine = "vmstat"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-vmstat"]
 
@@ -1341,7 +1341,7 @@ engine = "gnupg"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-gpg"]
 
@@ -1353,7 +1353,7 @@ engine = "lynis"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-lynis"]
 
@@ -1365,7 +1365,7 @@ engine = "tcpdump"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-tcpdump"]
 
@@ -1377,7 +1377,7 @@ engine = "anacron"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-anacron"]
 
@@ -1389,7 +1389,7 @@ engine = "nvtop"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-nvtop"]
 
@@ -1401,7 +1401,7 @@ engine = "speedtest-cli"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-speedtest"]
 
@@ -1413,7 +1413,7 @@ engine = "wavemon"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-wavemon"]
 
@@ -1425,7 +1425,7 @@ engine = "plocate"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-plocate"]
 
@@ -1437,7 +1437,7 @@ engine = "yt-dlp"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-ytdlp"]
 
@@ -1449,7 +1449,7 @@ engine = "ffmpegthumbnailer"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-ffmpegthumb"]
 
@@ -1461,7 +1461,7 @@ engine = "mpc"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-mpc"]
 
@@ -1473,7 +1473,7 @@ engine = "iptables"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-iptables"]
 
@@ -1485,7 +1485,7 @@ engine = "sshfs"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-sshfs"]
 
@@ -1497,7 +1497,7 @@ engine = "arp"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-arp"]
 
@@ -1509,7 +1509,7 @@ engine = "brightnessctl"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-brightness"]
 
@@ -1521,7 +1521,7 @@ engine = "smbclient"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-smb"]
 
@@ -1533,7 +1533,7 @@ engine = "masscan"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-masscan"]
 
@@ -1545,7 +1545,7 @@ engine = "tmux"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-tmux"]
 
@@ -1557,7 +1557,7 @@ engine = "scrot"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-scrot"]
 
@@ -1569,7 +1569,7 @@ engine = "pandoc"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-pandoc"]
 
@@ -1581,7 +1581,7 @@ engine = "xinput"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-xinput"]
 
@@ -1593,7 +1593,7 @@ engine = "dunst"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-dunst"]
 
@@ -1605,7 +1605,7 @@ engine = "wl-clipboard"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-wlclip"]
 
@@ -1617,7 +1617,7 @@ engine = "cliphist"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-cliphist"]
 
@@ -1629,7 +1629,7 @@ engine = "zellij"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-zellij"]
 
@@ -1641,7 +1641,7 @@ engine = "screen"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-screen"]
 
@@ -1653,7 +1653,7 @@ engine = "mako"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-mako"]
 
@@ -1665,7 +1665,7 @@ engine = "lightdm"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-lightdm"]
 
@@ -1677,7 +1677,7 @@ engine = "greetd"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-greetd"]
 
@@ -1689,7 +1689,7 @@ engine = "remmina"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-remmina"]
 
@@ -1701,7 +1701,7 @@ engine = "wayvnc"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-wayvnc"]
 
@@ -1713,7 +1713,7 @@ engine = "kdeconnect"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-kdeconnect"]
 
@@ -1725,7 +1725,7 @@ engine = "nohang"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-nohang"]
 
@@ -1737,7 +1737,7 @@ engine = "udisks2"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-udisks"]
 
@@ -1749,7 +1749,7 @@ engine = "gvfs"
 category = "system"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-gvfs"]
 
@@ -1761,7 +1761,7 @@ engine = "package_manager"
 category = "package manager integration"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-uninstall"]
 
@@ -1773,7 +1773,7 @@ engine = "network_discovery"
 category = "network tools"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-netdisc"]
 
@@ -1785,7 +1785,7 @@ engine = "system_tuning"
 category = "system tools"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-sysctl"]
 
@@ -1797,7 +1797,7 @@ engine = "bootloader"
 category = "boot tools"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-efi"]
 
@@ -1809,7 +1809,7 @@ engine = "filesystem"
 category = "storage tools"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-btrfs"]
 
@@ -1821,7 +1821,7 @@ engine = "kernel_modules"
 category = "kernel tools"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-modules"]
 
@@ -1833,7 +1833,7 @@ engine = "storage"
 category = "storage tools"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-automount"]
 
@@ -1845,7 +1845,7 @@ engine = "bootloader"
 category = "boot tools"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-grub"]
 
@@ -1857,7 +1857,7 @@ engine = "fonts"
 category = "desktop tools"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-fonts"]
 
@@ -1869,7 +1869,7 @@ engine = "network_diagnostics"
 category = "networking"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-netdiag"]
 
@@ -1881,7 +1881,7 @@ engine = "network_interfaces"
 category = "networking"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-ethtool"]
 
@@ -1893,7 +1893,7 @@ engine = "network_relay"
 category = "networking"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-socat"]
 
@@ -1905,7 +1905,7 @@ engine = "file_transfer"
 category = "networking"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-tftp"]
 
@@ -1917,7 +1917,7 @@ engine = "tls_certificates"
 category = "security"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-acme"]
 
@@ -1929,7 +1929,7 @@ engine = "network_benchmark"
 category = "networking"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-iperf"]
 
@@ -1941,7 +1941,7 @@ engine = "bandwidth_monitor"
 category = "monitoring"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-nethogs"]
 
@@ -1953,7 +1953,7 @@ engine = "bandwidth_accounting"
 category = "monitoring"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-vnstat"]
 
@@ -1965,7 +1965,7 @@ engine = "wireless"
 category = "networking"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-iw"]
 
@@ -1977,7 +1977,7 @@ engine = "iso_images"
 category = "storage"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-iso"]
 
@@ -1989,7 +1989,7 @@ engine = "filesystem_admin"
 category = "filesystems"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-fs-admin"]
 
@@ -2001,7 +2001,7 @@ engine = "pki"
 category = "security"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-pki"]
 
@@ -2013,7 +2013,7 @@ engine = "file_transfer"
 category = "networking"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-lftp"]
 
@@ -2025,7 +2025,7 @@ engine = "downloads"
 category = "networking"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-axel"]
 
@@ -2037,7 +2037,7 @@ engine = "ftp_server"
 category = "networking"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
 provides = ["sigmaos-ftp"]
 
@@ -2049,7 +2049,7 @@ engine = "netcat"
 category = "networking"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = ["ncat"]
 provides = ["sigmaos-ncat"]
 
@@ -2061,7 +2061,7 @@ engine = "remote_shell"
 category = "networking"
 language = "bash"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = ["mosh"]
 provides = ["sigmaos-mosh"]
 
