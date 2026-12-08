@@ -46752,3 +46752,15 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["sigmaos-ucf"]
+
+[[component]]
+name = "SigmaOS-man-db"
+description = "Manual page system: mandb index over gzipped man pages, man/whatis/apropos, roff-subset renderer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-man-db.git"
+engine = "documentation"
+category = "Documentation"
+language = "rust"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-man", "sigmaos-mandb", "sigmaos-whatis", "sigmaos-apropos"]
