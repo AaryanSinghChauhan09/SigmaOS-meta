@@ -17396,14 +17396,14 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-rdbms-dbearer"
-description = "Consolidated into SigmaOS-database (archived duplicate)."
+description = "Consolidated into SigmaOS-sql (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-dbearer"
 engine = "database"
 category = "Databases"
 language = "rust"
 visibility = "public"
 depends_on = []
-consolidated_into = "SigmaOS-database"
+consolidated_into = "SigmaOS-sql"
 archived = true
 
 [[component]]
@@ -25407,7 +25407,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-rdbms-apache"
-description = "Consolidated into SigmaOS-database (database suite)."
+description = "Consolidated into SigmaOS-sql (database suite)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-apache"
 engine = "component"
 category = "Components"
@@ -25415,7 +25415,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-consolidated_into = "SigmaOS-database"
+consolidated_into = "SigmaOS-sql"
 archived = true
 [[component]]
 name = "SigmaOS-rdbms-duckdb"
@@ -25430,7 +25430,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-rdbms-metabase"
-description = "Consolidated into SigmaOS-database (database suite)."
+description = "Consolidated into SigmaOS-sql (database suite)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-metabase"
 engine = "component"
 category = "Components"
@@ -25438,11 +25438,11 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-consolidated_into = "SigmaOS-database"
+consolidated_into = "SigmaOS-sql"
 archived = true
 [[component]]
 name = "SigmaOS-rdbms-postgresql"
-description = "Consolidated into SigmaOS-database (database suite)."
+description = "Consolidated into SigmaOS-sql (database suite)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-postgresql"
 engine = "component"
 category = "Components"
@@ -25450,11 +25450,11 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-consolidated_into = "SigmaOS-database"
+consolidated_into = "SigmaOS-sql"
 archived = true
 [[component]]
 name = "SigmaOS-rdbms-superset"
-description = "Consolidated into SigmaOS-database (database suite)."
+description = "Consolidated into SigmaOS-sql (database suite)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-superset"
 engine = "component"
 category = "Components"
@@ -25462,7 +25462,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-consolidated_into = "SigmaOS-database"
+consolidated_into = "SigmaOS-sql"
 archived = true
 [[component]]
 name = "SigmaOS-swaylock-effects"

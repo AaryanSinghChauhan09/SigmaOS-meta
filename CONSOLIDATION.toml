@@ -275,7 +275,7 @@ provides = ["media-playback", "audio-routing-control", "stream-resolver", "tray-
 # SUITE 11: DATABASE & RDBMS CONNECTIVITY
 # ==============================================================================
 [suites.database]
-canonical = "SigmaOS-database"
+canonical = "SigmaOS-sql"
 category = "Data & Analytics"
 tier = 3
 description = "Consolidated database client abstractions connecting PostgreSQL, DuckDB, Apache Arrow Flight, and enterprise analytics servers."
