@@ -210,7 +210,8 @@ consolidates = [
     "SigmaOS-timeshift",
     "SigmaOS-upgrade",
     "SigmaOS-upgrade-info",
-    "SigmaOS-upgrade-legacy"
+    "SigmaOS-upgrade-legacy",
+    "SigmaOS-sysupdate"
 ]
 provides = ["update-evaluator", "snapshot-orchestrator", "rollback-engine", "backup-manager"]
 

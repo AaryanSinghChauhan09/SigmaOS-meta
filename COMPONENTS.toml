@@ -44835,6 +44835,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-sysupdate"
+note = "Consolidated into SigmaOS-update (suite 7 canonical; repo archived)."
 description = "System update manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sysupdate"
 engine = "unknown"
