@@ -2271,7 +2271,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-mac"
-description = "macOS integration component for SigmaOS"
+description = "Backend-dispatch CLI for macOS-style integration (osascript/open/defaults/pbcopy/pbpaste)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mac"
 engine = "common_lib"
 category = "Developer Tools"
@@ -20602,7 +20602,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gobject"
-description = "GObject library compatibility layer for SigmaOS"
+description = "Backend-dispatch CLI for GObject/GLib tooling (gio/gdbus/glib-compile-*)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gobject"
 engine = "Rust"
 category = "Library"
@@ -20901,7 +20901,7 @@ inspirations = "None"
 
 [[component]]
 name = "SigmaOS-threejs"
-description = "Three.js graphics runtime compatibility layer for SigmaOS"
+description = "Backend-dispatch CLI for Three.js runtime tooling (node/npm/npx)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-threejs"
 engine = "Rust"
 category = "Runtime"
@@ -21724,7 +21724,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-fudgets"
-description = "fudgets platform GUI toolkit component"
+description = "Backend-dispatch CLI for Fudgets Haskell GUI toolkit (ghc/runghc/stack/cabal)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fudgets"
 engine = "gui_toolkit"
 category = "Platform"
@@ -21773,7 +21773,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-graffi"
-description = "graffi platform GUI toolkit component"
+description = "Backend-dispatch CLI for Graffi R GTK GUI toolkit (R/Rscript)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-graffi"
 engine = "gui_toolkit"
 category = "Platform"
@@ -22026,7 +22026,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-tkx"
-description = "tkx platform GUI toolkit component"
+description = "Backend-dispatch CLI for TkX Perl GUI toolkit (perl/tclsh/wish)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tkx"
 engine = "gui_toolkit"
 category = "Platform"
@@ -22037,7 +22037,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-toqa"
-description = "toqa platform GUI toolkit component"
+description = "Backend-dispatch CLI for Toqa GUI toolkit (R/Rscript)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-toqa"
 engine = "gui_toolkit"
 category = "Platform"
@@ -22082,7 +22082,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-blockly"
-description = "blockly platform GUI toolkit component"
+description = "Backend-dispatch CLI for Blockly toolkit tooling (node/npm/npx)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-blockly"
 engine = "gui_toolkit"
 category = "Platform"
@@ -22212,7 +22212,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-graffiti"
-description = "graffiti platform GUI toolkit component"
+description = "Backend-dispatch CLI for Graffiti Nim GUI toolkit (nim/nimble)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-graffiti"
 engine = "gui_toolkit"
 category = "Platform"
@@ -24423,7 +24423,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-avfoundation"
-description = "avfoundation component"
+description = "Backend-dispatch CLI for AVFoundation-style media tooling (ffmpeg/afconvert)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-avfoundation"
 engine = "component"
 category = "Components"
@@ -26887,7 +26887,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kconfig"
-description = "kconfig component"
+description = "Backend-dispatch CLI for Kconfig kernel config tooling (conf/menuconfig/syncconfig)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kconfig"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -29930,7 +29930,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-anv"
-description = "ANV"
+description = "Backend-dispatch CLI for Intel ANV Vulkan driver tooling (vulkaninfo/glxinfo)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-anv"
 engine = "graphics"
 category = "Graphics"
@@ -29941,7 +29941,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-nvk"
-description = "NVK"
+description = "Backend-dispatch CLI for NVK Vulkan driver tooling (vulkaninfo/glxinfo)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nvk"
 engine = "graphics"
 category = "Graphics"
@@ -29988,7 +29988,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-freedreno"
-description = "Freedreno"
+description = "Backend-dispatch CLI for Freedreno Vulkan driver tooling (vulkaninfo/glxinfo)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-freedreno"
 engine = "graphics"
 category = "Graphics"
@@ -30101,7 +30101,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-buildroot"
-description = "Buildroot"
+description = "Backend-dispatch CLI for Buildroot-style embedded builds (defconfig/build/menuconfig)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-buildroot"
 engine = "development"
 category = "Development"
@@ -30274,7 +30274,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-threadsanitizer"
-description = "ThreadSanitizer"
+description = "Backend-dispatch CLI for ThreadSanitizer builds and symbolization"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-threadsanitizer"
 engine = "development"
 category = "Development"
@@ -30831,7 +30831,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-preseed"
-description = "Preseed"
+description = "Backend-dispatch CLI for Debian preseed files (debconf-set/show/communicate)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-preseed"
 engine = "cloud"
 category = "Cloud"
