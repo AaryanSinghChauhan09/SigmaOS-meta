@@ -4616,7 +4616,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-mobile"
-description = "Mobile component for SigmaOS"
+description = "Backend-dispatch CLI for mobile device tooling (adb/mtools/mobile tooling)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mobile"
 engine = "common_lib"
 category = "Developer Tools"
@@ -18543,7 +18543,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-portage"
-description = "Gentoo Portage package management compatibility layer with ebuild support, USE flags, and source-based compilation"
+description = "Backend-dispatch CLI for Gentoo Portage tooling (emerge/portageq/dispatch)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-portage"
 engine = "package_manager"
 category = "Package Management"
@@ -20805,7 +20805,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-mint"
-description = "Mint distribution compatibility layer for SigmaOS"
+description = "Backend-dispatch CLI for Linux Mint tooling (mintupdate/mint-* tools)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint"
 engine = "Rust"
 category = "Distribution"
@@ -26898,7 +26898,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kbuild"
-description = "kbuild component"
+description = "Backend-dispatch CLI for kernel build tooling (make/config targets)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kbuild"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27390,7 +27390,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-labwc"
-description = " labwc"
+description = "Backend-dispatch CLI for the labwc Wayland compositor and its toolset"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-labwc"
 engine = "desktop"
 category = "Desktop"
@@ -28356,7 +28356,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-vdpau"
-description = "VDPAU"
+description = "Backend-dispatch CLI for VDPAU probing and diagnostics (vainfo/vdpauinfo)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vdpau"
 engine = "multimedia"
 category = "Multimedia"
@@ -28450,7 +28450,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ike"
-description = "IKE"
+description = "Backend-dispatch CLI for IKE/IPsec tooling (strongswan charon-tooling)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ike"
 engine = "networking"
 category = "Networking"
@@ -29186,7 +29186,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kwallet"
-description = "KWallet"
+description = "Backend-dispatch CLI for KWallet secret-service access (kwallet-* tools)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kwallet"
 engine = "security"
 category = "Security"
@@ -29651,7 +29651,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-icu"
-description = "ICU"
+description = "Backend-dispatch CLI for ICU tooling (icuinfo/uconv/derb/iconv equivalents)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-icu"
 engine = "localization"
 category = "Localization"
@@ -30068,7 +30068,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-autoconf"
-description = "Autoconf"
+description = "Backend-dispatch CLI for autoconf/autotools (autoconf/autoheader/automake)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-autoconf"
 engine = "development"
 category = "Development"
@@ -30079,7 +30079,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-bazel"
-description = "Bazel"
+description = "Backend-dispatch CLI for Bazel/Bazelisk build tooling"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bazel"
 engine = "development"
 category = "Development"
@@ -30228,7 +30228,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-jvm"
-description = "JVM"
+description = "Backend-dispatch CLI for JVM tooling (java/javac/jar dispatch)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-jvm"
 engine = "development"
 category = "Development"
@@ -30297,7 +30297,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-libfuzzer"
-description = "libFuzzer"
+description = "Backend-dispatch CLI for libFuzzer targets (llvm-symbolizer/sanitizer tooling)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libfuzzer"
 engine = "development"
 category = "Development"
@@ -30330,7 +30330,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-vhost"
-description = "vhost"
+description = "Backend-dispatch CLI for libvirt vhost tooling"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vhost"
 engine = "virtualization"
 category = "Virtualization"
@@ -30364,7 +30364,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-bhyve"
-description = "bhyve"
+description = "Backend-dispatch CLI for bhyve hypervisor tooling"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bhyve"
 engine = "virtualization"
 category = "Virtualization"
@@ -30763,7 +30763,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-puppet"
-description = "Puppet"
+description = "Backend-dispatch CLI for Puppet agent tooling"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-puppet"
 engine = "cloud"
 category = "Cloud"
@@ -30842,7 +30842,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-subiquity"
-description = "Subiquity"
+description = "Backend-dispatch CLI for Subiquity server installer tooling"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-subiquity"
 engine = "cloud"
 category = "Cloud"
