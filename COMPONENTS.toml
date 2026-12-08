@@ -1466,8 +1466,8 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-libappindicator"
+note = "Consolidated into SigmaOS-app-indicator (scaffold stub; repo archived)."
 description = "Sys-tray appindicator library"
-note = "Consolidated into SigmaOS-userland"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libappindicator"
 engine = "xapp_lib"
 category = "Developer Tools"
