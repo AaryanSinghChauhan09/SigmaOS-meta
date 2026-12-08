@@ -76,6 +76,10 @@ hub-graph:
 hub-wire:
 	@$(BASH) scripts/sigma_hub.sh wire $(ARGS)
 
+# Regenerate AI-AGENT-STATUS.md in every SigmaOS-* checkout.
+agent-status:
+	@python3 scripts/generate_agent_status.py $(ARGS)
+
 # Shell syntax check across all connector scripts.
 lint:
 	@echo "==> bash -n on all shell scripts..."
