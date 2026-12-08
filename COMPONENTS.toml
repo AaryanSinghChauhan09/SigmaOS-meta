@@ -19219,6 +19219,7 @@ inspirations = "None"
 
 [[component]]
 name = "SigmaOS-cline"
+note = "Consolidated into SigmaOS-dev-tools (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cline"
 engine = "app_integration"
@@ -19244,6 +19245,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-deepseek-coder"
+note = "Consolidated into SigmaOS-dev-tools (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deepseek-coder"
 engine = "Rust"
@@ -19257,6 +19259,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-hermes-agent"
+note = "Consolidated into SigmaOS-dev-tools (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hermes-agent"
 engine = "Rust"
@@ -19575,6 +19578,7 @@ inspirations = "None"
 
 [[component]]
 name = "SigmaOS-dbt"
+note = "Consolidated into SigmaOS-data-wrangling (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dbt"
 engine = "app_integration"
@@ -21730,6 +21734,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gluon"
+note = "Consolidated into SigmaOS-desktop-app-platform (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gluon"
 engine = "gui_toolkit"
@@ -21826,6 +21831,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-neutralinojs"
+note = "Consolidated into SigmaOS-desktop-app-platform (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-neutralinojs"
 engine = "gui_toolkit"
@@ -22738,6 +22744,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-python"
+note = "Consolidated into SigmaOS-dev-tools (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-python"
 engine = "component"
@@ -41469,7 +41476,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-flink"
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
-note = "Consolidated into SigmaOS-launch"
+note = "Consolidated into SigmaOS-data-wrangling"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flink"
 engine = "app_integration"
 category = "Applications"
@@ -41604,7 +41611,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-nifi"
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
-note = "Consolidated into SigmaOS-launch"
+note = "Consolidated into SigmaOS-data-wrangling"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nifi"
 engine = "app_integration"
 category = "Applications"
@@ -41618,7 +41625,7 @@ archived = true
 [[component]]
 name = "SigmaOS-pandas"
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
-note = "Consolidated into SigmaOS-launch"
+note = "Consolidated into SigmaOS-data-wrangling"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pandas"
 engine = "app_integration"
 category = "Applications"
@@ -42546,6 +42553,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-codexcli"
+note = "Consolidated into SigmaOS-dev-tools (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-codexcli"
 engine = "unknown"
@@ -42614,6 +42622,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-crewai"
+note = "Consolidated into SigmaOS-dev-tools (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-crewai"
 engine = "unknown"
@@ -42672,6 +42681,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-deskgap"
+note = "Consolidated into SigmaOS-desktop-app-platform (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deskgap"
 engine = "unknown"
@@ -42839,6 +42849,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-electrobun"
+note = "Consolidated into SigmaOS-desktop-app-platform (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-electrobun"
 engine = "unknown"
@@ -42987,6 +42998,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-fyne"
+note = "Consolidated into SigmaOS-desktop-app-platform (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fyne"
 engine = "unknown"
@@ -43022,6 +43034,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ggplot2"
+note = "Consolidated into SigmaOS-bi-analytics (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ggplot2"
 engine = "unknown"
@@ -43388,6 +43401,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-libadwaita"
+note = "Consolidated into SigmaOS-gtk4 (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libadwaita"
 engine = "unknown"
@@ -43657,6 +43671,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-monomer"
+note = "Consolidated into SigmaOS-desktop-app-platform (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-monomer"
 engine = "unknown"
@@ -43716,6 +43731,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-nativephp"
+note = "Consolidated into SigmaOS-desktop-app-platform (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nativephp"
 engine = "unknown"
@@ -43796,6 +43812,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-nodegui"
+note = "Consolidated into SigmaOS-desktop-app-platform (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nodegui"
 engine = "unknown"
@@ -44009,6 +44026,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-photino"
+note = "Consolidated into SigmaOS-desktop-app-platform (scaffold stub; repo archived, reversible)."
 description = "Scaffold stub consolidated into SigmaOS-launch (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-photino"
 engine = "unknown"
