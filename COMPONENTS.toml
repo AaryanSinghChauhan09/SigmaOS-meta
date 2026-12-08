@@ -45508,6 +45508,7 @@ language = "python"
 inspirations = "local component"
 visibility = "public"
 depends_on = []
+archived = true
 
 [[component]]
 name = "SigmaOS-init-systemd"
@@ -45888,6 +45889,7 @@ language = "python"
 inspirations = "local component"
 visibility = "public"
 depends_on = []
+archived = true
 
 [[component]]
 name = "SigmaOS-site-crt"
