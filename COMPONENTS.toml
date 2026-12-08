@@ -44879,6 +44879,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-timer2"
+note = "Consolidated into SigmaOS-timer (GitHub repo renamed; timer2.git redirects to SigmaOS-timer)."
 description = "Systemd timer manager — list/status/create/run/enable user timers."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-timer2"
 engine = "unknown"
@@ -44887,7 +44888,6 @@ language = "bash"
 inspirations = "local component"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-timesync"
