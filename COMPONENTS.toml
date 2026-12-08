@@ -28528,7 +28528,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ppp"
-description = "PPP"
+description = "PPP link management: pppd passthrough with option validation, chat script runner, live ppp interface status"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ppp"
 engine = "networking"
 category = "Networking"
@@ -28539,7 +28539,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-pppoe"
-description = "PPPoE"
+description = "PPPoE toolkit: RFC 2516 header/tag codec, access-concentrator discovery, session start/stop"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pppoe"
 engine = "networking"
 category = "Networking"
@@ -29176,7 +29176,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gnutls"
-description = "GnuTLS"
+description = "TLS toolkit: gnutls-cli/serv-compatible client+server over openssl/gnutls-cli backend, cert inspection"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gnutls"
 engine = "security"
 category = "Security"
@@ -29233,7 +29233,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gnu-xz"
-description = "GNU XZ"
+description = "XZ Utils compatible multicall (xz/unxz/xzcat/lzma) over system xz backend"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-xz"
 engine = "system_utilities"
 category = "System Utilities"
