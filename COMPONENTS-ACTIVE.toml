@@ -3268,3 +3268,15 @@ visibility = "private"
 depends_on = []
 provides = ["dpkg-scansources", "sigmaos-dpkg-scansources"]
 note = "Local implementation complete (6 tests green, byte-identical vs dpkg-scansources); GitHub repo creation rate-limited, push pending."
+
+[[component]]
+name = "SigmaOS-rev"
+description = "util-linux rev — reverse lines characterwise"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rev.git"
+engine = "rust"
+category = "text"
+language = "rust"
+inspirations = ["rev (Debian util-linux)"]
+visibility = "private"
+depends_on = []
+provides = ["rev"]
