@@ -2574,3 +2574,16 @@ visibility = "private"
 canonical_branch = "main"
 depends_on = ["SigmaOS-dpkg-architecture"]
 provides = ["dpkg-buildapi", "sigmaos-dpkg-buildapi"]
+
+[[component]]
+name = "SigmaOS-deb-systemd-helper"
+description = "deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-helper.git"
+engine = "system"
+category = "system"
+language = "rust"
+inspirations = ["deb-systemd-helper (dpkg)"]
+visibility = "private"
+canonical_branch = "main"
+depends_on = []
+provides = ["deb-systemd-helper", "sigmaos-deb-systemd-helper"]

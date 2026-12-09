@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** registry: inspirations batch 12 (final recognizable names) (2026-12-09)
+- **Last commit:** Register SigmaOS-dpkg-buildapi (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
