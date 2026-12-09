@@ -47896,4 +47896,3 @@ inspirations = "apt-rdepends (apt)"
 visibility = "public"
 depends_on = []
 provides = ["apt-rdepends", "sigmaos-apt-rdepends"]
-note = "Local implementation complete; GitHub repo creation rate-limited, push pending."
