@@ -844,7 +844,7 @@ repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-recovery.git"
 engine = "common_lib"
 category = "System Services"
 language = "rust"
-inspirations = ["native"]
+inspirations = ["systemd (rescue/emergency mode)", "timeshift (Debian timeshift)"]
 visibility = "public"
 depends_on = []
 provides = ["sigmarecovery"]
@@ -2724,3 +2724,15 @@ visibility = "private"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-buildtree", "sigmaos-dpkg-buildtree"]
+
+[[component]]
+name = "SigmaOS-pwgen"
+description = "pwgen(1)-compatible random password generator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pwgen.git"
+engine = "pwgen"
+category = "System Utilities"
+language = "rust"
+inspirations = ["pwgen (Debian pwgen)"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
