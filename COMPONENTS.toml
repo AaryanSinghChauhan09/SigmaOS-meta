@@ -47920,7 +47920,6 @@ inspirations = "checkinstall (Debian)"
 visibility = "public"
 depends_on = []
 provides = ["checkinstall", "sigmaos-checkinstall"]
-note = "Local implementation complete and verified with dpkg-deb; GitHub repo creation rate-limited, push pending."
 
 [[component]]
 name = "SigmaOS-apt-cacher"
@@ -47933,7 +47932,6 @@ inspirations = "apt-cacher (Debian)"
 visibility = "public"
 depends_on = []
 provides = ["apt-cacher", "sigmaos-apt-cacher"]
-note = "Local implementation complete; GitHub repo creation rate-limited, push pending."
 
 [[component]]
 name = "SigmaOS-quilt"
@@ -47946,7 +47944,6 @@ inspirations = "quilt (Debian)"
 visibility = "public"
 depends_on = []
 provides = ["quilt", "sigmaos-quilt"]
-note = "Local implementation complete and verified against patch(1); GitHub repo creation rate-limited, push pending."
 
 [[component]]
 name = "SigmaOS-tasksel"
@@ -47959,7 +47956,6 @@ inspirations = "tasksel (Debian)"
 visibility = "public"
 depends_on = []
 provides = ["tasksel", "sigmaos-tasksel"]
-note = "Local implementation complete (9 tests green); GitHub repo creation rate-limited, push pending."
 
 [[component]]
 name = "SigmaOS-reprepro"
@@ -47972,7 +47968,6 @@ inspirations = "reprepro (Debian)"
 visibility = "public"
 depends_on = []
 provides = ["reprepro", "sigmaos-reprepro"]
-note = "Local implementation complete (12 tests green); GitHub repo creation rate-limited, push pending."
 
 [[component]]
 name = "SigmaOS-uscan"
