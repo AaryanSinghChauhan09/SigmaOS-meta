@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** Register SigmaOS-dpkg-genchanges (37 seconds ago)
+- **Last commit:** registry: Debian inspirations for ~350 components (keyword-matched, boundary-safe) (29 seconds ago)
 - **Working tree:** clean
 
 ## Connection status
@@ -26,7 +26,6 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## AI agent rules for future development
 
 Inspired by: SigmaOS fleet conventions (distro-grade engineering discipline)
-
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
