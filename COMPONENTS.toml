@@ -47485,7 +47485,7 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = []
-provides = ["sigmaos-debconf-communicate", "debconf", "debconf-get-selections", "debconf-set-selections", "debconf-copydb", "debconf-show", "debconf-escape", "debconf-apt-progress"]
+provides = ["sigmaos-debconf-communicate", "debconf", "debconf-get-selections", "debconf-set-selections", "debconf-copydb", "debconf-show", "debconf-escape", "debconf-apt-progress", "dpkg-preconfigure", "dpkg-reconfigure"]
 
 [[component]]
 name = "SigmaOS-debootstrap"
