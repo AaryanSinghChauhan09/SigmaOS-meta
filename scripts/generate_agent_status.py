@@ -69,6 +69,59 @@ def inspiration(repo):
     return "SigmaOS fleet conventions (distro-grade engineering discipline)"
 
 
+def debian_rules_for(repo, insp):
+    """Per-family Debian conventions for repos whose inspiration names a
+    Debian package. Returns '' for non-Debian inspirations."""
+    if "Debian" not in insp:
+        return ""
+    name = repo.lower()
+    base = (
+        "- Debian counterpart: follow Debian packaging and policy\n"
+        "  conventions where applicable — maintainer-script ordering\n"
+        "  (preinst/postinst/prerm/postrm), conffile handling,\n"
+        "  menu/doc registration, and clean upgrade/downgrade paths.\n"
+    )
+    if "apt" in name or name.endswith("apt") or "apt-" in name or "apt_" in name:
+        return base + (
+            "- apt family: honor `deb`/`deb-src` sources.list syntax\n"
+            "  (incl. `[options]` and deb822 `.sources`), the\n"
+            "  `/var/lib/apt/lists` index layout, `Acquire::<method>::*`\n"
+            "  config keys, and InRelease/By-Hash verification semantics.\n"
+        )
+    if "dpkg" in name:
+        return base + (
+            "- dpkg family: mirror `/var/lib/dpkg/{status,info,alternatives,diversions,triggers}`\n"
+            "  layout, deb822 stanza parsing, conffile md5 semantics, and\n"
+            "  maintainer-script argument conventions (\\$1 = phase).\n"
+        )
+    if any(k in name for k in ("debootstrap", "subiquity", "debian-installer", "live-", "calamares")):
+        return base + (
+            "- installer family: follow debian-installer/subiquity\n"
+            "  conventions — preseed/autoinstall data formats, curtin\n"
+            "  storage config, d-i component ordering, and\n"
+            "  `--class`/`--components` selection semantics.\n"
+        )
+    if "debhelper" in name or "dh_" in name:
+        return base + (
+            "- debhelper family: model `dh_*` sequencer semantics,\n"
+            "  `debian/rules` make syntax, override targets, and\n"
+            "  `dh_auto_*` build-system detection order.\n"
+        )
+    if "lintian" in name:
+        return base + (
+            "- lintian family: follow lintian tag naming\n"
+            "  (`<check>-<severity>`), `debian/lintian-overrides`,\n"
+            "  and pedantic vs normal check tiers.\n"
+        )
+    if "kernel" in name or "linux" in name:
+        return base + (
+            "- Debian kernel packaging: follow `linux-image-*`\n"
+            "  conventions — abi tracker naming, `/boot` layout,\n"
+            "  initramfs hook integration, and changelog ABI bumps.\n"
+        )
+    return base
+
+
 def impl_evidence(repo):
     src = os.path.join(repo, "src")
     loc = 0
@@ -152,13 +205,8 @@ def main():
             "  identity and record deliberate divergences in the wiki.\n"
             if insp_named else ""
         )
-        debian_rules = (
-            "- Debian counterpart: follow Debian packaging and policy\n"
-            "  conventions where applicable — maintainer-script ordering\n"
-            "  (preinst/postinst/prerm/postrm), conffile handling,\n"
-            "  menu/doc registration, and clean upgrade/downgrade paths.\n"
-            if "Debian" in insp else ""
-        )
+        debian_rules = debian_rules_for(d, insp)
+
         desc = comp.get("description") or manifest.get("description") or "(no description)"
         status = maturity.get("status") or comp.get("status") or "unknown"
         lang = comp.get("language") or ("rust" if has_cargo else "shell")
