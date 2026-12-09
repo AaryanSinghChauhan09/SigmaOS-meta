@@ -47812,3 +47812,15 @@ inspirations = "deb-systemd-helper (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["deb-systemd-helper", "sigmaos-deb-systemd-helper"]
+
+[[component]]
+name = "SigmaOS-deb-systemd-invoke"
+description = "deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-invoke.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "deb-systemd-invoke (dpkg)"
+visibility = "public"
+depends_on = []
+provides = ["deb-systemd-invoke", "sigmaos-deb-systemd-invoke"]

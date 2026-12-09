@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** registry: sync inspirations batch 14 into COMPONENTS-ACTIVE.toml (2026-12-09)
-- **Working tree:** clean
+- **Last commit:** registry: sync inspirations batch 15 into COMPONENTS-ACTIVE.toml (2026-12-09)
+- **Working tree:** 2 uncommitted change(s)
 
 ## Connection status
 
