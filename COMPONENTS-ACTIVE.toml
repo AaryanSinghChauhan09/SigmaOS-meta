@@ -2509,3 +2509,16 @@ visibility = "private"
 canonical_branch = "main"
 depends_on = ["SigmaOS-dpkg-scan", "SigmaOS-dpkg-architecture"]
 provides = ["dpkg-name", "sigmaos-dpkg-name"]
+
+[[component]]
+name = "SigmaOS-dpkg-realpath"
+description = "dpkg-realpath-compatible userspace path canonicalizer with root prefix"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-realpath.git"
+engine = "packaging"
+category = "system"
+language = "rust"
+inspirations = ["dpkg-realpath (dpkg-dev)"]
+visibility = "private"
+canonical_branch = "main"
+depends_on = []
+provides = ["dpkg-realpath", "sigmaos-dpkg-realpath"]
