@@ -2844,3 +2844,15 @@ inspirations = ["usbutils (Debian usbutils)", "lsusb"]
 visibility = "private"
 depends_on = []
 provides = ["component"]
+
+[[component]]
+name = "SigmaOS-shared-mime-info"
+description = "shared-mime-info(1)-compatible freedesktop MIME database compiler"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shared-mime-info.git"
+engine = "shared-mime-info"
+category = "Desktop Integration"
+language = "rust"
+inspirations = ["shared-mime-info (freedesktop)", "xdg-utils"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
