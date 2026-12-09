@@ -47545,3 +47545,15 @@ inspirations = "dpkg-statoverride (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-statoverride", "sigmaos-dpkg-statoverride"]
+
+[[component]]
+name = "SigmaOS-dpkg-trigger"
+description = "dpkg-trigger-compatible explicit trigger activation utility"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-trigger.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-trigger (dpkg)"
+visibility = "public"
+depends_on = []
+provides = ["dpkg-trigger", "sigmaos-dpkg-trigger"]
