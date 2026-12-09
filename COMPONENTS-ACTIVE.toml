@@ -2832,3 +2832,15 @@ inspirations = ["GNU time", "Debian time"]
 visibility = "private"
 depends_on = []
 provides = ["component"]
+
+[[component]]
+name = "SigmaOS-usbutils"
+description = "usbutils(1)-compatible USB device listing tools (lsusb)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-usbutils.git"
+engine = "usbutils"
+category = "Hardware Utilities"
+language = "rust"
+inspirations = ["usbutils (Debian usbutils)", "lsusb"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
