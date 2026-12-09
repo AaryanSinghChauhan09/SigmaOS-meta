@@ -47872,3 +47872,15 @@ inspirations = "dpkg-buildtree (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-buildtree", "sigmaos-dpkg-buildtree"]
+
+[[component]]
+name = "SigmaOS-mk-build-deps"
+description = "mk-build-deps(1)-compatible build-dependency installer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mk-build-deps.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "mk-build-deps (debhelper)"
+visibility = "public"
+depends_on = []
+provides = ["mk-build-deps", "sigmaos-mk-build-deps"]
