@@ -47980,3 +47980,16 @@ inspirations = "uscan (devscripts)"
 visibility = "public"
 depends_on = []
 provides = ["uscan", "sigmaos-uscan"]
+
+[[component]]
+name = "SigmaOS-nmudiff"
+description = "nmudiff-compatible Debian metadata differ for .dsc/.changes files"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nmudiff.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "nmudiff (devscripts)"
+visibility = "public"
+depends_on = []
+provides = ["nmudiff", "sigmaos-nmudiff"]
+note = "Local implementation complete (9 tests green); GitHub repo creation rate-limited, push pending."

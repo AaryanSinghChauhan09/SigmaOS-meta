@@ -3129,3 +3129,16 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["uscan", "sigmaos-uscan"]
+
+[[component]]
+name = "SigmaOS-nmudiff"
+description = "nmudiff-compatible Debian metadata differ for .dsc/.changes files"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nmudiff.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "nmudiff (devscripts)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["nmudiff", "sigmaos-nmudiff"]
