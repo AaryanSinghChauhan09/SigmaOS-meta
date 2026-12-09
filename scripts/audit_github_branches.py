@@ -14,11 +14,11 @@ import sys
 
 QUERY = """query($login:String!, $endCursor:String) {
   user(login:$login) {
-    repositories(first:100, after:$endCursor, affiliations:OWNER, orderBy:{field:NAME,direction:ASC}) {
+    repositories(first:50, after:$endCursor, affiliations:OWNER, orderBy:{field:NAME,direction:ASC}) {
       nodes {
         name
         defaultBranchRef { name }
-        refs(refPrefix:"refs/heads/", first:100) {
+        refs(refPrefix:"refs/heads/", first:20) {
           nodes { name }
           pageInfo { hasNextPage }
         }
