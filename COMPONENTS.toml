@@ -48045,3 +48045,16 @@ visibility = "private"
 depends_on = []
 provides = ["debclean", "sigmaos-debclean"]
 note = "Local implementation complete (7 tests green); GitHub repo creation rate-limited, push pending."
+
+[[component]]
+name = "SigmaOS-dpkg-scanpackages"
+description = "dpkg-scanpackages-compatible Packages index generator: .deb control extraction (ar+tar+gz/xz/zst), MD5/SHA1/SHA256 checksums, sorted deb822 output (verified byte-identical vs dpkg 1.22)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scanpackages.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "dpkg-scanpackages (dpkg-dev)"
+visibility = "private"
+depends_on = []
+provides = ["dpkg-scanpackages", "sigmaos-dpkg-scanpackages"]
+note = "Local implementation complete (6 tests green, byte-identical vs dpkg-scanpackages); GitHub repo creation rate-limited, push pending."
