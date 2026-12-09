@@ -2919,3 +2919,64 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["debtags", "sigmaos-debtags"]
+
+[[component]]
+name = "SigmaOS-lsblk"
+description = "lsblk(8)-compatible block device tree lister"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lsblk.git"
+engine = "lsblk"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-lspci"
+description = "lspci(8)-compatible PCI device lister"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lspci.git"
+engine = "lspci"
+category = "Hardware"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-lscpu"
+description = "lscpu(1)-compatible CPU information reporter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lscpu.git"
+engine = "lscpu"
+category = "Hardware"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-blkid"
+description = "blkid(8)-compatible block device filesystem prober"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-blkid.git"
+engine = "blkid"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-checkinstall"
+description = "checkinstall(8)-compatible install-manifest to .deb/dpkg-record generator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-checkinstall.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "checkinstall (Debian)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["checkinstall", "sigmaos-checkinstall"]

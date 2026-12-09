@@ -47908,3 +47908,16 @@ inspirations = "debtags (Debian)"
 visibility = "public"
 depends_on = []
 provides = ["debtags", "sigmaos-debtags"]
+
+[[component]]
+name = "SigmaOS-checkinstall"
+description = "checkinstall(8)-compatible install-manifest to .deb/dpkg-record generator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-checkinstall.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "checkinstall (Debian)"
+visibility = "public"
+depends_on = []
+provides = ["checkinstall", "sigmaos-checkinstall"]
+note = "Local implementation complete and verified with dpkg-deb; GitHub repo creation rate-limited, push pending."
