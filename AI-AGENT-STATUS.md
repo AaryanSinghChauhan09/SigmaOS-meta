@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** generator: GNOME/GTK, PipeWire, NetworkManager convention rules (2026-12-09)
+- **Last commit:** registry: update 85 dispatch-stub descriptions to real implementations (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
