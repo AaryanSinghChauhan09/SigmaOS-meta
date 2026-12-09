@@ -46880,3 +46880,15 @@ inspirations = "equivs (Debian)"
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-equivs", "equivs"]
+
+[[component]]
+name = "SigmaOS-lintian"
+description = "lintian-inspired Debian source package policy checker (debian/control, deps, changelog)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lintian.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "lintian (Debian)"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-lintian", "lintian"]
