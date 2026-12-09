@@ -155,6 +155,24 @@ def upstream_rules_for(repo, insp):
             "  syscall ABI stability, `/proc`+`/sys` userspace ABI,\n"
             "  LSM hook ordering, and module version/vermagic checks.\n"
         )
+    if "gnome" in low or "gtk" in low or "glib" in low:
+        return (
+            "- GNOME/GTK counterpart: follow HIG conventions —\n"
+            "  libadwaita widgets, GSettings schemas (`org.gnome.*`),\n"
+            "  flatpak portals, and `.desktop`/AppStream metadata.\n"
+        )
+    if "pipewire" in low or "wireplumber" in low or "pulseaudio" in low:
+        return (
+            "- PipeWire counterpart: follow session-manager conventions —\n"
+            "  wireplumber policy scripts, `pipewire.conf` context\n"
+            "  objects, portal permissions, and PulseAudio-compat API.\n"
+        )
+    if "networkmanager" in low or "network manager" in low:
+        return (
+            "- NetworkManager counterpart: follow keyfile/nmcli\n"
+            "  conventions — `/etc/NetworkManager/system-connections`,\n"
+            "  `[connection]`/`[ipv4]`/`[ipv6]` sections, and D-Bus API.\n"
+        )
     return ""
 
 
