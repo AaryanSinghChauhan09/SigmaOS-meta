@@ -131,7 +131,7 @@ def main():
         origin = git(repo, "remote", "get-url", "origin") or "(no origin)"
         dirty = len([l for l in git(repo, "status", "--porcelain").splitlines() if l.strip()])
         unpushed = len([l for l in git(repo, "log", "--oneline", "@{u}..HEAD").splitlines() if l.strip()])
-        last_subj = git(repo, "log", "-1", "--format=%s (%cr)")
+        last_subj = git(repo, "log", "-1", "--format=%s (%cs)")
         interconnect = os.path.exists(os.path.join(repo, "tools-sigmaos.sh"))
         workflows = len([f for f in os.listdir(os.path.join(repo, ".github/workflows")) if f.endswith((".yml", ".yaml"))]) if os.path.isdir(os.path.join(repo, ".github/workflows")) else 0
 
