@@ -8949,6 +8949,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-acct"
+inspirations = "Debian acct"
 description = "This crate is currently an empty no_std library scaffold. It contains no account database, user/group management, or acct command implementation. The existing test module only checks basic Rust arithmetic and does not validate account functionality."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-acct"
 engine = "common_lib"
@@ -8972,6 +8973,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-acpi"
+inspirations = "Debian acpi"
 description = "ACPI table parsing primitives for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-acpi"
 engine = "common_lib"
@@ -9018,6 +9020,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-activemq"
+inspirations = "Debian activemq"
 description = "Consolidated into SigmaOS-msg-queues (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-activemq"
 engine = "common_lib"
@@ -9180,6 +9183,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-audio"
+inspirations = "Debian pipewire"
 description = "An evolving Rust audio library exposing AudioManager and modules for audio graphs, codec and driver abstractions, ALSA/PipeWire related types, podcast data, editing effects, and audio routing."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audio"
 engine = "audio_tuner"
@@ -9347,6 +9351,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-cinnamon-settings-daemon"
+inspirations = "Debian cinnamon-settings-daemon"
 description = "Scaffold stub Consolidated into SigmaOS-desktop-environment (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-settings-daemon"
 engine = "configurator"
@@ -9385,6 +9390,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-clipboard"
+inspirations = "Debian clipman"
 description = "Clipboard management for the SigmaOS project."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard"
 engine = "sysadmin"
@@ -9456,6 +9462,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-container"
+inspirations = "Debian podman"
 description = "Container runtime helper — podman/docker."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-container"
 engine = "common_lib"
@@ -9658,6 +9665,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-init"
+inspirations = "Debian init"
 description = "An evolving Rust library for system initialization and service/session models. It exposes SigmaInit through the InitSystem alias and includes service state and restart-policy types, systemd-style unit parsing and service structures, login session models, and timesyncd configuration."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-init"
 engine = "system_core"
@@ -9776,6 +9784,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-launcher"
+inspirations = "Debian rofi"
 description = "Consolidated into SigmaOS-quick-launcher (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-launcher"
 engine = "common_lib"
@@ -9848,6 +9857,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-mintlocale"
+inspirations = "Debian mintlocale"
 description = "Scaffold stub Consolidated into SigmaOS-locale-manager (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mintlocale"
 engine = "locale_manager"
@@ -9942,6 +9952,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-printing"
+inspirations = "Debian cups"
 description = "CUPS printer management — status/jobs/add/cancel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printing"
 engine = "printing"
@@ -10090,6 +10101,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-0ad"
+inspirations = "Debian 0ad"
 description = "GitHub description is a placeholder; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-0ad"
 engine = "game_engine"
@@ -10299,6 +10311,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-age"
+inspirations = "Debian age"
 description = "GitHub description is a placeholder; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-age"
 engine = "security"
@@ -10892,6 +10905,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-anacron"
+inspirations = "Debian anacron"
 description = "Anacron-style missed-job scheduler on stamp files."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-anacron"
 engine = "service_daemon"
@@ -11441,6 +11455,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-apt"
+inspirations = "Debian apt"
 description = "Universal APT wrapper for SigmaOS. Reads system.toml [package_manager] and delegates to the system's apt-get while recording the installation in the SigmaOS solver DB. Supports apt-get install, remove, and search actions."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt"
 engine = "package_manager"
@@ -11491,6 +11506,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-file"
+inspirations = "Debian apt-file"
 description = "Debian Contents-index parser + file-to-package search (apt-file-inspired): owners(), search(), files_of()."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-file"
 engine = "package_manager"
@@ -11541,6 +11557,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-listchanges"
+inspirations = "Debian apt-listchanges"
 description = "Debian changelog/news entry parser: header, metadata, urgency levels, bulleted changes (apt-listchanges-inspired)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-listchanges"
 engine = "package_manager"
@@ -11561,6 +11578,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-show-source"
+inspirations = "Debian apt-show-source"
 description = "Debian Sources-index parser: source stanzas, Files checksums, Binaries list, source_of_binary lookup."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-show-source"
 engine = "package_manager"
@@ -11571,6 +11589,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-show-versions"
+inspirations = "Debian apt-show-versions"
 description = "Debian [epoch:]upstream[-revision] version parser + policy-exact verrevcmp ordering + apt-show-versions report parser."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-show-versions"
 engine = "package_manager"
@@ -11591,6 +11610,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-transport-https"
+inspirations = "Debian apt-transport-https"
 description = "HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) + method descriptor."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-transport-https"
 engine = "package_manager"
@@ -11601,6 +11621,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-transport-tor"
+inspirations = "Debian apt-transport-tor"
 description = "Tor/onion APT transport: .onion host detection, v3 onion validation, tor://+https:// URI parse, proxy-required descriptor."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-transport-tor"
 engine = "package_manager"
@@ -11611,6 +11632,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-utils"
+inspirations = "Debian apt-utils"
 description = "apt preferences/pinning parser: Package/Pin/Pin-Priority stanzas, glob matching, best-rule selection."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-utils"
 engine = "package_manager"
@@ -11621,6 +11643,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-aptitude"
+inspirations = "Debian aptitude"
 description = "aptitude-style package marking CLI with persistent mark database"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aptitude"
 engine = "package_manager"
@@ -11868,6 +11891,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-csh"
+inspirations = "Debian csh"
 description = "C shell command interpreter with parsing, history, and basic command execution"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-csh"
 engine = "messaging"
@@ -12554,6 +12578,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-at"
+inspirations = "Debian at"
 description = "GitHub description is a placeholder; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-at"
 engine = "system_tool"
@@ -12575,6 +12600,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-audacity"
+inspirations = "Debian audacity"
 description = "Audacity audio editor integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audacity"
 engine = "media_player"
@@ -12595,6 +12621,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-auditd"
+inspirations = "Debian auditd"
 description = "Audit framework helper — auditctl/ausearch."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-auditd"
 engine = "security"
@@ -12947,6 +12974,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-cairo-dock"
+inspirations = "Debian cairo-dock"
 description = "GitHub description is a placeholder; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cairo-dock"
 engine = "system_library"
@@ -14556,6 +14584,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-dpkg"
+inspirations = "Debian dpkg"
 description = " dpkg component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg"
 engine = "package_manager"
@@ -15839,6 +15868,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-encryption"
+inspirations = "Debian cryptsetup"
 description = "AEAD encryption primitives (ChaCha20-Poly1305, AES-256-GCM, PBKDF2) and volume/key management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-encryption"
 engine = "security"
@@ -15904,6 +15934,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ffmpeg"
+inspirations = "Debian ffmpeg"
 description = "FFmpeg media processing integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpeg"
 engine = "media_player"
@@ -16166,6 +16197,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-hyprctl"
+inspirations = "Omarchy hyprctl IPC tooling"
 description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hyprctl"
 engine = "compositor_tool"
@@ -16263,6 +16295,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-iptables"
+inspirations = "Debian iptables"
 description = "Firewall manager — nftables/iptables ruleset view + gated mutations."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iptables"
 engine = "network"
@@ -16305,6 +16338,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-iw"
+inspirations = "Debian iw"
 description = "Wireless interface info — scan/link/signal/channels."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iw"
 engine = "wireless"
@@ -16497,6 +16531,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-lightdm"
+inspirations = "Debian lightdm"
 description = "LightDM control — status/config/sessions/greeter/restart."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lightdm"
 engine = "display_manager"
@@ -16734,6 +16769,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-llvm"
+inspirations = "Debian llvm"
 description = "SigmaOS SigmaOS-llvm"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-llvm"
 engine = "compiler_toolchain"
@@ -16843,6 +16879,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-make"
+inspirations = "Debian make"
 description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-make"
 engine = "compiler_toolchain"
@@ -16853,6 +16890,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-makepkg"
+inspirations = "Debian makepkg"
 description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg"
 engine = "package_manager"
@@ -17191,6 +17229,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-parted"
+inspirations = "Debian parted"
 description = "Scaffold stub Consolidated into SigmaOS-gpart (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-parted"
 engine = "partition_tool"
@@ -17203,6 +17242,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-partimage"
+inspirations = "Debian partimage"
 description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-partimage"
 engine = "image_graphics"
@@ -17267,6 +17307,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-plymouth-themes"
+inspirations = "Debian plymouth-themes"
 description = "Scaffold stub Consolidated into SigmaOS-theme-manager (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plymouth-themes"
 engine = "boot_theme"
@@ -17302,6 +17343,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-polkit"
+inspirations = "Debian policykit-1"
 description = "No GitHub description is set; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-polkit"
 engine = "user_management"
@@ -17508,6 +17550,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-remmina"
+inspirations = "Debian remmina"
 description = "Remmina connection manager — list/connect/new profiles."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-remmina"
 engine = "remote_desktop"
@@ -17768,6 +17811,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-sshfs"
+inspirations = "Debian sshfs"
 description = "SSH filesystem mount helper — mount/umount/list."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sshfs"
 engine = "filesystem"
@@ -17996,6 +18040,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-theme"
+inspirations = "Debian mint-themes"
 description = "SigmaOS Theming, Elementary/SigmaOS Design Tokens & Color Palettes"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme"
 engine = "theme_engine"
@@ -18075,6 +18120,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-usb"
+inspirations = "Debian usbutils"
 description = "SigmaOS SigmaOS-usb"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-usb"
 engine = "hardware_driver"
@@ -35985,6 +36031,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-aria2"
+inspirations = "Debian aria2"
 description = "SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aria2"
 engine = "network_tool"
@@ -35995,6 +36042,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-i3"
+inspirations = "Debian i3"
 description = "SigmaOS integration for i3 window manager: package management, config deployment, and CLI helpers."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-i3"
 engine = "window_manager"
@@ -46635,6 +46683,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-arch-install-scripts"
+inspirations = "Debian arch-install-scripts"
 description = "Arch install scripts port — guided install planning (disk layout, pacstrap, users, mirrors)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-arch-install-scripts"
 engine = "installer"
@@ -46657,6 +46706,7 @@ depends_on = ["SigmaOS-dev-tools"]
 
 [[component]]
 name = "SigmaOS-units"
+inspirations = "Debian units"
 description = "Physical-unit converter: GNU-units-style length/mass/temp/data/time/speed/pressure/energy conversion, unit search, alias table"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-units.git"
 engine = "unit_converter"
@@ -46669,6 +46719,7 @@ provides = ["sigmaos-units"]
 
 [[component]]
 name = "SigmaOS-pv"
+inspirations = "Debian pv"
 description = "Pipe progress monitor: rate, ETA, percentage through stdin/stdout with human-readable stats"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pv.git"
 engine = "pipe_monitor"
@@ -46681,6 +46732,7 @@ provides = ["sigmaos-pv"]
 
 [[component]]
 name = "SigmaOS-findutils"
+inspirations = "Debian findutils"
 description = "File search and argument batching: find predicates, xargs batching, locate database"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-findutils.git"
 engine = "find_utils"
@@ -46693,6 +46745,7 @@ provides = ["sigmaos-find", "sigmaos-xargs", "sigmaos-locate", "sigmaos-updatedb
 
 [[component]]
 name = "SigmaOS-grep"
+inspirations = "Debian grep"
 description = "Pattern search: grep/egrep/fgrep with -i -n -v -r -l -c -w -x -A -B -C -F -o"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grep.git"
 engine = "text_search"
@@ -46705,6 +46758,7 @@ provides = ["sigmaos-grep", "sigmaos-egrep", "sigmaos-fgrep"]
 
 [[component]]
 name = "SigmaOS-patch"
+inspirations = "Debian patch"
 description = "Unified diff parsing and application: hunks, fuzz offsets, file create/delete"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-patch.git"
 engine = "diff_patch"
@@ -46741,6 +46795,7 @@ provides = ["sigmaos-start-stop-daemon"]
 
 [[component]]
 name = "SigmaOS-ucf"
+inspirations = "Debian ucf"
 description = "Conffile update tool: three-way merge of .ucf-old/.ucf-new/.ucf-dist with keep/new/merge/force actions"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ucf.git"
 engine = "conffile_mgr"
@@ -46753,6 +46808,7 @@ provides = ["sigmaos-ucf"]
 
 [[component]]
 name = "SigmaOS-man-db"
+inspirations = "Debian man-db"
 description = "Manual page system: mandb index over gzipped man pages, man/whatis/apropos, roff-subset renderer"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-man-db.git"
 engine = "documentation"
@@ -46765,6 +46821,7 @@ provides = ["sigmaos-man", "sigmaos-mandb", "sigmaos-whatis", "sigmaos-apropos"]
 
 [[component]]
 name = "SigmaOS-sed"
+inspirations = "Debian sed"
 description = "sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches, in-place edit"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sed"
 engine = "text_processing"
@@ -46775,6 +46832,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-bc"
+inspirations = "Debian bc"
 description = "Arbitrary-precision calculator: bc language interpreter (vars, arrays, functions, control flow, ibase/obase) and dc stack language with GNU-compatible scale/radix semantics and -l math library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bc.git"
 engine = "calc"
@@ -46787,6 +46845,7 @@ provides = ["sigmaos-bc", "sigmaos-dc"]
 
 [[component]]
 name = "SigmaOS-dnsutils"
+inspirations = "Debian dnsutils"
 description = "DNS resolver toolkit: dig/host/nslookup over real DNS wire protocol (RFC 1035 UDP, name compression, PTR reverse)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dnsutils.git"
 engine = "network"
@@ -46799,6 +46858,7 @@ provides = ["dig", "host", "nslookup", "sigmaos-dns"]
 
 [[component]]
 name = "SigmaOS-whois"
+inspirations = "Debian whois"
 description = "WHOIS client: TCP port-43 queries with IANA TLD referral chain and field extraction"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-whois.git"
 engine = "network"
@@ -46811,6 +46871,7 @@ provides = ["whois", "sigmaos-whois"]
 
 [[component]]
 name = "SigmaOS-needrestart"
+inspirations = "Debian needrestart"
 description = "needrestart-style scan: deleted shared libs in /proc maps, stale processes, kernel/module freshness"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-needrestart.git"
 engine = "system"
@@ -46823,6 +46884,7 @@ provides = ["sigmaos-needrestart", "needrestart"]
 
 [[component]]
 name = "SigmaOS-debconf"
+inspirations = "Debian debconf"
 description = "debconf wire protocol (frontend/backend), selections database, .templates parser, communicate/get/set CLIs"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debconf.git"
 engine = "config"
@@ -46835,6 +46897,7 @@ provides = ["sigmaos-debconf-communicate", "debconf-get-selections", "debconf-se
 
 [[component]]
 name = "SigmaOS-debootstrap"
+inspirations = "Debian debootstrap"
 description = "Base-system builder: Packages index resolution, dependency closure, .deb fetch/extract, apt sources"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debootstrap.git"
 engine = "packaging"
@@ -46847,6 +46910,7 @@ provides = ["sigmaos-debootstrap"]
 
 [[component]]
 name = "SigmaOS-dialog"
+inspirations = "Debian dialog"
 description = "Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox over crossterm, whiptail-compatible CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dialog.git"
 engine = "ui"
