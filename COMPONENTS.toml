@@ -10081,30 +10081,6 @@ inspirations = "Electron"
 visibility = "public"
 depends_on = ["SigmaOS-theme-engine", "SigmaOS-compositor"]
 [[component]]
-name = "SigmaOS-github-action"
-description = " github action component for SigmaOS"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-github-action"
-engine = "build_ci"
-category = "Developer Tools"
-language = "rust"
-inspirations = "GitHub Actions"
-visibility = "public"
-depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-
-[[component]]
-name = "SigmaOS-GTK-plus"
-description = " GTK plus component for SigmaOS"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-plus"
-engine = "gtk_lib"
-category = "Desktop/UI"
-language = "rust"
-inspirations = "GTK+"
-visibility = "public"
-depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-
-[[component]]
 name = "SigmaOS-herdr-runtime"
 description = "Consolidated into SigmaOS-herdr (archived duplicate)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-herdr-runtime"
