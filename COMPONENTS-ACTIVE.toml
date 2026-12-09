@@ -2820,3 +2820,15 @@ inspirations = ["zip (Debian zip)", "Info-ZIP"]
 visibility = "private"
 depends_on = []
 provides = ["component"]
+
+[[component]]
+name = "SigmaOS-time"
+description = "time(1)-compatible command timing utility"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-time.git"
+engine = "time"
+category = "System Utilities"
+language = "rust"
+inspirations = ["GNU time", "Debian time"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
