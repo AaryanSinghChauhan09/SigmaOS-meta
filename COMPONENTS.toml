@@ -47501,7 +47501,7 @@ provides = ["sigmaos-needrestart", "needrestart"]
 [[component]]
 name = "SigmaOS-debconf"
 inspirations = "Debian debconf"
-description = "debconf wire protocol (frontend/backend), selections database, .templates parser, communicate/get/set CLIs"
+description = "debconf wire protocol (frontend/backend + ConfModule client), selections + question databases, full debconf tool suite"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debconf.git"
 engine = "config"
 category = "System"
@@ -47509,7 +47509,7 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = []
-provides = ["sigmaos-debconf-communicate", "debconf-get-selections", "debconf-set-selections"]
+provides = ["sigmaos-debconf-communicate", "debconf", "debconf-get-selections", "debconf-set-selections", "debconf-copydb", "debconf-show", "debconf-escape", "debconf-apt-progress"]
 
 [[component]]
 name = "SigmaOS-debootstrap"
