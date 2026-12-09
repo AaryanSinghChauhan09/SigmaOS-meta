@@ -38,3 +38,43 @@
   -O<out>/<pkg>_<ver>_<arch>.changes`. Joined `-u<dir>` getopt form.
   Verified end-to-end on host: produces .dsc/.tar.xz/.buildinfo/
   .changes/.deb — the complete Debian upload set.
+
+## Debian-fidelity sweep 2: genbuildinfo closure + apt-side fixes
+
+- **SigmaOS-dpkg-genbuildinfo**: field order corrected to real
+  .buildinfo (Checksums-* right after Version:); `Architecture:` emits
+  `source` last. Installed-Build-Depends now performs the real
+  collect_installed_builddeps walk — Essential:yes + build-essential
+  (Debian vendor hook) seeds, transitive Depends/Pre-Depends closure,
+  ALL OR alternatives, every Provides implementation of virtual
+  packages, `:arch` qualifiers stripped. Verified byte-identical
+  Installed-Build-Depends (117 entries) and header order vs the host's
+  real dpkg-genbuildinfo output on a test package. First commit pushed
+  (repo was previously uncommitted scaffold state).
+- **SigmaOS-dpkg-checkbuilddeps**: verrevcmp non-digit compare now uses
+  dpkg order() — letters before punctuation (c vs c+256). Was raw byte
+  order, inverting `1.0b < 1.0+a`. Verified vs `dpkg --compare-versions`.
+- **SigmaOS-apt-config**: keys are case-insensitive like real
+  apt-config (verified `apt-config dump dir::etc::sourceparts`), with
+  display spelling preserved for dump.
+- **SigmaOS-aptkit**: Transaction::argv() emitted invalid mixed-action
+  apt-get lines (`install a remove b` — apt-get takes one command per
+  call) and leaked --only-upgrade onto plain installs. Now argv_groups()
+  emits one invocation per action with upgrades isolated.
+- **SigmaOS-apturl**: action=upgrade now maps to
+  `install --only-upgrade` (was plain install, which would install
+  absent packages).
+- **SigmaOS-deb-to-pkg**: map_version accepts `+`/`~` in Debian
+  revisions (deb-version(7): `2+deb11u1` is a valid pkgrel).
+- **SigmaOS-aptitude**: resolve() no longer turns Keep/Hold on
+  uninstalled packages into Install actions (contradicted its own doc
+  and aptitude semantics — `aptitude hold foo` would have installed foo).
+- **SigmaOS-dpkg-architecture**: wildcard_match splits `<os>-<arch>`
+  patterns at the FIRST '-' — Debian arch names contain '-' themselves
+  (`any-kfreebsd-amd64`, `uclibc-linux-armel` were unmatchable).
+- Audited clean: SigmaOS-ar (audio recorder, not GNU ar), apt-utils,
+  apt-get parser, apt-show-source, apt-listchanges, apt-file,
+  apt-cache, apt-mark, apt-key, apt-sortpkgs, apt-ftparchive,
+  apt-show-versions, apt-mint, apt-daemon, apt-listbugs, apt-cdrom,
+  apt-transport-https/-tor, dpkg-md5sums, signstar (Arch signstar
+  protocol impl), bsd-star (scaffold-tier supervisor).
