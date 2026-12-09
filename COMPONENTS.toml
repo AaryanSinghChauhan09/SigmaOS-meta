@@ -46904,3 +46904,15 @@ inspirations = "dpkg-parsechangelog (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-parsechangelog", "sigmaos-dpkg-parsechangelog"]
+
+[[component]]
+name = "SigmaOS-debhelper"
+description = "debhelper-style dh_* sequencer for debian/rules (plan + overrides)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debhelper.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "debhelper / debhelper-sequence(7)"
+visibility = "public"
+depends_on = []
+provides = ["dh", "sigmaos-debhelper"]
