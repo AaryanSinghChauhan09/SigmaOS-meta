@@ -47563,7 +47563,7 @@ provides = ["sigmaos-equivs", "equivs"]
 
 [[component]]
 name = "SigmaOS-lintian"
-description = "lintian-inspired Debian source package policy checker (debian/control, deps, changelog)"
+description = "lintian-inspired Debian package policy checker — source dirs (debian/control, deps, changelog) and .deb binaries (control fields, file modes, paths, md5sums/conffiles)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lintian.git"
 engine = "packaging"
 category = "System"

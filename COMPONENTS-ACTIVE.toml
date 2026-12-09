@@ -2317,7 +2317,7 @@ provides = ["sigmaos-equivs", "equivs"]
 
 [[component]]
 name = "SigmaOS-lintian"
-description = "lintian-inspired Debian source package policy checker (debian/control, deps, changelog)"
+description = "lintian-inspired Debian package policy checker — source dirs (debian/control, deps, changelog) and .deb binaries (control fields, file modes, paths, md5sums/conffiles)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lintian.git"
 engine = "packaging"
 category = "system"
@@ -3042,3 +3042,51 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["quilt", "sigmaos-quilt"]
+
+[[component]]
+name = "SigmaOS-utmpdump"
+description = "utmp binary dump/replay (util-linux utmpdump)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-utmpdump.git"
+engine = "utmpdump"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["utmpdump"]
+
+[[component]]
+name = "SigmaOS-logger"
+description = "syslog client: /dev/log unix datagram + UDP 514"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logger.git"
+engine = "logger"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["logger"]
+
+[[component]]
+name = "SigmaOS-col"
+description = "filter reverse linefeeds/backspaces into overstrike columns"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-col.git"
+engine = "col"
+category = "text"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["col"]
+
+[[component]]
+name = "SigmaOS-last"
+description = "utmp session listing with durations and reboots"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-last.git"
+engine = "last"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["last"]
