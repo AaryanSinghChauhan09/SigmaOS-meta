@@ -48074,13 +48074,13 @@ note = "Local implementation complete (6 tests green, byte-identical vs dpkg-sca
 
 [[component]]
 name = "SigmaOS-mmdebstrap"
-description = "Prototype for planning Debian-compatible root filesystems and staging package source configuration."
+description = "Builds a Debian-compatible root filesystem by acquiring and installing a selected base package set."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mmdebstrap"
 engine = "package_manager"
 category = "Package Management"
 language = "rust"
-status = "planned"
+status = "in-progress"
 visibility = "public"
 depends_on = ["SigmaOS-apt", "SigmaOS-dpkg"]
 provides = ["mmdebstrap", "debian-chroot-bootstrap"]
-note = "Prototype only: validates inputs and stages config files; package acquisition, extraction, and installation remain open."
+note = "Native-architecture apt-get acquisition and dpkg unpack/configure are implemented; build, 9 unit tests, format, and lint checks pass, while end-to-end install verification, rollback, and cross-architecture support remain open."
