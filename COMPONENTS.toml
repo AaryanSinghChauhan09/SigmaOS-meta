@@ -47120,3 +47120,15 @@ inspirations = "dpkg-buildpackage (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-buildpackage", "sigmaos-dpkg-buildpackage"]
+
+[[component]]
+name = "SigmaOS-dpkg-checkbuilddeps"
+description = "dpkg-checkbuilddeps-compatible Build-Depends satisfiability checker"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-checkbuilddeps.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-checkbuilddeps (dpkg-dev)"
+visibility = "public"
+depends_on = []
+provides = ["dpkg-checkbuilddeps", "sigmaos-dpkg-checkbuilddeps"]
