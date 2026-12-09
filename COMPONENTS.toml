@@ -48032,3 +48032,16 @@ visibility = "public"
 depends_on = []
 provides = ["a2x", "sigmaos-a2x"]
 note = "Local implementation complete (6 tests green); GitHub repo creation rate-limited, push pending."
+
+[[component]]
+name = "SigmaOS-debclean"
+description = "debclean-compatible build-artifact cleaner: classifier (debhelper stamps/logs/substvars/files/.deb/.changes/.dsc/.buildinfo/.pc/diff.gz), dry-run plan, root-confined apply"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debclean.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "debclean (devscripts)"
+visibility = "private"
+depends_on = []
+provides = ["debclean", "sigmaos-debclean"]
+note = "Local implementation complete (7 tests green); GitHub repo creation rate-limited, push pending."
