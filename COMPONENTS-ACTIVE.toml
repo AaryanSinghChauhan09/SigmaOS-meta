@@ -2319,3 +2319,16 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["sigmaos-lintian", "lintian"]
+
+[[component]]
+name = "SigmaOS-dpkg-parsechangelog"
+description = "dpkg-parsechangelog-compatible Debian changelog parser (entries, trailer epoch, JSON/deb822)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-parsechangelog.git"
+engine = "packaging"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["dpkg-parsechangelog", "sigmaos-dpkg-parsechangelog"]
