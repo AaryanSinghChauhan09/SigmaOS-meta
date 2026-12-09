@@ -47557,3 +47557,15 @@ inspirations = "dpkg-trigger (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-trigger", "sigmaos-dpkg-trigger"]
+
+[[component]]
+name = "SigmaOS-update-alternatives"
+description = "update-alternatives-compatible symlink group manager (/etc/alternatives)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-update-alternatives.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "update-alternatives (dpkg)"
+visibility = "public"
+depends_on = []
+provides = ["update-alternatives", "sigmaos-update-alternatives"]
