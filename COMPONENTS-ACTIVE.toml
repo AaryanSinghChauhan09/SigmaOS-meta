@@ -2423,3 +2423,16 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-genbuildinfo", "sigmaos-dpkg-genbuildinfo"]
+
+[[component]]
+name = "SigmaOS-dpkg-gencontrol"
+description = "dpkg-gencontrol-compatible binary DEBIAN/control generator (substvars, dep quals, installed-size)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gencontrol.git"
+engine = "packaging"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["dpkg-gencontrol", "sigmaos-dpkg-gencontrol"]
