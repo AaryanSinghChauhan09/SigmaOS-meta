@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** Register SigmaOS-lintian (source package policy checker) (4 minutes ago)
-- **Working tree:** 2 uncommitted change(s)
+- **Last commit:** Register SigmaOS-dpkg-genchanges (37 seconds ago)
+- **Working tree:** clean
 
 ## Connection status
 
