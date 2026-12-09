@@ -47860,3 +47860,15 @@ inspirations = "dpkg-buildflags (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-buildflags", "sigmaos-dpkg-buildflags"]
+
+[[component]]
+name = "SigmaOS-dpkg-buildtree"
+description = "dpkg-buildtree-compatible build tree artifact cleaner"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildtree.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "dpkg-buildtree (dpkg)"
+visibility = "public"
+depends_on = []
+provides = ["dpkg-buildtree", "sigmaos-dpkg-buildtree"]

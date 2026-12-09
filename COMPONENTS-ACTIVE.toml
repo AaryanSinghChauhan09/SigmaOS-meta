@@ -2699,3 +2699,28 @@ visibility = "private"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-buildflags", "sigmaos-dpkg-buildflags"]
+
+[[component]]
+name = "SigmaOS-dpkg-repack"
+description = "dpkg-repack(1)-compatible repackager: installed package -> .deb archive"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-repack.git"
+engine = "dpkg-repack"
+category = "Package Management"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-dpkg-buildtree"
+description = "dpkg-buildtree-compatible build tree artifact cleaner"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildtree.git"
+engine = "system"
+category = "system"
+language = "rust"
+inspirations = "dpkg-buildtree (dpkg)"
+visibility = "private"
+canonical_branch = "main"
+depends_on = []
+provides = ["dpkg-buildtree", "sigmaos-dpkg-buildtree"]
