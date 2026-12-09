@@ -2626,3 +2626,76 @@ visibility = "private"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-mergechangelogs", "sigmaos-dpkg-mergechangelogs"]
+
+[[component]]
+name = "SigmaOS-pkg-config"
+description = "pkg-config-compatible .pc file query tool (--cflags/--libs/--modversion/--exists)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-config.git"
+engine = "pkg-config"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-tree"
+description = "tree(1)-compatible recursive directory listing"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tree.git"
+engine = "tree"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-cpio"
+description = "cpio(1)-compatible newc-format archive reader and writer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cpio.git"
+engine = "cpio"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-grep-dctrl"
+description = "grep-dctrl(1)-compatible Debian control-file search"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grep-dctrl.git"
+engine = "grep-dctrl"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-memtester"
+description = "memtester(8)-compatible memory test"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-memtester.git"
+engine = "memtester"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-dpkg-buildflags"
+description = "dpkg-buildflags-compatible build flags query/export tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildflags.git"
+engine = "system"
+category = "system"
+language = "rust"
+inspirations = "dpkg-buildflags (dpkg)"
+visibility = "private"
+canonical_branch = "main"
+depends_on = []
+provides = ["dpkg-buildflags", "sigmaos-dpkg-buildflags"]

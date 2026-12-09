@@ -47848,3 +47848,15 @@ inspirations = "dpkg-mergechangelogs (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-mergechangelogs", "sigmaos-dpkg-mergechangelogs"]
+
+[[component]]
+name = "SigmaOS-dpkg-buildflags"
+description = "dpkg-buildflags-compatible build flags query/export tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildflags.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "dpkg-buildflags (dpkg)"
+visibility = "public"
+depends_on = []
+provides = ["dpkg-buildflags", "sigmaos-dpkg-buildflags"]
