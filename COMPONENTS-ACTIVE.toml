@@ -3280,3 +3280,63 @@ inspirations = ["rev (Debian util-linux)"]
 visibility = "private"
 depends_on = []
 provides = ["rev"]
+
+[[component]]
+name = "SigmaOS-fmt"
+description = "SigmaOS SigmaOS-fmt component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fmt.git"
+engine = "fmt"
+category = "System Services"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-expand"
+description = "SigmaOS SigmaOS-expand component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-expand.git"
+engine = "expand"
+category = "System Services"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-unexpand"
+description = "SigmaOS SigmaOS-unexpand component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unexpand.git"
+engine = "unexpand"
+category = "System Services"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-tac"
+description = "tac — write each file to standard output, last line first"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tac.git"
+engine = "tac"
+category = "System Services"
+language = "rust"
+inspirations = ["tac (GNU coreutils / Debian coreutils)"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-nl"
+description = "SigmaOS SigmaOS-nl component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nl.git"
+engine = "nl"
+category = "System Services"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
