@@ -2868,3 +2868,28 @@ inspirations = ["GNU m4", "m4 (Debian m4)"]
 visibility = "private"
 depends_on = []
 provides = ["component"]
+
+[[component]]
+name = "SigmaOS-dosfstools"
+description = "dosfstools(1)-compatible mkfs.fat filesystem creator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dosfstools.git"
+engine = "dosfstools"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-mk-build-deps"
+description = "mk-build-deps(1)-compatible build-dependency installer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mk-build-deps.git"
+engine = "packaging"
+category = "system"
+language = "rust"
+inspirations = "mk-build-deps (debhelper)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["mk-build-deps", "sigmaos-mk-build-deps"]
