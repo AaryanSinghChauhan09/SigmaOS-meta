@@ -10658,6 +10658,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-alertmanager"
+inspirations = "Debian prometheus-alertmanager"
 description = "Scaffold stub Consolidated into SigmaOS-alerting (stub removal 2026-12-08)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alertmanager"
 engine = "debugging"
@@ -10798,6 +10799,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-amavisd"
+inspirations = "Debian amavisd-new"
 description = "GitHub description is a placeholder; component scope remains unclassified."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-amavisd"
 engine = "security_tool"
@@ -12767,6 +12769,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-awk"
+inspirations = "Debian mawk"
 description = "AWK interpreter: pattern-action rules, BEGIN/END, fields, arrays, regex match, C-style and for-in loops, print/printf with redirects."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-awk"
 engine = "system_tool"
@@ -18458,6 +18461,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-zfs"
+inspirations = "Debian zfsutils-linux"
 description = "ZFS dataset and snapshot manager — SigmaOS-native wrapper around zfs/zpool for datasets, snapshots, and rollback."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zfs"
 engine = "filesystem"
