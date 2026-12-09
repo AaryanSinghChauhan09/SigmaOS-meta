@@ -47947,3 +47947,16 @@ visibility = "public"
 depends_on = []
 provides = ["quilt", "sigmaos-quilt"]
 note = "Local implementation complete and verified against patch(1); GitHub repo creation rate-limited, push pending."
+
+[[component]]
+name = "SigmaOS-tasksel"
+description = "tasksel-compatible task selection over Debian-style .desc definitions"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tasksel.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "tasksel (Debian)"
+visibility = "public"
+depends_on = []
+provides = ["tasksel", "sigmaos-tasksel"]
+note = "Local implementation complete (9 tests green); GitHub repo creation rate-limited, push pending."

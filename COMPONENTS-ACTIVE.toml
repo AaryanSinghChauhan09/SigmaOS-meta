@@ -3090,3 +3090,16 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["last"]
+
+[[component]]
+name = "SigmaOS-tasksel"
+description = "tasksel-compatible task selection over Debian-style .desc definitions"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tasksel.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "tasksel (Debian)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["tasksel", "sigmaos-tasksel"]
