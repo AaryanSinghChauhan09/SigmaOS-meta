@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** Register SigmaOS-dpkg-gencontrol (2026-12-09)
+- **Last commit:** registry: Debian/Linux/kernel/desktop inspirations for ~310 more components (batch 9) (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
