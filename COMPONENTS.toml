@@ -47132,3 +47132,15 @@ inspirations = "dpkg-checkbuilddeps (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-checkbuilddeps", "sigmaos-dpkg-checkbuilddeps"]
+
+[[component]]
+name = "SigmaOS-dpkg-md5sums"
+description = "dpkg-md5sums-compatible DEBIAN/md5sums generator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-md5sums.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-md5sums (dpkg-dev)"
+visibility = "public"
+depends_on = []
+provides = ["dpkg-md5sums", "sigmaos-dpkg-md5sums"]
