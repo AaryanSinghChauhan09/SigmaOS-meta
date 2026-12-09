@@ -48071,3 +48071,16 @@ visibility = "private"
 depends_on = []
 provides = ["dpkg-scansources", "sigmaos-dpkg-scansources"]
 note = "Local implementation complete (6 tests green, byte-identical vs dpkg-scansources); GitHub repo creation rate-limited, push pending."
+
+[[component]]
+name = "SigmaOS-mmdebstrap"
+description = "Prototype for planning Debian-compatible root filesystems and staging package source configuration."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mmdebstrap"
+engine = "package_manager"
+category = "Package Management"
+language = "rust"
+status = "planned"
+visibility = "public"
+depends_on = ["SigmaOS-apt", "SigmaOS-dpkg"]
+provides = ["mmdebstrap", "debian-chroot-bootstrap"]
+note = "Prototype only: validates inputs and stages config files; package acquisition, extraction, and installation remain open."

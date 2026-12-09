@@ -242,7 +242,18 @@ def main():
 
         loc, nfiles, has_cargo, scripts, has_tests = impl_evidence(repo)
         origin = git(repo, "remote", "get-url", "origin") or "(no origin)"
-        dirty = len([l for l in git(repo, "status", "--porcelain").splitlines() if l.strip()])
+        dirty = len([
+            line
+            for line in git(
+                repo,
+                "status",
+                "--porcelain",
+                "--",
+                ".",
+                ":(exclude)AI-AGENT-STATUS.md",
+            ).splitlines()
+            if line.strip()
+        ])
         # Exclude commits that touch only this generated status file —
         # otherwise every status refresh leaves the repo permanently
         # "unpushed" and the file churns on each regeneration.
