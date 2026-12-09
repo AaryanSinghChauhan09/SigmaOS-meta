@@ -138,6 +138,26 @@ def debian_rules_for(repo, insp):
     return base
 
 
+def upstream_rules_for(repo, insp):
+    """Convention rules for repos inspired by upstream projects Debian
+    ships as-is (systemd, Linux kernel). Returns '' otherwise."""
+    low = insp.lower()
+    if "systemd" in low:
+        return (
+            "- systemd counterpart: follow unit-file conventions —\n"
+            "  `[Unit]`/`[Service]`/`[Install]` sections, `Type=`/`ExecStart=`\n"
+            "  semantics, `systemctl enable` vs `[Install]` WantedBy,\n"
+            "  journal logging, and tmpfiles.d/sysusers.d drop-ins.\n"
+        )
+    if "linux kernel" in low or low == "linux" or "kernel.org" in low:
+        return (
+            "- Linux kernel counterpart: follow kernel conventions —\n"
+            "  syscall ABI stability, `/proc`+`/sys` userspace ABI,\n"
+            "  LSM hook ordering, and module version/vermagic checks.\n"
+        )
+    return ""
+
+
 def impl_evidence(repo):
     src = os.path.join(repo, "src")
     loc = 0
@@ -232,7 +252,7 @@ def main():
             "  identity and record deliberate divergences in the wiki.\n"
             if insp_named else ""
         )
-        debian_rules = debian_rules_for(d, insp)
+        debian_rules = debian_rules_for(d, insp) or upstream_rules_for(d, insp)
 
         desc = comp.get("description") or manifest.get("description") or "(no description)"
         status = maturity.get("status") or comp.get("status") or "unknown"
