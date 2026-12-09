@@ -2561,3 +2561,16 @@ visibility = "private"
 canonical_branch = "main"
 depends_on = []
 provides = ["debian-distro-info", "sigmaos-debian-distro-info"]
+
+[[component]]
+name = "SigmaOS-dpkg-buildapi"
+description = "dpkg-buildapi-compatible dpkg build API level reporter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildapi.git"
+engine = "packaging"
+category = "system"
+language = "rust"
+inspirations = ["dpkg-buildapi (dpkg-dev)"]
+visibility = "private"
+canonical_branch = "main"
+depends_on = ["SigmaOS-dpkg-architecture"]
+provides = ["dpkg-buildapi", "sigmaos-dpkg-buildapi"]
