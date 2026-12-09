@@ -2436,3 +2436,16 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-gencontrol", "sigmaos-dpkg-gencontrol"]
+
+[[component]]
+name = "SigmaOS-dpkg-divert"
+description = "dpkg-divert-compatible file diversion database manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert.git"
+engine = "packaging"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["dpkg-divert", "sigmaos-dpkg-divert"]
