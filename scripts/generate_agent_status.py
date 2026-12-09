@@ -102,6 +102,17 @@ def main():
         if os.path.isfile(cand):
             reg_txt += open(cand, errors="replace").read()
     reg_names = set(re.findall(r'name\s*=\s*"(SigmaOS-[^"]+)"', reg_txt))
+    # Per-component open-source inspirations declared in the registry —
+    # authoritative over mined "Inspired by" doc lines.
+    reg_insp = {}
+    for block in re.findall(r'\[\[component\]\](.*?)(?=\[\[component\]\]|\Z)', reg_txt, re.S):
+        nm = re.search(r'name\s*=\s*"([^"]+)"', block)
+        im = re.search(r'inspirations\s*=\s*"([^"]*)"', block)
+        if nm and im:
+            v = im.group(1).strip()
+            # placeholder-ish registry values carry no real counterpart
+            if v not in ("", "None", "native linux tooling", "local component"):
+                reg_insp[nm.group(1)] = v
 
     dirs = sorted(d for d in os.listdir(root) if d.startswith("SigmaOS-") and os.path.isdir(os.path.join(root, d)))
     if args.only:
@@ -133,7 +144,14 @@ def main():
         else:
             impl = "No source files detected (meta/docs only)"
 
-        insp = inspiration(repo)
+        insp = reg_insp.get(d) or inspiration(repo)
+        insp_named = insp != "SigmaOS fleet conventions (distro-grade engineering discipline)"
+        insp_rules = (
+            "- Study the named open-source counterpart(s) for interface,\n"
+            "  edge-case, and packaging conventions; adopt what fits SigmaOS\n"
+            "  identity and record deliberate divergences in the wiki.\n"
+            if insp_named else ""
+        )
         desc = comp.get("description") or manifest.get("description") or "(no description)"
         status = maturity.get("status") or comp.get("status") or "unknown"
         lang = comp.get("language") or ("rust" if has_cargo else "shell")
@@ -172,7 +190,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## AI agent rules for future development
 
 Inspired by: {insp}
-
+{insp_rules}
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
