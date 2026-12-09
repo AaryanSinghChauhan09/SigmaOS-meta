@@ -2993,3 +2993,52 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["apt-cacher", "sigmaos-apt-cacher"]
+
+[[component]]
+name = "SigmaOS-findmnt"
+description = "findmnt(1)-compatible mount table tree lister"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-findmnt.git"
+engine = "findmnt"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-sensors"
+description = "sensors(1)-compatible hwmon sensor reader"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sensors.git"
+engine = "lm-sensors"
+category = "Hardware"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-sfdisk"
+description = "sfdisk(8)-compatible partition table tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sfdisk.git"
+engine = "util-linux"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-quilt"
+description = "quilt-compatible patch-series stack manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-quilt.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "quilt (Debian)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["quilt", "sigmaos-quilt"]

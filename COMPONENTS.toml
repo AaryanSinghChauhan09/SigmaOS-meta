@@ -47934,3 +47934,16 @@ visibility = "public"
 depends_on = []
 provides = ["apt-cacher", "sigmaos-apt-cacher"]
 note = "Local implementation complete; GitHub repo creation rate-limited, push pending."
+
+[[component]]
+name = "SigmaOS-quilt"
+description = "quilt-compatible patch-series stack manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-quilt.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "quilt (Debian)"
+visibility = "public"
+depends_on = []
+provides = ["quilt", "sigmaos-quilt"]
+note = "Local implementation complete and verified against patch(1); GitHub repo creation rate-limited, push pending."
