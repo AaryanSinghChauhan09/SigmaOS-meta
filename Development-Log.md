@@ -107,3 +107,34 @@
 - Audited clean: SigmaOS-kernel-debian (boot-params config only),
   SigmaOS-debian-compat (multiarch triples, linker paths, SONAME map,
   ldconfig snippets all verified against real Debian values).
+
+## Debian-adjacent sweep 2: dpkg-source, checkupdates, daemon-apt, update-manager
+
+- **SigmaOS-dpkg-source**: verified against /usr/bin/dpkg-source on
+  real quilt+native test packages. Fixed: epoch kept in artifact
+  filenames (`pkge_1:2.0-1.dsc`) — real strips it everywhere except
+  Version: (`pkge_2.0-1.dsc`, `pkge_2.0.orig.tar.gz`); quilt debian
+  tarball named `-debian.tar.xz` instead of `.debian.tar.xz`; member
+  paths `./debian/...` instead of `debian/...`; orig-tarball needle
+  included epoch so epoch'd packages could never match; orig search
+  now prefers parent dir (real behavior); src_dir canonicalized so
+  `-b .` resolves parent lookups. .dsc output now field-identical to
+  real (incl. Package-List — confirmed real .dsc DOES carry it).
+- **SigmaOS-checkupdates**: `[[ -f "$TMPDIR/sync/"*.db ]]` never globs
+  inside [[ ]] — fallback path always reported "up to date".
+  compgen -G now gates it; -u/--unrequired wired to explicit-install
+  filtering.
+- **SigmaOS-daemon-apt**: uid gate `uid != 0 && uid > 10000` denied
+  legitimate high-uid users while allowing system uids 1-999 to submit
+  package mutations; now denies non-root <=999 (SYS_UID_MAX boundary).
+- **SigmaOS-update-manager**: pacman -Qu/checkupdates emit
+  `name old -> new` but parser took the 3rd whitespace token — every
+  update's new_version was literally "->". parse_upgrade_line splits on
+  " -> "; backend chain checkupdates → pacman -Qu → pacman
+  checkupdates (sigpkg bridge). install_{safety,security,all} now
+  return successes, not attempts.
+- **SigmaOS-update-notifier**: audited clean (apt/pacman/dnf parsers
+  match real output formats, dedup state correct).
+- Registry entries gdebi/captain/aptitude-states/dpkg-compat/
+  mintupdate/software-updater have no GitHub repos (consolidated
+  placeholders) — nothing to audit.
