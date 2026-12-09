@@ -47092,3 +47092,15 @@ inspirations = "Debian debhelper"
 visibility = "public"
 depends_on = []
 provides = ["dh", "sigmaos-debhelper"]
+
+[[component]]
+name = "SigmaOS-dpkg-source"
+description = "dpkg-source-compatible source package builder (.dsc + tar.xz, 3.0 native/quilt)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-source.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-source (dpkg-dev)"
+visibility = "public"
+depends_on = []
+provides = ["dpkg-source", "sigmaos-dpkg-source"]
