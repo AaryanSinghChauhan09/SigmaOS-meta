@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** generator: use commit date instead of relative time (stable status files) (2026-12-09)
+- **Last commit:** Register SigmaOS-dpkg-gencontrol (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
