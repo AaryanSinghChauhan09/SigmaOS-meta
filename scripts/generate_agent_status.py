@@ -183,7 +183,18 @@ def main():
         loc, nfiles, has_cargo, scripts, has_tests = impl_evidence(repo)
         origin = git(repo, "remote", "get-url", "origin") or "(no origin)"
         dirty = len([l for l in git(repo, "status", "--porcelain").splitlines() if l.strip()])
-        unpushed = len([l for l in git(repo, "log", "--oneline", "@{u}..HEAD").splitlines() if l.strip()])
+        # Exclude commits that touch only this generated status file —
+        # otherwise every status refresh leaves the repo permanently
+        # "unpushed" and the file churns on each regeneration.
+        try:
+            unpushed = int(
+                git(
+                    repo, "rev-list", "--count", "@{u}..HEAD", "--",
+                    ".", ":(exclude)AI-AGENT-STATUS.md",
+                )
+            )
+        except ValueError:
+            unpushed = 0
         last_subj = git(repo, "log", "-1", "--format=%s (%cs)")
         interconnect = os.path.exists(os.path.join(repo, "tools-sigmaos.sh"))
         workflows = len([f for f in os.listdir(os.path.join(repo, ".github/workflows")) if f.endswith((".yml", ".yaml"))]) if os.path.isdir(os.path.join(repo, ".github/workflows")) else 0
