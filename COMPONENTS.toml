@@ -47593,3 +47593,15 @@ inspirations = "dpkg-realpath (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-realpath", "sigmaos-dpkg-realpath"]
+
+[[component]]
+name = "SigmaOS-dpkg-vendor"
+description = "dpkg-vendor-compatible Debian vendor identification tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-vendor.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-vendor (dpkg-dev)"
+visibility = "public"
+depends_on = ["SigmaOS-dpkg-scan"]
+provides = ["dpkg-vendor", "sigmaos-dpkg-vendor"]

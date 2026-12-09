@@ -2522,3 +2522,16 @@ visibility = "private"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-realpath", "sigmaos-dpkg-realpath"]
+
+[[component]]
+name = "SigmaOS-dpkg-vendor"
+description = "dpkg-vendor-compatible Debian vendor identification tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-vendor.git"
+engine = "packaging"
+category = "system"
+language = "rust"
+inspirations = ["dpkg-vendor (dpkg-dev)"]
+visibility = "private"
+canonical_branch = "main"
+depends_on = ["SigmaOS-dpkg-scan"]
+provides = ["dpkg-vendor", "sigmaos-dpkg-vendor"]
