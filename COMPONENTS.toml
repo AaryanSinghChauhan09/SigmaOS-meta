@@ -47617,3 +47617,15 @@ inspirations = "dpkg-distaddfile (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-distaddfile", "sigmaos-dpkg-distaddfile"]
+
+[[component]]
+name = "SigmaOS-debian-distro-info"
+description = "debian-distro-info-compatible Debian release database query tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-distro-info.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "debian-distro-info (distro-info-data)"
+visibility = "public"
+depends_on = []
+provides = ["debian-distro-info", "sigmaos-debian-distro-info"]
