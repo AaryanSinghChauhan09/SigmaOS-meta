@@ -161,3 +161,36 @@
 - **SigmaOS-dnf / zypper / rpm-ostree**: audited — zypper and
   rpm-ostree are thin correct wrappers; aur-helper/kernel updater
   already pass --noconfirm.
+
+## Debian-adjacent periphery + state-machine sweep (continued)
+
+- **SigmaOS-system-locale**: `set()` replaced only the first occurrence
+  of a locale key — a stale later `LANG=...` duplicate survived and,
+  since shell sourcing applies the last assignment, silently overrode
+  the written value. Duplicates now dropped (update-locale's
+  single-assignment invariant). +1 AAA test.
+- **SigmaOS-software-manager**: archived/consolidated into
+  SigmaOS-app-manager — local fix reverted, canonical component audited
+  clean instead.
+- **SigmaOS-upgrade-legacy**: `Version::parse` reduced years >99 mod
+  100, so "2100.01" became year 0 (invalid, silently CleanInstall).
+  Rejected now; plan() doc corrected (home dir, not state root).
+- **SigmaOS-drivers**: `probe_all()` only skipped Active devices, so a
+  device detached via `unbind()` (Inactive) was silently re-probed and
+  re-attached on the next cycle — unbind() was useless. Only
+  Discovered/Failed devices are probed now. `unbind()` also cleared
+  device state even when no registered driver matched the recorded
+  name; now returns Unsupported. +1 AAA test.
+- **SigmaOS-display-manager**: session ids used second-resolution
+  unix timestamps — two sessions in the same second collided and
+  add_session silently overwrote one. Ids now nanosecond-resolution.
+  save() wrote config non-atomically; now tmp+rename.
+- **SigmaOS-power-manager**: `execute_pending()` ignored
+  PendingAction.confirmed — a destructive action awaiting UI
+  confirmation (e.g. Shutdown) would still execute. Unconfirmed
+  actions now stay queued. +1 AAA test.
+- **Audited clean**: SigmaOS-app-manager (canonical software-manager
+  successor), SigmaOS-plymouth (generic Plan scaffold),
+  SigmaOS-configurator (Omarchy-derived install script), SigmaOS-ISO
+  installer (archiso/autoinstall, no debian-installer code paths),
+  SigmaOS-mirror (repo mirroring, not netselect).
