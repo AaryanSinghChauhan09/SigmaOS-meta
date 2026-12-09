@@ -47104,3 +47104,15 @@ inspirations = "dpkg-source (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-source", "sigmaos-dpkg-source"]
+
+[[component]]
+name = "SigmaOS-dpkg-buildpackage"
+description = "dpkg-buildpackage-compatible Debian package build orchestrator (-b/-S/-A/-B)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildpackage.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-buildpackage (dpkg-dev)"
+visibility = "public"
+depends_on = []
+provides = ["dpkg-buildpackage", "sigmaos-dpkg-buildpackage"]
