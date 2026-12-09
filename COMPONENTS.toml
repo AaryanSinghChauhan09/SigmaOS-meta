@@ -48058,3 +48058,16 @@ visibility = "private"
 depends_on = []
 provides = ["dpkg-scanpackages", "sigmaos-dpkg-scanpackages"]
 note = "Local implementation complete (6 tests green, byte-identical vs dpkg-scanpackages); GitHub repo creation rate-limited, push pending."
+
+[[component]]
+name = "SigmaOS-dpkg-scansources"
+description = "dpkg-scansources-compatible Sources index generator: .dsc parsing, Source->Package rename, Directory/checksum synthesis (verified byte-identical vs dpkg 1.22)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scansources.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "dpkg-scansources (dpkg-dev)"
+visibility = "private"
+depends_on = []
+provides = ["dpkg-scansources", "sigmaos-dpkg-scansources"]
+note = "Local implementation complete (6 tests green, byte-identical vs dpkg-scansources); GitHub repo creation rate-limited, push pending."
