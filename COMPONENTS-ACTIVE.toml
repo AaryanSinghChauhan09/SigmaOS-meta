@@ -2772,3 +2772,15 @@ inspirations = ["rpm2cpio (rpm)", "cpio (Debian cpio)"]
 visibility = "private"
 depends_on = []
 provides = ["component"]
+
+[[component]]
+name = "SigmaOS-ed"
+description = "ed(1)-compatible line editor"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ed.git"
+engine = "ed"
+category = "Text Editors"
+language = "rust"
+inspirations = ["ed (Debian ed)", "GNU ed"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
