@@ -214,11 +214,17 @@ def main():
     reg_insp = {}
     for block in re.findall(r'\[\[component\]\](.*?)(?=\[\[component\]\]|\Z)', reg_txt, re.S):
         nm = re.search(r'name\s*=\s*"([^"]+)"', block)
-        im = re.search(r'inspirations\s*=\s*"([^"]*)"', block)
+        # inspirations may be a string ("Debian foo") or an array
+        # (["Debian foo", "bar"]); take the first quoted value.
+        im = re.search(
+            r'inspirations\s*=\s*(?:"([^"]*)"|\[([^\]]*)\])', block
+        )
         if nm and im:
-            v = im.group(1).strip()
+            raw = im.group(1) if im.group(1) is not None else im.group(2) or ""
+            qm = re.search(r'"([^"]*)"', raw)
+            v = (qm.group(1) if qm else raw).strip()
             # placeholder-ish registry values carry no real counterpart
-            if v not in ("", "None", "native linux tooling", "local component"):
+            if v not in ("", "None", "native", "native linux tooling", "local component"):
                 reg_insp[nm.group(1)] = v
 
     dirs = sorted(d for d in os.listdir(root) if d.startswith("SigmaOS-") and os.path.isdir(os.path.join(root, d)))

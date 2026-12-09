@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** registry: add SigmaOS-dpkg-buildflags (dpkg-buildflags port) (2026-12-09)
-- **Working tree:** 2 uncommitted change(s)
+- **Last commit:** Fix registry validator for current COMPONENTS.toml schema; truthful inspirations (2026-12-09)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
