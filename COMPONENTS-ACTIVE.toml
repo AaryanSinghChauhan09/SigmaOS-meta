@@ -2784,3 +2784,15 @@ inspirations = ["ed (Debian ed)", "GNU ed"]
 visibility = "private"
 depends_on = []
 provides = ["component"]
+
+[[component]]
+name = "SigmaOS-logsave"
+description = "logsave(1)-compatible command output logger (log + typescript)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logsave.git"
+engine = "logsave"
+category = "System Utilities"
+language = "rust"
+inspirations = ["logsave (e2fsprogs)"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
