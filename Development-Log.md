@@ -138,3 +138,26 @@
 - Registry entries gdebi/captain/aptitude-states/dpkg-compat/
   mintupdate/software-updater have no GitHub repos (consolidated
   placeholders) — nothing to audit.
+
+## Packaging-fidelity sweep: dnf, packages-tools, packages-kit, rpm suite
+
+- **SigmaOS-dnf**: install/remove/update ran without `-y` — `.output()`
+  gives dnf no TTY so the confirm prompt hit EOF and transactions
+  aborted, while upgrade/autoremove already passed `-y`. All mutating
+  ops now non-interactive.
+- **SigmaOS-packages-tools** (.deb control parser): `line.trim()`
+  destroyed deb822 continuation lines — multiline Description bodies
+  and wrapped Depends fields were dropped. Now accumulates
+  continuations properly. InstallPlan treated each Depends entry as a
+  literal name — `foo | bar` became package "foo | bar", `baz:any`
+  never matched installed `baz`. dep_satisfied now implements
+  deb-control(5): any `|` alternative counts, `:any`/`:native`/
+  `(>= v)`/`[arch]` stripped. +3 AAA tests.
+- **SigmaOS-packages-kit**: Version::cmp used String::cmp — `1.10 <
+  1.9`, no `~` ordering, punctuation-before-letters inversion. Ported
+  the dpkg-verified verrevcmp (numeric runs, tilde-first, letters <
+  punctuation). Test cases verified against `dpkg
+  --compare-versions`.
+- **SigmaOS-dnf / zypper / rpm-ostree**: audited — zypper and
+  rpm-ostree are thin correct wrappers; aur-helper/kernel updater
+  already pass --noconfirm.
