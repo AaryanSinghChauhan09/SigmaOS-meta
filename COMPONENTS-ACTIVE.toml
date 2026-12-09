@@ -2397,3 +2397,16 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-md5sums", "sigmaos-dpkg-md5sums"]
+
+[[component]]
+name = "SigmaOS-dpkg-architecture"
+description = "dpkg-architecture-compatible Debian architecture variable tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture.git"
+engine = "packaging"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["dpkg-architecture", "sigmaos-dpkg-architecture"]

@@ -47144,3 +47144,15 @@ inspirations = "dpkg-md5sums (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-md5sums", "sigmaos-dpkg-md5sums"]
+
+[[component]]
+name = "SigmaOS-dpkg-architecture"
+description = "dpkg-architecture-compatible Debian architecture variable tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-architecture (dpkg-dev)"
+visibility = "public"
+depends_on = []
+provides = ["dpkg-architecture", "sigmaos-dpkg-architecture"]
