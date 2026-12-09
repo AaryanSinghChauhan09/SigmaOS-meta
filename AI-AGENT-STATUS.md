@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** Register SigmaOS-dpkg-genbuildinfo (55 seconds ago)
+- **Last commit:** registry: inspirations for well-known OSS names + archlinux/bsd families (batch 7, ~240 entries) (2 minutes ago)
 - **Working tree:** clean
 
 ## Connection status
