@@ -2293,3 +2293,16 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-scanbinaries", "dpkg-scanpackages", "sigmaos-dpkg-scan"]
+
+[[component]]
+name = "SigmaOS-equivs"
+description = "equivs-style metapackage .deb builder from control files (ar/tar/gzip writer)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-equivs.git"
+engine = "packaging"
+category = "system"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["sigmaos-equivs", "equivs"]
