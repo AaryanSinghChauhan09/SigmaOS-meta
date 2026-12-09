@@ -47243,3 +47243,15 @@ inspirations = "dpkg-architecture (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-architecture", "sigmaos-dpkg-architecture"]
+
+[[component]]
+name = "SigmaOS-dpkg-genbuildinfo"
+description = "dpkg-genbuildinfo-compatible .buildinfo generator (checksums, tainted-by, installed build-deps)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuildinfo.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-genbuildinfo (dpkg-dev)"
+visibility = "public"
+depends_on = []
+provides = ["dpkg-genbuildinfo", "sigmaos-dpkg-genbuildinfo"]
