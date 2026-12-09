@@ -47605,3 +47605,15 @@ inspirations = "dpkg-vendor (dpkg-dev)"
 visibility = "public"
 depends_on = ["SigmaOS-dpkg-scan"]
 provides = ["dpkg-vendor", "sigmaos-dpkg-vendor"]
+
+[[component]]
+name = "SigmaOS-dpkg-distaddfile"
+description = "dpkg-distaddfile-compatible debian/files dist-list entry manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-distaddfile.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-distaddfile (dpkg-dev)"
+visibility = "public"
+depends_on = []
+provides = ["dpkg-distaddfile", "sigmaos-dpkg-distaddfile"]
