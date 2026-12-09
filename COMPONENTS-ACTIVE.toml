@@ -2980,3 +2980,16 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["checkinstall", "sigmaos-checkinstall"]
+
+[[component]]
+name = "SigmaOS-apt-cacher"
+description = "apt-cacher(8)-compatible configuration model"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "apt-cacher (Debian)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["apt-cacher", "sigmaos-apt-cacher"]
