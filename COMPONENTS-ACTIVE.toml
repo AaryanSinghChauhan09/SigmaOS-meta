@@ -2736,3 +2736,39 @@ inspirations = ["pwgen (Debian pwgen)"]
 visibility = "private"
 depends_on = []
 provides = ["component"]
+
+[[component]]
+name = "SigmaOS-finger"
+description = "finger(1)-compatible user information tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-finger.git"
+engine = "SigmaOS-finger"
+category = "System Utilities"
+language = "rust"
+inspirations = ["finger (Debian finger)"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-eject"
+description = "eject(1)-compatible removable media eject/lock tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-eject.git"
+engine = "SigmaOS-eject"
+category = "System Utilities"
+language = "rust"
+inspirations = ["eject (Debian eject)"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-rpm2cpio"
+description = "rpm2cpio(1)-compatible RPM-to-cpio extractor"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rpm2cpio.git"
+engine = "SigmaOS-rpm2cpio"
+category = "System Utilities"
+language = "rust"
+inspirations = ["rpm2cpio (rpm)", "cpio (Debian cpio)"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
