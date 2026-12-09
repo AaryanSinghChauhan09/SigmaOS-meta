@@ -71,10 +71,14 @@ def inspiration(repo):
 
 def debian_rules_for(repo, insp):
     """Per-family Debian conventions for repos whose inspiration names a
-    Debian package. Returns '' for non-Debian inspirations."""
-    if "Debian" not in insp:
-        return ""
+    Debian package or whose name marks a Debian-compatible tool.
+    Returns '' for unrelated inspirations."""
     name = repo.lower()
+    low = insp.lower()
+    insp_deb = any(t in low for t in ("debian", "dpkg", "apt", "debhelper", "lintian"))
+    name_deb = name.startswith(("sigmaos-apt", "sigmaos-dpkg", "sigmaos-deb", "sigmaos-lintian")) and "sigmaos-debug" not in name
+    if not (insp_deb or name_deb):
+        return ""
     base = (
         "- Debian counterpart: follow Debian packaging and policy\n"
         "  conventions where applicable — maintainer-script ordering\n"
@@ -93,6 +97,18 @@ def debian_rules_for(repo, insp):
             "- dpkg family: mirror `/var/lib/dpkg/{status,info,alternatives,diversions,triggers}`\n"
             "  layout, deb822 stanza parsing, conffile md5 semantics, and\n"
             "  maintainer-script argument conventions (\\$1 = phase).\n"
+        )
+    if "deb-systemd" in name or "deb-systemd" in low:
+        return base + (
+            "- deb-systemd family: honor `policy-rc.d` exit-101\n"
+            "  semantics, `/var/lib/dpkg/info/*.list` state files, and\n"
+            "  maintainer-script `deb-systemd-invoke` argv conventions.\n"
+        )
+    if "debconf" in name or "debconf" in low:
+        return base + (
+            "- debconf family: follow the debconf database layout\n"
+            "  (`/var/cache/debconf`), template/question/choice types,\n"
+            "  and preseed (`d-i`/`preseed/late_command`) semantics.\n"
         )
     if any(k in name for k in ("debootstrap", "subiquity", "debian-installer", "live-", "calamares")):
         return base + (
