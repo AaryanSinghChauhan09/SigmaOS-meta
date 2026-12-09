@@ -46856,3 +46856,15 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dialog", "whiptail", "sigmaos-dialog"]
+
+[[component]]
+name = "SigmaOS-dpkg-scan"
+description = "dpkg-scanpackages/dpkg-scanbinaries: Packages/Sources index generation from .deb/.dsc with checksum verification"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scan.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-dev (Debian)"
+visibility = "public"
+depends_on = []
+provides = ["dpkg-scanbinaries", "dpkg-scanpackages", "sigmaos-dpkg-scan"]
