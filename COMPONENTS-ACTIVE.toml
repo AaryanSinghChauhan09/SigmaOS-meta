@@ -2796,3 +2796,15 @@ inspirations = ["logsave (e2fsprogs)"]
 visibility = "private"
 depends_on = []
 provides = ["component"]
+
+[[component]]
+name = "SigmaOS-unzip"
+description = "unzip(1)-compatible ZIP archive extractor"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unzip.git"
+engine = "unzip"
+category = "File Utilities"
+language = "rust"
+inspirations = ["unzip (Debian unzip)", "Info-ZIP"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
