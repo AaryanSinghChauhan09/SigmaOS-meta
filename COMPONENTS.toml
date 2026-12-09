@@ -47824,3 +47824,15 @@ inspirations = "deb-systemd-invoke (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["deb-systemd-invoke", "sigmaos-deb-systemd-invoke"]
+
+[[component]]
+name = "SigmaOS-dpkg-maintscript-helper"
+description = "dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-maintscript-helper.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "dpkg-maintscript-helper (dpkg)"
+visibility = "public"
+depends_on = []
+provides = ["dpkg-maintscript-helper", "sigmaos-dpkg-maintscript-helper"]
