@@ -47896,3 +47896,15 @@ inspirations = "apt-rdepends (apt)"
 visibility = "public"
 depends_on = []
 provides = ["apt-rdepends", "sigmaos-apt-rdepends"]
+
+[[component]]
+name = "SigmaOS-debtags"
+description = "debtags(1)-compatible package tag database"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debtags.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "debtags (Debian)"
+visibility = "public"
+depends_on = []
+provides = ["debtags", "sigmaos-debtags"]
