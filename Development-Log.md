@@ -78,3 +78,32 @@
   apt-show-versions, apt-mint, apt-daemon, apt-listbugs, apt-cdrom,
   apt-transport-https/-tor, dpkg-md5sums, signstar (Arch signstar
   protocol impl), bsd-star (scaffold-tier supervisor).
+
+## Debian-adjacent suite: app-runner, debtap, pacdiff, linux-debian
+
+- **SigmaOS-debian-app-runner**: BwrapSpec Wayland bind hardcoded
+  `/run/user/1000` as the in-chroot destination — broke the socket for
+  every uid != 1000. Guest path now derives from the XDG_RUNTIME_DIR
+  basename (the uid). +1 AAA test.
+- **SigmaOS-debtap**: six fixes — `pql()` fallback recursed into
+  itself (infinite loop, now `pacman -Qq`); dep parsing split on commas
+  but pacman `Depends On`/`Required By` are space-separated with
+  `>=ver` constraints (only first dep seen, versioned names failed
+  installed checks) — new dep_tokens() handles both; `Required By:
+  None` leaked through as a package; cmd_circular mutated state inside
+  a pipeline subshell so findings never propagated (process
+  substitution now); dep_count `|| echo 0` produced "0\n0"; orphans
+  claimed to skip essential packages but didn't.
+- **SigmaOS-pacdiff**: `-o/--overwrite` and `-b/--backup` were parsed
+  but never consulted — non-interactive modes now map to real pacdiff
+  semantics (backup+replace vs plain replace); removed dead
+  find_pac_files helper with unparenthesized `-o`.
+- **SigmaOS-linux-debian**: DebSection enum covered only 19 of the
+  real archive sections — expanded to the full set (doc, x11, mail,
+  perl, python, ruby, java, kernel, libdevel, metapackages, gnu-r,
+  task-devel, vcs, tex, ...). to_control_file field order corrected to
+  dpkg-gencontrol's binary control layout (Section/Priority after
+  Description).
+- Audited clean: SigmaOS-kernel-debian (boot-params config only),
+  SigmaOS-debian-compat (multiarch triples, linker paths, SONAME map,
+  ldconfig snippets all verified against real Debian values).
