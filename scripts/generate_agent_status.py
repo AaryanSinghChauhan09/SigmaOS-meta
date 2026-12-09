@@ -152,6 +152,13 @@ def main():
             "  identity and record deliberate divergences in the wiki.\n"
             if insp_named else ""
         )
+        debian_rules = (
+            "- Debian counterpart: follow Debian packaging and policy\n"
+            "  conventions where applicable — maintainer-script ordering\n"
+            "  (preinst/postinst/prerm/postrm), conffile handling,\n"
+            "  menu/doc registration, and clean upgrade/downgrade paths.\n"
+            if "Debian" in insp else ""
+        )
         desc = comp.get("description") or manifest.get("description") or "(no description)"
         status = maturity.get("status") or comp.get("status") or "unknown"
         lang = comp.get("language") or ("rust" if has_cargo else "shell")
@@ -190,8 +197,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## AI agent rules for future development
 
 Inspired by: {insp}
-{insp_rules}
-Fleet-wide rules (apply to every change in this repo):
+{insp_rules}{debian_rules}Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
   GPL-3.0-or-later; SigmaOS identity.
