@@ -16718,7 +16718,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-initramfs"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS initramfs component following standard Linux initramfs conventions."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs"
 engine = "boot"
 category = "Boot"
