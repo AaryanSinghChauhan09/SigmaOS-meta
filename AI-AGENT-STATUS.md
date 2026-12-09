@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** registry: sync inspirations into COMPONENTS-ACTIVE.toml (182 entries, array-form handled) (2026-12-09)
-- **Working tree:** clean
+- **Last commit:** Register SigmaOS-update-alternatives (2026-12-09)
+- **Working tree:** 3 uncommitted change(s)
 
 ## Connection status
 

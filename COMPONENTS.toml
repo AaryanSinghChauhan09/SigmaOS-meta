@@ -47569,3 +47569,15 @@ inspirations = "update-alternatives (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["update-alternatives", "sigmaos-update-alternatives"]
+
+[[component]]
+name = "SigmaOS-dpkg-name"
+description = "dpkg-name-compatible .deb/.udeb renamer to the underscores convention"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-name.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-name (dpkg-dev)"
+visibility = "public"
+depends_on = ["SigmaOS-dpkg-scan", "SigmaOS-dpkg-architecture"]
+provides = ["dpkg-name", "sigmaos-dpkg-name"]
