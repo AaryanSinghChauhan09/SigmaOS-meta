@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** registry: inspirations for well-known OSS names + archlinux/bsd families (batch 7, ~240 entries) (2 minutes ago)
+- **Last commit:** generator: use commit date instead of relative time (stable status files) (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
