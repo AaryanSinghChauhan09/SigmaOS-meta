@@ -3168,3 +3168,64 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dget", "sigmaos-dget"]
+
+[[component]]
+name = "SigmaOS-colcrt"
+description = "util-linux colcrt text filter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-colcrt.git"
+engine = "rust"
+category = "text"
+language = "rust"
+inspirations = ["colcrt (Debian util-linux)"]
+visibility = "private"
+depends_on = []
+provides = ["colcrt"]
+
+[[component]]
+name = "SigmaOS-colrm"
+description = "util-linux colrm text filter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-colrm.git"
+engine = "rust"
+category = "text"
+language = "rust"
+inspirations = ["colrm (Debian util-linux)"]
+visibility = "private"
+depends_on = []
+provides = ["colrm"]
+
+[[component]]
+name = "SigmaOS-ul"
+description = "util-linux ul text filter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ul.git"
+engine = "rust"
+category = "text"
+language = "rust"
+inspirations = ["ul (Debian util-linux)"]
+visibility = "private"
+depends_on = []
+provides = ["ul"]
+
+[[component]]
+name = "SigmaOS-look"
+description = "util-linux look text filter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-look.git"
+engine = "rust"
+category = "text"
+language = "rust"
+inspirations = ["look (Debian bsdextrautils)"]
+visibility = "private"
+depends_on = []
+provides = ["look"]
+
+[[component]]
+name = "SigmaOS-a2x"
+description = "a2x-compatible asciidoc toolchain driver: backend registry, attribute model, argv construction"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-a2x.git"
+engine = "docs"
+category = "Documentation"
+language = "rust"
+inspirations = "a2x (asciidoc)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["a2x", "sigmaos-a2x"]

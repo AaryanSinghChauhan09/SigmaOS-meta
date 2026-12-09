@@ -48019,3 +48019,16 @@ visibility = "public"
 depends_on = []
 provides = ["dget", "sigmaos-dget"]
 note = "Local implementation complete (8 tests green); GitHub repo creation rate-limited, push pending."
+
+[[component]]
+name = "SigmaOS-a2x"
+description = "a2x-compatible asciidoc toolchain driver: backend registry, attribute model, argv construction"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-a2x.git"
+engine = "docs"
+category = "Documentation"
+language = "rust"
+inspirations = "a2x (asciidoc)"
+visibility = "public"
+depends_on = []
+provides = ["a2x", "sigmaos-a2x"]
+note = "Local implementation complete (6 tests green); GitHub repo creation rate-limited, push pending."
