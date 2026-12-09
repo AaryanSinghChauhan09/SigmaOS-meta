@@ -2188,7 +2188,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-mintnanny"
-description = "Backend-dispatch CLI for Mint welcome/nanny onboarding tools"
+description = "Parental-controls model — content filtering, time limits, usage tracking"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mintnanny"
 engine = "common_lib"
 category = "Developer Tools"
@@ -2271,7 +2271,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-mac"
-description = "Backend-dispatch CLI for macOS-style integration (osascript/open/defaults/pbcopy/pbpaste)"
+description = "macOS-style integration — defaults plist, URL schemes, pasteboard, osascript"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mac"
 engine = "common_lib"
 category = "Developer Tools"
@@ -2563,7 +2563,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-text-converter"
-description = "Backend-dispatch CLI for document conversion (pandoc/libreoffice/enscript)"
+description = "Text converter — charset registry, UTF-16/32 codecs, markup convert"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-text-converter"
 engine = "common_lib"
 category = "Developer Tools"
@@ -2702,7 +2702,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-volume-manager"
-description = "Backend-dispatch CLI for LVM/device-mapper volumes (lvs/pvs/vgs/dmsetup)"
+description = "LVM model — PV/VG/LV metadata, allocation, thin pools"
 note = "Consolidated into SigmaOS-sound"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-volume-manager"
 engine = "sysadmin"
@@ -2726,7 +2726,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-software-center"
-description = "Backend-dispatch CLI for software centers (mintinstall/gnome-software/packagekit)"
+description = "Package catalog model — .desktop/AppStream parsing, search"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-software-center"
 engine = "software_manager"
 category = "Package Management"
@@ -3293,7 +3293,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-startup-manager"
-description = "Backend-dispatch CLI for service startup management (systemctl/rc-service)"
+description = "Startup manager — boot/startup application inventory plus dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-startup-manager"
 engine = "sysadmin"
 category = "System Services"
@@ -3673,7 +3673,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-tmp-configs"
-description = "Backend-dispatch CLI for tmpfiles.d management (systemd-tmpfiles)"
+description = "systemd-tmpfiles.d model — rule types, age specs, expiry/removal"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tmp-configs"
 engine = "common_lib"
 category = "Developer Tools"
@@ -4616,7 +4616,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-mobile"
-description = "Backend-dispatch CLI for mobile device tooling (adb/mtools/mobile tooling)"
+description = "Mobile device detection — sysfs USB inventory merged by vid:pid"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mobile"
 engine = "common_lib"
 category = "Developer Tools"
@@ -6949,7 +6949,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-oh-my-zsh"
-description = "Backend-dispatch CLI for zsh shell environment (zsh/omz)"
+description = "Oh My Zsh model — .zshrc settings, plugins/themes, prompt escape tokenizer"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-oh-my-zsh"
 engine = "shell_framework"
 category = "Utilities"
@@ -7030,7 +7030,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-theme-settings"
-description = "Backend-dispatch CLI for desktop theme settings (gsettings/qt5ct)"
+description = "Mint/GTK theme model — index.theme, gtk.css, color schemes"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-settings"
 engine = "theme_settings"
 category = "Desktop/UI"
@@ -7332,7 +7332,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-drivers-extra"
-description = "Backend-dispatch CLI for kernel module management (lsmod/modinfo/modprobe/depmod)"
+description = "Kernel module management — modules.dep/alias/softdep parsing, dep ordering"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-drivers-extra"
 engine = "driver_manager"
 category = "Drivers & Hardware"
@@ -19189,7 +19189,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-portage"
-description = "Backend-dispatch CLI for Gentoo Portage tooling (emerge/portageq/dispatch)"
+description = "Portage package-db model — /var/db/pkg, .ebuild atoms, emerge sets"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-portage"
 engine = "package_manager"
 category = "Package Management"
@@ -19411,7 +19411,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gnu-shepherd"
-description = "Backend-dispatch CLI for GNU Shepherd init/service supervision"
+description = "GNU Shepherd service model — status parsing, dependency graph"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-shepherd"
 engine = "Rust"
 category = "Init System"
@@ -20065,7 +20065,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-arc-browser"
-description = "Backend-dispatch CLI for web browsers (firefox/google-chrome/chromium) with argv0 compat"
+description = "Browser argv[0] compat layer — family detection, arg translation, UA strings"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-arc-browser"
 engine = "Rust"
 category = "Browser"
@@ -21248,7 +21248,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gobject"
-description = "Backend-dispatch CLI for GObject/GLib tooling (gio/gdbus/glib-compile-*)"
+description = "GObject-style type system — GType hierarchy, signals, ParamSpec validation"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gobject"
 engine = "Rust"
 category = "Library"
@@ -21451,7 +21451,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-mint"
-description = "Backend-dispatch CLI for Linux Mint tooling (mintupdate/mint-* tools)"
+description = "Linux Mint update-manager model — apt sources, upgrade candidates, actions"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint"
 engine = "Rust"
 category = "Distribution"
@@ -21536,7 +21536,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-godot-rust"
-description = "Backend-dispatch CLI for Godot engine tooling"
+description = "Godot .tscn scene model — node tree, ext/sub-resources, signal connections"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-godot-rust"
 engine = "Rust"
 category = "Runtime"
@@ -21547,7 +21547,7 @@ inspirations = "godot-rust"
 
 [[component]]
 name = "SigmaOS-threejs"
-description = "Backend-dispatch CLI for Three.js runtime tooling (node/npm/npx)"
+description = "three.js scene-graph model — nodes, transforms, materials, geometries"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-threejs"
 engine = "Rust"
 category = "Runtime"
@@ -21785,7 +21785,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-alsa-subsystem"
-description = "Backend-dispatch CLI for ALSA audio tooling (aplay/amixer/aplaymidi)"
+description = "ALSA kernel-interface access layer (aplay/amixer-style control) plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alsa-subsystem"
 engine = "hardware_driver"
 category = "Device Drivers"
@@ -22094,7 +22094,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-vulkan-loader"
-description = "Backend-dispatch CLI for Vulkan loader/layer tooling (vulkaninfo)"
+description = "Vulkan loader model — ICD/layer JSON manifests, minimal JSON parser"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vulkan-loader"
 engine = "system_library"
 category = "System Libraries"
@@ -22370,7 +22370,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-fudgets"
-description = "Backend-dispatch CLI for Fudgets Haskell GUI toolkit (ghc/runghc/stack/cabal)"
+description = "Fudgets Haskell GUI toolkit model — .cabal manifests, widget tree, layout specs"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fudgets"
 engine = "gui_toolkit"
 category = "Platform"
@@ -22419,7 +22419,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-graffi"
-description = "Backend-dispatch CLI for Graffi R GTK GUI toolkit (R/Rscript)"
+description = "R/GTK GUI model — R expression parser, GTK ctor/pack/signal/setter handling"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-graffi"
 engine = "gui_toolkit"
 category = "Platform"
@@ -22672,7 +22672,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-tkx"
-description = "Backend-dispatch CLI for TkX Perl GUI toolkit (perl/tclsh/wish)"
+description = "Tk widget tree, geometry managers, Tcl command/substitution parser"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tkx"
 engine = "gui_toolkit"
 category = "Platform"
@@ -22683,7 +22683,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-toqa"
-description = "Backend-dispatch CLI for Toqa GUI toolkit (R/Rscript)"
+description = "Tcl/Tk UI model — widget tree, pack/grid/place, bind rules"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-toqa"
 engine = "gui_toolkit"
 category = "Platform"
@@ -22694,7 +22694,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-traveling-ruby"
-description = "Backend-dispatch CLI for Ruby toolchain (ruby/rbenv/rvm/gem)"
+description = "Ruby toolchain — Gemfile/lock parsing, version requirements, resolver"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-traveling-ruby"
 engine = "gui_toolkit"
 category = "Platform"
@@ -22728,7 +22728,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-blockly"
-description = "Backend-dispatch CLI for Blockly toolkit tooling (node/npm/npx)"
+description = "Blockly workspace model — JSON serialization, blocks/inputs/fields/next-chains"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-blockly"
 engine = "gui_toolkit"
 category = "Platform"
@@ -22858,7 +22858,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-graffiti"
-description = "Backend-dispatch CLI for Graffiti Nim GUI toolkit (nim/nimble)"
+description = "Graffiti Nim GUI toolkit model — nimble manifests, widget tree, event registry"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-graffiti"
 engine = "gui_toolkit"
 category = "Platform"
@@ -23452,7 +23452,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-react-native"
-description = "Backend-dispatch CLI for React Native tooling (react-native/npx/node)"
+description = "React Native tooling — package.json fields, Metro config, autolinking"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-react-native"
 engine = "component"
 category = "Components"
@@ -25069,7 +25069,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-avfoundation"
-description = "Backend-dispatch CLI for AVFoundation-style media tooling (ffmpeg/afconvert)"
+description = "AVFoundation-style media model — assets, tracks, time ranges, capture devices"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-avfoundation"
 engine = "component"
 category = "Components"
@@ -26787,7 +26787,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-initramfs-tools"
-description = "Backend-dispatch CLI for Debian initramfs tools (mkinitramfs/update-initramfs)"
+description = "mkinitramfs-style initramfs builder — conf.d parsing, hooks, image naming"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs-tools"
 engine = "boot"
 category = "Boot"
@@ -26889,7 +26889,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-rootfs-mount"
-description = "Backend-dispatch CLI for rootfs mounting (mount/findmnt/losetup)"
+description = "fstab(5) parsing and mount-order planning"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rootfs-mount"
 engine = "boot"
 category = "Boot"
@@ -26968,7 +26968,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-dracut"
-description = "Backend-dispatch CLI for initramfs generation (dracut/lsinitrd/mkinitramfs)"
+description = "dracut-style initramfs assembly from module directories plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dracut"
 engine = "boot"
 category = "Boot"
@@ -27408,7 +27408,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-object"
-description = "Backend-dispatch CLI for kernel object inspection (nm/readelf/modinfo)"
+description = "Kernel object model — ELF symbol tables, modinfo, modalias matching"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-object"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27443,7 +27443,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-notifier-chains"
-description = "Backend-dispatch CLI for desktop notifications (notify-send/zenity)"
+description = "Notification routing engine plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-notifier-chains"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27477,7 +27477,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-module-deps"
-description = "Backend-dispatch CLI for library dependency inspection (ldd/lddtree/readelf)"
+description = "Kernel module dependency files — modules.dep/alias parsing, load ordering"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-module-deps"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27533,7 +27533,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kconfig"
-description = "Backend-dispatch CLI for Kconfig kernel config tooling (conf/menuconfig/syncconfig)"
+description = "Kconfig language and .config file model (kernel-style)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kconfig"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27544,7 +27544,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kbuild"
-description = "Backend-dispatch CLI for kernel build tooling (make/config targets)"
+description = "Kbuild Makefile parser — obj-y/m fragments, subdir traversal, flags"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kbuild"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -28036,7 +28036,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-labwc"
-description = "Backend-dispatch CLI for the labwc Wayland compositor and its toolset"
+description = "labwc rc.xml model — Openbox-style XML config parsing"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-labwc"
 engine = "desktop"
 category = "Desktop"
@@ -28219,7 +28219,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-runit-supervision"
-description = "Backend-dispatch CLI for runit supervision (sv/runsvdir/chpst/svlogd)"
+description = "runit supervision — service dirs (run/log/run), runsvdir scan"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-runit-supervision"
 engine = "init_system"
 category = "Init System"
@@ -28230,7 +28230,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-s6-supervision"
-description = "Backend-dispatch CLI for s6 supervision suite (s6-svscan/s6-svc/s6-rc)"
+description = "s6/s6-rc service-directory model — deps, Kahn start ordering"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-s6-supervision"
 engine = "init_system"
 category = "Init System"
@@ -28241,7 +28241,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-screen-recording"
-description = "Backend-dispatch CLI for screen recording (wf-recorder/obs/peek)"
+description = "Screen-capture manager model plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screen-recording"
 engine = "desktop"
 category = "Desktop"
@@ -28587,7 +28587,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-systemd-repart"
-description = "Backend-dispatch CLI for systemd-repart disk partitioning"
+description = "systemd-repart model — .repart definitions, size specs, GPT types"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-repart"
 engine = "init_system"
 category = "Init System"
@@ -29002,7 +29002,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-vdpau"
-description = "Backend-dispatch CLI for VDPAU probing and diagnostics (vainfo/vdpauinfo)"
+description = "VDPAU driver registry, wrapper config, backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vdpau"
 engine = "multimedia"
 category = "Multimedia"
@@ -29025,7 +29025,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-video-codec-libraries"
-description = "Backend-dispatch CLI for codec probing (ffprobe/vainfo/vdpauinfo)"
+description = "Codec registry — fourcc/RFC6381/ffmpeg tags, stream probing"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-video-codec-libraries"
 engine = "multimedia"
 category = "Multimedia"
@@ -29096,7 +29096,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ike"
-description = "Backend-dispatch CLI for IKE/IPsec tooling (strongswan charon-tooling)"
+description = "IKE/IPsec model — ipsec.conf conn sections, proposal strings"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ike"
 engine = "networking"
 category = "Networking"
@@ -29241,7 +29241,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-lustre"
-description = "Backend-dispatch CLI for Lustre parallel filesystem (lfs/lctl/mkfs.lustre)"
+description = "Lustre filesystem model — LNet networks, MGS/MDT/OST targets, mount options"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lustre"
 engine = "filesystem"
 category = "Filesystem"
@@ -29263,7 +29263,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-thin-provisioning"
-description = "Backend-dispatch CLI for thin provisioning (dmsetup/thin_check/thin_dump)"
+description = "LVM thin-provisioning model — sparse chunk mapping, thin IDs"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-thin-provisioning"
 engine = "filesystem"
 category = "Filesystem"
@@ -29307,7 +29307,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-removable-media-management"
-description = "Backend-dispatch CLI for removable media (udisksctl/gio/lsblk)"
+description = "Removable media inventory — lsblk/udisksctl parsing"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-removable-media-management"
 engine = "filesystem"
 category = "Filesystem"
@@ -29466,7 +29466,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-flatpak-portals"
-description = "Backend-dispatch CLI for Flatpak portals (xdg-desktop-portal/flatpak-spawn)"
+description = "xdg-desktop-portal inventory (.portal DBusName/Interfaces) plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-portals"
 engine = "deployment"
 category = "Deployment"
@@ -29832,7 +29832,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kwallet"
-description = "Backend-dispatch CLI for KWallet secret-service access (kwallet-* tools)"
+description = "KDE Wallet model — folder/entry structure, locking"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kwallet"
 engine = "security"
 category = "Security"
@@ -29843,7 +29843,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-rootkit-detection"
-description = "Backend-dispatch CLI for rootkit scanners (rkhunter/chkrootkit)"
+description = "chkrootkit/rkhunter-style integrity checks plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rootkit-detection"
 engine = "security"
 category = "Security"
@@ -30014,7 +30014,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-prometheus-node-exporter"
-description = "Backend-dispatch CLI for Prometheus node_exporter"
+description = "Prometheus exposition parser + collector registry model"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-prometheus-node-exporter"
 engine = "observability"
 category = "Observability"
@@ -30094,7 +30094,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-metrics-collection"
-description = "Backend-dispatch CLI for metrics collection (node_exporter/prometheus)"
+description = "Metrics collection manager model plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-metrics-collection"
 engine = "observability"
 category = "Observability"
@@ -30138,7 +30138,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-printer-sharing"
-description = "Backend-dispatch CLI for CUPS printer admin/sharing (lpadmin/lpinfo/cupsaccept)"
+description = "CUPS model — cupsd.conf directives, printers.conf, PPD handling"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printer-sharing"
 engine = "printing"
 category = "Printing"
@@ -30297,7 +30297,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-icu"
-description = "Backend-dispatch CLI for ICU tooling (icuinfo/uconv/derb/iconv equivalents)"
+description = "ICU-style locale identifier model — parsing, keywords, fallback chains"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-icu"
 engine = "localization"
 category = "Localization"
@@ -30342,7 +30342,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-regional-format-management"
-description = "Backend-dispatch CLI for locale/region management (localectl/locale-gen)"
+description = "Locale & regional format audit plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-regional-format-management"
 engine = "localization"
 category = "Localization"
@@ -30530,7 +30530,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-glx-vendor-libraries"
-description = "Backend-dispatch CLI for GLX vendor libraries (glxinfo/glxgears)"
+description = "GLVND vendor/ICD inventory — egl_vendor.d/glx_vendor.d JSON manifests"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-glx-vendor-libraries"
 engine = "graphics"
 category = "Graphics"
@@ -30576,7 +30576,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-anv"
-description = "Backend-dispatch CLI for Intel ANV Vulkan driver tooling (vulkaninfo/glxinfo)"
+description = "Intel ANV Vulkan driver model — PCI device-ID to GPU generation tables"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-anv"
 engine = "graphics"
 category = "Graphics"
@@ -30587,7 +30587,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-nvk"
-description = "Backend-dispatch CLI for NVK Vulkan driver tooling (vulkaninfo/glxinfo)"
+description = "NVK (NVIDIA Vulkan) driver model — GPU architecture device tables"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nvk"
 engine = "graphics"
 category = "Graphics"
@@ -30634,7 +30634,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-freedreno"
-description = "Backend-dispatch CLI for Freedreno Vulkan driver tooling (vulkaninfo/glxinfo)"
+description = "Freedreno/Turnip Adreno Vulkan driver model — SoC/chip device tables"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-freedreno"
 engine = "graphics"
 category = "Graphics"
@@ -30714,7 +30714,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-autoconf"
-description = "Backend-dispatch CLI for autoconf/autotools (autoconf/autoheader/automake)"
+description = "Autoconf model — configure.ac directives, .m4 macro registry, config.h.in templates"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-autoconf"
 engine = "development"
 category = "Development"
@@ -30725,7 +30725,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-bazel"
-description = "Backend-dispatch CLI for Bazel/Bazelisk build tooling"
+description = "Bazel BUILD-file parser (Starlark subset) plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bazel"
 engine = "development"
 category = "Development"
@@ -30747,7 +30747,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-buildroot"
-description = "Backend-dispatch CLI for Buildroot-style embedded builds (defconfig/build/menuconfig)"
+description = "Buildroot defconfig/config-fragment merge model plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-buildroot"
 engine = "development"
 category = "Development"
@@ -30874,7 +30874,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-jvm"
-description = "Backend-dispatch CLI for JVM tooling (java/javac/jar dispatch)"
+description = "Java class-file model — constant-pool parsing, attributes, version checks"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-jvm"
 engine = "development"
 category = "Development"
@@ -30920,7 +30920,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-threadsanitizer"
-description = "Backend-dispatch CLI for ThreadSanitizer builds and symbolization"
+description = "ThreadSanitizer model — report parsing, suppression files"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-threadsanitizer"
 engine = "development"
 category = "Development"
@@ -30943,7 +30943,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-libfuzzer"
-description = "Backend-dispatch CLI for libFuzzer targets (llvm-symbolizer/sanitizer tooling)"
+description = "libFuzzer option/corpus model plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libfuzzer"
 engine = "development"
 category = "Development"
@@ -30965,7 +30965,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-virt-install"
-description = "Backend-dispatch CLI for libvirt VM provisioning (virt-install/virt-xml/virsh)"
+description = "virt-install CLI model — install options to domain XML"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-virt-install"
 engine = "virtualization"
 category = "Virtualization"
@@ -30976,7 +30976,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-vhost"
-description = "Backend-dispatch CLI for libvirt vhost tooling"
+description = "vhost-user protocol model — message framing, feature negotiation"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vhost"
 engine = "virtualization"
 category = "Virtualization"
@@ -30987,7 +30987,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-vhost-user"
-description = "Backend-dispatch CLI for vhost-user backends (vhost-user-backend/virtiofsd)"
+description = "vhost-user backend model — message model, feature bits, state FSM"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vhost-user"
 engine = "virtualization"
 category = "Virtualization"
@@ -31010,7 +31010,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-bhyve"
-description = "Backend-dispatch CLI for bhyve hypervisor tooling"
+description = "FreeBSD bhyve hypervisor model — device strings, VM launch args, rc.conf vars"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bhyve"
 engine = "virtualization"
 category = "Virtualization"
@@ -31056,7 +31056,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-oci-distribution-specification"
-description = "Backend-dispatch CLI for OCI image distribution (skopeo/umoci/buildah/crane)"
+description = "OCI Distribution Spec model — registry HTTP API v2"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-oci-distribution-specification"
 engine = "virtualization"
 category = "Virtualization"
@@ -31285,7 +31285,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-rdp-client"
-description = "Backend-dispatch CLI for RDP clients (xfreerdp/rdesktop/remmina)"
+description = "RDP model — TPKT/X.224/MCS/GCC negotiation, connection FSM"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdp-client"
 engine = "cloud"
 category = "Cloud"
@@ -31409,7 +31409,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-puppet"
-description = "Backend-dispatch CLI for Puppet agent tooling"
+description = "Puppet model — puppet.conf INI, manifest resource-subset parser"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-puppet"
 engine = "cloud"
 category = "Cloud"
@@ -31455,7 +31455,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-remote-software-deployment"
-description = "Backend-dispatch CLI for remote deployment (ansible/salt/puppet)"
+description = "Ansible-style playbook/inventory model — plays, tasks, tags"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-remote-software-deployment"
 engine = "cloud"
 category = "Cloud"
@@ -31466,7 +31466,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-automated-installation"
-description = "Backend-dispatch CLI for automated installation (subiquity/calamares/preseed)"
+description = "Unattended-install answer-file model plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-automated-installation"
 engine = "cloud"
 category = "Cloud"
@@ -31477,7 +31477,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-preseed"
-description = "Backend-dispatch CLI for Debian preseed files (debconf-set/show/communicate)"
+description = "Debian preseed/answer-file model — debconf-set-selections parsing"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-preseed"
 engine = "cloud"
 category = "Cloud"
@@ -31488,7 +31488,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-subiquity"
-description = "Backend-dispatch CLI for Subiquity server installer tooling"
+description = "Curtin storage config parser — storage.config rows, curtin commands"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-subiquity"
 engine = "cloud"
 category = "Cloud"
@@ -31499,7 +31499,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-live-environment"
-description = "Backend-dispatch CLI for live ISO tooling (mkarchiso/xorriso)"
+description = "Live-boot environment detection (archiso cmdline/os-release) plus dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-live-environment"
 engine = "installer"
 category = "Installer"
@@ -31623,7 +31623,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-installation-recovery"
-description = "Backend-dispatch CLI for install recovery/boot repair (grub-install/os-prober/bootctl)"
+description = "Boot-entry inventory and recovery detection plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-installation-recovery"
 engine = "installer"
 category = "Installer"
@@ -31781,7 +31781,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-nixos-configuration"
-description = "Backend-dispatch CLI for NixOS configuration (nix/nixos-rebuild)"
+description = "NixOS configuration model plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nixos-configuration"
 engine = "declarative_config"
 category = "Declarative Config"
@@ -31804,7 +31804,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-rpm-ostree"
-description = "Backend-dispatch CLI for rpm-ostree atomic upgrades"
+description = "rpm-ostree ostree deployment model — status parsing, layering"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rpm-ostree"
 engine = "declarative_config"
 category = "Declarative Config"
@@ -43641,7 +43641,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-flatpak-manager2"
-description = "Backend-dispatch CLI for Flatpak package management"
+description = "Flatpak package-management model — apps, runtimes, repos plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-manager2"
 engine = "flatpak_manager"
 category = "Package Management"
@@ -44290,7 +44290,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-mint-drawing"
-description = "Backend-dispatch CLI for Mint drawing tools"
+description = "Drawing document model — layered pressure strokes, annotations, undo"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drawing"
 engine = "image_graphics"
 category = "Graphics"
@@ -44301,7 +44301,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-mint-drivers"
-description = "Backend-dispatch CLI for Mint driver tools (mintdrivers/mint-drivers)"
+description = "Driver registry — PCI/USB/modalias matching, install planning"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drivers"
 engine = "storage"
 category = "Storage"
@@ -44312,7 +44312,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-mint-editor"
-description = "Backend-dispatch CLI for Mint text editor (xed/pluma/mousepad)"
+description = "Text editor model — settings store, syntax schemes, language detection"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-editor"
 engine = "text_editor"
 category = "Text Editors"
