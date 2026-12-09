@@ -2457,3 +2457,16 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-divert", "sigmaos-dpkg-divert"]
+
+[[component]]
+name = "SigmaOS-dpkg-statoverride"
+description = "dpkg-statoverride-compatible file stat override database manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-statoverride.git"
+engine = "packaging"
+category = "system"
+language = "rust"
+inspirations = "dpkg-statoverride (dpkg)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["dpkg-statoverride", "sigmaos-dpkg-statoverride"]
