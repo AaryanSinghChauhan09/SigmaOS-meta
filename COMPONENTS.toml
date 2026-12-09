@@ -47836,3 +47836,15 @@ inspirations = "dpkg-maintscript-helper (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-maintscript-helper", "sigmaos-dpkg-maintscript-helper"]
+
+[[component]]
+name = "SigmaOS-dpkg-mergechangelogs"
+description = "dpkg-mergechangelogs-compatible 3-way Debian changelog merger"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-mergechangelogs.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "dpkg-mergechangelogs (dpkg)"
+visibility = "public"
+depends_on = []
+provides = ["dpkg-mergechangelogs", "sigmaos-dpkg-mergechangelogs"]
