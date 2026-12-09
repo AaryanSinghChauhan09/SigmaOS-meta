@@ -2856,3 +2856,15 @@ inspirations = ["shared-mime-info (freedesktop)", "xdg-utils"]
 visibility = "private"
 depends_on = []
 provides = ["component"]
+
+[[component]]
+name = "SigmaOS-m4"
+description = "m4(1)-compatible macro processor"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-m4.git"
+engine = "m4"
+category = "Development Tools"
+language = "rust"
+inspirations = ["GNU m4", "m4 (Debian m4)"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
