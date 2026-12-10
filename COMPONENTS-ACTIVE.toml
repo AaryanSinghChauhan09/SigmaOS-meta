@@ -3353,3 +3353,27 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["component"]
+
+[[component]]
+name = "SigmaOS-dpkg-gensymbols"
+description = "dpkg-gensymbols-compatible shared library symbols file generator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gensymbols"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-gensymbols (dpkg-dev)"
+status = "stable"
+provides = ["dpkg-gensymbols", "sigmaos-dpkg-gensymbols"]
+depends_on = ["SigmaOS-dpkg-shlibs", "SigmaOS-dpkg-architecture", "SigmaOS-dpkg-parsechangelog"]
+
+[[component]]
+name = "SigmaOS-dpkg-shlibdeps"
+description = "dpkg-shlibdeps-compatible shared library dependency resolver"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-shlibdeps"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-shlibdeps (dpkg-dev)"
+status = "stable"
+provides = ["dpkg-shlibdeps", "sigmaos-dpkg-shlibdeps"]
+depends_on = ["SigmaOS-dpkg-shlibs", "SigmaOS-dpkg-architecture", "SigmaOS-dpkg"]

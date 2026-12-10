@@ -48089,3 +48089,31 @@ visibility = "public"
 depends_on = ["SigmaOS-dpkg-architecture", "SigmaOS-dpkg"]
 provides = ["sigmaos-dpkg-shlibs", "elf-format-inspection", "symbol-file-processing"]
 note = "SigmaOS Rust library and CLI for ELF metadata, library paths, and symbol catalogs; check, Clippy, formatting, and 3 integration tests pass."
+
+[[component]]
+name = "SigmaOS-dpkg-gensymbols"
+description = "dpkg-gensymbols-compatible shared library symbols file generator: scans build tree, merges dynamic symbols, diffs against reference template at configurable check levels"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gensymbols"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-gensymbols (dpkg-dev)"
+status = "stable"
+visibility = "public"
+depends_on = ["SigmaOS-dpkg-shlibs", "SigmaOS-dpkg-architecture", "SigmaOS-dpkg-parsechangelog"]
+provides = ["dpkg-gensymbols", "sigmaos-dpkg-gensymbols"]
+note = "7 unit tests + 6 AAA CLI integration tests; clippy -D warnings clean; fmt clean."
+
+[[component]]
+name = "SigmaOS-dpkg-shlibdeps"
+description = "dpkg-shlibdeps-compatible shared library dependency resolver: analyses ELF binaries, resolves NEEDED libs via shlibs/symbols files, writes shlibs:Depends into debian/substvars"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-shlibdeps"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "dpkg-shlibdeps (dpkg-dev)"
+status = "stable"
+visibility = "public"
+depends_on = ["SigmaOS-dpkg-shlibs", "SigmaOS-dpkg-architecture", "SigmaOS-dpkg"]
+provides = ["dpkg-shlibdeps", "sigmaos-dpkg-shlibdeps"]
+note = "6 unit tests + 6 AAA CLI integration tests; clippy -D warnings clean; fmt clean."
