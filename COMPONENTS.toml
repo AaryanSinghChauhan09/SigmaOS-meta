@@ -48117,3 +48117,16 @@ visibility = "public"
 depends_on = ["SigmaOS-dpkg-shlibs", "SigmaOS-dpkg-architecture", "SigmaOS-dpkg"]
 provides = ["dpkg-shlibdeps", "sigmaos-dpkg-shlibdeps"]
 note = "6 unit tests + 6 AAA CLI integration tests; clippy -D warnings clean; fmt clean."
+
+[[component]]
+name = "SigmaOS-install-info"
+description = "install-info-compatible Info dir manager: START-INFO-DIR-ENTRY/INFO-DIR-SECTION parsing, sorted sectioned dir file, add/remove/test (verified byte-identical vs texinfo 7.1)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-install-info.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "install-info (GNU texinfo)"
+visibility = "private"
+depends_on = []
+provides = ["install-info", "sigmaos-install-info"]
+note = "Local implementation complete (9 tests green, byte-identical vs install-info 7.1); GitHub repo creation rate-limited, push pending."
