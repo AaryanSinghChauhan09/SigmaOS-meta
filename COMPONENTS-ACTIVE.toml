@@ -3403,3 +3403,16 @@ visibility = "private"
 depends_on = []
 provides = ["tempfile", "sigmaos-tempfile"]
 note = "Published to GitHub; 9 tests green, verified vs tempfile 5.17."
+
+[[component]]
+name = "SigmaOS-which"
+description = "which(1)-compatible PATH search: first/all matches, -s silent, slash-path direct check, executability test (verified vs debianutils which 2.23)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-which.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "which (debianutils)"
+visibility = "private"
+depends_on = []
+provides = ["which", "sigmaos-which"]
+note = "Local implementation complete (8 tests green, verified vs debianutils which); GitHub repo creation rate-limited, push pending."
