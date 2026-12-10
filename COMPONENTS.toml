@@ -48073,4 +48073,4 @@ visibility = "public"
 depends_on = []
 provides = ["sigmaos-fmt", "text-paragraph-formatting"]
 status = "in-progress"
-note = "Working Rust formatter library and CLI; automated checks cover wrapping, paragraphs, spacing, prefixes, split mode, and CLI validation."
+note = "Working Rust formatter library and CLI; 12 automated tests cover wrapping, paragraphs, spacing, crown/tagged indentation, prefixes, split mode, repeated calls, long words, and CLI validation."
