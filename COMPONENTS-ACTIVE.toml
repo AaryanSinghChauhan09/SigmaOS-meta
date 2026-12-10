@@ -3283,15 +3283,15 @@ provides = ["rev"]
 
 [[component]]
 name = "SigmaOS-fmt"
-description = "SigmaOS SigmaOS-fmt component"
+description = "Reflows plain-text paragraphs with configurable width, indentation modes, and prefix filtering"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fmt.git"
-engine = "fmt"
-category = "System Services"
+engine = "text_formatter"
+category = "Core Utilities"
 language = "rust"
 inspirations = ["native"]
-visibility = "private"
+visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-fmt", "text-paragraph-formatting"]
 
 [[component]]
 name = "SigmaOS-expand"

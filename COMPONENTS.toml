@@ -48060,3 +48060,17 @@ visibility = "public"
 depends_on = ["SigmaOS-apt", "SigmaOS-dpkg"]
 provides = ["mmdebstrap", "debian-chroot-bootstrap"]
 note = "Native-architecture apt-get acquisition and dpkg unpack/configure are implemented; build, 9 unit tests, format, and lint checks pass, while end-to-end install verification, rollback, and cross-architecture support remain open."
+
+[[component]]
+name = "SigmaOS-fmt"
+description = "Reflows plain-text paragraphs with configurable width, indentation modes, and prefix filtering"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fmt"
+engine = "text_formatter"
+category = "Core Utilities"
+language = "rust"
+inspirations = "native"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-fmt", "text-paragraph-formatting"]
+status = "in-progress"
+note = "Working Rust formatter library and CLI; automated checks cover wrapping, paragraphs, spacing, prefixes, split mode, and CLI validation."
