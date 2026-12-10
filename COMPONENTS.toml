@@ -47969,7 +47969,7 @@ inspirations = "nmudiff (devscripts)"
 visibility = "public"
 depends_on = []
 provides = ["nmudiff", "sigmaos-nmudiff"]
-note = "Local implementation complete (9 tests green); GitHub repo creation rate-limited, push pending."
+note = "Published to GitHub; 9 tests green."
 
 [[component]]
 name = "SigmaOS-schroot"
@@ -47982,7 +47982,7 @@ inspirations = "schroot (Debian)"
 visibility = "public"
 depends_on = []
 provides = ["schroot", "sigmaos-schroot"]
-note = "Local implementation complete (8 tests green); GitHub repo creation rate-limited, push pending."
+note = "Published to GitHub; 8 tests green."
 
 [[component]]
 name = "SigmaOS-dget"
@@ -47995,7 +47995,7 @@ inspirations = "dget (devscripts)"
 visibility = "public"
 depends_on = []
 provides = ["dget", "sigmaos-dget"]
-note = "Local implementation complete (8 tests green); GitHub repo creation rate-limited, push pending."
+note = "Published to GitHub; 8 tests green."
 
 [[component]]
 name = "SigmaOS-a2x"
@@ -48008,7 +48008,7 @@ inspirations = "a2x (asciidoc)"
 visibility = "public"
 depends_on = []
 provides = ["a2x", "sigmaos-a2x"]
-note = "Local implementation complete (6 tests green); GitHub repo creation rate-limited, push pending."
+note = "Published to GitHub; 6 tests green."
 
 [[component]]
 name = "SigmaOS-debclean"
@@ -48021,7 +48021,7 @@ inspirations = "debclean (devscripts)"
 visibility = "private"
 depends_on = []
 provides = ["debclean", "sigmaos-debclean"]
-note = "Local implementation complete (7 tests green); GitHub repo creation rate-limited, push pending."
+note = "Published to GitHub; 7 tests green."
 
 [[component]]
 name = "SigmaOS-dpkg-scanpackages"
@@ -48034,7 +48034,7 @@ inspirations = "dpkg-scanpackages (dpkg-dev)"
 visibility = "private"
 depends_on = []
 provides = ["dpkg-scanpackages", "sigmaos-dpkg-scanpackages"]
-note = "Local implementation complete (6 tests green, byte-identical vs dpkg-scanpackages); GitHub repo creation rate-limited, push pending."
+note = "Published to GitHub; 6 tests green, byte-identical vs dpkg-scanpackages."
 
 [[component]]
 name = "SigmaOS-dpkg-scansources"
@@ -48047,7 +48047,7 @@ inspirations = "dpkg-scansources (dpkg-dev)"
 visibility = "private"
 depends_on = []
 provides = ["dpkg-scansources", "sigmaos-dpkg-scansources"]
-note = "Local implementation complete (6 tests green, byte-identical vs dpkg-scansources); GitHub repo creation rate-limited, push pending."
+note = "Published to GitHub; 6 tests green, byte-identical vs dpkg-scansources."
 
 [[component]]
 name = "SigmaOS-mmdebstrap"
@@ -48129,7 +48129,7 @@ inspirations = "install-info (GNU texinfo)"
 visibility = "private"
 depends_on = []
 provides = ["install-info", "sigmaos-install-info"]
-note = "Local implementation complete (9 tests green, byte-identical vs install-info 7.1); GitHub repo creation rate-limited, push pending."
+note = "Published to GitHub; 9 tests green, byte-identical vs install-info 7.1."
 
 [[component]]
 name = "SigmaOS-tempfile"
@@ -48142,4 +48142,4 @@ inspirations = "tempfile (Debian tempfile package)"
 visibility = "private"
 depends_on = []
 provides = ["tempfile", "sigmaos-tempfile"]
-note = "Local implementation complete (9 tests green, verified vs tempfile 5.17); GitHub repo creation rate-limited, push pending."
+note = "Published to GitHub; 9 tests green, verified vs tempfile 5.17."
