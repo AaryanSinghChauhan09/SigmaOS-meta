@@ -3390,3 +3390,16 @@ visibility = "private"
 depends_on = []
 provides = ["install-info", "sigmaos-install-info"]
 note = "Local implementation complete (9 tests green, byte-identical vs install-info 7.1); GitHub repo creation rate-limited, push pending."
+
+[[component]]
+name = "SigmaOS-tempfile"
+description = "tempfile(1)-compatible safe temp file creator: TMPDIR, prefix/suffix/mode, literal -n names, O_EXCL collision retry (verified vs tempfile 5.17)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tempfile.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "tempfile (Debian tempfile package)"
+visibility = "private"
+depends_on = []
+provides = ["tempfile", "sigmaos-tempfile"]
+note = "Local implementation complete (9 tests green, verified vs tempfile 5.17); GitHub repo creation rate-limited, push pending."
