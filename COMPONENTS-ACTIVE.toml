@@ -3416,3 +3416,16 @@ visibility = "private"
 depends_on = []
 provides = ["which", "sigmaos-which"]
 note = "Local implementation complete (8 tests green, verified vs debianutils which); GitHub repo creation rate-limited, push pending."
+
+[[component]]
+name = "SigmaOS-whereis"
+description = "whereis(1)-compatible binary/source/man locator: fixed+PATH bin dirs, man-section+info matching, /usr/src expansion, inode dedup (verified vs debianutils whereis)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-whereis.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "whereis (debianutils)"
+visibility = "private"
+depends_on = []
+provides = ["whereis", "sigmaos-whereis"]
+note = "Local implementation complete (8 tests green, output verified vs debianutils whereis); GitHub repo creation rate-limited, push pending."
