@@ -2408,16 +2408,29 @@ provides = ["dpkg-md5sums", "sigmaos-dpkg-md5sums"]
 
 [[component]]
 name = "SigmaOS-dpkg-architecture"
-description = "dpkg-architecture-compatible Debian architecture variable tool"
+description = "Resolves build, host, and target architecture names, GNU tuples, and multiarch paths"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture.git"
 engine = "packaging"
 category = "system"
 language = "rust"
-inspirations = "dpkg-architecture (dpkg-dev)"
+inspirations = "native"
 visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-architecture", "sigmaos-dpkg-architecture"]
+
+[[component]]
+name = "SigmaOS-dpkg-shlibs"
+description = "Inspects ELF objects, resolves shared-library paths, and parses symbol metadata"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-shlibs.git"
+engine = "shared_library_metadata"
+category = "Core Utilities"
+language = "rust"
+inspirations = "native"
+visibility = "public"
+canonical_branch = "main"
+depends_on = ["SigmaOS-dpkg-architecture", "SigmaOS-dpkg"]
+provides = ["sigmaos-dpkg-shlibs", "elf-format-inspection", "symbol-file-processing"]
 
 [[component]]
 name = "SigmaOS-dpkg-genbuildinfo"

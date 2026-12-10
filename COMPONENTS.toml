@@ -47623,15 +47623,16 @@ provides = ["dpkg-md5sums", "sigmaos-dpkg-md5sums"]
 
 [[component]]
 name = "SigmaOS-dpkg-architecture"
-description = "dpkg-architecture-compatible Debian architecture variable tool"
+description = "Resolves build, host, and target architecture names, GNU tuples, and multiarch paths"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture.git"
 engine = "packaging"
 category = "System"
 language = "rust"
-inspirations = "dpkg-architecture (dpkg-dev)"
+inspirations = "native"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-architecture", "sigmaos-dpkg-architecture"]
+note = "Table-backed architecture library and CLI; 6 integration tests cover variable output, tuple/multiarch mapping, and positive/negative architecture filters."
 
 [[component]]
 name = "SigmaOS-dpkg-genbuildinfo"
@@ -48074,3 +48075,17 @@ depends_on = []
 provides = ["sigmaos-fmt", "text-paragraph-formatting"]
 status = "in-progress"
 note = "Working Rust formatter library and CLI; 12 automated tests cover wrapping, paragraphs, spacing, crown/tagged indentation, prefixes, split mode, repeated calls, long words, and CLI validation."
+
+[[component]]
+name = "SigmaOS-dpkg-shlibs"
+description = "Inspects ELF objects, resolves shared-library paths, and parses symbol metadata"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-shlibs"
+engine = "shared_library_metadata"
+category = "Core Utilities"
+language = "rust"
+inspirations = "native"
+status = "in-progress"
+visibility = "public"
+depends_on = ["SigmaOS-dpkg-architecture", "SigmaOS-dpkg"]
+provides = ["sigmaos-dpkg-shlibs", "elf-format-inspection", "symbol-file-processing"]
+note = "SigmaOS Rust library and CLI for ELF metadata, library paths, and symbol catalogs; check, Clippy, formatting, and 3 integration tests pass."
