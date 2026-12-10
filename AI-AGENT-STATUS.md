@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** Register SigmaOS-tac GNU coreutils inspiration (2026-12-09)
-- **Working tree:** 3 uncommitted change(s)
+- **Last commit:** registry: add SigmaOS-whereis (2026-12-10)
+- **Working tree:** 2 uncommitted change(s)
 
 ## Connection status
 
@@ -25,7 +25,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## AI agent rules for future development
 
-Inspired by: SigmaOS fleet conventions (distro-grade engineering discipline)
+SigmaOS engineering baseline: SigmaOS engineering conventions.
+
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;

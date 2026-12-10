@@ -3429,3 +3429,16 @@ visibility = "private"
 depends_on = []
 provides = ["whereis", "sigmaos-whereis"]
 note = "Local implementation complete (8 tests green, output verified vs debianutils whereis); GitHub repo creation rate-limited, push pending."
+
+[[component]]
+name = "SigmaOS-dpkg-query"
+description = "dpkg-query(1)-compatible package database query tool: -l/-W/--showformat/-s/-S/-L against a dpkg admindir"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-query.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "dpkg-query (dpkg)"
+visibility = "private"
+depends_on = []
+provides = ["dpkg-query", "sigmaos-dpkg-query"]
+note = "Published to GitHub; 8 unit + 9 AAA CLI tests green, clippy/fmt clean."
