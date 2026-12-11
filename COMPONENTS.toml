@@ -48811,3 +48811,16 @@ visibility = "private"
 depends_on = ["SigmaOS-pacman", "SigmaOS-checkupdates"]
 provides = ["sigmaos-arch-update"]
 note = "Renamed from arch-update 2026-12-11; default branch normalized to main (stale master branch fully merged, deletion pending approval)."
+
+[[component]]
+name = "sigmaos-wiki-staging"
+description = "Staging repository for SigmaOS GitHub Wiki pages"
+repo = "https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging.git"
+engine = "docs"
+category = "Documentation"
+language = "markdown"
+inspirations = "None"
+visibility = "private"
+depends_on = []
+provides = ["wiki-staging"]
+note = "Published to GitHub; fleet wiki staging area per AGENTS.md docs policy."
