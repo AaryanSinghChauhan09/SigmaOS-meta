@@ -48174,3 +48174,536 @@ visibility = "private"
 depends_on = []
 provides = ["dpkg-query", "sigmaos-dpkg-query"]
 note = "Published to GitHub; 8 unit + 9 AAA CLI tests green, clippy/fmt clean."
+
+[[component]]
+name = "SigmaOS-blkid"
+description = "blkid(8)-compatible block device filesystem prober"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-blkid.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "blkid (util-linux)"
+visibility = "private"
+depends_on = []
+provides = ["blkid", "sigmaos-blkid"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-col"
+description = "col(1)-compatible filter: reverse linefeeds/backspaces into overstrike columns"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-col.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "col (util-linux)"
+visibility = "private"
+depends_on = []
+provides = ["col", "sigmaos-col"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-colcrt"
+description = "colcrt(1)-compatible text filter for output with backspaces/underline emulation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-colcrt.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "colcrt (util-linux)"
+visibility = "private"
+depends_on = []
+provides = ["colcrt", "sigmaos-colcrt"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-colrm"
+description = "colrm(1)-compatible filter stripping overstrike/underline sequences"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-colrm.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "colrm (util-linux)"
+visibility = "private"
+depends_on = []
+provides = ["colrm", "sigmaos-colrm"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-cpio"
+description = "cpio(1)-compatible newc-format archive reader and writer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cpio.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "cpio (GNU cpio)"
+visibility = "private"
+depends_on = []
+provides = ["cpio", "sigmaos-cpio"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-dbus"
+description = "D-Bus-compatible message bus: method-call/signal routing, name ownership, match rules"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dbus.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "D-Bus (freedesktop)"
+visibility = "private"
+depends_on = []
+provides = ["dbus", "sigmaos-dbus"]
+note = "Published to GitHub; partial checkout (src only, no Cargo manifest yet)."
+
+[[component]]
+name = "SigmaOS-dosfstools"
+description = "dosfstools(1)-compatible mkfs.fat filesystem creator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dosfstools.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "dosfstools (Debian)"
+visibility = "private"
+depends_on = []
+provides = ["mkfs.fat", "dosfstools", "sigmaos-dosfstools"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-dpkg-repack"
+description = "dpkg-repack(1)-compatible repackager: installed package -> .deb archive"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-repack.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "dpkg-repack (Debian)"
+visibility = "private"
+depends_on = []
+provides = ["dpkg-repack", "sigmaos-dpkg-repack"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-ed"
+description = "ed(1)-compatible line editor"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ed.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "ed (GNU ed)"
+visibility = "private"
+depends_on = []
+provides = ["ed", "sigmaos-ed"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-eject"
+description = "eject(1)-compatible removable media eject/lock tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-eject.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "eject (util-linux)"
+visibility = "private"
+depends_on = []
+provides = ["eject", "sigmaos-eject"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-expand"
+description = "expand(1)-compatible tab-to-space converter with configurable tab stops"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-expand.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "expand (GNU coreutils)"
+visibility = "private"
+depends_on = []
+provides = ["expand", "sigmaos-expand"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-findmnt"
+description = "findmnt(8)-compatible mount table tree lister"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-findmnt.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "findmnt (util-linux)"
+visibility = "private"
+depends_on = []
+provides = ["findmnt", "sigmaos-findmnt"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-finger"
+description = "finger(1)-compatible user information tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-finger.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "finger (bsdmainutils)"
+visibility = "private"
+depends_on = []
+provides = ["finger", "sigmaos-finger"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-grep-dctrl"
+description = "grep-dctrl(1)-compatible Debian control-file search"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grep-dctrl.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "grep-dctrl (dpkg-dev)"
+visibility = "private"
+depends_on = []
+provides = ["grep-dctrl", "sigmaos-grep-dctrl"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-last"
+description = "last(1)-compatible utmp session listing with durations and reboots"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-last.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "last (util-linux)"
+visibility = "private"
+depends_on = []
+provides = ["last", "sigmaos-last"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-log"
+description = "sigmaos-log — structured system logging daemon (journald-style): units, levels, JSON output, follow mode"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-log.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "systemd-journald + journalctl"
+visibility = "private"
+depends_on = []
+provides = ["sigmaos-log", "journalctl"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-logger"
+description = "logger(1)-compatible syslog client: /dev/log unix datagram + UDP 514"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logger.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "logger (util-linux bsdutils)"
+visibility = "private"
+depends_on = []
+provides = ["logger", "sigmaos-logger"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-logsave"
+description = "logsave(8)-compatible command output logger (log + typescript)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logsave.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "logsave (util-linux)"
+visibility = "private"
+depends_on = []
+provides = ["logsave", "sigmaos-logsave"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-look"
+description = "look(1)-compatible binary search over sorted file"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-look.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "look (bsdmainutils)"
+visibility = "private"
+depends_on = []
+provides = ["look", "sigmaos-look"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-lsblk"
+description = "lsblk(8)-compatible block device tree lister"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lsblk.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "lsblk (util-linux)"
+visibility = "private"
+depends_on = []
+provides = ["lsblk", "sigmaos-lsblk"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-lscpu"
+description = "lscpu(1)-compatible CPU information reporter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lscpu.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "lscpu (util-linux)"
+visibility = "private"
+depends_on = []
+provides = ["lscpu", "sigmaos-lscpu"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-lspci"
+description = "lspci(8)-compatible PCI device lister"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lspci.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "lspci (pciutils)"
+visibility = "private"
+depends_on = []
+provides = ["lspci", "sigmaos-lspci"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-m4"
+description = "m4(1)-compatible macro processor"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-m4.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "m4 (GNU m4)"
+visibility = "private"
+depends_on = []
+provides = ["m4", "sigmaos-m4"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-memtester"
+description = "memtester(8)-compatible memory test"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-memtester.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "memtester"
+visibility = "private"
+depends_on = []
+provides = ["memtester", "sigmaos-memtester"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-nl"
+description = "nl(1)-compatible line numbering tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nl.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "nl (GNU coreutils)"
+visibility = "private"
+depends_on = []
+provides = ["nl", "sigmaos-nl"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-pkg-config"
+description = "pkg-config-compatible .pc file query tool (--cflags/--libs/--modversion/--exists)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-config.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "pkg-config"
+visibility = "private"
+depends_on = []
+provides = ["pkg-config", "sigmaos-pkg-config"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-pwgen"
+description = "pwgen(1)-compatible random password generator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pwgen.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "pwgen"
+visibility = "private"
+depends_on = []
+provides = ["pwgen", "sigmaos-pwgen"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-rpm2cpio"
+description = "rpm2cpio(1)-compatible RPM-to-cpio extractor"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rpm2cpio.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "rpm2cpio (rpm)"
+visibility = "private"
+depends_on = []
+provides = ["rpm2cpio", "sigmaos-rpm2cpio"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-sensors"
+description = "sensors(1)-compatible hwmon sensor reader"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sensors.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "lm-sensors"
+visibility = "private"
+depends_on = []
+provides = ["sensors", "sigmaos-sensors"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-sfdisk"
+description = "sfdisk(8)-compatible partition table tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sfdisk.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "sfdisk (util-linux)"
+visibility = "private"
+depends_on = []
+provides = ["sfdisk", "sigmaos-sfdisk"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-shared-mime-info"
+description = "shared-mime-info(1)-compatible freedesktop MIME database compiler"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shared-mime-info.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "shared-mime-info (freedesktop)"
+visibility = "private"
+depends_on = []
+provides = ["update-mime-database", "sigmaos-shared-mime-info"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-tac"
+description = "tac(1)-compatible reverse line-order file writer (GNU tac-inspired)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tac.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "tac (GNU coreutils)"
+visibility = "private"
+depends_on = []
+provides = ["tac", "sigmaos-tac"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-time"
+description = "time(1)-compatible command timing utility"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-time.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "time (GNU time)"
+visibility = "private"
+depends_on = []
+provides = ["time", "sigmaos-time"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-tree"
+description = "tree(1)-compatible recursive directory listing"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tree.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "tree"
+visibility = "private"
+depends_on = []
+provides = ["tree", "sigmaos-tree"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-udev"
+description = "udev device manager daemon placeholder: device event processing, rules, persistent naming"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-udev.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "udev (systemd)"
+visibility = "private"
+depends_on = []
+provides = ["udev", "sigmaos-udev"]
+note = "GitHub repo created empty (placeholder); implementation pending."
+
+[[component]]
+name = "SigmaOS-ul"
+description = "ul(1)-compatible nroff overstrike/underline filter with compiled-terminfo reader"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ul.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "ul (util-linux bsdmainutils)"
+visibility = "private"
+depends_on = []
+provides = ["ul", "sigmaos-ul"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-unexpand"
+description = "unexpand(1)-compatible blank-to-tab converter with configurable tab stops"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unexpand.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "unexpand (GNU coreutils)"
+visibility = "private"
+depends_on = []
+provides = ["unexpand", "sigmaos-unexpand"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-unzip"
+description = "unzip(1)-compatible ZIP archive extractor"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unzip.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "unzip (Info-ZIP)"
+visibility = "private"
+depends_on = []
+provides = ["unzip", "sigmaos-unzip"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-usbutils"
+description = "usbutils(1)-compatible USB device listing tools (lsusb)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-usbutils.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "usbutils"
+visibility = "private"
+depends_on = []
+provides = ["lsusb", "sigmaos-usbutils"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-utmpdump"
+description = "utmpdump(1)-compatible utmp binary dump/replay (util-linux)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-utmpdump.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "utmpdump (util-linux)"
+visibility = "private"
+depends_on = []
+provides = ["utmpdump", "sigmaos-utmpdump"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-zip"
+description = "zip(1)-compatible ZIP archive creator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zip.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "zip (Info-ZIP)"
+visibility = "private"
+depends_on = []
+provides = ["zip", "sigmaos-zip"]
+note = "Published to GitHub."
