@@ -48707,3 +48707,94 @@ visibility = "private"
 depends_on = []
 provides = ["zip", "sigmaos-zip"]
 note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOps-tdd"
+description = "Consolidated into SigmaOS-distribution-testing-infrastructure (legacy pre-rename stub; repo archived)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOps-tdd"
+engine = "testing"
+category = "System Services"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-distribution-testing-infrastructure"
+archived = true
+
+[[component]]
+name = "SigmaOps-devops"
+description = "Consolidated into SigmaOS-dev-tools (legacy pre-rename stub; repo archived)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOps-devops"
+engine = "devops"
+category = "System Services"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
+archived = true
+
+[[component]]
+name = "SigmaOps-pipeline"
+description = "Consolidated into SigmaOS-ci-release (legacy pre-rename stub; repo archived)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOps-pipeline"
+engine = "ci"
+category = "System Services"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-ci-release"
+archived = true
+
+[[component]]
+name = "SigmaOps-infrastructure"
+description = "Consolidated into SigmaOS-system-service (legacy pre-rename stub; repo archived)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOps-infrastructure"
+engine = "system"
+category = "System Services"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-system-service"
+archived = true
+
+[[component]]
+name = "SigmaOps-fluentd"
+description = "Consolidated into SigmaOS-log (legacy pre-rename stub; repo archived)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOps-fluentd"
+engine = "logging"
+category = "System Services"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-log"
+archived = true
+
+[[component]]
+name = "SigmaOauth"
+description = "Consolidated into SigmaOS-auth (legacy pre-rename stub; repo archived)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOauth"
+engine = "auth"
+category = "System Services"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-auth"
+archived = true
+
+[[component]]
+name = "SigmaOCaml"
+description = "Consolidated into SigmaOS-ocaml (legacy pre-rename stub; repo archived)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOCaml"
+engine = "language"
+category = "System Services"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-ocaml"
+archived = true
