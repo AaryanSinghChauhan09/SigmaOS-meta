@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** registry: add SigmaOS-whereis (2026-12-10)
-- **Working tree:** 2 uncommitted change(s)
+- **Last commit:** registry: publish pending repos, fix fwupd entry, flip visibility public (2026-12-11)
+- **Working tree:** clean
 
 ## Connection status
 
