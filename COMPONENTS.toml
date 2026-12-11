@@ -48798,3 +48798,16 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-ocaml"
 archived = true
+
+[[component]]
+name = "SigmaOS-arch-update"
+description = "Update notifier and management: check for and install system updates with desktop notifications"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update.git"
+engine = "system"
+category = "System"
+language = "bash"
+inspirations = "arch-update (Arch Linux)"
+visibility = "private"
+depends_on = ["SigmaOS-pacman", "SigmaOS-checkupdates"]
+provides = ["sigmaos-arch-update"]
+note = "Renamed from arch-update 2026-12-11; default branch normalized to main (stale master branch fully merged, deletion pending approval)."
