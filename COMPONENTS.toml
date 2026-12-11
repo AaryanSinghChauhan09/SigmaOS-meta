@@ -60,7 +60,7 @@ depends_on = ["SigmaOS-kernel"]
 
 [[component]]
 name = "SigmaOS-system"
-description = "Consolidated into SigmaOS-init (archived duplicate)."
+description = "System services layer: init, service management, and OS-level primitives"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system"
 engine = "system_core"
 category = "System Services"
@@ -68,8 +68,6 @@ language = "rust"
 inspirations = "Debian base system"
 visibility = "public"
 depends_on = ["SigmaOS-filesystem", "SigmaOS-kernel", "SigmaOS-security"]
-consolidated_into = "SigmaOS-init"
-archived = true
 
 [[component]]
 name = "SigmaOS-desktop"
@@ -120,7 +118,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-systemd"
-description = "Scaffold stub Consolidated into SigmaOS-service-files (stub removal 2026-12-08)."
+description = "systemd unit manager: units, targets, dependencies"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd"
 engine = "unit_manager"
 category = "System Services"
@@ -128,8 +126,6 @@ language = "shell"
 inspirations = "Debian systemd"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-consolidated_into = "SigmaOS-service-files"
-archived = true
 
 [[component]]
 name = "SigmaOS-session-manager"
@@ -17725,15 +17721,13 @@ note = "Declared component; repository not yet published to GitHub."
 [[component]]
 name = "SigmaOS-parted"
 inspirations = "Debian parted"
-description = "Scaffold stub Consolidated into SigmaOS-gpart (stub removal 2026-12-08)."
+description = "Partition manager: disks, tables, partitions, flags"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-parted"
 engine = "partition_tool"
 category = "Storage"
 language = "rust"
 visibility = "public"
 depends_on = []
-consolidated_into = "SigmaOS-gpart"
-archived = true
 
 [[component]]
 name = "SigmaOS-partimage"
@@ -18893,7 +18887,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-zeromq"
-description = "Consolidated into SigmaOS-msg-queues (archived duplicate)."
+description = "Message queue: publish/consume/ack, queues, states"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zeromq"
 engine = "messaging"
 category = "Messaging"
@@ -18901,8 +18895,6 @@ language = "rust"
 inspirations = "Debian ZeroMQ"
 visibility = "public"
 depends_on = []
-consolidated_into = "SigmaOS-msg-queues"
-archived = true
 
 [[component]]
 name = "SigmaOS-zettlr"
