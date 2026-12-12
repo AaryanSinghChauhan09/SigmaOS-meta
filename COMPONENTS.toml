@@ -48838,4 +48838,4 @@ inspirations = "netplan (Canonical) + systemd-networkd/NetworkManager convention
 visibility = "public"
 depends_on = []
 provides = ["netplan", "sigmaos-netplan"]
-note = "Local checkout initialized 2026-12-12; GitHub repo pending creation."
+note = "Repo created and implementation pushed 2026-12-12 (netplan-compatible YAML parser + networkd/NetworkManager renderers + try rollback)."
