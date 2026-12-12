@@ -14900,7 +14900,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-du"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "du(1)-compatible disk usage reporter"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-du"
 engine = "system_tool"
 category = "System Utilities"
@@ -14908,7 +14908,8 @@ language = "rust"
 inspirations = "coreutils"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
+provides = ["du"]
+note = "Published to GitHub 2026-12-12."
 
 [[component]]
 name = "SigmaOS-dua"
@@ -16276,15 +16277,16 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-env"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "env(1)-compatible environment runner"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-env"
-engine = "messaging"
-category = "Messaging"
+engine = "system_tool"
+category = "System Utilities"
 language = "rust"
 inspirations = "coreutils"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
+provides = ["env"]
+note = "Published to GitHub 2026-12-12."
 
 [[component]]
 name = "SigmaOS-envoy"
@@ -48839,3 +48841,723 @@ visibility = "public"
 depends_on = []
 provides = ["netplan", "sigmaos-netplan"]
 note = "Repo created and implementation pushed 2026-12-12 (netplan-compatible YAML parser + networkd/NetworkManager renderers + try rollback)."
+
+[[component]]
+name = "SigmaOS-dd"
+description = "dd(1)-compatible low-level file copy with if/of/bs/count/seek/skip operands"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dd"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["dd"]
+
+[[component]]
+name = "SigmaOS-df"
+description = "df(1)-compatible filesystem disk-space reporter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-df"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["df"]
+
+[[component]]
+name = "SigmaOS-dir"
+description = "dir(1)-compatible directory listing (ls -C -b variant)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dir"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["dir"]
+
+[[component]]
+name = "SigmaOS-dircolors"
+description = "dircolors(1)-compatible LS_COLORS database generator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dircolors"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["dircolors"]
+
+[[component]]
+name = "SigmaOS-echo"
+description = "echo(1)-compatible text output with escape handling"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-echo"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["echo"]
+
+[[component]]
+name = "SigmaOS-expr"
+description = "expr(1)-compatible expression evaluator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-expr"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["expr"]
+
+[[component]]
+name = "SigmaOS-factor"
+description = "factor(1)-compatible integer factorization"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-factor"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["factor"]
+
+[[component]]
+name = "SigmaOS-fold"
+description = "fold(1)-compatible line wrapper"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fold"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["fold"]
+
+[[component]]
+name = "SigmaOS-groups"
+description = "groups(1)-compatible group membership reporter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-groups"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["groups"]
+
+[[component]]
+name = "SigmaOS-head"
+description = "head(1)-compatible file head printer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-head"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["head"]
+
+[[component]]
+name = "SigmaOS-hostid"
+description = "hostid(1)-compatible host identifier printer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hostid"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["hostid"]
+
+[[component]]
+name = "SigmaOS-id"
+description = "id(1)-compatible user/group identity reporter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-id"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["id"]
+
+[[component]]
+name = "SigmaOS-join"
+description = "join(1)-compatible relational file join"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-join"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["join"]
+
+[[component]]
+name = "SigmaOS-kill"
+description = "kill(1)-compatible process signal sender"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kill"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["kill"]
+
+[[component]]
+name = "SigmaOS-ln"
+description = "ln(1)-compatible hard/symbolic link manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ln"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["ln"]
+
+[[component]]
+name = "SigmaOS-logname"
+description = "logname(1)-compatible login name reporter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logname"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["logname"]
+
+[[component]]
+name = "SigmaOS-ls"
+description = "ls(1)/dir(1)/vdir(1)-compatible directory listing"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ls"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["ls"]
+
+[[component]]
+name = "SigmaOS-mkdir"
+description = "mkdir(1)-compatible directory creator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkdir"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["mkdir"]
+
+[[component]]
+name = "SigmaOS-mkfifo"
+description = "mkfifo(1)-compatible FIFO creator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkfifo"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["mkfifo"]
+
+[[component]]
+name = "SigmaOS-mknod"
+description = "mknod(1)-compatible special file creator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mknod"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["mknod"]
+
+[[component]]
+name = "SigmaOS-mktemp"
+description = "mktemp(1)-compatible temporary file/dir creator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mktemp"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["mktemp"]
+
+[[component]]
+name = "SigmaOS-mv"
+description = "mv(1)-compatible file move/rename"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mv"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["mv"]
+
+[[component]]
+name = "SigmaOS-nice"
+description = "nice(1)-compatible command priority adjuster"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nice"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["nice"]
+
+[[component]]
+name = "SigmaOS-nohup"
+description = "nohup(1)-compatible immune-to-hangup command runner"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nohup"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["nohup"]
+
+[[component]]
+name = "SigmaOS-numfmt"
+description = "numfmt(1)-compatible number format converter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-numfmt"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["numfmt"]
+
+[[component]]
+name = "SigmaOS-od"
+description = "od(1)-compatible octal/hex file dumper"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-od"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["od"]
+
+[[component]]
+name = "SigmaOS-paste"
+description = "paste(1)-compatible file column merger"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-paste"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["paste"]
+
+[[component]]
+name = "SigmaOS-pr"
+description = "pr(1)-compatible page formatter for printing"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pr"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["pr"]
+
+[[component]]
+name = "SigmaOS-printenv"
+description = "printenv(1)-compatible environment variable printer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printenv"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["printenv"]
+
+[[component]]
+name = "SigmaOS-printf"
+description = "printf(1)-compatible formatted output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printf"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["printf"]
+
+[[component]]
+name = "SigmaOS-ptx"
+description = "ptx(1)-compatible permuted index generator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ptx"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["ptx"]
+
+[[component]]
+name = "SigmaOS-readlink"
+description = "readlink(1)-compatible symlink target printer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-readlink"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["readlink"]
+
+[[component]]
+name = "SigmaOS-realpath"
+description = "realpath(1)-compatible canonical path resolver"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-realpath"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["realpath"]
+
+[[component]]
+name = "SigmaOS-rm"
+description = "rm(1)-compatible file remover"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rm"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["rm"]
+
+[[component]]
+name = "SigmaOS-rmdir"
+description = "rmdir(1)-compatible empty directory remover"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rmdir"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["rmdir"]
+
+[[component]]
+name = "SigmaOS-seq"
+description = "seq(1)-compatible sequence generator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-seq"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["seq"]
+
+[[component]]
+name = "SigmaOS-shred"
+description = "shred(1)-compatible secure file overwrite/removal"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shred"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["shred"]
+
+[[component]]
+name = "SigmaOS-shuf"
+description = "shuf(1)-compatible random line/file shuffler"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shuf"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["shuf"]
+
+[[component]]
+name = "SigmaOS-sort"
+description = "sort(1)-compatible line sorter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sort"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["sort"]
+
+[[component]]
+name = "SigmaOS-split"
+description = "split(1)-compatible file splitter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-split"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["split"]
+
+[[component]]
+name = "SigmaOS-stat"
+description = "stat(1)-compatible file status reporter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stat"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["stat"]
+
+[[component]]
+name = "SigmaOS-stty"
+description = "stty(1)-compatible terminal line-settings tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stty"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["stty"]
+
+[[component]]
+name = "SigmaOS-sum"
+description = "sum(1)/cksum-compatible file checksum"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sum"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["sum"]
+
+[[component]]
+name = "SigmaOS-sync"
+description = "sync(1)-compatible filesystem buffer flusher"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sync"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["sync"]
+
+[[component]]
+name = "SigmaOS-tail"
+description = "tail(1)-compatible file tail printer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tail"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["tail"]
+
+[[component]]
+name = "SigmaOS-test"
+description = "test(1)/[ compatible conditional evaluator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-test"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["test"]
+
+[[component]]
+name = "SigmaOS-timeout"
+description = "timeout(1)-compatible command time limiter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-timeout"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["timeout"]
+
+[[component]]
+name = "SigmaOS-touch"
+description = "touch(1)-compatible file timestamp updater"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-touch"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["touch"]
+
+[[component]]
+name = "SigmaOS-tr"
+description = "tr(1)-compatible character transliterator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tr"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["tr"]
+
+[[component]]
+name = "SigmaOS-truncate"
+description = "truncate(1)-compatible file size setter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-truncate"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["truncate"]
+
+[[component]]
+name = "SigmaOS-tsort"
+description = "tsort(1)-compatible topological sorter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tsort"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["tsort"]
+
+[[component]]
+name = "SigmaOS-tty"
+description = "tty(1)-compatible terminal name printer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tty"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["tty"]
+
+[[component]]
+name = "SigmaOS-uniq"
+description = "uniq(1)-compatible adjacent-line deduplicator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uniq"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["uniq"]
+
+[[component]]
+name = "SigmaOS-unlink"
+description = "unlink(1)-compatible single-link remover"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unlink"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["unlink"]
+
+[[component]]
+name = "SigmaOS-users"
+description = "users(1)-compatible logged-in users reporter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-users"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["users"]
+
+[[component]]
+name = "SigmaOS-vdir"
+description = "vdir(1)-compatible directory listing (ls -l -b variant)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vdir"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["vdir"]
+
+[[component]]
+name = "SigmaOS-wc"
+description = "wc(1)-compatible line/word/byte counter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wc"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["wc"]
+
+[[component]]
+name = "SigmaOS-who"
+description = "who(1)-compatible logged-in users reporter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-who"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["who"]
+
+[[component]]
+name = "SigmaOS-whoami"
+description = "whoami(1)-compatible effective user name printer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-whoami"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["whoami"]
+
+[[component]]
+name = "SigmaOS-yes"
+description = "yes(1)-compatible repeated line output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-yes"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["yes"]
