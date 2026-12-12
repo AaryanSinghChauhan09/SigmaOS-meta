@@ -48826,3 +48826,16 @@ visibility = "public"
 depends_on = []
 provides = ["wiki-staging"]
 note = "Published to GitHub; fleet wiki staging area per AGENTS.md docs policy."
+
+[[component]]
+name = "SigmaOS-netplan"
+description = "Declarative network configuration: YAML netplan-compatible parser, validator, and systemd-networkd/NetworkManager renderer with try/apply rollback"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-netplan.git"
+engine = "system"
+category = "Network"
+language = "rust"
+inspirations = "netplan (Canonical) + systemd-networkd/NetworkManager conventions"
+visibility = "public"
+depends_on = []
+provides = ["netplan", "sigmaos-netplan"]
+note = "Local checkout initialized 2026-12-12; GitHub repo pending creation."
