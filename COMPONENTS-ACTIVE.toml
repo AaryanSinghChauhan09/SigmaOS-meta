@@ -3308,24 +3308,24 @@ provides = ["sigmaos-fmt", "text-paragraph-formatting"]
 
 [[component]]
 name = "SigmaOS-expand"
-description = "SigmaOS SigmaOS-expand component"
+description = "expand-compatible tab-to-space converter (GNU expand-inspired, Rust)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-expand.git"
 engine = "expand"
 category = "System Services"
 language = "rust"
-inspirations = ["native"]
+inspirations = ["expand (GNU coreutils / Debian coreutils)"]
 visibility = "public"
 depends_on = []
 provides = ["component"]
 
 [[component]]
 name = "SigmaOS-unexpand"
-description = "SigmaOS SigmaOS-unexpand component"
+description = "unexpand-compatible space-to-tab converter (GNU unexpand-inspired, Rust)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unexpand.git"
 engine = "unexpand"
 category = "System Services"
 language = "rust"
-inspirations = ["native"]
+inspirations = ["unexpand (GNU coreutils / Debian coreutils)"]
 visibility = "public"
 depends_on = []
 provides = ["component"]
@@ -3344,12 +3344,12 @@ provides = ["component"]
 
 [[component]]
 name = "SigmaOS-nl"
-description = "SigmaOS SigmaOS-nl component"
+description = "nl-compatible line numbering tool (GNU nl-inspired, Rust)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nl.git"
 engine = "nl"
 category = "System Services"
 language = "rust"
-inspirations = ["native"]
+inspirations = ["nl (GNU coreutils / Debian coreutils)"]
 visibility = "public"
 depends_on = []
 provides = ["component"]
