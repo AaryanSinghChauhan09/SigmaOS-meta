@@ -3442,3 +3442,16 @@ visibility = "public"
 depends_on = []
 provides = ["dpkg-query", "sigmaos-dpkg-query"]
 note = "Published to GitHub; 8 unit + 9 AAA CLI tests green, clippy/fmt clean."
+
+[[component]]
+name = "SigmaOS-dpkg-deb"
+description = "dpkg-deb(1)-compatible .deb archive tool: -b/-c/-I/-f/-W/-e/-x/-X/-R, tarfile ops, compression"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-deb.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "dpkg-deb (dpkg)"
+visibility = "public"
+depends_on = ["SigmaOS-dpkg"]
+provides = ["dpkg-deb", "sigmaos-dpkg-deb"]
+note = "Published to GitHub; 15 AAA CLI tests green, differential-tested vs dpkg-deb 1.22.6 (byte-identical read ops, identical build semantics and diagnostics)."
