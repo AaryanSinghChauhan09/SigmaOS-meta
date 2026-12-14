@@ -24,7 +24,6 @@ __pycache__/
 .DS_Store
 # Documentation files: kept ONLY in wiki/, docs/, templates/docs/, .github/
 # Root-level .md/.txt files are banned from main (move to docs branch)
-*.md
 !README.md
 !CONTRIBUTING.md
 !AGENTS.md
