@@ -18486,15 +18486,15 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-tee"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "tee(1)-compatible pipe duplicator"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tee"
 engine = "system_tool"
 category = "System Utilities"
 language = "rust"
-inspirations = "Debian coreutils"
+inspirations = "coreutils"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
+provides = ["tee"]
 
 [[component]]
 name = "SigmaOS-telegraf"
