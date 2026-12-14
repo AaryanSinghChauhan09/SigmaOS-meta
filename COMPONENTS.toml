@@ -48827,7 +48827,7 @@ inspirations = "arch-update (Arch Linux)"
 visibility = "public"
 depends_on = ["SigmaOS-pacman", "SigmaOS-checkupdates"]
 provides = ["sigmaos-arch-update"]
-note = "Renamed from arch-update 2026-12-11; default branch normalized to main (stale master branch fully merged, deletion pending approval)."
+note = "Renamed from arch-update 2026-12-11; default branch normalized to main."
 
 [[component]]
 name = "sigmaos-wiki-staging"
@@ -49753,7 +49753,7 @@ language = "markdown"
 inspirations = "SigmaOS GitHub Wiki"
 visibility = "public"
 depends_on = ["SigmaOS-plugin-marketplace-tools"]
-note = "Wiki documentation repository; no local checkout."
+note = "Wiki documentation repository; local checkout synced."
 
 [[component]]
 name = "SigmaOS-plugin-marketplace-Wiki"
@@ -49765,7 +49765,7 @@ language = "markdown"
 inspirations = "SigmaOS GitHub Wiki"
 visibility = "public"
 depends_on = ["SigmaOS-plugin-marketplace"]
-note = "Wiki documentation repository; no local checkout."
+note = "Wiki documentation repository; local checkout synced."
 
 [[component]]
 name = "SigmaOS-plugin-registry-Wiki"
@@ -49777,7 +49777,7 @@ language = "markdown"
 inspirations = "SigmaOS GitHub Wiki"
 visibility = "public"
 depends_on = ["SigmaOS-plugin-registry"]
-note = "Wiki documentation repository; no local checkout."
+note = "Wiki documentation repository; local checkout synced."
 
 [[component]]
 name = "SigmaOS-theme-marketplace-Wiki"
@@ -49789,7 +49789,7 @@ language = "markdown"
 inspirations = "SigmaOS GitHub Wiki"
 visibility = "public"
 depends_on = ["SigmaOS-theme-marketplace"]
-note = "Wiki documentation repository; no local checkout."
+note = "Wiki documentation repository; local checkout synced."
 
 [[component]]
 name = "SigmaOS-theme-registry-Wiki"
@@ -49801,7 +49801,7 @@ language = "markdown"
 inspirations = "SigmaOS GitHub Wiki"
 visibility = "public"
 depends_on = ["SigmaOS-theme-registry"]
-note = "Wiki documentation repository; no local checkout."
+note = "Wiki documentation repository; local checkout synced."
 
 [[component]]
 name = "SigmaOS-theme-sync-Wiki"
@@ -49813,7 +49813,7 @@ language = "markdown"
 inspirations = "SigmaOS GitHub Wiki"
 visibility = "public"
 depends_on = ["SigmaOS-theme-sync"]
-note = "Wiki documentation repository; no local checkout."
+note = "Wiki documentation repository; local checkout synced."
 
 [[component]]
 name = "SigmaOS-ui-Wiki"
@@ -49825,7 +49825,7 @@ language = "markdown"
 inspirations = "SigmaOS GitHub Wiki"
 visibility = "public"
 depends_on = ["SigmaOS-ui"]
-note = "Wiki documentation repository; no local checkout."
+note = "Wiki documentation repository; local checkout synced."
 
 [[component]]
 name = "SigmaOS-hexdump"
