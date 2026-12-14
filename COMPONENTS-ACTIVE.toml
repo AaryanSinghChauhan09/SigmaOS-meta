@@ -3467,4 +3467,4 @@ inspirations = "hexdump (util-linux)"
 visibility = "public"
 depends_on = []
 provides = ["hexdump", "sigmaos-hexdump"]
-note = "Local implementation complete; 6 AAA integration tests green, output byte-identical vs util-linux hexdump 2.39.3 across presets, -e/-f formats, -n/-s/-v; GitHub repo creation pending."
+note = "Local implementation complete; 6 AAA integration tests green, output byte-identical vs util-linux hexdump 2.39.3 across presets, -e/-f formats, -n/-s/-v; Published to GitHub;"

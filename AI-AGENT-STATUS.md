@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** chore: track contract files (CHANGELOG/SECURITY/wiki staging) (2026-12-14)
-- **Working tree:** clean
+- **Last commit:** registry: add SigmaOS-hexdump component (2026-12-14)
+- **Working tree:** 2 uncommitted change(s)
 
 ## Connection status
 
