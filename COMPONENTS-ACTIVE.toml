@@ -2678,12 +2678,12 @@ provides = ["component"]
 
 [[component]]
 name = "SigmaOS-grep-dctrl"
-description = "grep-dctrl(1)-compatible Debian control-file search"
+description = "grep-dctrl(1)-compatible Debian control-file search (dctrl-tools inspired, Rust)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grep-dctrl.git"
 engine = "grep-dctrl"
 category = "System Utilities"
 language = "rust"
-inspirations = ["dctrl-tools (Debian)"]
+inspirations = ["grep-dctrl (dctrl-tools / Debian dctrl-tools)"]
 visibility = "public"
 depends_on = []
 provides = ["component"]

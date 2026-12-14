@@ -6120,7 +6120,7 @@ language = "unknown"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
+note = "Published to GitHub."
 
 [[component]]
 name = "SigmaOS-network-protocol"
@@ -21893,7 +21893,7 @@ language = "rust"
 inspirations = "Debian coreutils"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
+note = "Published to GitHub."
 
 [[component]]
 name = "SigmaOS-umask"
@@ -26310,7 +26310,7 @@ language = "rust"
 inspirations = "Debian MongoDB"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
+note = "Published to GitHub."
 
 [[component]]
 name = "SigmaOS-tools-monologue"
@@ -49561,3 +49561,255 @@ inspirations = "coreutils"
 visibility = "public"
 depends_on = []
 provides = ["yes"]
+
+[[component]]
+name = "SigmaOS-basename"
+description = "basename(1)-compatible directory/suffix stripper"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-basename"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["basename"]
+
+[[component]]
+name = "SigmaOS-cat"
+description = "cat(1)-compatible file concatenation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cat"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["cat"]
+
+[[component]]
+name = "SigmaOS-chmod"
+description = "chmod(1)-compatible file mode changer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-chmod"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["chmod"]
+
+[[component]]
+name = "SigmaOS-chown"
+description = "chown(1)-compatible file owner/group changer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-chown"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["chown"]
+
+[[component]]
+name = "SigmaOS-cksum"
+description = "cksum(1)-compatible CRC checksum and byte count"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cksum"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["cksum"]
+
+[[component]]
+name = "SigmaOS-comm"
+description = "comm(1)-compatible line comparison tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-comm"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["comm"]
+
+[[component]]
+name = "SigmaOS-cp"
+description = "cp(1)-compatible file copy"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cp"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["cp"]
+
+[[component]]
+name = "SigmaOS-csplit"
+description = "csplit(1)-compatible file splitter by context"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-csplit"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["csplit"]
+
+[[component]]
+name = "SigmaOS-date"
+description = "date(1)-compatible date/time printer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-date"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["date"]
+
+[[component]]
+name = "SigmaOS-dirname"
+description = "dirname(1)-compatible last-component stripper"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dirname"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["dirname"]
+
+[[component]]
+name = "SigmaOS-false"
+description = "false(1)-compatible no-op command"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-false"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["false"]
+
+[[component]]
+name = "SigmaOS-md5sum"
+description = "md5sum(1)-compatible MD5 checksum"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-md5sum"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["md5sum"]
+
+[[component]]
+name = "SigmaOS-rev"
+description = "rev(1)-compatible line reversal filter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rev"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "util-linux"
+visibility = "public"
+depends_on = []
+provides = ["rev"]
+
+[[component]]
+name = "SigmaOS-true"
+description = "true(1)-compatible no-op command"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-true"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["true"]
+
+[[component]]
+name = "SigmaOS-plugin-marketplace-tools-Wiki"
+description = "Wiki documentation repository for SigmaOS-plugin-marketplace-tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-tools-Wiki"
+engine = "documentation"
+category = "Documentation"
+language = "markdown"
+inspirations = "SigmaOS GitHub Wiki"
+visibility = "public"
+depends_on = ["SigmaOS-plugin-marketplace-tools"]
+note = "Wiki documentation repository; no local checkout."
+
+[[component]]
+name = "SigmaOS-plugin-marketplace-Wiki"
+description = "Wiki documentation repository for SigmaOS-plugin-marketplace"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-Wiki"
+engine = "documentation"
+category = "Documentation"
+language = "markdown"
+inspirations = "SigmaOS GitHub Wiki"
+visibility = "public"
+depends_on = ["SigmaOS-plugin-marketplace"]
+note = "Wiki documentation repository; no local checkout."
+
+[[component]]
+name = "SigmaOS-plugin-registry-Wiki"
+description = "Wiki documentation repository for SigmaOS-plugin-registry"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-registry-Wiki"
+engine = "documentation"
+category = "Documentation"
+language = "markdown"
+inspirations = "SigmaOS GitHub Wiki"
+visibility = "public"
+depends_on = ["SigmaOS-plugin-registry"]
+note = "Wiki documentation repository; no local checkout."
+
+[[component]]
+name = "SigmaOS-theme-marketplace-Wiki"
+description = "Wiki documentation repository for SigmaOS-theme-marketplace"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-marketplace-Wiki"
+engine = "documentation"
+category = "Documentation"
+language = "markdown"
+inspirations = "SigmaOS GitHub Wiki"
+visibility = "public"
+depends_on = ["SigmaOS-theme-marketplace"]
+note = "Wiki documentation repository; no local checkout."
+
+[[component]]
+name = "SigmaOS-theme-registry-Wiki"
+description = "Wiki documentation repository for SigmaOS-theme-registry"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry-Wiki"
+engine = "documentation"
+category = "Documentation"
+language = "markdown"
+inspirations = "SigmaOS GitHub Wiki"
+visibility = "public"
+depends_on = ["SigmaOS-theme-registry"]
+note = "Wiki documentation repository; no local checkout."
+
+[[component]]
+name = "SigmaOS-theme-sync-Wiki"
+description = "Wiki documentation repository for SigmaOS-theme-sync"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-sync-Wiki"
+engine = "documentation"
+category = "Documentation"
+language = "markdown"
+inspirations = "SigmaOS GitHub Wiki"
+visibility = "public"
+depends_on = ["SigmaOS-theme-sync"]
+note = "Wiki documentation repository; no local checkout."
+
+[[component]]
+name = "SigmaOS-ui-Wiki"
+description = "Wiki documentation repository for SigmaOS-ui"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ui-Wiki"
+engine = "documentation"
+category = "Documentation"
+language = "markdown"
+inspirations = "SigmaOS GitHub Wiki"
+visibility = "public"
+depends_on = ["SigmaOS-ui"]
+note = "Wiki documentation repository; no local checkout."
