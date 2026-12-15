@@ -46721,14 +46721,16 @@ consolidated_into = "SigmaOS-vpn-manager"
 archived = true
 [[component]]
 name = "SigmaOS-write"
-description = "write component for SigmaOS"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-write"
-engine = "text_editor"
-category = "Text Editors"
-language = "cpp"
-inspirations = "local component"
+description = "write(1)-compatible terminal message sender: faithful util-linux write.c port — utmp USER_PROCESS recipient scan, tty writability checks, carefulputc-escaped message delivery"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-write.git"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "util-linux"
 visibility = "public"
 depends_on = []
+provides = ["write", "sigmaos-write"]
+note = "Published to GitHub; 13 AAA integration tests green; byte-identical vs util-linux write 2.39.3 across option/error surface incl. pty paths."
 
 [[component]]
 name = "SigmaOS-writer"
