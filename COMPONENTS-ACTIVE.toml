@@ -3407,6 +3407,19 @@ provides = ["shuf", "sigmaos-shuf"]
 note = "Published to GitHub; 17 AAA integration tests green, differential vs shuf 9.4: 240/240 randomized cases byte-identical with --random-source fixtures."
 
 [[component]]
+name = "SigmaOS-ptx"
+description = "ptx(1)-compatible permuted index generator (GNU coreutils port: BRE regex engine, dumb/roff/TeX formats, -G traditional mode)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ptx.git"
+engine = "ptx"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["ptx (GNU coreutils / Debian coreutils)"]
+visibility = "public"
+depends_on = []
+provides = ["ptx", "sigmaos-ptx"]
+note = "Published to GitHub; 17 AAA tests green, differential vs GNU ptx: full option surface byte-identical + 120/120 fuzz cases."
+
+[[component]]
 name = "SigmaOS-dpkg-gensymbols"
 description = "dpkg-gensymbols-compatible shared library symbols file generator"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gensymbols"
