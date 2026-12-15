@@ -1,4 +1,21 @@
 
+## 2026-12-15 — SigmaOS-dpkg-buildflags parity verification + IO fixes
+
+- Verified `SigmaOS-dpkg-buildflags` against real `dpkg-buildflags`
+  1.22.6 across **100/100 differential scenarios** (stdout/stderr/rc):
+  commands/options, DEB_* env overrides, DEB_VENDOR tables, malformed
+  `buildflags.conf`, Ubuntu changelog debug-prefix path handling, and
+  I/O-error paths.
+- Fixed two parity gaps found by the sweep:
+  - `errno` text now uses `strerror` wording (`Permission denied`)
+    instead of Rust's `Permission denied (os error 13)` suffix.
+  - directory `buildflags.conf` now follows perl semantics: `open`
+    succeeds, readline hits `EISDIR`, unchecked `close` is ignored, so
+    the file is treated as empty rather than fatal.
+- Added a regression test for directory-valued user config.
+- Published: component `04d5929` on main; wiki-staging `e83eefe`;
+  umbrella SigmaOS.wiki `f108e2f923`.
+
 ## 2026-12-15 — SigmaOS-dpkg-scansources faithful parity port published
 
 - Rewrote `SigmaOS-dpkg-scansources` (~2,300 LOC) as a line-level port of
