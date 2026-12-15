@@ -49867,6 +49867,19 @@ provides = ["debc", "sigmaos-debc"]
 note = "Published to GitHub; 8 AAA integration tests green; differential-verified vs devscripts debc."
 
 [[component]]
+name = "SigmaOS-debdiff"
+description = "debdiff-compatible comparison of .deb/.udeb/.changes/.dsc package sets: file-list diffs, moved/copied detection, wdiff control-file delegation, devscripts config"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debdiff.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "debdiff (devscripts)"
+visibility = "public"
+depends_on = []
+provides = ["debdiff", "sigmaos-debdiff"]
+note = "Published to GitHub; 7 AAA integration tests green; gates clean."
+
+[[component]]
 name = "SigmaOS-debsums"
 description = "debsums-compatible package integrity checker: md5sums verification via dpkg-query/dpkg-divert/dpkg-deb delegation"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debsums.git"

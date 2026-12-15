@@ -3600,3 +3600,17 @@ canonical_branch = "main"
 depends_on = []
 provides = ["debc", "sigmaos-debc"]
 note = "Published to GitHub; 8 AAA integration tests green; 35/35 differential cases byte-identical vs devscripts debc."
+
+[[component]]
+name = "SigmaOS-debdiff"
+description = "debdiff-compatible comparison of .deb/.udeb/.changes/.dsc package sets: file-list diffs, moved/copied detection, wdiff control-file delegation, devscripts config"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debdiff.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "debdiff (devscripts)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["debdiff", "sigmaos-debdiff"]
+note = "Published to GitHub; 7 AAA integration tests green; gates clean."
