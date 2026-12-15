@@ -310,3 +310,34 @@
 - Gates green: 5 integration tests, `clippy --all-targets -D warnings`,
   `fmt --check`. Pushed `9a42a15` + `69e14cf`; wiki staging + umbrella
   pages updated.
+
+## SigmaOS-dpkg-repack: faithful parity port, 113/114 differential
+
+- Replaced the self-contained repackager with a line-level port of
+  upstream `dpkg-repack` 1.52 (perl): shells out to `dpkg-query`
+  (`-s` status, `-L` file list under `LC_ALL=C`, `--control-path`
+  control files) and `dpkg-deb --build`, payload via `cp -p`/`cp -pd`/
+  `cp -a` (FIFOs), `fakeroot -u` re-exec for non-root.
+- Replicated upstream quirks verified against the real binary: the
+  `foreach` no-op `$x++` means diversion annotation lines are processed
+  as filenames and warn "cannot find file"; conffile `cannot find file`
+  warning fires only for non-conffiles; `obsolete`/`remove-on-upgrade`
+  conffile states skipped with warnings; `-t` is NOT a valid short
+  option for `--tag`; Getopt::Long `posix_default bundling_values
+  no_ignore_case` semantics incl. `--tag=` empty-value errors.
+- Control regeneration implements the full `FIELD_TABLE` (116 fields,
+  `X[SBC]*-` prefix rules) + `HashCore` ordering: CTRL_DEB field order,
+  sorted remainder, `.`-escaped continuations, whitespace-only values
+  dropped. Diagnostics replicate perl `die`/`error`/`warning`/`info`
+  (info→stdout, rest→stderr) with `$!`-based exit statuses and
+  `DPKG_COLORS` ANSI color.
+- fakeroot detection via `FAKED_MODE`/`LD_PRELOAD` env — rustix
+  bypasses libc so libfakeroot's `geteuid` interposition is invisible.
+- Differential harness (2 rounds, 114 scenarios): option edges,
+  `--root` fake-dpkg fixtures, diversion/conffile states, X-field
+  transfer, tags, multi-package, full `.deb` builds — all
+  byte-identical stdout/stderr/rc + generated trees. Sole diff:
+  intentional `--version` branding.
+- Gates green: 23 unit tests, `clippy --all-targets -D warnings`,
+  `fmt --check`. Pushed `a7a0736`; wiki staging `8144dc1` + umbrella
+  `d3e941c5c2` synced.
