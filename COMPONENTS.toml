@@ -186,7 +186,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-installer"
-description = " installer component for SigmaOS"
+description = "Consolidated into SigmaOS-install (real installer implementation; stub removal pending)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-installer"
 engine = "installer"
 category = "Utilities"
@@ -194,7 +194,7 @@ language = "shell"
 inspirations = "debian-installer / calamares"
 visibility = "public"
 depends_on = ["SigmaOS-filesystem", "SigmaOS-packages", "SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
+note = "Consolidated into SigmaOS-install; repository not published."
 
 [[component]]
 name = "SigmaOS-ISO"
@@ -16585,7 +16585,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-hub"
-description = " hub component for SigmaOS"
+description = "Consolidated into SigmaOS-meta (connector provides the fleet hub; stub removal pending)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hub"
 engine = "cli"
 category = "System Utilities"
@@ -16593,7 +16593,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
+note = "Consolidated into SigmaOS-meta; repository not published."
 
 [[component]]
 name = "SigmaOS-hydrogen"
