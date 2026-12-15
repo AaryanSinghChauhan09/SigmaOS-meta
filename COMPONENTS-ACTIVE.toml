@@ -3725,3 +3725,16 @@ visibility = "private"
 depends_on = []
 provides = ["script", "sigmaos-script"]
 note = "Local implementation complete (13 tests green, typescript byte-identical vs util-linux script); GitHub repo creation rate-limited, push pending."
+
+[[component]]
+name = "SigmaOS-msgfmt"
+description = "msgfmt(1)-compatible .po to .mo binary message catalog compiler: msgctxt/msgid/msgid_plural/msgstr[N] parsing, fuzzy/untranslated filtering, PJW hash table with double hashing (byte-identical .mo vs msgfmt 0.21)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-msgfmt.git"
+engine = "system"
+category = "i18n"
+language = "rust"
+inspirations = "GNU gettext msgfmt (gettext-tools)"
+visibility = "public"
+depends_on = []
+provides = ["msgfmt", "sigmaos-msgfmt"]
+note = "Committed locally; push pending (GitHub repo-creation rate limit). 14 tests green, .mo byte-identical vs msgfmt 0.21."
