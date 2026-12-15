@@ -194,3 +194,32 @@
   SigmaOS-configurator (Omarchy-derived install script), SigmaOS-ISO
   installer (archiso/autoinstall, no debian-installer code paths),
   SigmaOS-mirror (repo mirroring, not netselect).
+
+## SigmaOS-cpio: full GNU cpio 2.15 port completed
+
+- Replaced the newc-only scaffold with a faithful port of GNU cpio
+  2.15 (~6,800 LOC): all 8 formats (newc, crc, odc, bin, tar, ustar,
+  hpodc, hpbin) with read-side autodetect; copy-out/copy-in/copy-pass/
+  list modes; patterns (-E, operands, -f); rename (-r tty + batch
+  file); -R owner specs; -W warning modes; sparse (-S),
+  device-independent (-a), --only-verify-crc; -0 NUL lists, -L
+  dereference; -D/-B/-C/--block-size; -M media messages;
+  --rsh-command and USER@HOST: remote forms; hardlink deferrals,
+  delayed setstat, symlink placeholders, inode renumbering.
+- Tape semantics ported: buffered input/output, get_next_reel
+  /dev/tty interaction triggered for blk/chr archive fds (probed via
+  statx AT_EMPTY_PATH — sizeof(struct statx) is 256 bytes), checksum
+  accumulation only when crc_i_flag && only_verify_crc, per-format
+  padding.
+- argp-faithful CLI: option table in C order (ambiguous-option
+  listings match), parse errors exit 64 vs process_args usage errors
+  exit 2, --x=y ambiguity reporting, --program-name built-in.
+- errno fidelity: std::fs metadata failures poison errno through the
+  statx probe, so raw_os_error() is captured at each failure site and
+  routed through ffi::set_errno_override.
+- Differential-verified byte-identical vs GNU cpio 2.15: archive
+  bytes for every format, extraction trees (incl. -d, symlinks,
+  hardlinks, devices via mknod), -t/-tv listings, patterns, sparse,
+  rename-batch, block sizes, all diagnostics and exit codes.
+- 15 AAA integration tests (fnmatch, safer_name_suffix, mode_string,
+  quotearg, CLI round-trips). Gates: build/test/clippy/fmt clean.
