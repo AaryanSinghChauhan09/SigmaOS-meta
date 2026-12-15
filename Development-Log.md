@@ -1,4 +1,36 @@
 
+## 2026-12-15 — SigmaOS-dpkg-scanpackages faithful parity port published
+
+- Rewrote `SigmaOS-dpkg-scanpackages` (~2,200 LOC) as a line-level port
+  of the reference `dpkg-scanpackages` perl script (dpkg 1.22.x),
+  replacing the earlier simplified ar/tar implementation.
+- Replicated: `File::Find` `follow=>1 follow_skip=>2` discovery
+  (readdir order, LIFO dir stack, basename `$_` matching, top-dir
+  `"."`, top-symlink resolution — dir tops descend with the symlink
+  name as prefix, file tops resolve to absolute normalized paths,
+  inode dedup); `dpkg-deb -I <deb> control` subprocess per package;
+  `Dpkg::Control` CTRL_REPO_PKG field ordering and `drop_empty`
+  undef-field warnings; `Dpkg::Version` `REL_GT` newest-wins repeat
+  detection; `Dpkg::Checksums` md5/sha1/sha256 + `Size` + `X-Medium`;
+  maintainer override files (`old => new`, `//` lists,
+  changedmaint/samemaint/spurious/missing warning blocks) and `-e`
+  extra per-field overrides; `--multiversion`; Getopt::Long
+  `posix_default bundling_values no_ignorecase` quirks.
+- Diagnostics replicate perl exactly: lazy `-t` tty probe leaves
+  ENOTTY(25) in `$!` on first report, EOF-returning reads clear errno,
+  `die` exits `$!` else `$?>>8` else 255, `$?` child wait status is
+  tracked (deferred until after parse, matching `close` ordering),
+  `use warnings` line numbers verbatim, and `DPKG_COLORS` report
+  coloring.
+- **Differential-verified: ~200 scenarios byte-identical** vs real
+  `dpkg-scanpackages` 1.22.6ubuntu6.6 across four harness rounds —
+  option/bundling quirks, override matrices, compressed overrides
+  (gz/bz2/xz/lzma), malformed/missing-field debs, symlinked dirs,
+  weird filenames, DPKG_COLORS modes, `/dev/full`, missing `dpkg-deb`,
+  and errno/`$?` exit-code edges.
+- Published: component `b188e8d` on main; wiki-staging `632689f`;
+  umbrella SigmaOS.wiki `75364ed8cb`.
+
 ## 2026-12-15 — SigmaOS-dpkg-buildflags parity verification + IO fixes
 
 - Verified `SigmaOS-dpkg-buildflags` against real `dpkg-buildflags`
