@@ -48193,6 +48193,19 @@ provides = ["dpkg-deb", "sigmaos-dpkg-deb"]
 note = "Published to GitHub; 15 AAA CLI tests green, differential-tested vs dpkg-deb 1.22.6 (byte-identical read ops, identical build semantics and diagnostics)."
 
 [[component]]
+name = "SigmaOS-dpkg-split"
+description = "dpkg-split(1)-compatible .deb archive splitter/joiner: -s/-j/-I/-a/-l/-d, depot accumulation, --partsize/--msdos"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-split.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "dpkg-split (dpkg)"
+visibility = "public"
+depends_on = ["SigmaOS-dpkg"]
+provides = ["dpkg-split", "sigmaos-dpkg-split"]
+note = "Published to GitHub; 9 unit + 8 AAA integration tests green, differential-tested vs dpkg-split 1.22.6 (byte-identical part files, stdout/stderr/rc across option surface)."
+
+[[component]]
 name = "SigmaOS-blkid"
 description = "blkid(8)-compatible block device filesystem prober"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-blkid.git"
