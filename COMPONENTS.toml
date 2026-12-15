@@ -49855,6 +49855,19 @@ provides = ["hexdump", "sigmaos-hexdump"]
 note = "Local implementation complete; 6 AAA integration tests green, output byte-identical vs util-linux hexdump 2.39.3 across presets, -e/-f formats, -n/-s/-v; Published to GitHub;"
 
 [[component]]
+name = "SigmaOS-annotate-output"
+description = "annotate-output-compatible runner: prefixes program stdout/stderr lines with +FORMAT timestamps (O:/E:/I: markers); dash-wrapper builtin fidelity incl. special-builtin pipeline-break quirk (23/23 differential cases byte-identical)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-annotate-output.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "annotate-output (devscripts)"
+visibility = "public"
+depends_on = []
+provides = ["annotate-output", "sigmaos-annotate-output"]
+note = "Local implementation complete; 11 AAA integration tests green; differential-verified vs devscripts 2.23.7ubuntu0.2; GitHub repo pending (creation rate limit)."
+
+[[component]]
 name = "SigmaOS-debc"
 description = "debc-compatible display of .deb/.udeb contents from a .changes file: changelog discovery, --debs-dir/--multi, package filtering, dpkg-deb delegation, errno-faithful exit codes (35/35 differential cases byte-identical)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debc.git"
