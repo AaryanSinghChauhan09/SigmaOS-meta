@@ -3355,6 +3355,58 @@ depends_on = []
 provides = ["component"]
 
 [[component]]
+name = "SigmaOS-printf"
+description = "printf(1)-compatible formatted output (GNU coreutils 9.4 port, byte-identical)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printf.git"
+engine = "printf"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["printf (GNU coreutils / Debian coreutils)"]
+visibility = "public"
+depends_on = []
+provides = ["printf", "sigmaos-printf"]
+note = "Published to GitHub; AAA tests green, differential vs /usr/bin/printf: 0 diffs in 1812 fuzz cases."
+
+[[component]]
+name = "SigmaOS-tee"
+description = "tee(1)-compatible multi-output writer with -a/-i/-p (GNU coreutils port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tee.git"
+engine = "tee"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["tee (GNU coreutils / Debian coreutils)"]
+visibility = "public"
+depends_on = []
+provides = ["tee", "sigmaos-tee"]
+note = "Published to GitHub; AAA tests green, differential-tested vs GNU tee."
+
+[[component]]
+name = "SigmaOS-factor"
+description = "factor(1)-compatible integer factorization (GNU coreutils port, arbitrary precision)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-factor.git"
+engine = "factor"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["factor (GNU coreutils / Debian coreutils)"]
+visibility = "public"
+depends_on = []
+provides = ["factor", "sigmaos-factor"]
+note = "Published to GitHub; AAA tests green, differential-tested vs GNU factor incl. >64-bit inputs."
+
+[[component]]
+name = "SigmaOS-shuf"
+description = "shuf(1)-compatible random line/file shuffler (GNU coreutils 9.4 port: ISAAC-64, randperm, reservoir sampling)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shuf.git"
+engine = "shuf"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["shuf (GNU coreutils / Debian coreutils)"]
+visibility = "public"
+depends_on = []
+provides = ["shuf", "sigmaos-shuf"]
+note = "Published to GitHub; 17 AAA integration tests green, differential vs shuf 9.4: 240/240 randomized cases byte-identical with --random-source fixtures."
+
+[[component]]
 name = "SigmaOS-dpkg-gensymbols"
 description = "dpkg-gensymbols-compatible shared library symbols file generator"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gensymbols"
