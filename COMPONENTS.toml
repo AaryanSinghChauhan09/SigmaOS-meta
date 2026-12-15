@@ -48259,7 +48259,7 @@ note = "Published to GitHub."
 
 [[component]]
 name = "SigmaOS-cpio"
-description = "cpio(1)-compatible newc-format archive reader and writer"
+description = "cpio(1)-compatible archive tool: create/extract/list/copy-pass across newc/crc/odc/bin/tar/ustar/hpodc/hpbin (GNU cpio 2.15 port, byte-identical)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cpio.git"
 engine = "system"
 category = "System"
@@ -48268,7 +48268,7 @@ inspirations = "cpio (GNU cpio)"
 visibility = "public"
 depends_on = []
 provides = ["cpio", "sigmaos-cpio"]
-note = "Published to GitHub."
+note = "Published to GitHub; full GNU cpio 2.15 port, differential-verified."
 
 [[component]]
 name = "SigmaOS-dbus"
