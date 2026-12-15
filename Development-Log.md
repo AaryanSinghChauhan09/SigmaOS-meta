@@ -283,3 +283,30 @@
   (stdout/stderr/rc) across arg parsing, stanza structure, dep
   grammar, env vars, compression, corrupt archives and color modes.
   Gates: 8 tests, clippy -D warnings, fmt clean. Wiki pages updated.
+
+## SigmaOS-dpkg-checkbuilddeps: parity gaps closed, 185/185 differential
+
+- Completed the faithful port of `dpkg-checkbuilddeps` 1.22.6ubuntu6.6:
+  `Dpkg::Deps` tree (Simple/AND/OR/Union), `KnownFacts` status+Provides
+  evaluation, `BuildProfiles` (DEB_BUILD_PROFILES, comma `-P`,
+  perl `split ' '` env semantics, Ubuntu noudeb vendor hook),
+  `Control::Info` deb822 source-stanza parsing, `Storable` control
+  loading (stdin/compression), and Getopt::Long
+  `posix_default bundling_values no_ignorecase` quirks.
+- Final parity fixes this session: `--opt=` empty value → "requires an
+  argument"; extra blank line in usageerr output; perl-falsy control
+  filename (""/"0") skips `load()` entirely; `$!` errno model —
+  successful control/status reads and `close()` reset errno so `die`
+  exits 255 (ENOTTY 25 only before I/O or when the report color probe
+  is the last failing call).
+- Vendor hooks verified: `builtin-build-depends` →
+  `build-essential:native`, `builtin-build-conflicts` → (), Ubuntu
+  `update-buildprofiles` noudeb prepend/strip rule.
+- Differential harnesses (5 rounds, 185 scenarios): option parsing,
+  dep evaluation vs fixture status DBs, arch/profile restrictions,
+  `:native`/`:any` archquals, version relations incl. epochs/tilde,
+  conflicts union-mode, malformed controls/status, compressed/stdin
+  control files — all byte-identical stdout/stderr/rc.
+- Gates green: 5 integration tests, `clippy --all-targets -D warnings`,
+  `fmt --check`. Pushed `9a42a15` + `69e14cf`; wiki staging + umbrella
+  pages updated.
