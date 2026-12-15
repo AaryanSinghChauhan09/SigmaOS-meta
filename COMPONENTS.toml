@@ -49893,7 +49893,7 @@ inspirations = "mergechanges (devscripts)"
 visibility = "public"
 depends_on = []
 provides = ["mergechanges", "sigmaos-mergechanges"]
-note = "Local implementation complete; 9 AAA integration tests green; differential-verified vs devscripts 2.23.7ubuntu0.2; GitHub repo pending (creation rate limit)."
+note = "Published to GitHub; 9 AAA integration tests green; differential-verified vs devscripts 2.23.7ubuntu0.2 (20+ cases byte-identical)."
 
 [[component]]
 name = "SigmaOS-debc"
@@ -49947,3 +49947,28 @@ depends_on = []
 provides = ["chsh", "sigmaos-chsh"]
 note = "Published to GitHub; 15 AAA integration tests green; byte-identical vs shadow chsh 4.13 across option/error/PAM paths."
 
+[[component]]
+name = "SigmaOS-what-patch"
+description = "what-patch-compatible Debian patch-system detector: debian/rules walk-up, source/format quilt check, rules+include scanning for cdbs/dbs/dpatch/diff-splash, grep-faithful diagnostics, -v verbose via lsdiff/dpkg-parsechangelog (34/34 differential cases byte-identical)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-what-patch.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "what-patch (devscripts)"
+visibility = "public"
+depends_on = []
+provides = ["what-patch", "sigmaos-what-patch"]
+note = "Published to GitHub; 8 AAA integration tests green; 34/34 differential cases byte-identical vs devscripts what-patch."
+
+[[component]]
+name = "SigmaOS-script"
+description = "script(1)-compatible terminal session recorder: real pty via portable-pty, typescript header/footer, -c/-q/-e/-f/-I/-O/-B/-T/-t/-E, timing v1 records (byte-identical vs util-linux script 2.39.3)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-script.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "script (util-linux)"
+visibility = "private"
+depends_on = []
+provides = ["script", "sigmaos-script"]
+note = "Local implementation complete (13 tests green, typescript byte-identical vs util-linux script); GitHub repo creation rate-limited, push pending."
