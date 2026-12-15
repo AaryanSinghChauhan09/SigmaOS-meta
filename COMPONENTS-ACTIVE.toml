@@ -3546,3 +3546,43 @@ visibility = "public"
 depends_on = []
 provides = ["hexdump", "sigmaos-hexdump"]
 note = "Local implementation complete; 6 AAA integration tests green, output byte-identical vs util-linux hexdump 2.39.3 across presets, -e/-f formats, -n/-s/-v; Published to GitHub;"
+
+[[component]]
+name = "SigmaOS-shred"
+description = "shred(1)-compatible secure file overwrite/removal (GNU coreutils port: ISAAC RNG, pattern passes, wipename)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shred.git"
+engine = "shred"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["shred (GNU coreutils / Debian coreutils)"]
+visibility = "public"
+depends_on = []
+provides = ["shred", "sigmaos-shred"]
+note = "Published to GitHub; faithful port with 5 AAA tests; wipe output byte-identical vs GNU shred 9.4."
+
+[[component]]
+name = "SigmaOS-ls"
+description = "ls(1)/dir(1)/vdir(1)-compatible directory listing (GNU-compatible option/format engine)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ls.git"
+engine = "ls"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["ls (GNU coreutils / Debian coreutils)"]
+visibility = "public"
+depends_on = []
+provides = ["ls", "dir", "vdir", "sigmaos-ls"]
+note = "Published to GitHub; option/format engine expanded toward GNU parity; differential-checked vs GNU ls."
+
+[[component]]
+name = "SigmaOS-debsums"
+description = "debsums-compatible package integrity checker: md5sums verification via dpkg-query/dpkg-divert/dpkg-deb delegation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debsums.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "debsums (Debian)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["debsums", "sigmaos-debsums"]
+note = "Published to GitHub; 9 AAA integration tests green; gates clean."

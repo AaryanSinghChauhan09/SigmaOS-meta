@@ -49852,3 +49852,16 @@ visibility = "public"
 depends_on = []
 provides = ["hexdump", "sigmaos-hexdump"]
 note = "Local implementation complete; 6 AAA integration tests green, output byte-identical vs util-linux hexdump 2.39.3 across presets, -e/-f formats, -n/-s/-v; Published to GitHub;"
+
+[[component]]
+name = "SigmaOS-debsums"
+description = "debsums-compatible package integrity checker: md5sums verification via dpkg-query/dpkg-divert/dpkg-deb delegation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debsums.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "debsums (Debian)"
+visibility = "public"
+depends_on = []
+provides = ["debsums", "sigmaos-debsums"]
+note = "Published to GitHub; 9 AAA integration tests green; gates clean."
