@@ -3613,7 +3613,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["debdiff", "sigmaos-debdiff"]
-note = "Published to GitHub; 7 AAA integration tests green; gates clean."
+note = "Published to GitHub; 7 AAA integration tests green; 27+ binary/.changes/.dsc native/non-native/quilt differential cases byte-identical vs devscripts 2.23.7ubuntu0.2; gates clean."
 
 [[component]]
 name = "SigmaOS-who"
