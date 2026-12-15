@@ -49883,6 +49883,19 @@ provides = ["list-unreleased", "sigmaos-list-unreleased"]
 note = "Published to GitHub; 6 AAA integration tests green; differential-verified vs devscripts 2.23.7ubuntu0.2."
 
 [[component]]
+name = "SigmaOS-mergechanges"
+description = "mergechanges-compatible merger of .changes Architecture:/Binary:/Files:/Checksums-* fields: -d/-f/-i/-S modes, PGP-armor handling, awk dedup, set -e silent deaths (20+ differential cases byte-identical)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mergechanges.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "mergechanges (devscripts)"
+visibility = "public"
+depends_on = []
+provides = ["mergechanges", "sigmaos-mergechanges"]
+note = "Local implementation complete; 9 AAA integration tests green; differential-verified vs devscripts 2.23.7ubuntu0.2; GitHub repo pending (creation rate limit)."
+
+[[component]]
 name = "SigmaOS-debc"
 description = "debc-compatible display of .deb/.udeb contents from a .changes file: changelog discovery, --debs-dir/--multi, package filtering, dpkg-deb delegation, errno-faithful exit codes (35/35 differential cases byte-identical)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debc.git"
