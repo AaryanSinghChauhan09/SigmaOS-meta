@@ -1,4 +1,30 @@
 
+## 2026-12-15 — SigmaOS-dpkg-scansources faithful parity port published
+
+- Rewrote `SigmaOS-dpkg-scansources` (~2,300 LOC) as a line-level port of
+  the reference `dpkg-scansources` perl script + `Dpkg::Control`
+  (HashCore parse/output, CTRL_DSC→CTRL_REPO_SRC ordering),
+  `Dpkg::Checksums` and `File::Find` (follow=>1, follow_skip=>2),
+  replacing the earlier divergent self-designed implementation.
+- Replicated: Getopt::Long `posix_default bundling_values
+  no_ignorecase` quirks; File::Find traversal (raw readdir order, LIFO
+  dir stack giving reverse sibling order, `wanted()` on `$_` basename
+  with top-dir `"."` exception, dir wanted deferred to pop time,
+  absolute names + "Couldn't chdir" warnings for non-dir tops,
+  symlink-top resolution rules, inode dedup); deb822 parse incl. PGP
+  armor and undef field values; three override loaders (positional,
+  `-s`/`.src` derived, `-e` extra) with perl split quirks and
+  maintainer `From // To` / `=>` forms; perl `use warnings`
+  diagnostics verbatim at upstream line numbers (sort comparison
+  warnings delegate to perl for undef keys — pp_sort's natural-run
+  mergesort sequence is algorithm-specific); per-file `eval{}`
+  error capture.
+- **Differential-verified: 118/118 scenarios byte-identical** vs real
+  `dpkg-scansources` 1.22.6ubuntu6.6 (stdout/stderr/rc) across five
+  harness rounds. Gates: 7 AAA CLI tests, clippy -D warnings, fmt.
+- Published: component `834544f` on main; wiki-staging `e05d408`;
+  umbrella SigmaOS.wiki `9e075aadd4`.
+
 ## 2026-12-09 — SigmaOS-dpkg-genchanges published + deb-changes(5) spec fixes
 
 - Found `SigmaOS-dpkg-genchanges` as an orphan local dir (no .git, no
