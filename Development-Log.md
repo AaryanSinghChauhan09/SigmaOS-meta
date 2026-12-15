@@ -223,3 +223,29 @@
   rename-batch, block sizes, all diagnostics and exit codes.
 - 15 AAA integration tests (fnmatch, safer_name_suffix, mode_string,
   quotearg, CLI round-trips). Gates: build/test/clippy/fmt clean.
+
+## SigmaOS-dpkg-genbuildinfo: full perl-port parity completed
+
+- Replaced the scaffold with a faithful port of dpkg's perl
+  `dpkg-genbuildinfo` (dpkg 1.22.6ubuntu6.6) and its Dpkg::Dist::Files,
+  Dpkg::Checksums, Dpkg::Deps, Dpkg::Control::FieldsCore and
+  Dpkg::Vendor pieces (~2,800 LOC across lib+main).
+- Changelog integration via sigmaos-dpkg-parsechangelog's IoCtx
+  model: latest + offset-1 entries, Binary-Only source versions,
+  perl "Use of uninitialized value" warnings reproduced.
+- Files-list fidelity: lazy load at the upstream position (after
+  .dsc checksum, before binary checksums, unconditional), `-` stdin,
+  .gz/.bz2/.lzma/.xz external-filter decompression, duplicate
+  warnings, distinct "badly formed line"/"badly formed file name"
+  errors, perl split /=/ attr quirks incl. undef-value warning.
+- Non-stdout path locks debian/control (or -c file) with flock,
+  rewrites debian/files via .new+rename, then writes .buildinfo
+  .new+rename — upstream ordering.
+- Installed-Build-Depends: full parse_status port (essential +
+  vendor builtin-build-depends seeds, archqual propagation, virtual
+  providers); vendor hooks for build paths and taint.
+- perl $! errno model reproduces die/syserr exit statuses incl. the
+  ENOTTY color-probe leak.
+- Differential: 73/74 scenarios byte-identical vs the reference
+  (stdout/stderr/rc + resulting trees); sole diff is intentional
+  --version branding. Gates: 11 tests, clippy -D warnings, fmt clean.
