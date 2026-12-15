@@ -3599,7 +3599,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["annotate-output", "sigmaos-annotate-output"]
-note = "Local implementation complete; 11 AAA integration tests green; 23/23 differential cases byte-identical vs devscripts annotate-output; GitHub repo pending (creation rate limit)."
+note = "Local implementation complete; 11 AAA integration tests green; 23/23 differential cases byte-identical vs devscripts annotate-output; Published to GitHub."
 
 [[component]]
 name = "SigmaOS-debc"

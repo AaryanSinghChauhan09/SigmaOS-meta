@@ -49865,7 +49865,7 @@ inspirations = "annotate-output (devscripts)"
 visibility = "public"
 depends_on = []
 provides = ["annotate-output", "sigmaos-annotate-output"]
-note = "Local implementation complete; 11 AAA integration tests green; differential-verified vs devscripts 2.23.7ubuntu0.2; GitHub repo pending (creation rate limit)."
+note = "Local implementation complete; 11 AAA integration tests green; differential-verified vs devscripts 2.23.7ubuntu0.2; Published to GitHub."
 
 [[component]]
 name = "SigmaOS-debc"
