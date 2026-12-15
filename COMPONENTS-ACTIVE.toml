@@ -3320,7 +3320,7 @@ provides = ["expand", "tab-expansion"]
 
 [[component]]
 name = "SigmaOS-unexpand"
-description = "unexpand-compatible space-to-tab converter (GNU unexpand-inspired, Rust)"
+description = "unexpand(1)-compatible blank-to-tab converter with configurable tab stops"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unexpand.git"
 engine = "unexpand"
 category = "System Services"
@@ -3328,7 +3328,7 @@ language = "rust"
 inspirations = ["unexpand (GNU coreutils / Debian coreutils)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["unexpand", "blank-to-tab-conversion"]
 
 [[component]]
 name = "SigmaOS-tac"
