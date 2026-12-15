@@ -3670,3 +3670,17 @@ canonical_branch = "main"
 depends_on = []
 provides = ["write", "sigmaos-write"]
 note = "Published to GitHub; 13 AAA integration tests green; byte-identical vs util-linux write 2.39.3 across option/error surface incl. pty paths."
+
+[[component]]
+name = "SigmaOS-chsh"
+description = "chsh(1)-compatible login shell changer: faithful shadow chsh port — -R chroot, getopt_long, /etc/shells rules, PAM auth, pwio passwd update"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-chsh.git"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = ["chsh (shadow / Debian passwd)"]
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["chsh", "sigmaos-chsh"]
+note = "Published to GitHub; 15 AAA integration tests green; byte-identical vs shadow chsh 4.13 across option/error/PAM paths."
