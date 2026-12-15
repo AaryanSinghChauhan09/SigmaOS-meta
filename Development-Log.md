@@ -341,3 +341,28 @@
 - Gates green: 23 unit tests, `clippy --all-targets -D warnings`,
   `fmt --check`. Pushed `a7a0736`; wiki staging `8144dc1` + umbrella
   `d3e941c5c2` synced.
+
+## SigmaOS-dpkg-architecture: parity gaps closed, 375/375 differential
+
+- Verified the existing faithful port of `dpkg-architecture` 1.22.6
+  (perl script + `Dpkg::Arch`) against the real binary and closed the
+  remaining gaps: `-c` command now replicates perl `exec` semantics —
+  single-scalar shell-metachar test (empirically verified set) routes
+  through `sh -c`, otherwise perl `split ' '` whitespace split +
+  execvp; whitespace-only commands fail with an empty errno string.
+- `@ENV{keys %v} = values %v` now stores undef values as empty strings
+  (perl tied-%ENV semantics) instead of env_remove — fixes `-c env`
+  under unknown-arch tables.
+- Verified `qx()` already matches perl's metachar/split fast path:
+  missing `dpkg` with a working `sh` produces no shell diagnostic
+  (caught and reverted an always-shell regression).
+- Differential harness (4 rounds, 375 scenarios): all commands
+  (-l/-L/-e/-i/-q/-s/-u/-c), option/env combos, `-c` exec edges
+  (metachars, whitespace, env propagation, exit codes/signals),
+  `DPKG_DATADIR` custom tables (regex dialect, `<cpu>` expansion,
+  dup keys, missing/malformed), uninit-warning line fidelity — all
+  byte-identical stdout/stderr/rc. `-c env` ordering differs only by
+  perl hash randomization (unmatchable even real-vs-real).
+- Gates green: 6 tests, `clippy --all-targets -D warnings`,
+  `fmt --check`. Pushed `c19df76` + `c77c280`; wiki staging `7d3bfe7`
+  + umbrella synced.
