@@ -3602,6 +3602,20 @@ provides = ["annotate-output", "sigmaos-annotate-output"]
 note = "Local implementation complete; 11 AAA integration tests green; 23/23 differential cases byte-identical vs devscripts annotate-output; Published to GitHub."
 
 [[component]]
+name = "SigmaOS-list-unreleased"
+description = "list-unreleased-compatible scanner for debian/changelog UNRELEASED entries: recursive find, -c/-R modes, find-style errors, IFS word-split quirks"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-list-unreleased.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "list-unreleased (devscripts)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["list-unreleased", "sigmaos-list-unreleased"]
+note = "Published to GitHub; 6 AAA integration tests green; 21/21 differential cases byte-identical vs devscripts list-unreleased."
+
+[[component]]
 name = "SigmaOS-debc"
 description = "debc-compatible .changes .deb/.udeb listing: changelog discovery, --debs-dir/--multi, package filtering, dpkg-deb delegation, errno-faithful exit codes"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debc.git"
