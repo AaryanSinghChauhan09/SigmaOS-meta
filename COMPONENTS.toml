@@ -49554,15 +49554,16 @@ provides = ["wc"]
 
 [[component]]
 name = "SigmaOS-who"
-description = "who(1)-compatible logged-in users reporter"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-who"
+description = "who(1)-compatible logged-in users reporter: faithful GNU who.c + readutmp.c port — utmp/wtmp parsing, all options, byte-identical output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-who.git"
 engine = "system_tool"
 category = "System Utilities"
 language = "rust"
 inspirations = "coreutils"
 visibility = "public"
 depends_on = []
-provides = ["who"]
+provides = ["who", "sigmaos-who"]
+note = "Published to GitHub; 12 AAA integration tests green; byte-identical vs GNU who 9.4 across option surface."
 
 [[component]]
 name = "SigmaOS-whoami"

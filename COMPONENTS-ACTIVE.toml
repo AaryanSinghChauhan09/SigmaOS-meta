@@ -3614,3 +3614,17 @@ canonical_branch = "main"
 depends_on = []
 provides = ["debdiff", "sigmaos-debdiff"]
 note = "Published to GitHub; 7 AAA integration tests green; gates clean."
+
+[[component]]
+name = "SigmaOS-who"
+description = "who(1)-compatible logged-in users reporter: faithful GNU who.c + readutmp.c port — utmp/wtmp parsing, all options, byte-identical output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-who.git"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["who", "sigmaos-who"]
+note = "Published to GitHub; 12 AAA integration tests green; byte-identical vs GNU who 9.4 across option surface."
