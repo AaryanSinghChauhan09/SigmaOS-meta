@@ -249,3 +249,37 @@
 - Differential: 73/74 scenarios byte-identical vs the reference
   (stdout/stderr/rc + resulting trees); sole diff is intentional
   --version branding. Gates: 11 tests, clippy -D warnings, fmt clean.
+
+## SigmaOS-dpkg-buildapi: full perl-port parity completed
+
+- Rewrote lib.rs (~1,190 LOC) as a line-level port of the reference
+  `dpkg-buildapi` perl script plus `Dpkg::Control::Info`,
+  `HashCore::parse`, `Dpkg::Deps::parse` and `Dpkg::BuildAPI`
+  (dpkg 1.22.6ubuntu6.6).
+- Quirky arg loop replicated: unanchored `-c(.*)$` (so `--check`
+  reads `heck`), `-?` prefix / `--help$` suffix matching, `--`
+  terminator, "no arguments accepted" usage errors (exit 2).
+- deb822 parser: tied-hash case-insensitive fields, column-0 `#`
+  comments, `.`-continuation quirk, cumulative `$.` line numbers in
+  syntax diagnostics, first-stanza Source / later-stanza
+  Package+Architecture requirements, single-token no-colon lines as
+  undef-valued fields.
+- Deps engine: `build_dep` + `reduce_restrictions` — `:native`/`:any`
+  archquals, relation normalization with `<`/`>` deprecation warnings,
+  `[arch]`/`[!arch]` lists with fatal illegal-name errors, `<profile>`
+  DNF formulas vs DEB_BUILD_PROFILES, "can't parse dependency"
+  warning discarding the whole list → level 0.
+- get_build_api: DPKG_BUILD_API env wins outright; `=` relation
+  required; version conflicts via dpkg verrevcmp equality (`01`==`1`,
+  last wins); `/^[0-9]+$/` and `<= 1` validation.
+- Storable load: `-` stdin, .gz/.bz2/.lzma/.xz external decompressors
+  with close-time exit-status check (subprocerr), dir → "cannot
+  close", missing → "cannot read".
+- Diagnostics replicate perl die `$!` statuses (exit 25 via the
+  DPKG_COLORS ENOTTY probe on non-tty) and Term::ANSIColor
+  bold/bold-red/bold-yellow report formatting under
+  DPKG_COLORS=always.
+- Differential: 265/265 scenarios byte-identical vs the reference
+  (stdout/stderr/rc) across arg parsing, stanza structure, dep
+  grammar, env vars, compression, corrupt archives and color modes.
+  Gates: 8 tests, clippy -D warnings, fmt clean. Wiki pages updated.
