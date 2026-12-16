@@ -1,0 +1,533 @@
+# UPSTREAM-FORKS.toml — canonical upstream distro/OS repos forked
+
+# Generated tracking manifest. status: forked | pending | missing-upstream
+
+[[fork]]
+upstream = "archlinux/archiso"
+fork = "AaryanSinghChauhan09/archiso"
+status = "forked"
+
+[[fork]]
+upstream = "archlinux/archinstall"
+fork = "AaryanSinghChauhan09/archinstall"
+status = "forked"
+
+[[fork]]
+upstream = "archlinux/packages"
+fork = "AaryanSinghChauhan09/packages"
+status = "pending"
+
+[[fork]]
+upstream = "archlinux/archlinux-keyring"
+fork = "AaryanSinghChauhan09/archlinux-keyring"
+status = "forked"
+
+[[fork]]
+upstream = "archlinux/db-scripts"
+fork = "AaryanSinghChauhan09/db-scripts"
+status = "pending"
+
+[[fork]]
+upstream = "archlinux/mkinitcpio"
+fork = "AaryanSinghChauhan09/mkinitcpio"
+status = "forked"
+
+[[fork]]
+upstream = "archlinux/pacman-contrib"
+fork = "AaryanSinghChauhan09/pacman-contrib"
+status = "forked"
+
+[[fork]]
+upstream = "archlinux/alpm"
+fork = "AaryanSinghChauhan09/alpm"
+status = "forked"
+
+[[fork]]
+upstream = "archlinux/arch-install-scripts"
+fork = "AaryanSinghChauhan09/arch-install-scripts"
+status = "forked"
+
+[[fork]]
+upstream = "archlinux/archlinux-repro"
+fork = "AaryanSinghChauhan09/archlinux-repro"
+status = "forked"
+
+[[fork]]
+upstream = "archlinux/aurweb"
+fork = "AaryanSinghChauhan09/aurweb"
+status = "forked"
+
+[[fork]]
+upstream = "archlinux/archwiki"
+fork = "AaryanSinghChauhan09/archwiki"
+status = "forked"
+
+[[fork]]
+upstream = "omacom/omarchy"
+fork = "AaryanSinghChauhan09/omarchy"
+status = "forked"
+
+[[fork]]
+upstream = "omacom/linux-aurora"
+fork = "AaryanSinghChauhan09/linux-aurora"
+status = "pending"
+
+[[fork]]
+upstream = "omacom/omarchy-iso"
+fork = "AaryanSinghChauhan09/omarchy-iso"
+status = "pending"
+
+[[fork]]
+upstream = "omacom/omarchy-pkgs"
+fork = "AaryanSinghChauhan09/omarchy-pkgs"
+status = "pending"
+
+[[fork]]
+upstream = "omacom/omarchy-theme-registry"
+fork = "AaryanSinghChauhan09/omarchy-theme-registry"
+status = "pending"
+
+[[fork]]
+upstream = "omacom/omarchy-boot-secure"
+fork = "AaryanSinghChauhan09/omarchy-boot-secure"
+status = "pending"
+
+[[fork]]
+upstream = "NixOS/nix"
+fork = "AaryanSinghChauhan09/nix"
+status = "forked"
+
+[[fork]]
+upstream = "NixOS/nixpkgs"
+fork = "AaryanSinghChauhan09/nixpkgs"
+status = "forked"
+
+[[fork]]
+upstream = "NixOS/nixos-search"
+fork = "AaryanSinghChauhan09/nixos-search"
+status = "forked"
+
+[[fork]]
+upstream = "NixOS/nixos-hardware"
+fork = "AaryanSinghChauhan09/nixos-hardware"
+status = "forked"
+
+[[fork]]
+upstream = "NixOS/nix-installer"
+fork = "AaryanSinghChauhan09/nix-installer"
+status = "forked"
+
+[[fork]]
+upstream = "nix-community/home-manager"
+fork = "AaryanSinghChauhan09/home-manager"
+status = "forked"
+
+[[fork]]
+upstream = "nix-community/disko"
+fork = "AaryanSinghChauhan09/disko"
+status = "forked"
+
+[[fork]]
+upstream = "nix-community/nixos-anywhere"
+fork = "AaryanSinghChauhan09/nixos-anywhere"
+status = "forked"
+
+[[fork]]
+upstream = "nix-community/lanzaboote"
+fork = "AaryanSinghChauhan09/lanzaboote"
+status = "forked"
+
+[[fork]]
+upstream = "canonical/subiquity"
+fork = "AaryanSinghChauhan09/subiquity"
+status = "pending"
+
+[[fork]]
+upstream = "canonical/curtin"
+fork = "AaryanSinghChauhan09/curtin"
+status = "pending"
+
+[[fork]]
+upstream = "canonical/ubuntu-image"
+fork = "AaryanSinghChauhan09/ubuntu-image"
+status = "forked"
+
+[[fork]]
+upstream = "canonical/lxd"
+fork = "AaryanSinghChauhan09/lxd"
+status = "forked"
+
+[[fork]]
+upstream = "ubuntu/yaru"
+fork = "AaryanSinghChauhan09/yaru"
+status = "forked"
+
+[[fork]]
+upstream = "ubuntu/lightdm"
+fork = "AaryanSinghChauhan09/lightdm"
+status = "pending"
+
+[[fork]]
+upstream = "lxc/incus"
+fork = "AaryanSinghChauhan09/incus"
+status = "pending"
+
+[[fork]]
+upstream = "Debian/dak"
+fork = "AaryanSinghChauhan09/dak"
+status = "forked"
+
+[[fork]]
+upstream = "Debian/debhelper"
+fork = "AaryanSinghChauhan09/debhelper"
+status = "forked"
+
+[[fork]]
+upstream = "Debian/devscripts"
+fork = "AaryanSinghChauhan09/devscripts"
+status = "forked"
+
+[[fork]]
+upstream = "linuxmint/ubiquity"
+fork = "AaryanSinghChauhan09/ubiquity"
+status = "pending"
+
+[[fork]]
+upstream = "linuxmint/live-installer"
+fork = "AaryanSinghChauhan09/live-installer"
+status = "pending"
+
+[[fork]]
+upstream = "linuxmint/mintinstall"
+fork = "AaryanSinghChauhan09/mintinstall"
+status = "pending"
+
+[[fork]]
+upstream = "linuxmint/mintupdate"
+fork = "AaryanSinghChauhan09/mintupdate"
+status = "pending"
+
+[[fork]]
+upstream = "linuxmint/mintsources"
+fork = "AaryanSinghChauhan09/mintsources"
+status = "pending"
+
+[[fork]]
+upstream = "linuxmint/timeshift"
+fork = "AaryanSinghChauhan09/timeshift"
+status = "pending"
+
+[[fork]]
+upstream = "linuxmint/cinnamon"
+fork = "AaryanSinghChauhan09/cinnamon"
+status = "pending"
+
+[[fork]]
+upstream = "linuxmint/nemo"
+fork = "AaryanSinghChauhan09/nemo"
+status = "pending"
+
+[[fork]]
+upstream = "linuxmint/muffin"
+fork = "AaryanSinghChauhan09/muffin"
+status = "pending"
+
+[[fork]]
+upstream = "linuxmint/xapp"
+fork = "AaryanSinghChauhan09/xapp"
+status = "pending"
+
+[[fork]]
+upstream = "linuxmint/slick-greeter"
+fork = "AaryanSinghChauhan09/slick-greeter"
+status = "pending"
+
+[[fork]]
+upstream = "linuxmint/mintsysadm"
+fork = "AaryanSinghChauhan09/mintsysadm"
+status = "pending"
+
+[[fork]]
+upstream = "pop-os/installer"
+fork = "AaryanSinghChauhan09/installer"
+status = "pending"
+
+[[fork]]
+upstream = "pop-os/desktop"
+fork = "AaryanSinghChauhan09/desktop"
+status = "pending"
+
+[[fork]]
+upstream = "pop-os/popsicle"
+fork = "AaryanSinghChauhan09/popsicle"
+status = "pending"
+
+[[fork]]
+upstream = "pop-os/cosmic-comp"
+fork = "AaryanSinghChauhan09/cosmic-comp"
+status = "pending"
+
+[[fork]]
+upstream = "pop-os/cosmic-greeter"
+fork = "AaryanSinghChauhan09/cosmic-greeter"
+status = "pending"
+
+[[fork]]
+upstream = "pop-os/default-settings"
+fork = "AaryanSinghChauhan09/default-settings"
+status = "pending"
+
+[[fork]]
+upstream = "pop-os/system76-power"
+fork = "AaryanSinghChauhan09/system76-power"
+status = "pending"
+
+[[fork]]
+upstream = "pop-os/firmware-manager"
+fork = "AaryanSinghChauhan09/firmware-manager"
+status = "pending"
+
+[[fork]]
+upstream = "elementary/installer"
+fork = "AaryanSinghChauhan09/installer"
+status = "pending"
+
+[[fork]]
+upstream = "elementary/os"
+fork = "AaryanSinghChauhan09/os"
+status = "pending"
+
+[[fork]]
+upstream = "elementary/gala"
+fork = "AaryanSinghChauhan09/gala"
+status = "pending"
+
+[[fork]]
+upstream = "elementary/wingpanel"
+fork = "AaryanSinghChauhan09/wingpanel"
+status = "pending"
+
+[[fork]]
+upstream = "elementary/greeter"
+fork = "AaryanSinghChauhan09/greeter"
+status = "pending"
+
+[[fork]]
+upstream = "EndeavourOS/ISO"
+fork = "AaryanSinghChauhan09/ISO"
+status = "pending"
+
+[[fork]]
+upstream = "openSUSE/snapper"
+fork = "AaryanSinghChauhan09/snapper"
+status = "pending"
+
+[[fork]]
+upstream = "openSUSE/libstorage-ng"
+fork = "AaryanSinghChauhan09/libstorage-ng"
+status = "pending"
+
+[[fork]]
+upstream = "OSInside/kiwi-legacy"
+fork = "AaryanSinghChauhan09/kiwi-legacy"
+status = "pending"
+
+[[fork]]
+upstream = "ublue-os/bazzite"
+fork = "AaryanSinghChauhan09/bazzite"
+status = "pending"
+
+[[fork]]
+upstream = "ublue-os/ucore"
+fork = "AaryanSinghChauhan09/ucore"
+status = "pending"
+
+[[fork]]
+upstream = "ublue-os/image-template"
+fork = "AaryanSinghChauhan09/image-template"
+status = "pending"
+
+[[fork]]
+upstream = "ublue-os/bluefin"
+fork = "AaryanSinghChauhan09/bluefin"
+status = "pending"
+
+[[fork]]
+upstream = "ublue-os/aurora"
+fork = "AaryanSinghChauhan09/aurora"
+status = "pending"
+
+[[fork]]
+upstream = "ublue-os/uupd"
+fork = "AaryanSinghChauhan09/uupd"
+status = "pending"
+
+[[fork]]
+upstream = "alacritty/alacritty"
+fork = "AaryanSinghChauhan09/alacritty"
+status = "pending"
+
+[[fork]]
+upstream = "Alexays/Waybar"
+fork = "AaryanSinghChauhan09/Waybar"
+status = "pending"
+
+[[fork]]
+upstream = "archlinux/dbscripts"
+fork = "AaryanSinghChauhan09/dbscripts"
+status = "forked"
+
+[[fork]]
+upstream = "archlinux/svntogit-packages"
+fork = "AaryanSinghChauhan09/svntogit-packages"
+status = "forked"
+
+[[fork]]
+upstream = "awesomeWM/awesome"
+fork = "AaryanSinghChauhan09/awesome"
+status = "pending"
+
+[[fork]]
+upstream = "baskerville/bspwm"
+fork = "AaryanSinghChauhan09/bspwm"
+status = "pending"
+
+[[fork]]
+upstream = "bluez/bluez"
+fork = "AaryanSinghChauhan09/bluez"
+status = "pending"
+
+[[fork]]
+upstream = "BuddiesOfBudgie/budgie-desktop"
+fork = "AaryanSinghChauhan09/budgie-desktop"
+status = "pending"
+
+[[fork]]
+upstream = "calamares/calamares"
+fork = "AaryanSinghChauhan09/calamares"
+status = "pending"
+
+[[fork]]
+upstream = "davatorium/rofi"
+fork = "AaryanSinghChauhan09/rofi"
+status = "pending"
+
+[[fork]]
+upstream = "flatpak/flatpak"
+fork = "AaryanSinghChauhan09/flatpak"
+status = "pending"
+
+[[fork]]
+upstream = "hyprwm/Hyprland"
+fork = "AaryanSinghChauhan09/Hyprland"
+status = "pending"
+
+[[fork]]
+upstream = "i3/i3"
+fork = "AaryanSinghChauhan09/i3"
+status = "pending"
+
+[[fork]]
+upstream = "kovidgoyal/kitty"
+fork = "AaryanSinghChauhan09/kitty"
+status = "pending"
+
+[[fork]]
+upstream = "labwc/labwc"
+fork = "AaryanSinghChauhan09/labwc"
+status = "pending"
+
+[[fork]]
+upstream = "lxqt/lxqt-panel"
+fork = "AaryanSinghChauhan09/lxqt-panel"
+status = "pending"
+
+[[fork]]
+upstream = "martyr-deepin/deepin-installer"
+fork = "AaryanSinghChauhan09/deepin-installer"
+status = "pending"
+
+[[fork]]
+upstream = "mate-desktop/mate-desktop"
+fork = "AaryanSinghChauhan09/mate-desktop"
+status = "pending"
+
+[[fork]]
+upstream = "moby/moby"
+fork = "AaryanSinghChauhan09/moby"
+status = "pending"
+
+[[fork]]
+upstream = "neovim/neovim"
+fork = "AaryanSinghChauhan09/neovim"
+status = "pending"
+
+[[fork]]
+upstream = "NetworkManager/NetworkManager"
+fork = "AaryanSinghChauhan09/NetworkManager"
+status = "pending"
+
+[[fork]]
+upstream = "niri-wm/niri"
+fork = "AaryanSinghChauhan09/niri"
+status = "pending"
+
+[[fork]]
+upstream = "PipeWire/pipewire"
+fork = "AaryanSinghChauhan09/pipewire"
+status = "pending"
+
+[[fork]]
+upstream = "PipeWire/wireplumber"
+fork = "AaryanSinghChauhan09/wireplumber"
+status = "pending"
+
+[[fork]]
+upstream = "podman-container-tools/podman"
+fork = "AaryanSinghChauhan09/podman"
+status = "pending"
+
+[[fork]]
+upstream = "qtile/qtile"
+fork = "AaryanSinghChauhan09/qtile"
+status = "pending"
+
+[[fork]]
+upstream = "swaywm/sway"
+fork = "AaryanSinghChauhan09/sway"
+status = "pending"
+
+[[fork]]
+upstream = "swaywm/wlroots"
+fork = "AaryanSinghChauhan09/wlroots"
+status = "pending"
+
+[[fork]]
+upstream = "systemd/mkosi"
+fork = "AaryanSinghChauhan09/mkosi"
+status = "pending"
+
+[[fork]]
+upstream = "systemd/systemd"
+fork = "AaryanSinghChauhan09/systemd"
+status = "pending"
+
+[[fork]]
+upstream = "tmux/tmux"
+fork = "AaryanSinghChauhan09/tmux"
+status = "pending"
+
+[[fork]]
+upstream = "tytso/e2fsprogs"
+fork = "AaryanSinghChauhan09/e2fsprogs"
+status = "pending"
+
+[[fork]]
+upstream = "util-linux/util-linux"
+fork = "AaryanSinghChauhan09/util-linux"
+status = "pending"
+
+[[fork]]
+upstream = "WayfireWM/wayfire"
+fork = "AaryanSinghChauhan09/wayfire"
+status = "pending"
