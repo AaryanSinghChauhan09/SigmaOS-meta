@@ -75,22 +75,22 @@ status = "pending"
 [[fork]]
 upstream = "omacom/omarchy-iso"
 fork = "AaryanSinghChauhan09/omarchy-iso"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "omacom/omarchy-pkgs"
 fork = "AaryanSinghChauhan09/omarchy-pkgs"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "omacom/omarchy-theme-registry"
 fork = "AaryanSinghChauhan09/omarchy-theme-registry"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "omacom/omarchy-boot-secure"
 fork = "AaryanSinghChauhan09/omarchy-boot-secure"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "NixOS/nix"
@@ -450,7 +450,7 @@ status = "pending"
 [[fork]]
 upstream = "mate-desktop/mate-desktop"
 fork = "AaryanSinghChauhan09/mate-desktop"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "moby/moby"
