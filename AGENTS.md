@@ -251,3 +251,7 @@ Continued identity normalization across the fleet:
 8. **Stock Arch kernel**: ISO uses standard `linux`, `linux-firmware`, `linux-headers` from Arch repositories - NOT custom stubs
 
 9. **Created build instructions**: BUILD_INSTRUCTIONS.md with Docker and Arch build methods
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-meta-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
