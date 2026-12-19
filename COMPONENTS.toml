@@ -198,7 +198,7 @@ note = "Consolidated into SigmaOS-install; repository not published."
 
 [[component]]
 name = "SigmaOS-ISO"
-description = "Build the SigmaOS live ISO from a manifest"
+description = "Build the SigmaOS live ISOs (Arch archiso + Debian trixie live-build) from manifests"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ISO"
 engine = "iso_builder"
 category = "Utilities"
