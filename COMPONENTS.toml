@@ -47513,7 +47513,7 @@ provides = ["dialog", "whiptail", "sigmaos-dialog"]
 
 [[component]]
 name = "SigmaOS-dpkg-scan"
-description = "dpkg-scanpackages/dpkg-scanbinaries: Packages/Sources index generation from .deb/.dsc with checksum verification"
+description = "dpkg-scanpackages/dpkg-scanbinaries: Packages/Sources index generation from .deb/.dsc with checksum verification + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scan.git"
 engine = "packaging"
 category = "System"
@@ -47522,7 +47522,7 @@ inspirations = "dpkg-dev (Debian)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-scanbinaries", "dpkg-scanpackages", "sigmaos-dpkg-scan"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-equivs"
 description = "equivs-style metapackage .deb builder from control files (ar/tar/gzip writer)"
@@ -47585,7 +47585,7 @@ provides = ["dpkg-source", "sigmaos-dpkg-source"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-buildpackage"
-description = "dpkg-buildpackage-compatible Debian package build orchestrator (-b/-S/-A/-B)"
+description = "dpkg-buildpackage-compatible Debian package build orchestrator (-b/-S/-A/-B) + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildpackage.git"
 engine = "packaging"
 category = "System"
@@ -47594,10 +47594,10 @@ inspirations = "dpkg-buildpackage (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-buildpackage", "sigmaos-dpkg-buildpackage"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-checkbuilddeps"
-description = "dpkg-checkbuilddeps-compatible Build-Depends satisfiability checker"
+description = "dpkg-checkbuilddeps-compatible Build-Depends satisfiability checker + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-checkbuilddeps.git"
 engine = "packaging"
 category = "System"
@@ -47606,7 +47606,7 @@ inspirations = "dpkg-checkbuilddeps (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-checkbuilddeps", "sigmaos-dpkg-checkbuilddeps"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-md5sums"
 description = "dpkg-md5sums-compatible DEBIAN/md5sums generator + .deb overlay packaging"
@@ -47826,7 +47826,7 @@ provides = ["dpkg-mergechangelogs", "sigmaos-dpkg-mergechangelogs"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-buildflags"
-description = "dpkg-buildflags-compatible build flags query/export tool"
+description = "dpkg-buildflags-compatible build flags query/export tool + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildflags.git"
 engine = "system"
 category = "System"
@@ -47835,7 +47835,7 @@ inspirations = "dpkg-buildflags (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-buildflags", "sigmaos-dpkg-buildflags"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-buildtree"
 description = "dpkg-buildtree-compatible build tree artifact cleaner"
