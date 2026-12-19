@@ -2564,7 +2564,7 @@ provides = ["dpkg-distaddfile", "sigmaos-dpkg-distaddfile"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-debian-distro-info"
-description = "debian-distro-info-compatible Debian release database query tool"
+description = "debian-distro-info-compatible Debian release database query tool + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-distro-info.git"
 engine = "system"
 category = "system"
@@ -2574,7 +2574,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["debian-distro-info", "sigmaos-debian-distro-info"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-buildapi"
 description = "dpkg-buildapi-compatible dpkg build API level reporter"
@@ -2590,7 +2590,7 @@ provides = ["dpkg-buildapi", "sigmaos-dpkg-buildapi"]
 
 [[component]]
 name = "SigmaOS-deb-systemd-helper"
-description = "deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts"
+description = "deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-helper.git"
 engine = "system"
 category = "system"
@@ -2600,10 +2600,10 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["deb-systemd-helper", "sigmaos-deb-systemd-helper"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-deb-systemd-invoke"
-description = "deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d"
+description = "deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-invoke.git"
 engine = "system"
 category = "system"
@@ -2613,7 +2613,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["deb-systemd-invoke", "sigmaos-deb-systemd-invoke"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-maintscript-helper"
 description = "dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts + .deb overlay packaging"
@@ -3645,7 +3645,7 @@ note = "Published to GitHub; 8 AAA integration tests green; 35/35 differential c
 
 [[component]]
 name = "SigmaOS-debdiff"
-description = "debdiff-compatible comparison of .deb/.udeb/.changes/.dsc package sets: file-list diffs, moved/copied detection, wdiff control-file delegation, devscripts config"
+description = "debdiff-compatible comparison of .deb/.udeb/.changes/.dsc package sets: file-list diffs, moved/copied detection, wdiff control-file delegation, devscripts config + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debdiff.git"
 engine = "packaging"
 category = "System"
@@ -3655,7 +3655,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["debdiff", "sigmaos-debdiff"]
-note = "Published to GitHub; 7 AAA integration tests green; 27+ binary/.changes/.dsc native/non-native/quilt differential cases byte-identical vs devscripts 2.23.7ubuntu0.2; gates clean."
+note = "Published to GitHub; 7 AAA integration tests green; 27+ binary/.changes/.dsc native/non-native/quilt differential cases byte-identical vs devscripts 2.23.7ubuntu0.2; gates clean. + .deb pack test."
 
 [[component]]
 name = "SigmaOS-who"
