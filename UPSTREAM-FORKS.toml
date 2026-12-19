@@ -5391,10 +5391,6 @@ status = "forked"
 upstream = "ubuntu/zsys-install"
 fork = "AaryanSinghChauhan09/zsys-install"
 status = "forked"
-[[fork]]
-upstream = "EndeavourOS/{"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#list-organization-repositories","status":"404"}"
-fork = "AaryanSinghChauhan09/repos#list-organization-repositories","status":"404"}"
-status = "pending"
 
 [[fork]]
 upstream = "NixOS/cabal2nix"
