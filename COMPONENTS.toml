@@ -6827,7 +6827,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-apt-mint"
-description = "APT integration for Linux Mint repos in SigmaOS"
+description = "APT integration for Linux Mint repos in SigmaOS + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-mint"
 engine = "package_manager"
 category = "Package Management"
@@ -6835,7 +6835,7 @@ language = "shell"
 inspirations = "Linux Mint apt"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-xfce"
 description = "Xfce desktop variant for SigmaOS"
@@ -11627,14 +11627,14 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-file"
 inspirations = "Debian apt-file"
-description = "Debian Contents-index parser + file-to-package search (apt-file-inspired): owners(), search(), files_of()."
+description = "Debian Contents-index parser + file-to-package search (apt-file-inspired): owners(), search(), files_of(). + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-file"
 engine = "package_manager"
 category = "Package Management"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-ftparchive"
 description = "Debian Packages/Release index generator: sorted deb822 stanzas + Release checksums (apt-ftparchive-inspired). + .deb overlay packaging"
@@ -11704,14 +11704,14 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-show-source"
 inspirations = "Debian apt-show-source"
-description = "Debian Sources-index parser: source stanzas, Files checksums, Binaries list, source_of_binary lookup."
+description = "Debian Sources-index parser: source stanzas, Files checksums, Binaries list, source_of_binary lookup. + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-show-source"
 engine = "package_manager"
 category = "Package Management"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-show-versions"
 inspirations = "Debian apt-show-versions"
@@ -47898,7 +47898,7 @@ provides = ["checkinstall", "sigmaos-checkinstall"]
 
 [[component]]
 name = "SigmaOS-apt-cacher"
-description = "apt-cacher(8)-compatible configuration model"
+description = "apt-cacher(8)-compatible configuration model + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher.git"
 engine = "system"
 category = "System"
@@ -47907,7 +47907,7 @@ inspirations = "apt-cacher (Debian)"
 visibility = "public"
 depends_on = []
 provides = ["apt-cacher", "sigmaos-apt-cacher"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-quilt"
 description = "quilt-compatible patch-series stack manager"
