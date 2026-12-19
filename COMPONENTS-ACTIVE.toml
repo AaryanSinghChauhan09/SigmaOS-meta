@@ -2447,7 +2447,7 @@ provides = ["dpkg-genbuildinfo", "sigmaos-dpkg-genbuildinfo"]
 
 [[component]]
 name = "SigmaOS-dpkg-gencontrol"
-description = "dpkg-gencontrol-compatible binary DEBIAN/control generator (substvars, dep quals, installed-size)"
+description = "dpkg-gencontrol-compatible binary DEBIAN/control generator (substvars, dep quals, installed-size) + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gencontrol.git"
 engine = "packaging"
 category = "system"
@@ -2457,7 +2457,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-gencontrol", "sigmaos-dpkg-gencontrol"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-divert"
 description = "dpkg-divert-compatible file diversion database manager + .deb overlay packaging"
@@ -2525,7 +2525,7 @@ provides = ["dpkg-name", "sigmaos-dpkg-name"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-realpath"
-description = "dpkg-realpath-compatible userspace path canonicalizer with root prefix"
+description = "dpkg-realpath-compatible userspace path canonicalizer with root prefix + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-realpath.git"
 engine = "packaging"
 category = "system"
@@ -2535,7 +2535,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-realpath", "sigmaos-dpkg-realpath"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-vendor"
 description = "dpkg-vendor-compatible Debian vendor identification tool + .deb overlay packaging"
@@ -2551,7 +2551,7 @@ provides = ["dpkg-vendor", "sigmaos-dpkg-vendor"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-distaddfile"
-description = "dpkg-distaddfile-compatible debian/files dist-list entry manager"
+description = "dpkg-distaddfile-compatible debian/files dist-list entry manager + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-distaddfile.git"
 engine = "packaging"
 category = "system"
@@ -2561,7 +2561,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-distaddfile", "sigmaos-dpkg-distaddfile"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-debian-distro-info"
 description = "debian-distro-info-compatible Debian release database query tool"
