@@ -47984,7 +47984,7 @@ note = "Published to GitHub; 8 tests green."
 
 [[component]]
 name = "SigmaOS-dget"
-description = "dget-compatible Debian source fetcher: spec parsing, .dsc/.changes Files: extraction, Sources-index resolution, download mode, checksum + .asc signature verification"
+description = "dget-compatible Debian source fetcher: spec parsing, .dsc/.changes Files: extraction, Sources-index resolution, download mode, Checksums-*/Files: + .asc/gpgv verification, dpkg-deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dget.git"
 engine = "system"
 category = "System"
@@ -47993,11 +47993,11 @@ inspirations = "dget (devscripts)"
 visibility = "public"
 depends_on = []
 provides = ["dget", "sigmaos-dget"]
-note = "Published to GitHub; 16 unit + 3 CLI tests green."
+note = "Published to GitHub; 18 unit + 3 CLI tests green + .deb pack test."
 
 [[component]]
 name = "SigmaOS-pkgs-deb"
-description = "SigmaOS Debian binary overlay repository tooling: reprepro trixie-sigmaos suite layout, signed .deb publish pipeline, dpkg-deb validation"
+description = "SigmaOS Debian binary overlay repository tooling: reprepro trixie-sigmaos suite layout, signed .deb publish pipeline, keyring + suite metapackage builders, dpkg-deb validation"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb.git"
 engine = "system"
 category = "System"
