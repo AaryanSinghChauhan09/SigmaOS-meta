@@ -46896,7 +46896,7 @@ provides = ["debian-package-conversion", "deb-to-arch-compat"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-debian-app-runner"
-description = "Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation, app installation, and sandboxed launch."
+description = "Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation, app installation, and sandboxed launch. + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-app-runner.git"
 engine = "compatibility"
 category = "Compatibility"
@@ -46905,7 +46905,7 @@ inspirations = "debootstrap"
 visibility = "public"
 depends_on = ["SigmaOS-debian-compat"]
 provides = ["debian-chroot-runner", "debian-native-exec"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-debian-compat"
 description = "Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks. + .deb overlay packaging"
@@ -47537,7 +47537,7 @@ provides = ["sigmaos-equivs", "equivs"]
 
 [[component]]
 name = "SigmaOS-lintian"
-description = "lintian-inspired Debian package policy checker — source dirs (debian/control, deps, changelog) and .deb binaries (control fields, file modes, paths, md5sums/conffiles)"
+description = "lintian-inspired Debian package policy checker — source dirs (debian/control, deps, changelog) and .deb binaries (control fields, file modes, paths, md5sums/conffiles) + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lintian.git"
 engine = "packaging"
 category = "System"
@@ -47546,7 +47546,7 @@ inspirations = "Debian lintian"
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-lintian", "lintian"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-parsechangelog"
 description = "dpkg-parsechangelog-compatible Debian changelog parser (entries, trailer epoch, JSON/deb822) + .deb overlay packaging"

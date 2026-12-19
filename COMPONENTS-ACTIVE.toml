@@ -2317,7 +2317,7 @@ provides = ["sigmaos-equivs", "equivs"]
 
 [[component]]
 name = "SigmaOS-lintian"
-description = "lintian-inspired Debian package policy checker — source dirs (debian/control, deps, changelog) and .deb binaries (control fields, file modes, paths, md5sums/conffiles)"
+description = "lintian-inspired Debian package policy checker — source dirs (debian/control, deps, changelog) and .deb binaries (control fields, file modes, paths, md5sums/conffiles) + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lintian.git"
 engine = "packaging"
 category = "system"
@@ -2327,7 +2327,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["sigmaos-lintian", "lintian"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-parsechangelog"
 description = "dpkg-parsechangelog-compatible Debian changelog parser (entries, trailer epoch, JSON/deb822) + .deb overlay packaging"
