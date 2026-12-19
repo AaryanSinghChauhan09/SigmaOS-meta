@@ -47634,7 +47634,7 @@ note = "Table-backed architecture library and CLI; 6 integration tests cover var
 
 [[component]]
 name = "SigmaOS-dpkg-genbuildinfo"
-description = "dpkg-genbuildinfo-compatible .buildinfo generator (checksums, tainted-by, installed build-deps)"
+description = "dpkg-genbuildinfo-compatible .buildinfo generator (checksums, tainted-by, installed build-deps) + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuildinfo.git"
 engine = "packaging"
 category = "System"
@@ -47643,7 +47643,7 @@ inspirations = "dpkg-genbuildinfo (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-genbuildinfo", "sigmaos-dpkg-genbuildinfo"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-gencontrol"
 description = "dpkg-gencontrol-compatible binary DEBIAN/control generator (substvars, dep quals, installed-size) + .deb overlay packaging"
@@ -47802,7 +47802,7 @@ provides = ["deb-systemd-invoke", "sigmaos-deb-systemd-invoke"]
 
 [[component]]
 name = "SigmaOS-dpkg-maintscript-helper"
-description = "dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts"
+description = "dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-maintscript-helper.git"
 engine = "system"
 category = "System"
@@ -47811,7 +47811,7 @@ inspirations = "dpkg-maintscript-helper (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-maintscript-helper", "sigmaos-dpkg-maintscript-helper"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-mergechangelogs"
 description = "dpkg-mergechangelogs-compatible 3-way Debian changelog merger + .deb overlay packaging"
@@ -48103,7 +48103,7 @@ note = "SigmaOS Rust library and CLI for ELF metadata, library paths, and symbol
 
 [[component]]
 name = "SigmaOS-dpkg-gensymbols"
-description = "dpkg-gensymbols-compatible shared library symbols file generator: scans build tree, merges dynamic symbols, diffs against reference template at configurable check levels"
+description = "dpkg-gensymbols-compatible shared library symbols file generator: scans build tree, merges dynamic symbols, diffs against reference template at configurable check levels + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gensymbols"
 engine = "packaging"
 category = "System"
@@ -48113,7 +48113,7 @@ status = "stable"
 visibility = "public"
 depends_on = ["SigmaOS-dpkg-shlibs", "SigmaOS-dpkg-architecture", "SigmaOS-dpkg-parsechangelog"]
 provides = ["dpkg-gensymbols", "sigmaos-dpkg-gensymbols"]
-note = "7 unit tests + 6 AAA CLI integration tests; clippy -D warnings clean; fmt clean."
+note = "7 unit tests + 6 AAA CLI integration tests; clippy -D warnings clean; fmt clean. + .deb pack test."
 
 [[component]]
 name = "SigmaOS-dpkg-shlibdeps"
@@ -48313,7 +48313,7 @@ note = "Published to GitHub."
 
 [[component]]
 name = "SigmaOS-dpkg-repack"
-description = "dpkg-repack(1)-compatible repackager: installed package -> .deb archive"
+description = "dpkg-repack(1)-compatible repackager: installed package -> .deb archive + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-repack.git"
 engine = "system"
 category = "System"
@@ -48322,7 +48322,7 @@ inspirations = "dpkg-repack (Debian)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-repack", "sigmaos-dpkg-repack"]
-note = "Published to GitHub."
+note = "Published to GitHub. + .deb pack test."
 
 [[component]]
 name = "SigmaOS-ed"
