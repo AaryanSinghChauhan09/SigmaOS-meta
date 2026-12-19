@@ -2356,7 +2356,7 @@ provides = ["dh", "sigmaos-debhelper"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-source"
-description = "dpkg-source-compatible source package builder (.dsc + tar.xz, 3.0 native/quilt)"
+description = "dpkg-source-compatible source package builder (.dsc + tar.xz, 3.0 native/quilt) + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-source.git"
 engine = "packaging"
 category = "system"
@@ -2366,7 +2366,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-source", "sigmaos-dpkg-source"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-buildpackage"
 description = "dpkg-buildpackage-compatible Debian package build orchestrator (-b/-S/-A/-B)"
@@ -2460,7 +2460,7 @@ provides = ["dpkg-gencontrol", "sigmaos-dpkg-gencontrol"]
 
 [[component]]
 name = "SigmaOS-dpkg-divert"
-description = "dpkg-divert-compatible file diversion database manager"
+description = "dpkg-divert-compatible file diversion database manager + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert.git"
 engine = "packaging"
 category = "system"
@@ -2470,7 +2470,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-divert", "sigmaos-dpkg-divert"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-statoverride"
 description = "dpkg-statoverride-compatible file stat override database manager"
@@ -2629,7 +2629,7 @@ provides = ["dpkg-maintscript-helper", "sigmaos-dpkg-maintscript-helper"]
 
 [[component]]
 name = "SigmaOS-dpkg-mergechangelogs"
-description = "dpkg-mergechangelogs-compatible 3-way Debian changelog merger"
+description = "dpkg-mergechangelogs-compatible 3-way Debian changelog merger + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-mergechangelogs.git"
 engine = "system"
 category = "system"
@@ -2639,7 +2639,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-mergechangelogs", "sigmaos-dpkg-mergechangelogs"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-pkg-config"
 description = "pkg-config-compatible .pc file query tool (--cflags/--libs/--modversion/--exists)"
@@ -2922,7 +2922,7 @@ provides = ["apt-rdepends", "sigmaos-apt-rdepends"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-debtags"
-description = "debtags(1)-compatible package tag database"
+description = "debtags(1)-compatible package tag database + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debtags.git"
 engine = "system"
 category = "System"
@@ -2932,7 +2932,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["debtags", "sigmaos-debtags"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-lsblk"
 description = "lsblk(8)-compatible block device tree lister"
