@@ -2421,7 +2421,7 @@ provides = ["dpkg-architecture", "sigmaos-dpkg-architecture"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-shlibs"
-description = "Inspects ELF objects, resolves shared-library paths, and parses symbol metadata"
+description = "Inspects ELF objects, resolves shared-library paths, and parses symbol metadata + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-shlibs.git"
 engine = "shared_library_metadata"
 category = "Core Utilities"
@@ -2431,7 +2431,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-dpkg-architecture", "SigmaOS-dpkg"]
 provides = ["sigmaos-dpkg-shlibs", "elf-format-inspection", "symbol-file-processing"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-genbuildinfo"
 description = "dpkg-genbuildinfo-compatible .buildinfo generator (checksums, tainted-by, installed build-deps) + .deb overlay packaging"
@@ -3433,7 +3433,7 @@ depends_on = ["SigmaOS-dpkg-shlibs", "SigmaOS-dpkg-architecture", "SigmaOS-dpkg-
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-shlibdeps"
-description = "dpkg-shlibdeps-compatible shared library dependency resolver"
+description = "dpkg-shlibdeps-compatible shared library dependency resolver + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-shlibdeps"
 engine = "packaging"
 category = "System"
@@ -3442,7 +3442,7 @@ inspirations = "dpkg-shlibdeps (dpkg-dev)"
 status = "stable"
 provides = ["dpkg-shlibdeps", "sigmaos-dpkg-shlibdeps"]
 depends_on = ["SigmaOS-dpkg-shlibs", "SigmaOS-dpkg-architecture", "SigmaOS-dpkg"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-install-info"
 description = "install-info-compatible Info dir manager: START-INFO-DIR-ENTRY/INFO-DIR-SECTION parsing, sorted sectioned dir file, add/remove/test (verified byte-identical vs texinfo 7.1)"
