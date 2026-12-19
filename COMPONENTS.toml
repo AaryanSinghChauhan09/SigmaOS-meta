@@ -11604,7 +11604,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-config"
-description = "apt.conf-style scoped config parser (Dir::Etc:: keys, lists, comments) with get/set/dump."
+description = "apt.conf-style scoped config parser (Dir::Etc:: keys, lists, comments) with get/set/dump. + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-config"
 engine = "package_manager"
 category = "Package Management"
@@ -11612,7 +11612,7 @@ language = "rust"
 inspirations = "Debian apt"
 visibility = "public"
 depends_on = []
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-extracttemplates"
 description = "debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup."
@@ -11692,7 +11692,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-mark"
-description = "Package mark-state database (auto/manual/hold) with file persistence, SigmaOS-native component"
+description = "Package mark-state database (auto/manual/hold) with file persistence, SigmaOS-native component + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-mark"
 engine = "package_manager"
 category = "Package Management"
@@ -11700,7 +11700,7 @@ language = "rust"
 inspirations = "Debian apt"
 visibility = "public"
 depends_on = []
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-show-source"
 inspirations = "Debian apt-show-source"
@@ -48089,7 +48089,7 @@ note = "Working Rust formatter library and CLI; 12 automated tests cover wrappin
 
 [[component]]
 name = "SigmaOS-dpkg-shlibs"
-description = "Inspects ELF objects, resolves shared-library paths, and parses symbol metadata"
+description = "Inspects ELF objects, resolves shared-library paths, and parses symbol metadata + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-shlibs"
 engine = "shared_library_metadata"
 category = "Core Utilities"
@@ -48099,7 +48099,7 @@ status = "in-progress"
 visibility = "public"
 depends_on = ["SigmaOS-dpkg-architecture", "SigmaOS-dpkg"]
 provides = ["sigmaos-dpkg-shlibs", "elf-format-inspection", "symbol-file-processing"]
-note = "SigmaOS Rust library and CLI for ELF metadata, library paths, and symbol catalogs; check, Clippy, formatting, and 3 integration tests pass."
+note = "SigmaOS Rust library and CLI for ELF metadata, library paths, and symbol catalogs; check, Clippy, formatting, and 3 integration tests pass. + .deb pack test."
 
 [[component]]
 name = "SigmaOS-dpkg-gensymbols"
@@ -48117,7 +48117,7 @@ note = "7 unit tests + 6 AAA CLI integration tests; clippy -D warnings clean; fm
 
 [[component]]
 name = "SigmaOS-dpkg-shlibdeps"
-description = "dpkg-shlibdeps-compatible shared library dependency resolver: analyses ELF binaries, resolves NEEDED libs via shlibs/symbols files, writes shlibs:Depends into debian/substvars"
+description = "dpkg-shlibdeps-compatible shared library dependency resolver: analyses ELF binaries, resolves NEEDED libs via shlibs/symbols files, writes shlibs:Depends into debian/substvars + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-shlibdeps"
 engine = "packaging"
 category = "System"
@@ -48127,7 +48127,7 @@ status = "stable"
 visibility = "public"
 depends_on = ["SigmaOS-dpkg-shlibs", "SigmaOS-dpkg-architecture", "SigmaOS-dpkg"]
 provides = ["dpkg-shlibdeps", "sigmaos-dpkg-shlibdeps"]
-note = "6 unit tests + 6 AAA CLI integration tests; clippy -D warnings clean; fmt clean."
+note = "6 unit tests + 6 AAA CLI integration tests; clippy -D warnings clean; fmt clean. + .deb pack test."
 
 [[component]]
 name = "SigmaOS-install-info"
