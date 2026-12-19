@@ -47984,7 +47984,7 @@ note = "Published to GitHub; 8 tests green."
 
 [[component]]
 name = "SigmaOS-dget"
-description = "dget-compatible Debian source fetcher: spec parsing, .dsc/.changes Files: extraction, pool-path candidates"
+description = "dget-compatible Debian source fetcher: spec parsing, .dsc/.changes Files: extraction, pool-path candidates, Sources-index resolution"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dget.git"
 engine = "system"
 category = "System"
@@ -47993,7 +47993,7 @@ inspirations = "dget (devscripts)"
 visibility = "public"
 depends_on = []
 provides = ["dget", "sigmaos-dget"]
-note = "Published to GitHub; 8 tests green."
+note = "Published to GitHub; 16 tests green."
 
 [[component]]
 name = "SigmaOS-a2x"

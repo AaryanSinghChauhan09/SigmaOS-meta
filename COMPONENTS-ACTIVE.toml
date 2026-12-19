@@ -3171,7 +3171,7 @@ provides = ["schroot", "sigmaos-schroot"]
 
 [[component]]
 name = "SigmaOS-dget"
-description = "dget-compatible Debian source fetcher: spec parsing, .dsc/.changes Files: extraction, pool-path candidates"
+description = "dget-compatible Debian source fetcher: spec parsing, .dsc/.changes Files: extraction, pool-path candidates, Sources-index resolution"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dget.git"
 engine = "system"
 category = "System"
