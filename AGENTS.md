@@ -252,6 +252,17 @@ Continued identity normalization across the fleet:
 
 9. **Created build instructions**: BUILD_INSTRUCTIONS.md with Docker and Arch build methods
 
+
+## Registry copies — do not cross-copy blindly
+
+`SigmaOS-meta/COMPONENTS.toml` (this file) is the **wiki-generation source**
+used by `scripts/generate_component_wiki.py` and is richer than the connector
+copy at `SigmaOS/COMPONENTS.toml` (real `inspirations`, `visibility`,
+`consolidated_into`/`archived` flags, alternate descriptions). The two files
+have diverged; copying one over the other destroys metadata. Update each
+registry in place; only port field-level improvements (e.g. better
+`description` text) by name, never wholesale file copies.
+
 ## Repository Skill
 
 - Read `.agents/skills/sigmaos-meta-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
