@@ -10369,7 +10369,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-agent-cli"
-description = "Scaffold stub Consolidated into SigmaOS-herdr (stub removal 2026-12-08)."
+description = "Universal AI & Agentic Suite for SigmaOS. 1. Coding Agent Switcher (bin/sigmaos-agent):"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agent-cli"
 engine = "service_daemon"
 category = "System Services"
@@ -13002,7 +13002,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-base64"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "base64(1)-compatible RFC 4648 base64 encoder/decoder"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-base64"
 engine = "system_tool"
 category = "System Utilities"
@@ -13014,7 +13014,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-betteroffice-diagrams"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = "SigmaOS BetterOffice — Diagramming component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-diagrams"
 engine = "office"
 category = "Office"
@@ -13026,7 +13026,7 @@ consolidated_into = "SigmaOS-office"
 archived = true
 [[component]]
 name = "SigmaOS-betteroffice-documents"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = "SigmaOS BetterOffice — Document editor component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-documents"
 engine = "office"
 category = "Office"
@@ -13038,7 +13038,7 @@ consolidated_into = "SigmaOS-office"
 archived = true
 [[component]]
 name = "SigmaOS-betteroffice-slides"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = "SigmaOS BetterOffice — Presentation slides component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-slides"
 engine = "office"
 category = "Office"
@@ -13050,7 +13050,7 @@ consolidated_into = "SigmaOS-office"
 archived = true
 [[component]]
 name = "SigmaOS-betteroffice-spreadsheets"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = "SigmaOS BetterOffice — Spreadsheet component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-spreadsheets"
 engine = "office"
 category = "Office"
@@ -13264,7 +13264,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-craft-3d"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "Craft 3D modeling and scene studio for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-3d"
 engine = "image_graphics"
 category = "Graphics"
@@ -13345,7 +13345,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-design"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "Craft UI/UX design studio for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-design"
 engine = "creative_suite"
 category = "Office"
@@ -13417,7 +13417,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-libs"
-description = "Consolidated into SigmaOS-craft-core (archived duplicate)."
+description = "> CraftLibs — Shared Libraries — Creative application module in the 20-module Craft Suite. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-libs"
 engine = "creative_suite"
 category = "Office"
@@ -13430,7 +13430,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-craft-light"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "Craft RAW photo development and lighting studio for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-light"
 engine = "creative_suite"
 category = "Office"
@@ -13442,7 +13442,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-pdf"
-description = "Consolidated into SigmaOS-craft-core (craft suite)."
+description = "Craft PDF authoring and inspection studio for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-pdf"
 engine = "office"
 category = "Office"
@@ -13608,7 +13608,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-access-control"
-description = "Scaffold stub Consolidated into SigmaOS-data-sharing (stub removal 2026-12-08)."
+description = "> Data Science Tools — Access Control — Data science and analytics integration. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-access-control"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13684,7 +13684,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-backup-engine"
-description = "Scaffold stub Consolidated into SigmaOS-data-protection (stub removal 2026-12-08)."
+description = "> Data Science Tools — Backup Engine — Data science and analytics integration. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-backup-engine"
 engine = "storage"
 category = "Storage"
@@ -13903,7 +13903,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-definition"
-description = "Scaffold stub Consolidated into SigmaOS-data-catalog (stub removal 2026-12-08)."
+description = "> Data Science Tools — Definition — Data science and analytics integration. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-definition"
 engine = "init_system"
 category = "System Services"
@@ -13981,7 +13981,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-display-check"
-description = "Scaffold stub Consolidated into SigmaOS-data-validation (stub removal 2026-12-08)."
+description = "> Data Science Tools — Display Check — Data science and analytics integration. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-display-check"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14188,7 +14188,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-monitoring"
-description = "Scaffold stub Consolidated into SigmaOS-data-reliability (stub removal 2026-12-08)."
+description = "> Data Science Tools — Monitoring — Data science and analytics integration. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-monitoring"
 engine = "service_daemon"
 category = "System Services"
@@ -14200,7 +14200,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-data-monitoring-check"
-description = "Scaffold stub Consolidated into SigmaOS-data-validation (stub removal 2026-12-08)."
+description = "> Data Science Tools — Monitoring Check — Data science and analytics integration. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-monitoring-check"
 engine = "service_daemon"
 category = "System Services"
@@ -14352,7 +14352,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-quality-monitoring"
-description = "Scaffold stub Consolidated into SigmaOS-data-reliability (stub removal 2026-12-08)."
+description = "> Data Science Tools — Quality Monitoring — Data science and analytics integration. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-quality-monitoring"
 engine = "service_daemon"
 category = "System Services"
@@ -14430,7 +14430,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-recovery-engine"
-description = "Scaffold stub Consolidated into SigmaOS-data-protection (stub removal 2026-12-08)."
+description = "> Data Science Tools — Recovery Engine — Data science and analytics integration. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-recovery-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14475,7 +14475,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-registry"
-description = "Scaffold stub Consolidated into SigmaOS-data-catalog (stub removal 2026-12-08)."
+description = "> Data Science Tools — Registry — Data science and analytics integration. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-registry"
 engine = "build_ci"
 category = "DevOps"
@@ -14562,7 +14562,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-service"
-description = "Scaffold stub Consolidated into SigmaOS-system-service (stub removal 2026-12-08)."
+description = "> Data Science Tools — Service — Data science and analytics integration. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-service"
 engine = "service_daemon"
 category = "System Services"
@@ -14575,7 +14575,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-data-session-check"
-description = "Scaffold stub Consolidated into SigmaOS-data-validation (stub removal 2026-12-08)."
+description = "> Data Science Tools — Session Check — Data science and analytics integration. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-session-check"
 engine = "user_management"
 category = "User Management"
@@ -14588,7 +14588,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-data-session-check-engine"
-description = "Scaffold stub Consolidated into SigmaOS-data-validation (stub removal 2026-12-08)."
+description = "> Data Science Tools — Session Check Engine — Data science and analytics integration. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-session-check-engine"
 engine = "user_management"
 category = "User Management"
@@ -16396,7 +16396,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-genoffice-docs"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = "SigmaOS GenOffice — Document editor component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-docs"
 engine = "office"
 category = "Office"
@@ -16432,7 +16432,7 @@ consolidated_into = "SigmaOS-office"
 archived = true
 [[component]]
 name = "SigmaOS-genoffice-pdf"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = "SigmaOS GenOffice — PDF viewer and editor component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-pdf"
 engine = "office"
 category = "Office"
@@ -16444,7 +16444,7 @@ consolidated_into = "SigmaOS-office"
 archived = true
 [[component]]
 name = "SigmaOS-genoffice-sheet"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = "SigmaOS GenOffice — Spreadsheet component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-sheet"
 engine = "office"
 category = "Office"
@@ -16456,7 +16456,7 @@ consolidated_into = "SigmaOS-office"
 archived = true
 [[component]]
 name = "SigmaOS-genoffice-slides"
-description = "Consolidated into SigmaOS-office (office suite)."
+description = "SigmaOS GenOffice — Presentation slides component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-slides"
 engine = "office"
 category = "Office"
@@ -16844,7 +16844,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-keyring"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS component. GPL-3.0-or-later. cargo build && cargo test"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-keyring"
 engine = "user_management"
 category = "User Management"
@@ -17027,7 +17027,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-cachy"
-description = "Consolidated into SigmaOS-kernel (thin scaffold/placeholder; stub removal 2026-12-07)."
+description = "> CachyOS integration — Linux distribution persona for SigmaOS. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-cachy"
 engine = "distro_reference"
 category = "Linux"
@@ -17359,7 +17359,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-makepkg"
 inspirations = "Debian makepkg"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "[[SigmaOS-pm]] - Package manager dispatcher [[SigmaOS-pkg-solver]] - Dependency solver"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg"
 engine = "package_manager"
 category = "Package Management"
@@ -17958,7 +17958,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-rdbms-dbearer"
-description = "Consolidated into SigmaOS-sql (archived duplicate)."
+description = "> DBearer — DB Client — Relational database / data platform integration for SigmaOS. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-dbearer"
 engine = "database"
 category = "Databases"
@@ -18604,7 +18604,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tools-command-code"
-description = "Consolidated into SigmaOS-dev-tools (archived duplicate)."
+description = "> Command Code — CLI Builder — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-command-code"
 engine = "text_editor"
 category = "Text Editors"
@@ -18617,7 +18617,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-tools-deepseek-coder"
-description = "Consolidated into SigmaOS-dev-tools (archived duplicate)."
+description = "> DeepSeek Coder — Code LLM — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-deepseek-coder"
 engine = "text_editor"
 category = "Text Editors"
@@ -18630,7 +18630,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-tools-hermes-agent"
-description = "Consolidated into SigmaOS-dev-tools (archived duplicate)."
+description = "> Hermes Agent — AI Runtime — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hermes-agent"
 engine = "service_daemon"
 category = "System Services"
@@ -18643,7 +18643,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-tools-notepadpp"
-description = "Consolidated into SigmaOS-dev-tools (archived duplicate)."
+description = "> Notepad++ — Text Editor — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-notepadpp"
 engine = "text_editor"
 category = "Text Editors"
