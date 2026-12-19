@@ -11593,7 +11593,7 @@ depends_on = []
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-cdrom"
-description = "APT CD-ROM source manager: probe .disk/info discs, emit sources.list lines, list suites (apt-cdrom-inspired)."
+description = "APT CD-ROM source manager: probe .disk/info discs, emit sources.list lines, list suites (apt-cdrom-inspired). + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cdrom"
 engine = "package_manager"
 category = "Package Management"
@@ -11601,7 +11601,7 @@ language = "rust"
 inspirations = "Debian apt"
 visibility = "public"
 depends_on = []
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-config"
 description = "apt.conf-style scoped config parser (Dir::Etc:: keys, lists, comments) with get/set/dump. + .deb overlay packaging"
@@ -11615,7 +11615,7 @@ depends_on = []
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-extracttemplates"
-description = "debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup."
+description = "debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup. + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-extracttemplates"
 engine = "package_manager"
 category = "Package Management"
@@ -11623,7 +11623,7 @@ language = "rust"
 inspirations = "Debian apt"
 visibility = "public"
 depends_on = []
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-file"
 inspirations = "Debian apt-file"
@@ -11659,7 +11659,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apt-key"
-description = "GPG keyring fingerprint manager: add/remove/list keys, trust levels (apt-key-inspired)."
+description = "GPG keyring fingerprint manager: add/remove/list keys, trust levels (apt-key-inspired). + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-key"
 engine = "package_manager"
 category = "Package Management"
@@ -11667,7 +11667,7 @@ language = "rust"
 inspirations = "Debian gnome-keyring"
 visibility = "public"
 depends_on = []
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-listbugs"
 description = "debian-bugs/apt-listbugs parser: severity-tagged bug entries, tags, at_least/has_serious filters."
@@ -11682,14 +11682,14 @@ depends_on = []
 [[component]]
 name = "SigmaOS-apt-listchanges"
 inspirations = "Debian apt-listchanges"
-description = "Debian changelog/news entry parser: header, metadata, urgency levels, bulleted changes (apt-listchanges-inspired)."
+description = "Debian changelog/news entry parser: header, metadata, urgency levels, bulleted changes (apt-listchanges-inspired). + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-listchanges"
 engine = "package_manager"
 category = "Package Management"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-mark"
 description = "Package mark-state database (auto/manual/hold) with file persistence, SigmaOS-native component + .deb overlay packaging"
