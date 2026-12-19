@@ -43181,7 +43181,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-changelog"
-description = "SigmaOS changelog management for rolling releases"
+description = "SigmaOS changelog management for rolling releases + dpkg-parsechangelog-valid debian/changelog emission in Debian version order"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-changelog"
 engine = "documentation"
 category = "Documentation"
