@@ -47670,7 +47670,7 @@ provides = ["dpkg-divert", "sigmaos-dpkg-divert"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-statoverride"
-description = "dpkg-statoverride-compatible file stat override database manager"
+description = "dpkg-statoverride-compatible file stat override database manager + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-statoverride.git"
 engine = "packaging"
 category = "System"
@@ -47679,10 +47679,10 @@ inspirations = "dpkg-statoverride (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-statoverride", "sigmaos-dpkg-statoverride"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-trigger"
-description = "dpkg-trigger-compatible explicit trigger activation utility"
+description = "dpkg-trigger-compatible explicit trigger activation utility + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-trigger.git"
 engine = "packaging"
 category = "System"
@@ -47691,7 +47691,7 @@ inspirations = "dpkg-trigger (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-trigger", "sigmaos-dpkg-trigger"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-update-alternatives"
 description = "update-alternatives-compatible symlink group manager (/etc/alternatives)"
@@ -47730,7 +47730,7 @@ provides = ["dpkg-realpath", "sigmaos-dpkg-realpath"]
 
 [[component]]
 name = "SigmaOS-dpkg-vendor"
-description = "dpkg-vendor-compatible Debian vendor identification tool"
+description = "dpkg-vendor-compatible Debian vendor identification tool + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-vendor.git"
 engine = "packaging"
 category = "System"
@@ -47739,7 +47739,7 @@ inspirations = "dpkg-vendor (dpkg-dev)"
 visibility = "public"
 depends_on = ["SigmaOS-dpkg-scan"]
 provides = ["dpkg-vendor", "sigmaos-dpkg-vendor"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-distaddfile"
 description = "dpkg-distaddfile-compatible debian/files dist-list entry manager"
@@ -48209,7 +48209,7 @@ note = "Published to GitHub; 15 AAA CLI tests green, differential-tested vs dpkg
 
 [[component]]
 name = "SigmaOS-dpkg-split"
-description = "dpkg-split(1)-compatible .deb archive splitter/joiner: -s/-j/-I/-a/-l/-d, depot accumulation, --partsize/--msdos"
+description = "dpkg-split(1)-compatible .deb archive splitter/joiner: -s/-j/-I/-a/-l/-d, depot accumulation, --partsize/--msdos + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-split.git"
 engine = "system"
 category = "System"
@@ -48218,7 +48218,7 @@ inspirations = "dpkg-split (dpkg)"
 visibility = "public"
 depends_on = ["SigmaOS-dpkg"]
 provides = ["dpkg-split", "sigmaos-dpkg-split"]
-note = "Published to GitHub; 9 unit + 8 AAA integration tests green, differential-tested vs dpkg-split 1.22.6 (byte-identical part files, stdout/stderr/rc across option surface)."
+note = "Published to GitHub; 9 unit + 8 AAA integration tests green, differential-tested vs dpkg-split 1.22.6 (byte-identical part files, stdout/stderr/rc across option surface). + .deb pack test."
 
 [[component]]
 name = "SigmaOS-blkid"
