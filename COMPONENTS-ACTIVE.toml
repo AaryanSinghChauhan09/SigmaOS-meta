@@ -2330,7 +2330,7 @@ provides = ["sigmaos-lintian", "lintian"]
 
 [[component]]
 name = "SigmaOS-dpkg-parsechangelog"
-description = "dpkg-parsechangelog-compatible Debian changelog parser (entries, trailer epoch, JSON/deb822)"
+description = "dpkg-parsechangelog-compatible Debian changelog parser (entries, trailer epoch, JSON/deb822) + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-parsechangelog.git"
 engine = "packaging"
 category = "system"
@@ -2340,10 +2340,10 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-parsechangelog", "sigmaos-dpkg-parsechangelog"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-debhelper"
-description = "debhelper-style dh_* sequencer for debian/rules (plan + overrides)"
+description = "debhelper-style dh_* sequencer for debian/rules (plan + overrides) + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debhelper.git"
 engine = "packaging"
 category = "system"
@@ -2353,7 +2353,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dh", "sigmaos-debhelper"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-source"
 description = "dpkg-source-compatible source package builder (.dsc + tar.xz, 3.0 native/quilt)"
@@ -2512,7 +2512,7 @@ provides = ["update-alternatives", "sigmaos-update-alternatives"]
 
 [[component]]
 name = "SigmaOS-dpkg-name"
-description = "dpkg-name-compatible .deb/.udeb renamer to the underscores convention"
+description = "dpkg-name-compatible .deb/.udeb renamer to the underscores convention + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-name.git"
 engine = "packaging"
 category = "system"
@@ -2522,7 +2522,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-dpkg-scan", "SigmaOS-dpkg-architecture"]
 provides = ["dpkg-name", "sigmaos-dpkg-name"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-realpath"
 description = "dpkg-realpath-compatible userspace path canonicalizer with root prefix"
@@ -2909,7 +2909,7 @@ provides = ["mk-build-deps", "sigmaos-mk-build-deps"]
 
 [[component]]
 name = "SigmaOS-apt-rdepends"
-description = "apt-rdepends(1)-compatible recursive dependency walker"
+description = "apt-rdepends(1)-compatible recursive dependency walker + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-rdepends.git"
 engine = "system"
 category = "System"
@@ -2919,7 +2919,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["apt-rdepends", "sigmaos-apt-rdepends"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-debtags"
 description = "debtags(1)-compatible package tag database"
@@ -3132,7 +3132,7 @@ provides = ["reprepro", "sigmaos-reprepro"]
 
 [[component]]
 name = "SigmaOS-uscan"
-description = "uscan-compatible debian/watch parser, upstream version extraction, and dpkg version comparison"
+description = "uscan-compatible debian/watch parser, upstream version extraction, and dpkg version comparison + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uscan.git"
 engine = "system"
 category = "System"
@@ -3142,7 +3142,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["uscan", "sigmaos-uscan"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-nmudiff"
 description = "nmudiff-compatible Debian metadata differ for .dsc/.changes files"
@@ -3245,7 +3245,7 @@ provides = ["a2x", "sigmaos-a2x"]
 
 [[component]]
 name = "SigmaOS-debclean"
-description = "debclean-compatible build-artifact cleaner: classifier (debhelper stamps/logs/substvars/files/.deb/.changes/.dsc/.buildinfo/.pc/diff.gz), dry-run plan, root-confined apply"
+description = "debclean-compatible build-artifact cleaner: classifier (debhelper stamps/logs/substvars/files/.deb/.changes/.dsc/.buildinfo/.pc/diff.gz), dry-run plan, root-confined apply + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debclean.git"
 engine = "system"
 category = "System"
@@ -3254,11 +3254,11 @@ inspirations = "debclean (devscripts)"
 visibility = "public"
 depends_on = []
 provides = ["debclean", "sigmaos-debclean"]
-note = "Published to GitHub; 7 tests green."
+note = "Published to GitHub; 7 tests green. + .deb pack test."
 
 [[component]]
 name = "SigmaOS-dpkg-scanpackages"
-description = "dpkg-scanpackages-compatible Packages index generator: .deb control extraction (ar+tar+gz/xz/zst), MD5/SHA1/SHA256 checksums, sorted deb822 output (verified byte-identical vs dpkg 1.22)"
+description = "dpkg-scanpackages-compatible Packages index generator: .deb control extraction (ar+tar+gz/xz/zst), MD5/SHA1/SHA256 checksums, sorted deb822 output (verified byte-identical vs dpkg 1.22) + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scanpackages.git"
 engine = "system"
 category = "System"
@@ -3267,11 +3267,11 @@ inspirations = "dpkg-scanpackages (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-scanpackages", "sigmaos-dpkg-scanpackages"]
-note = "Published to GitHub; 6 tests green, byte-identical vs dpkg-scanpackages."
+note = "Published to GitHub; 6 tests green, byte-identical vs dpkg-scanpackages. + .deb pack test."
 
 [[component]]
 name = "SigmaOS-dpkg-scansources"
-description = "dpkg-scansources-compatible Sources index generator: .dsc parsing, Source->Package rename, Directory/checksum synthesis (verified byte-identical vs dpkg 1.22)"
+description = "dpkg-scansources-compatible Sources index generator: .dsc parsing, Source->Package rename, Directory/checksum synthesis (verified byte-identical vs dpkg 1.22) + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scansources.git"
 engine = "system"
 category = "System"
@@ -3280,7 +3280,7 @@ inspirations = "dpkg-scansources (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-scansources", "sigmaos-dpkg-scansources"]
-note = "Published to GitHub; 6 tests green, byte-identical vs dpkg-scansources."
+note = "Published to GitHub; 6 tests green, byte-identical vs dpkg-scansources. + .deb pack test."
 
 [[component]]
 name = "SigmaOS-rev"
@@ -3497,7 +3497,7 @@ note = "Local implementation complete (8 tests green, output verified vs debianu
 
 [[component]]
 name = "SigmaOS-dpkg-query"
-description = "dpkg-query(1)-compatible package database query tool: -l/-W/--showformat/-s/-S/-L against a dpkg admindir"
+description = "dpkg-query(1)-compatible package database query tool: -l/-W/--showformat/-s/-S/-L against a dpkg admindir + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-query.git"
 engine = "system"
 category = "System"
@@ -3506,11 +3506,11 @@ inspirations = "dpkg-query (dpkg)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-query", "sigmaos-dpkg-query"]
-note = "Published to GitHub; 8 unit + 9 AAA CLI tests green, clippy/fmt clean."
+note = "Published to GitHub; 8 unit + 9 AAA CLI tests green, clippy/fmt clean. + .deb pack test."
 
 [[component]]
 name = "SigmaOS-dpkg-deb"
-description = "dpkg-deb(1)-compatible .deb archive tool: -b/-c/-I/-f/-W/-e/-x/-X/-R, tarfile ops, compression"
+description = "dpkg-deb(1)-compatible .deb archive tool: -b/-c/-I/-f/-W/-e/-x/-X/-R, tarfile ops, compression + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-deb.git"
 engine = "system"
 category = "System"
@@ -3519,7 +3519,7 @@ inspirations = "dpkg-deb (dpkg)"
 visibility = "public"
 depends_on = ["SigmaOS-dpkg"]
 provides = ["dpkg-deb", "sigmaos-dpkg-deb"]
-note = "Published to GitHub; 15 AAA CLI tests green, differential-tested vs dpkg-deb 1.22.6 (byte-identical read ops, identical build semantics and diagnostics)."
+note = "Published to GitHub; 15 AAA CLI tests green, differential-tested vs dpkg-deb 1.22.6 (byte-identical read ops, identical build semantics and diagnostics). + .deb pack test."
 
 [[component]]
 name = "SigmaOS-dpkg-split"
@@ -3575,7 +3575,7 @@ note = "Published to GitHub; option/format engine expanded toward GNU parity; di
 
 [[component]]
 name = "SigmaOS-debsums"
-description = "debsums-compatible package integrity checker: md5sums verification via dpkg-query/dpkg-divert/dpkg-deb delegation"
+description = "debsums-compatible package integrity checker: md5sums verification via dpkg-query/dpkg-divert/dpkg-deb delegation + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debsums.git"
 engine = "packaging"
 category = "System"
@@ -3585,7 +3585,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["debsums", "sigmaos-debsums"]
-note = "Published to GitHub; 9 AAA integration tests green; gates clean."
+note = "Published to GitHub; 9 AAA integration tests green; gates clean. + .deb pack test."
 
 [[component]]
 name = "SigmaOS-annotate-output"
@@ -3631,7 +3631,7 @@ note = "Published to GitHub; 9 AAA integration tests green; 20+ differential cas
 
 [[component]]
 name = "SigmaOS-debc"
-description = "debc-compatible .changes .deb/.udeb listing: changelog discovery, --debs-dir/--multi, package filtering, dpkg-deb delegation, errno-faithful exit codes"
+description = "debc-compatible .changes .deb/.udeb listing: changelog discovery, --debs-dir/--multi, package filtering, dpkg-deb delegation, errno-faithful exit codes + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debc.git"
 engine = "packaging"
 category = "System"
@@ -3641,7 +3641,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["debc", "sigmaos-debc"]
-note = "Published to GitHub; 8 AAA integration tests green; 35/35 differential cases byte-identical vs devscripts debc."
+note = "Published to GitHub; 8 AAA integration tests green; 35/35 differential cases byte-identical vs devscripts debc. + .deb pack test."
 
 [[component]]
 name = "SigmaOS-debdiff"
