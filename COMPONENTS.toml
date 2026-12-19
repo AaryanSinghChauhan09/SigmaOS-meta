@@ -47609,7 +47609,7 @@ provides = ["dpkg-checkbuilddeps", "sigmaos-dpkg-checkbuilddeps"]
 
 [[component]]
 name = "SigmaOS-dpkg-md5sums"
-description = "dpkg-md5sums-compatible DEBIAN/md5sums generator"
+description = "dpkg-md5sums-compatible DEBIAN/md5sums generator + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-md5sums.git"
 engine = "packaging"
 category = "System"
@@ -47618,10 +47618,10 @@ inspirations = "dpkg-md5sums (dpkg-dev)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-md5sums", "sigmaos-dpkg-md5sums"]
-
+note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-architecture"
-description = "Resolves build, host, and target architecture names, GNU tuples, and multiarch paths"
+description = "Resolves build, host, and target architecture names, GNU tuples, and multiarch paths + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture.git"
 engine = "packaging"
 category = "System"
@@ -47630,7 +47630,7 @@ inspirations = "native"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-architecture", "sigmaos-dpkg-architecture"]
-note = "Table-backed architecture library and CLI; 6 integration tests cover variable output, tuple/multiarch mapping, and positive/negative architecture filters."
+note = "Table-backed architecture library and CLI; 6 integration tests cover variable output, tuple/multiarch mapping, and positive/negative architecture filters. + .deb pack test."
 
 [[component]]
 name = "SigmaOS-dpkg-genbuildinfo"
@@ -47958,7 +47958,7 @@ provides = ["uscan", "sigmaos-uscan"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-nmudiff"
-description = "nmudiff-compatible Debian metadata differ for .dsc/.changes files"
+description = "nmudiff-compatible Debian metadata differ for .dsc/.changes files + .deb overlay packaging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nmudiff.git"
 engine = "system"
 category = "System"
@@ -47967,7 +47967,7 @@ inspirations = "nmudiff (devscripts)"
 visibility = "public"
 depends_on = []
 provides = ["nmudiff", "sigmaos-nmudiff"]
-note = "Published to GitHub; 9 tests green."
+note = "Published to GitHub; 9 tests green. + .deb pack test."
 
 [[component]]
 name = "SigmaOS-schroot"
