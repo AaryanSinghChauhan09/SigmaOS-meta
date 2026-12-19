@@ -47934,7 +47934,7 @@ provides = ["tasksel", "sigmaos-tasksel"]
 
 [[component]]
 name = "SigmaOS-reprepro"
-description = "reprepro-compatible Debian archive manager: reprepro.conf parser, pool/dists layout, Release header model + by-hash index copies + includedsc (.dsc/Sources)"
+description = "reprepro-compatible Debian archive manager: reprepro.conf parser, pool/dists layout, Release header model + by-hash index copies + includedsc (.dsc/Sources) + includechanges"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-reprepro.git"
 engine = "system"
 category = "System"
