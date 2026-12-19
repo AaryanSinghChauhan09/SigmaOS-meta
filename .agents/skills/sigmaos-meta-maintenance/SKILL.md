@@ -1,6 +1,6 @@
 ---
 name: sigmaos-meta-maintenance
-description: Maintain SigmaOS-meta (system): Central sovereign operating system umbrella repository linking all ecosystem components
+description: "Maintain SigmaOS-meta (system): Central sovereign operating system umbrella repository linking all ecosystem components"
 ---
 
 # SigmaOS-meta Maintenance & Parity Skill
