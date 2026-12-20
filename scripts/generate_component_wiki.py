@@ -58,7 +58,9 @@ def unique_values(records: list[dict], key: str) -> list[object]:
     return values
 
 
-def render_component(name: str, records: list[dict], page_slugs: dict[str, str]) -> str:
+def render_component(
+    name: str, records: list[dict], page_slugs: dict[str, str], wiki_pages: set[str]
+) -> str:
     lines = [
         f"# {name}",
         "",
@@ -100,6 +102,16 @@ def render_component(name: str, records: list[dict], page_slugs: dict[str, str])
     lines += [f"- [{item}]({item})" if str(item).startswith(("https://", "http://")) else f"- {inline(item)}" for item in inspirations]
     if not inspirations:
         lines.append("- None declared.")
+
+    wiki_links: list[str] = []
+    flat = name
+    sub = f"{name}/Home"
+    if flat.casefold() in wiki_pages:
+        wiki_links.append(f"- [Component guide]({flat})")
+    if sub.casefold() in wiki_pages:
+        wiki_links.append(f"- [Component sub-wiki]({sub})")
+    if wiki_links:
+        lines += ["", "## Wiki pages", ""] + wiki_links
 
     lines += [
         "",
@@ -148,7 +160,8 @@ def render_index(
     return "\n".join(lines)
 
 
-def generated_content() -> dict[str, str]:
+def generated_content(wiki_pages: set[str] | None = None) -> dict[str, str]:
+    wiki_pages = wiki_pages or set()
     entries = tomllib.loads(REGISTRY.read_text(encoding="utf-8"))["component"]
     grouped: dict[str, list[dict]] = defaultdict(list)
     for entry in entries:
@@ -172,7 +185,7 @@ def generated_content() -> dict[str, str]:
         filename = f"Component-{page_slugs[name]}.md"
         if filename in files:
             raise ValueError(f"wiki filename collision for {name!r}: {filename}")
-        files[filename] = render_component(name, records, page_slugs)
+        files[filename] = render_component(name, records, page_slugs, wiki_pages)
         category_values = unique_values(records, "category")
         category = str(category_values[0]) if len(category_values) == 1 else "Registry metadata conflicts"
         categories[category].append(name)
@@ -190,8 +203,12 @@ def main() -> int:
     if not args.wiki_dir.is_dir():
         parser.error(f"wiki directory does not exist: {args.wiki_dir}")
 
+    wiki_pages = {
+        str(path.relative_to(args.wiki_dir).with_suffix(""))
+        for path in args.wiki_dir.rglob("*.md")
+    }
     try:
-        expected = generated_content()
+        expected = generated_content({page.casefold() for page in wiki_pages})
     except (KeyError, TypeError, ValueError) as exc:
         print(f"component wiki generation failed: {exc}", file=sys.stderr)
         return 2
