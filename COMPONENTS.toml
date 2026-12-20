@@ -17817,7 +17817,7 @@ archived = true
 [[component]]
 name = "SigmaOS-podman"
 note = "Covered by SigmaOS-container-runtime + SigmaOS-containers (OCI); no separate repo required."
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Podman-style container runtime — covered by SigmaOS-container-runtime and SigmaOS-containers (OCI); no separate repo required."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-podman"
 engine = "virtualization"
 category = "Virtualization"
@@ -18691,7 +18691,7 @@ note = "Declared component; repository not yet published to GitHub."
 [[component]]
 name = "SigmaOS-virtualbox"
 note = "Covered by SigmaOS-virtualization (libvirt/QEMU domain manager); no separate repo required."
-description = "No GitHub description is set; component scope remains unclassified."
+description = "VirtualBox-style VM manager — covered by SigmaOS-virtualization (libvirt/QEMU domain manager); no separate repo required."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-virtualbox"
 engine = "virtualization"
 category = "Virtualization"
@@ -18739,7 +18739,7 @@ note = "Declared component; repository not yet published to GitHub."
 [[component]]
 name = "SigmaOS-vlc"
 note = "Covered by SigmaOS-player (mpv-backed video player); no separate repo required."
-description = "No GitHub description is set; component scope remains unclassified."
+description = "VLC-style media player — covered by SigmaOS-player (mpv-backed); no separate repo required."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vlc"
 engine = "media_player"
 category = "Multimedia"
@@ -46872,7 +46872,7 @@ provides = ["tls-certificates"]
 
 [[component]]
 name = "SigmaOS-data-wrangling"
-description = "SigmaOS-data-wrangling component"
+description = "SigmaOS data wrangling / ETL pipeline engine (JSON/CSV transforms)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling.git"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -46944,7 +46944,7 @@ provides = ["network-benchmark"]
 
 [[component]]
 name = "SigmaOS-layer-2"
-description = "SigmaOS sigmaos-layer-2 component"
+description = "OSI layer 2 (data link): Ethernet II frame codec with optional 802.1Q VLAN tagging."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2.git"
 engine = "protocol_lib"
 category = "Networking"
@@ -46956,7 +46956,7 @@ provides = []
 
 [[component]]
 name = "SigmaOS-layer-3"
-description = "SigmaOS sigmaos-layer-3 component"
+description = "OSI layer 3 (network): IPv4 header codec — IHL/options, fragmentation, DSCP/ECN, internet checksum."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-3.git"
 engine = "protocol_lib"
 category = "Networking"
@@ -46968,7 +46968,7 @@ provides = []
 
 [[component]]
 name = "SigmaOS-layer-4"
-description = "SigmaOS sigmaos-layer-4 component"
+description = "OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-4.git"
 engine = "protocol_lib"
 category = "Networking"
@@ -46980,7 +46980,7 @@ provides = []
 
 [[component]]
 name = "SigmaOS-layer-5"
-description = "SigmaOS sigmaos-layer-5 component"
+description = "OSI layer 5 (session): session lifecycle state machine with validated transitions and byte accounting."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-5.git"
 engine = "protocol_lib"
 category = "Networking"
@@ -46992,7 +46992,7 @@ provides = []
 
 [[component]]
 name = "SigmaOS-layer-6"
-description = "SigmaOS sigmaos-layer-6 component"
+description = "OSI layer 6 (presentation): base64, percent-encoding, and line-ending canonicalization codecs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-6.git"
 engine = "protocol_lib"
 category = "Networking"
@@ -47004,7 +47004,7 @@ provides = []
 
 [[component]]
 name = "SigmaOS-layer-7"
-description = "SigmaOS sigmaos-layer-7 component"
+description = "OSI layer 7 (application): HTTP/1.1 message parsing — request/status lines, header block, body splitting."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7.git"
 engine = "protocol_lib"
 category = "Networking"
@@ -47016,7 +47016,7 @@ provides = []
 
 [[component]]
 name = "SigmaOS-layer-8"
-description = "SigmaOS sigmaos-layer-8 component"
+description = "SigmaOS inter-component messaging: length-prefixed framed envelope codec with type tags and CRC checksums."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-8.git"
 engine = "messaging"
 category = "Messaging"
@@ -48755,7 +48755,7 @@ note = "Published to GitHub."
 
 [[component]]
 name = "SigmaOps-tdd"
-description = "SigmaOS component repository"
+description = "Test-driven-development tooling component (declared scaffold; see repository)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOps-tdd"
 engine = "testing"
 category = "System Services"
@@ -48768,7 +48768,7 @@ archived = true
 
 [[component]]
 name = "SigmaOps-devops"
-description = "SigmaOS component repository"
+description = "DevOps tooling component (declared scaffold; see repository)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOps-devops"
 engine = "devops"
 category = "System Services"
@@ -48781,7 +48781,7 @@ archived = true
 
 [[component]]
 name = "SigmaOps-pipeline"
-description = "SigmaOS component repository"
+description = "CI pipeline component (declared scaffold; see repository)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOps-pipeline"
 engine = "ci"
 category = "System Services"
@@ -48794,7 +48794,7 @@ archived = true
 
 [[component]]
 name = "SigmaOps-infrastructure"
-description = "SigmaOS component repository"
+description = "Infrastructure component (declared scaffold; see repository)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOps-infrastructure"
 engine = "system"
 category = "System Services"
@@ -48807,7 +48807,7 @@ archived = true
 
 [[component]]
 name = "SigmaOps-fluentd"
-description = "SigmaOS component repository"
+description = "Fluentd-style log shipping component (declared scaffold; see repository)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOps-fluentd"
 engine = "logging"
 category = "System Services"
@@ -48820,7 +48820,7 @@ archived = true
 
 [[component]]
 name = "SigmaOauth"
-description = "SigmaOS component repository"
+description = "OAuth/auth component (declared scaffold; see repository)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOauth"
 engine = "auth"
 category = "System Services"
@@ -48833,7 +48833,7 @@ archived = true
 
 [[component]]
 name = "SigmaOCaml"
-description = "SigmaOS SigmaOCaml component"
+description = "OCaml language support component (declared scaffold; see repository)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOCaml"
 engine = "language"
 category = "System Services"
