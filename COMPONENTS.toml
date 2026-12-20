@@ -50155,3 +50155,16 @@ visibility = "public"
 depends_on = []
 provides = ["dpkg-genbuilddeps", "sigmaos-dpkg-genbuilddeps"]
 note = "Local implementation complete; 5 AAA integration tests green; 13/13 differential cases byte-identical vs devscripts dpkg-genbuilddeps; GitHub repo pending (creation rate limit)."
+
+[[component]]
+name = "SigmaOS-suspicious-source"
+description = "suspicious-source-compatible non-free-file scanner: libmagic MIME whitelists, os.walk-order traversal, VCS pruning, faithful argparse surface (34/34 differential cases byte-identical)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-suspicious-source.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "suspicious-source (devscripts)"
+visibility = "public"
+depends_on = []
+provides = ["suspicious-source", "sigmaos-suspicious-source"]
+note = "Local implementation complete; 7 AAA integration tests green; 34/34 differential cases byte-identical vs devscripts suspicious-source; GitHub repo pending (creation rate limit)."
