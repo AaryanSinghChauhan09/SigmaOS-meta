@@ -59,3 +59,9 @@ preseed, e2e), `SigmaOS-pkgs-deb` (reprepro overlay + metapackages),
 
 See `AGENTS.md` — it is the authoritative rule set (build/test gates, no-unsafe, AAA tests,
 GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure defaults).
+
+Generated docs: `AI-AGENT-STATUS.md` and stub `README.md` files are
+produced by `scripts/generate_agent_status.py` (`make agent-status`) and
+`scripts/generate_readme.py` (`make readme-gen`, `--dry-run` first).
+Regenerate rather than hand-editing generated files; keep `COMPONENT.toml`
+truthful since both generators derive content from it.

@@ -80,6 +80,11 @@ hub-wire:
 agent-status:
 	@python3 scripts/generate_agent_status.py $(ARGS)
 
+# Upgrade stub README.md files from COMPONENT.toml + repo state.
+# Dry-run first: make readme-gen ARGS="--dry-run"
+readme-gen:
+	@python3 scripts/generate_readme.py $(ARGS)
+
 # Shell syntax check across all connector scripts.
 lint:
 	@echo "==> bash -n on all shell scripts..."
