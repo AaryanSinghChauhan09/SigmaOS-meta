@@ -1,4 +1,4 @@
-# SigmaOS — Agent & Contributor Rules
+# AGENTS.md — SigmaOS-meta
 
 SigmaOS is a sovereign, modular operating system. This repo (`SigmaOS`) is the
 **connector/control plane** for the `SigmaOS-*` component fleet — it owns the
