@@ -3738,3 +3738,17 @@ visibility = "public"
 depends_on = []
 provides = ["msgfmt", "sigmaos-msgfmt"]
 note = "Committed locally; push pending (GitHub repo-creation rate limit). 14 tests green, .mo byte-identical vs msgfmt 0.21."
+
+[[component]]
+name = "SigmaOS-diff2patches"
+description = "diff2patches-compatible .diff.gz patch extractor: zcat/lsdiff/filterdiff delegation, DEB_PATCHES readlink -f resolution, IFS word-split quirks, set -e aborts (12/12 differential cases byte-identical)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-diff2patches.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "diff2patches (devscripts)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["diff2patches", "sigmaos-diff2patches"]
+note = "Local implementation complete; 5 AAA integration tests green; 12/12 differential cases byte-identical vs devscripts diff2patches; GitHub repo pending (creation rate limit)."
