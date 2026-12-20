@@ -44,7 +44,9 @@ release gate, in order (Debian/Mint-style release criteria):
 5. **Upgrade path** — point-release/snapshot pinning story documented;
    `sigmaos-changelog` feeds `debian/changelog` for dpkg tooling.
 6. **Docs in wiki** — per-component readiness sections live in each
-   repo's `STATUS.md` §4.1a; keep them truthful as gates flip.
+   repo's `STATUS.md` ("Debian-track readiness" section, rolled out to
+   all `scripts/build-deb.sh` components 2026-12-20); keep them truthful
+   as gates flip.
 
 Component roles on this path: `SigmaOS-ISO` (live-build profile, d-i
 preseed, e2e), `SigmaOS-pkgs-deb` (reprepro overlay + metapackages),
