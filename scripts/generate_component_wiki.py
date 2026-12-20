@@ -59,7 +59,7 @@ def unique_values(records: list[dict], key: str) -> list[object]:
 
 
 def render_component(
-    name: str, records: list[dict], page_slugs: dict[str, str], wiki_pages: set[str]
+    name: str, records: list[dict], page_slugs: dict[str, str], wiki_pages: dict[str, str]
 ) -> str:
     lines = [
         f"# {name}",
@@ -104,11 +104,11 @@ def render_component(
         lines.append("- None declared.")
 
     wiki_links: list[str] = []
-    flat = name
-    sub = f"{name}/Home"
-    if flat.casefold() in wiki_pages:
+    flat = wiki_pages.get(name.casefold())
+    sub = wiki_pages.get(f"{name}/Home".casefold())
+    if flat:
         wiki_links.append(f"- [Component guide]({flat})")
-    if sub.casefold() in wiki_pages:
+    if sub:
         wiki_links.append(f"- [Component sub-wiki]({sub})")
     if wiki_links:
         lines += ["", "## Wiki pages", ""] + wiki_links
@@ -160,8 +160,8 @@ def render_index(
     return "\n".join(lines)
 
 
-def generated_content(wiki_pages: set[str] | None = None) -> dict[str, str]:
-    wiki_pages = wiki_pages or set()
+def generated_content(wiki_pages: dict[str, str] | None = None) -> dict[str, str]:
+    wiki_pages = wiki_pages or {}
     entries = tomllib.loads(REGISTRY.read_text(encoding="utf-8"))["component"]
     grouped: dict[str, list[dict]] = defaultdict(list)
     for entry in entries:
@@ -204,11 +204,12 @@ def main() -> int:
         parser.error(f"wiki directory does not exist: {args.wiki_dir}")
 
     wiki_pages = {
+        str(path.relative_to(args.wiki_dir).with_suffix("")).casefold():
         str(path.relative_to(args.wiki_dir).with_suffix(""))
         for path in args.wiki_dir.rglob("*.md")
     }
     try:
-        expected = generated_content({page.casefold() for page in wiki_pages})
+        expected = generated_content(wiki_pages)
     except (KeyError, TypeError, ValueError) as exc:
         print(f"component wiki generation failed: {exc}", file=sys.stderr)
         return 2
