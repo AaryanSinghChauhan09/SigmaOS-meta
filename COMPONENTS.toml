@@ -9346,7 +9346,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-bulk-renamer"
-description = "SigmaOS component: SigmaOS-bulk-renamer (Inspiration: https://github.com/linuxmint/bulky)"
+description = "SigmaOS-bulk-renamer — batch file rename planner"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bulk-renamer"
 engine = "bulk_renamer"
 category = "Utilities"
@@ -10791,7 +10791,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-alpm-rs"
-description = "SigmaOS alpm-rs component (Arch Linux inspired) (upstream: archlinux/alpm.rs)"
+description = "sigmaos-alpm-rs CLI — ALPM algorithms toolkit"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-rs"
 engine = "package_manager"
 category = "Package Management"
@@ -11692,7 +11692,7 @@ depends_on = []
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-mark"
-description = "Package mark-state database (auto/manual/hold) with file persistence, SigmaOS-native component + .deb overlay packaging"
+description = "set/clear auto/manual/hold marks and query mark state"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-mark"
 engine = "package_manager"
 category = "Package Management"
@@ -11883,7 +11883,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-boxes"
-description = "SigmaOS arch-boxes component (Arch Linux inspired) (upstream: archlinux/boxes)"
+description = "Disk image model — GPT partition layout for Arch images"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-boxes"
 engine = "messaging"
 category = "Messaging"
@@ -12330,7 +12330,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-rebuild-order"
-description = "SigmaOS arch-rebuild-order component (Arch Linux inspired) (upstream: archlinux/arch-rebuild-order)"
+description = "Error types for the rebuild-order component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-order"
 engine = "build_ci"
 category = "DevOps"
@@ -12341,7 +12341,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-release-promotion"
-description = "SigmaOS arch-release-promotion component (Arch Linux inspired)"
+description = "Release promotion component (DevOps) for the SigmaOS fleet"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-release-promotion"
 engine = "build_ci"
 category = "DevOps"
@@ -12353,7 +12353,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-repro-status"
-description = "SigmaOS arch-repro-status component (Arch Linux inspired) (upstream: archlinux/arch-repro-status)"
+description = "Package data from mirror.sigmaos.org, mirroring `archweb.rs` upstream"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repro-status"
 engine = "messaging"
 category = "Messaging"
@@ -12364,7 +12364,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-signoff"
-description = "SigmaOS arch-signoff component (Arch Linux inspired) (upstream: archlinux/arch-signoff)"
+description = "Local pacman database reader"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-signoff"
 engine = "messaging"
 category = "Messaging"
@@ -13099,7 +13099,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-bsd-dragonfly"
-description = "SigmaOS component: SigmaOS-bsd-dragonfly"
+description = "BSD system persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-dragonfly"
 engine = "messaging"
 category = "Messaging"
@@ -13146,7 +13146,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-buildbtw"
-description = "SigmaOS buildbtw component (Arch Linux inspired) (upstream: archlinux/buildbtw)"
+description = "Error types for the buildbtw component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-buildbtw"
 engine = "build_ci"
 category = "DevOps"
@@ -13253,7 +13253,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-conf-archlinux-org"
-description = "SigmaOS conf-archlinux-org component (Arch Linux inspired) (upstream: archlinux/conf.archlinux.org)"
+description = "Hugo archetype support (`archetypes/<name>.md`)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-conf-archlinux-org"
 engine = "messaging"
 category = "Messaging"
@@ -13502,7 +13502,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-voice"
-description = "SigmaOS component SigmaOS-craft-voice"
+description = "Craft voice synthesis and narration studio for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-voice"
 engine = "accessibility"
 category = "Accessibility"
@@ -13514,7 +13514,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-word"
-description = "SigmaOS component SigmaOS-craft-word"
+description = "Craft desktop publishing and word studio for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-word"
 engine = "office"
 category = "Office"
@@ -14795,7 +14795,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-dbscripts"
-description = "SigmaOS dbscripts component (Arch Linux inspired) (upstream: archlinux/dbscripts)"
+description = "Error types for the dbscripts component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dbscripts"
 engine = "database_tool"
 category = "Databases"
@@ -16053,7 +16053,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-config-directory"
-description = "SigmaOS component SigmaOS-emacs-config-directory"
+description = "sigmaos-emacs-config-directory — Emacs configuration CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-config-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16064,7 +16064,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-emacs-config-file"
-description = "SigmaOS component SigmaOS-emacs-config-file"
+description = "emacs-config-file — INI config file CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-config-file"
 engine = "text_editor"
 category = "Text Editors"
@@ -16491,7 +16491,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gluebuddy"
-description = "SigmaOS gluebuddy component (Arch Linux inspired) (upstream: archlinux/gluebuddy)"
+description = "Error types for the gluebuddy component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gluebuddy"
 engine = "database"
 category = "Databases"
@@ -16692,7 +16692,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-initramfs"
-description = "SigmaOS initramfs component following standard Linux initramfs conventions."
+description = "Initramfs builder with `cpio`/`pack` image generation plus a"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs"
 engine = "boot"
 category = "Boot"
@@ -16844,7 +16844,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-keyring"
-description = "SigmaOS component. GPL-3.0-or-later. cargo build && cargo test"
+description = "Credential/keyring component for SigmaOS (security & identity domain)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-keyring"
 engine = "user_management"
 category = "User Management"
@@ -17005,7 +17005,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-linux"
-description = "SigmaOS linux component (Arch Linux inspired) (upstream: archlinux/linux)"
+description = "Error types for the linux component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux"
 engine = "distribution"
 category = "Linux"
@@ -17050,7 +17050,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-elementaryos"
-description = "SigmaOS component SigmaOS-linux-elementaryos"
+description = "Linux distribution persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-elementaryos"
 engine = "messaging"
 category = "Messaging"
@@ -17062,7 +17062,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-linux-endeavouros"
-description = "SigmaOS component SigmaOS-linux-endeavouros"
+description = "Linux distribution persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-endeavouros"
 engine = "messaging"
 category = "Messaging"
@@ -17074,7 +17074,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-linux-fedora"
-description = "SigmaOS component SigmaOS-linux-fedora"
+description = "Linux distribution persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-fedora"
 engine = "distro_reference"
 category = "Linux"
@@ -17086,7 +17086,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-linux-gentoo"
-description = "SigmaOS component SigmaOS-linux-gentoo"
+description = "Linux distribution persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-gentoo"
 engine = "distro_reference"
 category = "Linux"
@@ -17097,7 +17097,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-kali"
-description = "SigmaOS component: SigmaOS-linux-kali"
+description = "Linux distribution persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-kali"
 engine = "distro_reference"
 category = "Linux"
@@ -17121,7 +17121,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-linux-userland"
-description = "SigmaOS component SigmaOS-linux-userland"
+description = "CLI command surface, keybindings, theme orchestration"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-userland"
 engine = "messaging"
 category = "Messaging"
@@ -17132,7 +17132,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-linux-parrot"
-description = "SigmaOS component: SigmaOS-linux-parrot"
+description = "Linux distribution persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-parrot"
 engine = "distro_reference"
 category = "Linux"
@@ -17144,7 +17144,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-linux-qubes"
-description = "SigmaOS component: SigmaOS-linux-qubes"
+description = "Linux distribution persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-qubes"
 engine = "distro_reference"
 category = "Linux"
@@ -17156,7 +17156,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-linux-reactos"
-description = "SigmaOS component: SigmaOS-linux-reactos"
+description = "Linux distribution persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-reactos"
 engine = "distro_reference"
 category = "Linux"
@@ -17168,7 +17168,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-linux-redoxos"
-description = "SigmaOS component: SigmaOS-linux-redoxos"
+description = "Linux distribution persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-redoxos"
 engine = "distro_reference"
 category = "Linux"
@@ -17180,7 +17180,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-linux-slackware"
-description = "SigmaOS component: SigmaOS-linux-slackware"
+description = "Linux distribution persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-slackware"
 engine = "distro_reference"
 category = "Linux"
@@ -17192,7 +17192,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-linux-suse"
-description = "SigmaOS component: SigmaOS-linux-suse"
+description = "Linux distribution persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-suse"
 engine = "distro_reference"
 category = "Linux"
@@ -17204,7 +17204,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-linux-ubuntu"
-description = "SigmaOS component: SigmaOS-linux-ubuntu"
+description = "Linux distribution persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-ubuntu"
 engine = "distro_reference"
 category = "Linux"
@@ -17229,7 +17229,7 @@ archived = true
 [[component]]
 name = "SigmaOS-llvm"
 inspirations = "Debian llvm"
-description = "SigmaOS SigmaOS-llvm"
+description = "LLVM compiler toolchain component for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-llvm"
 engine = "compiler_toolchain"
 category = "Compilers"
@@ -17430,7 +17430,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-mkinitcpio-archiso"
-description = "SigmaOS mkinitcpio-archiso component (Arch Linux inspired) (upstream: archlinux/mkinitcpio-archiso)"
+description = "mkinitcpio.conf parsing"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-archiso"
 engine = "init_system"
 category = "System Services"
@@ -17453,7 +17453,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-neoasknot"
-description = "SigmaOS neoasknot component (Arch Linux inspired) (upstream: archlinux/neoasknot)"
+description = "Error types for the neoasknot component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-neoasknot"
 engine = "system_tool"
 category = "System Utilities"
@@ -17546,7 +17546,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-official-images"
-description = "SigmaOS official-images component (Arch Linux inspired) (upstream: archlinux/official-images)"
+description = "Error types for the official-images component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-official-images"
 engine = "image_graphics"
 category = "Graphics"
@@ -17947,7 +17947,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-pytest-pacman"
-description = "SigmaOS pytest-pacman component (Arch Linux inspired) (upstream: archlinux/pytest-pacman)"
+description = "Error types for the pytest-pacman component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pytest-pacman"
 engine = "package_manager"
 category = "Package Management"
@@ -17983,7 +17983,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-rebuilderd-website"
-description = "SigmaOS rebuilderd-website component (Arch Linux inspired) (upstream: archlinux/rebuilderd-website)"
+description = "Error types for the rebuilderd-website component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuilderd-website"
 engine = "build_ci"
 category = "DevOps"
@@ -18050,7 +18050,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-releng"
-description = "SigmaOS releng component (Arch Linux inspired) (upstream: archlinux/releng)"
+description = "Error types for the releng component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-releng"
 engine = "release_engineering"
 category = "DevOps"
@@ -18095,7 +18095,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-repod"
-description = "SigmaOS repod component (Arch Linux inspired) (upstream: archlinux/repod)"
+description = "Error types for the repod component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repod"
 engine = "vcs"
 category = "Version Control"
@@ -18117,7 +18117,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-sandcrawler"
-description = "SigmaOS sandcrawler component (Arch Linux inspired) (upstream: gitlab.archlinux.org/archlinux/sandcrawler)"
+description = "Error types for the sandcrawler linter"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sandcrawler"
 engine = "package_infra"
 category = "Package Infrastructure"
@@ -18254,7 +18254,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-signstar"
-description = "SigmaOS signstar component (Arch Linux inspired) (upstream: archlinux/signstar)"
+description = "GPG-backed signing backend"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-signstar"
 engine = "security"
 category = "Security"
@@ -18395,7 +18395,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-state"
-description = "SigmaOS state component (Arch Linux inspired) (upstream: archlinux/state)"
+description = "Error types for the state component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-state"
 engine = "meta_concept"
 category = "Documentation"
@@ -18418,7 +18418,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-svntogit-packages"
-description = "SigmaOS svntogit-packages component (Arch Linux inspired) (upstream: archlinux/svntogit-packages)"
+description = "Error types for the svntogit-packages component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-svntogit-packages"
 engine = "package_manager"
 category = "Package Management"
@@ -18656,7 +18656,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-tu-bylaws"
-description = "SigmaOS tu-bylaws component (Arch Linux inspired) (upstream: archlinux/tu-bylaws)"
+description = "Standard Voting Procedure (SVP) engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tu-bylaws"
 engine = "governance_doc"
 category = "Documentation"
@@ -18668,7 +18668,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-usb"
 inspirations = "Debian usbutils"
-description = "SigmaOS SigmaOS-usb"
+description = "USB device-driver component and live-USB writer tool for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-usb"
 engine = "hardware_driver"
 category = "Device Drivers"
@@ -23174,7 +23174,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-amd-ucode"
-description = "SigmaOS SigmaOS-amd-ucode component"
+description = "amd-ucode — AMD CPU microcode container tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-amd-ucode"
 engine = "component"
 category = "Components"
@@ -23221,7 +23221,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-mkinitcpio"
-description = "SigmaOS SigmaOS-arch-mkinitcpio component"
+description = "Initramfs generation with hooks"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio"
 engine = "component"
 category = "Components"
@@ -25050,7 +25050,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-bash-completion"
-description = "SigmaOS SigmaOS-bash-completion component"
+description = "bash-completion — programmable completion engine for bash"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bash-completion"
 engine = "component"
 category = "Components"
@@ -25108,7 +25108,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-bsd-free"
-description = "SigmaOS BSD component - Rust implementation"
+description = "BSD system persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-free"
 engine = "component"
 category = "Components"
@@ -25130,7 +25130,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-bsd-open"
-description = "SigmaOS BSD component - Rust implementation"
+description = "BSD system persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-open"
 engine = "component"
 category = "Components"
@@ -25200,7 +25200,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-dhcp-client"
-description = "SigmaOS SigmaOS-dhcp-client component"
+description = "SigmaOS DHCP client — lease management with JSON state persistence"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dhcp-client"
 engine = "component"
 category = "Components"
@@ -25223,7 +25223,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-efivar"
-description = "SigmaOS SigmaOS-efivar component"
+description = "sigmaos-efivar — read/write UEFI variables via efivarfs"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-efivar"
 engine = "component"
 category = "Components"
@@ -25292,7 +25292,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-fprintd"
-description = "SigmaOS SigmaOS-fprintd component"
+description = "sigmaos-fprintd — fingerprint service CLI (fprintd-style)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fprintd"
 engine = "component"
 category = "Components"
@@ -25360,7 +25360,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gpart"
-description = "SigmaOS SigmaOS-gpart component"
+description = "On-disk MBR partition-table I/O for [`crate::PartitionTable`]"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gpart"
 engine = "component"
 category = "Components"
@@ -25395,7 +25395,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gsettings-desktop-schemas"
-description = "SigmaOS SigmaOS-gsettings-desktop-schemas component"
+description = "SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gsettings-desktop-schemas"
 engine = "component"
 category = "Components"
@@ -25420,7 +25420,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-hwdb"
-description = "SigmaOS SigmaOS-hwdb component"
+description = "SigmaOS-hwdb — udev hardware database CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hwdb"
 engine = "component"
 category = "Components"
@@ -25431,7 +25431,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-hypridle"
-description = "SigmaOS SigmaOS-hypridle component"
+description = "hypridle — SigmaOS idle daemon config tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hypridle"
 engine = "component"
 category = "Components"
@@ -25442,7 +25442,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-hyprlock"
-description = "SigmaOS SigmaOS-hyprlock component"
+description = "hyprlock — SigmaOS lock-screen config tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hyprlock"
 engine = "component"
 category = "Components"
@@ -25453,7 +25453,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-hyprpicker"
-description = "SigmaOS SigmaOS-hyprpicker component"
+description = "hyprpicker — SigmaOS color picker utilities"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hyprpicker"
 engine = "component"
 category = "Components"
@@ -25464,7 +25464,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-inxi"
-description = "SigmaOS SigmaOS-inxi component"
+description = "sigmaos-inxi — system information reporter (inxi-style)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-inxi"
 engine = "component"
 category = "Components"
@@ -25487,7 +25487,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ironbar"
-description = "SigmaOS SigmaOS-ironbar component"
+description = "ironbar — SigmaOS bar configuration tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ironbar"
 engine = "component"
 category = "Components"
@@ -25498,7 +25498,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-irqbalance"
-description = "SigmaOS SigmaOS-irqbalance component"
+description = "SigmaOS-irqbalance — IRQ balancing CLI over real `/proc` data"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-irqbalance"
 engine = "component"
 category = "Components"
@@ -25545,7 +25545,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kernel-gnu"
-description = "SigmaOS Kernel component - Rust implementation"
+description = "Gnu** — Kernel subsystem component for SigmaOS microkernel"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-gnu"
 engine = "component"
 category = "Components"
@@ -25556,7 +25556,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-linux"
-description = "SigmaOS Kernel component - Rust implementation"
+description = "x86-64 syscall ABI metadata and errno mapping"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-linux"
 engine = "component"
 category = "Components"
@@ -25717,7 +25717,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-libusb"
-description = "SigmaOS SigmaOS-libusb component"
+description = "libusb — execution plan CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libusb"
 engine = "component"
 category = "Components"
@@ -25765,7 +25765,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-mangohud"
-description = "SigmaOS SigmaOS-mangohud component"
+description = "mangohud — real-time performance overlay data source for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mangohud"
 engine = "component"
 category = "Components"
@@ -25776,7 +25776,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-mesa-utils"
-description = "SigmaOS SigmaOS-mesa-utils component"
+description = "mesa-utils — GPU/OpenGL/Vulkan information tools"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mesa-utils"
 engine = "component"
 category = "Components"
@@ -25787,7 +25787,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-modules-load"
-description = "SigmaOS SigmaOS-modules-load component"
+description = "SigmaOS-modules-load — udev/sysctl-style rule file tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-modules-load"
 engine = "component"
 category = "Components"
@@ -25810,7 +25810,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-networkmanager-applet"
-description = "SigmaOS SigmaOS-networkmanager-applet component"
+description = "sigmaos-networkmanager-applet — registry CLI with persistent key/value store"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-networkmanager-applet"
 engine = "component"
 category = "Components"
@@ -25823,7 +25823,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-networkmanager-openvpn"
-description = "SigmaOS SigmaOS-networkmanager-openvpn component"
+description = "SigmaOS-networkmanager-openvpn — OpenVPN profile manager CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-networkmanager-openvpn"
 engine = "component"
 category = "Components"
@@ -25834,7 +25834,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-noctalia"
-description = "SigmaOS SigmaOS-noctalia component"
+description = "SigmaOS-noctalia — SigmaOS/Hyprland-style desktop config tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-noctalia"
 engine = "component"
 category = "Components"
@@ -25880,7 +25880,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-userland"
-description = "SigmaOS userland component"
+description = "SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution (Omarchy-derived)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-userland"
 engine = "component"
 category = "Components"
@@ -25902,7 +25902,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-onlyoffice-document"
-description = "SigmaOS OnlyOffice component - Rust implementation with AAA tests"
+description = "SigmaOS OnlyOffice — Document editor component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice-document"
 engine = "component"
 category = "Components"
@@ -25914,7 +25914,7 @@ consolidated_into = "SigmaOS-onlyoffice"
 archived = true
 [[component]]
 name = "SigmaOS-onlyoffice-forms"
-description = "SigmaOS OnlyOffice component - Rust implementation with AAA tests"
+description = "SigmaOS OnlyOffice — Forms component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice-forms"
 engine = "component"
 category = "Components"
@@ -25926,7 +25926,7 @@ consolidated_into = "SigmaOS-onlyoffice"
 archived = true
 [[component]]
 name = "SigmaOS-onlyoffice-pdf"
-description = "SigmaOS OnlyOffice component - Rust implementation with AAA tests"
+description = "SigmaOS OnlyOffice — PDF component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice-pdf"
 engine = "component"
 category = "Components"
@@ -25962,7 +25962,7 @@ consolidated_into = "SigmaOS-onlyoffice"
 archived = true
 [[component]]
 name = "SigmaOS-openjpeg"
-description = "SigmaOS SigmaOS-openjpeg2 component"
+description = "SigmaOS integration for OpenJPEG JPEG2000: package management, config deployment, and CLI helpers."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openjpeg"
 engine = "app_integration"
 category = "Components"
@@ -26032,7 +26032,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-power-profiles-daemon"
-description = "SigmaOS SigmaOS-power-profiles-daemon component"
+description = "SigmaOS-power-profiles-daemon — power profile CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-power-profiles-daemon"
 engine = "component"
 category = "Components"
@@ -26043,7 +26043,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-qrencode"
-description = "SigmaOS SigmaOS-qrencode component"
+description = "SigmaOS-qrencode — QR code generator CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-qrencode"
 engine = "component"
 category = "Components"
@@ -26113,7 +26113,7 @@ consolidated_into = "SigmaOS-sql"
 archived = true
 [[component]]
 name = "SigmaOS-swaylock-effects"
-description = "SigmaOS SigmaOS-swaylock-effects component"
+description = "swaylock-effects — SigmaOS lock-screen effect preset manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-swaylock-effects"
 engine = "component"
 category = "Components"
@@ -26124,7 +26124,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-swaync"
-description = "SigmaOS SigmaOS-swaync component"
+description = "swaync — swaync notification-daemon IPC client for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-swaync"
 engine = "component"
 category = "Components"
@@ -26556,7 +26556,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-udev-rules"
-description = "SigmaOS SigmaOS-udev-rules component"
+description = "SigmaOS-udev-rules — CLI over udev/sysctl-style rule files"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-udev-rules"
 engine = "component"
 category = "Components"
@@ -26578,7 +26578,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-xdotool"
-description = "SigmaOS SigmaOS-xdotool component"
+description = "sigmaos-xdotool — CLI wrapper around xdotool for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xdotool"
 engine = "component"
 category = "Components"
@@ -26589,7 +26589,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-xfsprogs"
-description = "SigmaOS SigmaOS-xfsprogs component"
+description = "sigmaos-xfsprogs — allowlisted xfsprogs tool wrapper for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xfsprogs"
 engine = "component"
 category = "Components"
@@ -26600,7 +26600,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-xkeyboard-config"
-description = "SigmaOS SigmaOS-xkeyboard-config component"
+description = "sigmaos-xkeyboard-config — X11 keyboard layout control via setxkbmap"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xkeyboard-config"
 engine = "component"
 category = "Components"
@@ -26647,7 +26647,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-zoxide"
-description = "SigmaOS SigmaOS-zoxide component"
+description = "Frecency-based directory jumper — tracks visited directories and ranks them for fast jumping, inspired by zoxide."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zoxide"
 engine = "component"
 category = "Components"
@@ -31852,7 +31852,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-component-core"
-description = "Shared ComponentLifecycle contract + ComponentError for SigmaOS service components (dependency-inversion core)"
+description = "Shared lifecycle contract for SigmaOS **service** components. Implements"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-component-core"
 engine = "component_contract"
 category = "System Services"
@@ -40315,7 +40315,7 @@ consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
 [[component]]
 name = "SigmaOS-openvpn"
-description = "SigmaOS integration component"
+description = "SigmaOS OpenVPN CLI — thin front-end over the `SigmaOS-openvpn` library"
 note = "Consolidated into SigmaOS-networkmanager-openvpn"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openvpn"
 engine = "app_integration"
@@ -42927,7 +42927,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-asp"
-description = "SigmaOS asp component - Arch build server/abs tooling wrapper"
+description = "SigmaOS asp - Arch build server/abs tooling wrapper"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-asp"
 engine = "package_infra"
 category = "Package Infrastructure"
@@ -43137,7 +43137,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-bugtracker"
-description = "SigmaOS bugtracker component - SigmaOS bug tracking and issue management"
+description = "SigmaOS bugtracker - SigmaOS bug tracking and issue management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bugtracker"
 engine = "app_integration"
 category = "Applications"
@@ -43871,7 +43871,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-iloveapi"
-description = "SigmaOS component: iloveapi"
+description = "SigmaOS iLoveAPI — API client and testing component"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iloveapi"
 engine = "app_integration"
 category = "Applications"
@@ -44093,7 +44093,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-linux-mint"
-description = "SigmaOS component SigmaOS-linux-mint"
+description = "SigmaOS Linux Mint — reference integration and compatibility layer"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-mint"
 engine = "distro_reference"
 category = "Linux"
@@ -44172,7 +44172,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-logrotate"
-description = "SigmaOS component"
+description = "sigmaos-logrotate — log rotation policy and execution CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logrotate"
 engine = "sysadmin"
 category = "System Services"
@@ -44295,7 +44295,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-mint-encryption-tool"
-description = "Encryption tool for SigmaOS SigmaOS-native component"
+description = "SigmaOS-mint-encryption-tool — LUKS management CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-encryption-tool"
 engine = "security"
 category = "Security"
@@ -44306,7 +44306,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-mkinitcpio-conf"
-description = "SigmaOS mkinitcpio-conf component - mkinitcpio configuration management"
+description = "SigmaOS mkinitcpio-conf - mkinitcpio configuration management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf"
 engine = "init_system"
 category = "Init System"
@@ -44459,7 +44459,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-news"
-description = "SigmaOS news component - SigmaOS news feed and announcement management"
+description = "SigmaOS news - SigmaOS news feed and announcement management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-news"
 engine = "app_integration"
 category = "Applications"
@@ -44735,7 +44735,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-pkg-core"
-description = "SigmaOS package_manager component"
+description = "see docs/FUTURE_PLAN_DISTROS.md in the main"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-core"
 engine = "package_manager"
 category = "Package Management"
@@ -44757,7 +44757,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-pkgfile-speedup"
-description = "SigmaOS pkgfile-speedup component - pacman package file lookup speedup service"
+description = "SigmaOS pkgfile-speedup - pacman package file lookup speedup service"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgfile-speedup"
 engine = "package_manager"
 category = "Package Management"
@@ -44845,7 +44845,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-printer"
-description = "SigmaOS component"
+description = "SigmaOS printer manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printer"
 engine = "hardware_driver"
 category = "Device Drivers"
@@ -44856,7 +44856,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-privilege-manager"
-description = "SigmaOS sigmaos-privilege-manager component"
+description = "SigmaOS privilege manager for sudo/doas-like privilege escalation"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-privilege-manager"
 engine = "security"
 category = "Security"
@@ -45060,7 +45060,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-rebuild-db"
-description = "SigmaOS rebuild-db component - SigmaOS rebuild database tool for dependency tracking"
+description = "SigmaOS rebuild-db - SigmaOS rebuild database tool for dependency tracking"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-db"
 engine = "database"
 category = "Databases"
@@ -45170,7 +45170,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-sandbox"
-description = "SigmaOS sigmaos-sandbox component"
+description = "SigmaOS sandbox manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sandbox"
 engine = "security"
 category = "Security"
@@ -45335,7 +45335,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-sigma-sys"
-description = "Userspace syscall shim standardizing memory, IPC, and I/O across SigmaOS components"
+description = "a `no_std` userspace shim"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-sys"
 engine = "sigmaos_component"
 category = "System Services"
@@ -45436,7 +45436,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-swap-manager"
-description = "SigmaOS sigmaos-swap-manager component"
+description = "SigmaOS swap manager for swap device and swappiness management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-swap-manager"
 engine = "memory_manager"
 category = "Memory"
@@ -45612,7 +45612,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-timezone-manager"
-description = "SigmaOS sigmaos-timezone-manager component"
+description = "Real system-timezone management: validates zone names against a"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-timezone-manager"
 engine = "sysadmin"
 category = "System Services"
@@ -45779,7 +45779,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-web-proxy"
-description = "SigmaOS sigmaos-web-proxy component"
+description = "SigmaOS web proxy manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-web-proxy"
 engine = "web_server"
 category = "Web Services"
@@ -45812,7 +45812,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-wiki-client"
-description = "SigmaOS wiki-client component - SigmaOS wiki documentation management"
+description = "SigmaOS wiki-client - SigmaOS wiki documentation management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-client"
 engine = "documentation"
 category = "Documentation"
@@ -45946,7 +45946,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-anntil"
-description = "SigmaOS sigmaos-anntil component"
+description = "anntil component for SigmaOS — minimal scaffold; see STATUS.md for maturity and next steps"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-anntil"
 note = "Consolidated into SigmaOS-antivirus (empty scaffold stub archived 2026-12-08)"
 engine = "component"
@@ -45959,7 +45959,7 @@ consolidated_into = "SigmaOS-antivirus"
 archived = true
 [[component]]
 name = "SigmaOS-base"
-description = "SigmaOS integration component"
+description = "SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-base"
 engine = "component"
 category = "Components"
@@ -46036,7 +46036,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-dev"
-description = "SigmaOS sigmaos-dev component"
+description = "Unified development tools for SigmaOS, providing toolchain helpers, shell configurations, agent CLI, quick shell runner, and workspace management in a monorepo structure"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dev"
 engine = "dev_tools"
 category = "Developer Tools"
@@ -46103,7 +46103,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-impress"
-description = "SigmaOS integration component"
+description = "SigmaOS-impress CLI — front-end over the `SigmaOS_impress` integration library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-impress"
 engine = "office"
 category = "Office"
@@ -46339,7 +46339,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-math"
-description = "SigmaOS integration component"
+description = "SigmaOS-math CLI — front-end over the `SigmaOS_math` integration library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-math"
 engine = "scientific"
 category = "Science"
@@ -46350,7 +46350,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-mesa"
-description = "SigmaOS component"
+description = "Mesa 3D graphics library integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mesa"
 engine = "graphics"
 category = "Display Server"
@@ -46383,7 +46383,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-osquery"
-description = "SigmaOS integration component"
+description = "SigmaOS-osquery CLI — front-end over the `SigmaOS_osquery` integration library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-osquery"
 engine = "security"
 category = "Security"
@@ -46541,7 +46541,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tailscale"
-description = "SigmaOS integration component"
+description = "SigmaOS Tailscale CLI — thin front-end over the `SigmaOS-tailscale` library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tailscale"
 engine = "vpn_manager"
 category = "Network"
@@ -46553,7 +46553,7 @@ consolidated_into = "SigmaOS-vpn-manager"
 archived = true
 [[component]]
 name = "SigmaOS-talend"
-description = "SigmaOS integration component"
+description = "SigmaOS-talend CLI — front-end over the `SigmaOS_talend` integration library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-talend"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -46687,7 +46687,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-utils"
-description = "SigmaOS sigmaos-utils component"
+description = "Unified utilities collection for SigmaOS, providing file tools, network tools, automation, audio utilities, and hardware control in a monorepo structure"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-utils"
 engine = "system_utilities"
 category = "System Utilities"
@@ -46709,7 +46709,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-wireguard"
-description = "SigmaOS integration component"
+description = "SigmaOS WireGuard CLI — thin front-end over the `SigmaOS-wireguard` library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wireguard"
 engine = "vpn_manager"
 category = "Network"
@@ -46734,7 +46734,7 @@ note = "Published to GitHub; 13 AAA integration tests green; byte-identical vs u
 
 [[component]]
 name = "SigmaOS-writer"
-description = "SigmaOS integration component"
+description = "SigmaOS-writer CLI — front-end over the `SigmaOS_writer` integration library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-writer"
 engine = "office"
 category = "Office"
@@ -47126,7 +47126,7 @@ consolidated_into = "SigmaOS-bi-analytics"
 archived = true
 [[component]]
 name = "SigmaOS-bsd-desktop"
-description = "SigmaOS component: SigmaOS-bsd-desktop"
+description = "BSD system persona for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-desktop"
 engine = "desktop_env"
 category = "Desktop Environment"
