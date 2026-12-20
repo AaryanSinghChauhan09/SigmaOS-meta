@@ -25,6 +25,34 @@
 - Cross-component wiring is declared in `COMPONENT.toml` ([contract] provides/depends_on) and exercised through `tools-sigmaos.sh`.
 - Gaps and next milestones are tracked in `COMPONENT.toml` ([maturity]) and the project wiki.
 
+## Debian-edition readiness (agent guide)
+
+SigmaOS ships a Debian-edition track alongside the Arch-based ISO. The
+release gate, in order (Debian/Mint-style release criteria):
+
+1. **Installer e2e green** — `SigmaOS-ISO` `debian-installer-e2e` QEMU job
+   must pass unattended install → filesystem verify → installed-system
+   boot on `main`.
+2. **Overlay repo live** — `SigmaOS-pkgs-deb` publishes `trixie-sigmaos` +
+   `-security` suites via reprepro with GPG-signed `InRelease`; served over
+   HTTPS and referenced by `SIGMAOS_DEB_REPO_URL`.
+3. **GPG custody** — release/signing keys held by maintainers, never in
+   CI secrets alone; reproducible double-build SHA-256 match verified.
+4. **Component `.deb` parity** — every `scripts/build-deb.sh` repo passes
+   lintian clean (changelog, conffiles, stripped binaries, copyright
+   `License-Reference`) — fleet sweep done 2026-12; keep it green.
+5. **Upgrade path** — point-release/snapshot pinning story documented;
+   `sigmaos-changelog` feeds `debian/changelog` for dpkg tooling.
+6. **Docs in wiki** — per-component readiness sections live in each
+   repo's `STATUS.md` §4.1a; keep them truthful as gates flip.
+
+Component roles on this path: `SigmaOS-ISO` (live-build profile, d-i
+preseed, e2e), `SigmaOS-pkgs-deb` (reprepro overlay + metapackages),
+`SigmaOS-changelog` (`debian/changelog` emission), `SigmaOS-live-installer`
++ `SigmaOS-installer-config` (unattended install + preseed schema),
+`SigmaOS-live-*` family (live session/media/USB), `SigmaOS-doctor` +
+`SigmaOS-welcome` (first-boot `.deb`s shipped in `includes.chroot`).
+
 ## AI agent rules for future development
 
 See `AGENTS.md` — it is the authoritative rule set (build/test gates, no-unsafe, AAA tests,
