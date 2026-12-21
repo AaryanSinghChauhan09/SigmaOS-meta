@@ -167,6 +167,7 @@ def is_thin_template(text):
     allowed = {
         "usage", "commands", "build", "build & test", "license",
         "see also", "agent notes", "contributing", "notes", "overview",
+        "documentation", "status",
     }
     return all(h.strip().lower() in allowed for h in heads)
 
@@ -189,7 +190,8 @@ def is_stub(text):
     # License, See Also) are still stubs — require a substantive
     # content section to count as rich.
     if re.search(
-        r"^##\s+(?!Build\b|License\b|See Also\b|Agent notes\b|Contributing\b)"
+        r"^##\s+(?!Build\b|License\b|See Also\b|Agent notes\b|Contributing\b"
+        r"|Overview\b|Documentation\b|Status\b)"
         r"\S",
         text,
         re.M | re.I,
@@ -217,6 +219,9 @@ def render(repo_name, manifest, ev, usage=""):
     maturity = manifest.get("maturity", {})
     if not isinstance(maturity, dict):
         maturity = {}
+    consolidation = manifest.get("consolidation", {})
+    if not isinstance(consolidation, dict):
+        consolidation = {}
 
     desc = (
         comp.get("description")
@@ -256,6 +261,16 @@ def render(repo_name, manifest, ev, usage=""):
         bullets.append("- **Depends on:** " + ", ".join(f"`{d}`" for d in depends))
 
     md = [f"# {repo_name}", "", *bullets, ""]
+    cons_status = consolidation.get("status") or ""
+    if cons_status:
+        into = consolidation.get("into") or ""
+        note = consolidation.get("note") or ""
+        md += ["## Status", ""]
+        md.append(f"**{cons_status}**" + (f" — consolidated into `{into}`" if into else ""))
+        if note:
+            md.append("")
+            md.append(note)
+        md.append("")
     if usage:
         usage_lines = usage.splitlines()[:30]
         md += ["## CLI", "", "```", *usage_lines, "```", ""]
@@ -325,7 +340,9 @@ def main():
                 # sections only) are regenerable when we can extract
                 # real usage text — strictly better than `--help`.
                 probe = extract_usage(repo) or extract_bash_usage(repo)
-                if not (probe and is_thin_template(cur)):
+                cons = manifest.get("consolidation") or {}
+                has_cons = isinstance(cons, dict) and bool(cons.get("status"))
+                if not ((probe or has_cons) and is_thin_template(cur)):
                     skipped_rich += 1
                     continue
         else:
