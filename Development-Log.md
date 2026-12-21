@@ -681,3 +681,26 @@
 - Dependabot: pager fully merged (0 open PRs); openpgpkey#7 and
   plugin-registry#24 conflicts resolved by hand (lockfile merges),
   CI pending.
+
+## 2026-12-22 — dpkg-mergechangelogs differential parity complete
+
+- **SigmaOS-dpkg-mergechangelogs**: 60/60 differential scenarios
+  byte-identical vs real `dpkg-mergechangelogs` 1.22.6 (stdout,
+  stderr, rc, fs-tree) across four harness rounds — basic merges,
+  malformed headers, stdin/dir input, env vars (DPKG_COLORS/DEBUG/
+  DATADIR/ROOT), non-UTF-8 filenames, CRLF, ancient changelog format,
+  local variables, vim/rcs modelines, trailer-only conflicts,
+  prerelease/unreleased merges.
+- Fixes landed (`2888440`): perl `warn` diagnostics now use the
+  invoked `$0` path (was hardcoded `/usr/bin/...`); `RE_HEADER`
+  version class corrected to `[^\(\)\x20\t]` for perl `/x`-mode
+  semantics (versions containing `!` now hit the "badly formatted
+  heading line" path like the reference); usage `...` normalized to
+  ASCII.
+- Docs synced: COMPONENT.toml/STATUS.md/SKILL.md (both trees)/
+  AGENTS.md/wiki page now cite 60/60 + 17 cargo tests +
+  build-deb.sh PASS; both wikis' REMAINING_WORK.md moved the
+  component from the P1 queue into the verified table (now 20
+  verified dpkg components).
+- Dependabot: openpgpkey#7 and plugin-registry#24 still MERGEABLE
+  with CI pending at last check.
