@@ -589,3 +589,24 @@
   they are the only download artifacts for the rolling ISO and
   deleting them conflicts with the ready-to-use/easy-to-download
   requirement; revisit if a CI-published rolling artifact replaces them.
+
+## Maturity truth pass — last 15 repos + scaffold audit (2026-12-21)
+
+- **`[maturity]` coverage now 100%**: 15 repos lacked the table
+  (SigmaOS-audio/-bluetooth/-calculator/-clipboard/-coreutils/
+  -desktop/-email/-kernel/-keyring/-login declared honest
+  `Scaffold`; SigmaOS-display/-firewall/-init/-log/-network declared
+  `Alpha` based on real code size/shape — ~55 LOC single-file
+  scaffolds vs 400-570 LOC partial implementations). STATUS.md
+  `Maturity:` headers corrected from `Unspecified`, What's-next
+  blocks generated for all 15.
+- **SKILL.md truth fix**: those 15 repos' maintenance skills claimed
+  "Working State: Implemented" (boilerplate) — corrected to
+  Scaffold/Alpha wording in both `.agents/skills/` and `skills/`
+  mirrors, with refreshed Git State.
+- **Audit note**: ~235 repos claim Implemented/Stable/Beta with
+  <150 LOC of code — many are legitimately thin wrappers delegating
+  to system tools (e.g. SigmaOS-arp → `ip neigh`), so maturity was
+  left unchanged pending per-repo verification rather than
+  mass-downgrading on a weak LOC proxy.
+- `make verify` in the connector: 31/31 PASS after all changes.
