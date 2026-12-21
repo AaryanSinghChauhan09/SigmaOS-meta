@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-meta` code, tests, manifests, or docu
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 0 |
 | **Provides** | "component_registry", "fleet_hub" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Connector/control plane: fleet registry (COMPONENTS.toml), canonical scaffold templates, sigma_hub.sh lifecycle ops, devlog
+- **Maturity:** Production-ready connector; shell+TOML, no unsafe surface
+- **Test Evidence:** 0 test files; `make verify` fleet audit green (registry audits + bash -n + sigmaos_doctor)
+- **Next Milestone:** Keep COMPONENTS.toml registry truthful; port field-level improvements between the two registry copies only
+- **CI Workflows:** .github/workflows/ci.yml
+- **Git State:** `main` @ 0d89f2c6ef clean, pushed
 
 ## 3. Rules & Guidelines
 
