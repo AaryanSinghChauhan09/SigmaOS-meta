@@ -731,3 +731,19 @@
 - Remaining gates are maintainer/infra-gated: `trixie-sigmaos` HTTPS
   endpoint + first signed publish, GPG custody, point-release upgrade
   path docs, installed-system `apt install` verification.
+
+## 2026-12-22 — dpkg-gensymbols differential parity complete
+
+- **SigmaOS-dpkg-gensymbols**: 82/82 differential scenarios
+  byte-identical vs real `dpkg-gensymbols` 1.22.6 across four
+  harness rounds — full option surface (-p/-P/-e/-v/-c/-q/-I/-O/
+  -t/-V/-a/-d/-l), env `DPKG_GENSYMBOLS_CHECK_LEVEL`, malformed
+  symbol templates, versioned symbols, multi-package control,
+  arch-specific symbol files.
+- Fixes (`c7b8bcf`): diagnostics now use `basename($0)` with raw
+  perl warnings embedding full `$0`; env CHECK_LEVEL keeps raw
+  string semantics (perl truthiness + `isn't numeric` ge warnings
+  at line 273); ASCII `...` usage; `--version` 1.22.6; sorted
+  new/lost library lists matching the reference's modal hash order
+  (reference order is nondeterministic — documented).
+- Verified dpkg components now: 21. REMAINING_WORK wikis updated.
