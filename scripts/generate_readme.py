@@ -120,8 +120,12 @@ def is_stub(text):
     lines = [l for l in text.splitlines() if l.strip()]
     if len(lines) >= STUB_MAX_LINES:
         return False
-    # stubs have no real section structure
-    return not re.search(r"^##\s+\S", text, re.M)
+    # Thin docs that only carry "## See Also"-style sections are still
+    # stubs — require at least one substantive section to count as rich.
+    if re.search(r"^##\s+(Build|CLI|Usage|Commands|Install|Model|Pipeline|Features|Overview)\b",
+                 text, re.M | re.I):
+        return False
+    return True
 
 
 def build_cmds(has_cargo, scripts):
