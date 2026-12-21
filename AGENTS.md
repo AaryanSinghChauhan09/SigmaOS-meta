@@ -67,9 +67,9 @@ the connector itself is shell + TOML only.
 > historical context.
 >
 > **Debian track:** `SigmaOS-ISO` also owns the Debian trixie live image —
-> `iso/debian-live/` (live-build config + d-i preseed) and
-> `scripts/build_debian_live.sh`, gated by `debian-live-build.yml` and
-> `debian-installer-e2e.yml`. Debian overlay packages live in
+> `SigmaOS-ISO/iso/debian-live/` (live-build config + d-i preseed) and
+> `SigmaOS-ISO/scripts/build_debian_live.sh`, gated by
+> `debian-live-build.yml` and `debian-installer-e2e.yml`. Debian overlay packages live in
 > `SigmaOS-pkgs-deb` (`trixie-sigmaos` apt suite).
 
 SigmaOS provides a turnkey Arch-based live ISO via the archiso profile in
@@ -117,10 +117,10 @@ scripts/build_archiso.sh --validate-only
 
 ### ISO Structure
 
-- `iso/archiso/profiledef.sh` - ISO metadata and boot modes
-- `iso/archiso/packages.x86_64` - 116 curated packages (Hyprland, Wayland, PipeWire, etc.)
-- `iso/archiso/airootfs/` - Root filesystem overlay with:
-  - `usr/local/bin/sigmaos-install` - Defensive installer (dry-run by default)
+- `SigmaOS-ISO/iso/archiso/profiledef.sh` - ISO metadata and boot modes
+- `SigmaOS-ISO/iso/archiso/packages.x86_64` - 116 curated packages (Hyprland, Wayland, PipeWire, etc.)
+- `SigmaOS-ISO/iso/archiso/airootfs/` - Root filesystem overlay with:
+  - `SigmaOS-ISO/iso/archiso/airootfs/usr/local/bin/sigmaos-install` - Defensive installer (dry-run by default)
   - `etc/hostname` - Hostname: "sigmaos"
   - `etc/locale.conf` - Locale: en_US.UTF-8
   - Custom pacman hooks for Btrfs snapshots
@@ -169,7 +169,7 @@ packages can be added incrementally after the base ISO is working.
 - ✅ Boots to Hyprland desktop via tty1 autologin (UEFI verified in QEMU)
 - ✅ One-step installer (`sigmaos-install`) — real arch-install-scripts,
   Btrfs+GRUB, guided user setup, dry-run default + destructive guards
-- ✅ Secure Boot helpers (`sigmaos-secureboot`, `scripts/sign-secureboot.sh`)
+- ✅ Secure Boot helpers (`sigmaos-secureboot`, `SigmaOS-ISO/scripts/sign-iso-secureboot.sh`)
 - ✅ Component scaffold uses `ComponentLifecycle` trait (OOP/SOLID)
 - ✅ Placeholder packages archived (198 moved to pkgs_archive/)
 - ✅ CI builds ISO in Docker and auto-publishes split Release assets
@@ -222,7 +222,7 @@ Root-caused "ISO doesn't boot at all" to three independent defects:
 Also: systemd-boot entries now use a single `initrd` line (ucodes are
 embedded by the mkinitcpio `microcode` hook), matching upstream archiso.
 
-**Rebuild required**: `scripts/build_archiso.sh --docker` (needs Docker
+**Rebuild required**: `SigmaOS-ISO/scripts/build_archiso.sh --docker` (needs Docker
 access) then re-test with QEMU. `customize_airootfs.sh` will now abort the
 build if the initramfs regresses.
 
