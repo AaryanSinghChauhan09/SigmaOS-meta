@@ -467,3 +467,21 @@
   research. Linked from both wiki Home pages; dpkg-split component
   page records verification status. Staging `4367892`, umbrella
   `b72e73bad7`.
+
+## Maintenance-skill status sweep: dpkg + apt families
+
+- Filled the generated "Not recorded" Current Status fields in the
+  per-repo `.agents/skills/*-maintenance/SKILL.md` files so agents get
+  truthful state instead of stubs.
+- **dpkg family (32 repos):** 18 differential-verified components now
+  record their scenario counts (e.g. dpkg-deb 312/312, architecture
+  375/375, scanpackages ~200, repack 113/114); the 14 unverified repos
+  (buildpackage, genchanges, query, source, shlibdeps, …) are marked
+  "functional; pre-parity-audit" with next milestone pointing at the
+  wiki `REMAINING_WORK.md` P1 queue. `Tier` fields populated from each
+  `COMPONENT.toml`.
+- **apt family (26 repos) + SigmaOS-meta:** same treatment — all are
+  implemented (no `todo!`/`unimplemented!` stubs found) but none have
+  had a differential parity audit yet; status says so explicitly.
+- Also committed two stranded README "Quick start / What's next"
+  improvements in `SigmaOS-dpkg-buildapi` and `SigmaOS-dpkg-buildtree`.
