@@ -10146,7 +10146,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-2fa"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-2fa — User Management component for SigmaOS, inspired by oath-toolkit. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-2fa"
 engine = "user_management"
 category = "User Management"
@@ -10158,7 +10158,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-3d-modeler"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-3d-modeler — Graphics component for SigmaOS, inspired by Blender. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-3d-modeler"
 engine = "image_graphics"
 category = "Graphics"
@@ -10181,7 +10181,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-access-management-security"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-access-management-security — Security component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-access-management-security"
 engine = "security"
 category = "Security"
@@ -10243,7 +10243,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-active-monitoring"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-active-monitoring — System Services component for SigmaOS, inspired by Prometheus. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-active-monitoring"
 engine = "service_daemon"
 category = "System Services"
@@ -10255,7 +10255,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-adaptive-authentication"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-adaptive-authentication — Security component for SigmaOS, inspired by PAM. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-adaptive-authentication"
 engine = "security"
 category = "Security"
@@ -10267,7 +10267,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-adaptive-ui"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-adaptive-ui — GUI Frameworks component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-adaptive-ui"
 engine = "ui_framework"
 category = "GUI Frameworks"
@@ -10278,7 +10278,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-addr2line"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-addr2line — Debugging component for SigmaOS, inspired by Debian binutils. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-addr2line"
 engine = "debugging"
 category = "Debugging"
@@ -10300,7 +10300,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-advancement"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-advancement — Documentation component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-advancement"
 engine = "meta_concept"
 category = "Documentation"
@@ -10311,7 +10311,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-adversarial-machine-learning"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-adversarial-machine-learning — Science component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-adversarial-machine-learning"
 engine = "scientific"
 category = "Science"
@@ -10322,7 +10322,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-adwaita"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-adwaita — Desktop component for SigmaOS, inspired by Debian libadwaita. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-adwaita"
 engine = "theme_engine"
 category = "Desktop"
@@ -10334,7 +10334,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-affy"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-affy — Languages component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-affy"
 engine = "language_runtime"
 category = "Languages"
@@ -10345,7 +10345,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-afl"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-afl — Testing component for SigmaOS, inspired by Debian afl++. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-afl"
 engine = "testing"
 category = "Testing"
@@ -10491,7 +10491,7 @@ consolidated_into = "SigmaOS-herdr"
 archived = true
 [[component]]
 name = "SigmaOS-aggregate"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-aggregate — Documentation component for SigmaOS, inspired by Debian aggregate. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aggregate"
 engine = "meta_concept"
 category = "Documentation"
@@ -10513,7 +10513,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ags"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-ags — Components component for SigmaOS, inspired by Aylur GTK Shell. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ags"
 engine = "component"
 category = "Components"
@@ -10570,7 +10570,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-aide"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-aide — Security component for SigmaOS, inspired by Debian aide. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aide"
 engine = "security_tool"
 category = "Security"
@@ -10582,7 +10582,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-aim"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-aim — Messaging component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aim"
 engine = "messaging_client"
 category = "Messaging"
@@ -10593,7 +10593,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-aiops"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-aiops — Debugging component for SigmaOS, inspired by Netdata. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aiops"
 engine = "observability"
 category = "Debugging"
@@ -10616,7 +10616,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-akka"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-akka — Languages component for SigmaOS, inspired by Debian Akka. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-akka"
 engine = "language_runtime"
 category = "Languages"
@@ -10628,7 +10628,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-akmod"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-akmod — Kernel component for SigmaOS, inspired by akmod. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-akmod"
 engine = "kernel_module"
 category = "Kernel"
@@ -10640,7 +10640,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-akonadi"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-akonadi — System Services component for SigmaOS, inspired by Debian Akonadi. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-akonadi"
 engine = "desktop_service"
 category = "System Services"
@@ -10662,7 +10662,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-alacritty"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-alacritty — Terminal component for SigmaOS, inspired by Debian alacritty. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alacritty"
 engine = "terminal_emulator"
 category = "Terminal"
@@ -10674,7 +10674,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-albert"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-albert — Desktop component for SigmaOS, inspired by Debian Albert. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-albert"
 engine = "desktop_app"
 category = "Desktop"
@@ -10697,7 +10697,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-alerting-distributed"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-alerting-distributed — Messaging component for SigmaOS, inspired by Alertmanager. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alerting-distributed"
 engine = "messaging"
 category = "Messaging"
@@ -10722,7 +10722,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-alias"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-alias — Shell component for SigmaOS, inspired by bash. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alias"
 engine = "shell_tool"
 category = "Shell"
@@ -10734,7 +10734,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-allocation"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-allocation — Kernel component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-allocation"
 engine = "memory_subsystem"
 category = "Kernel"
@@ -10745,7 +10745,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-alpine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-alpine — Linux component for SigmaOS, inspired by Debian alpine. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alpine"
 engine = "distribution"
 category = "Linux"
@@ -10812,7 +10812,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-alsa"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-alsa — Device Drivers component for SigmaOS, inspired by ALSA. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alsa"
 engine = "hardware_driver"
 category = "Device Drivers"
@@ -10835,7 +10835,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-amanda"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-amanda — Storage component for SigmaOS, inspired by Debian AMANDA. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-amanda"
 engine = "backup_tool"
 category = "Storage"
@@ -10847,7 +10847,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-amarok"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-amarok — Multimedia component for SigmaOS, inspired by Debian Amarok. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-amarok"
 engine = "media_player"
 category = "Multimedia"
@@ -10881,7 +10881,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-amber"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-amber — Window Manager component for SigmaOS, inspired by None. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-amber"
 engine = "window_manager"
 category = "Window Manager"
@@ -10893,7 +10893,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ambition"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-ambition — Documentation component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ambition"
 engine = "meta_concept"
 category = "Documentation"
@@ -10904,7 +10904,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-amd"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-amd — Device Drivers component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-amd"
 engine = "hardware_driver"
 category = "Device Drivers"
@@ -10915,7 +10915,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-amd-psp"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-amd-psp — Device Drivers component for SigmaOS, inspired by amd-psp. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-amd-psp"
 engine = "hardware_driver"
 category = "Device Drivers"
@@ -10927,7 +10927,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-amd64-microcode"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-amd64-microcode — Text Editors component for SigmaOS, inspired by Debian amd64-microcode. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-amd64-microcode"
 engine = "text_editor"
 category = "Text Editors"
@@ -10939,7 +10939,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-amdgpu"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-amdgpu — Device Drivers component for SigmaOS, inspired by Mesa amdgpu. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-amdgpu"
 engine = "hardware_driver"
 category = "Device Drivers"
@@ -10971,7 +10971,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-amqp"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-amqp — Messaging component for SigmaOS, inspired by RabbitMQ. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-amqp"
 engine = "messaging"
 category = "Messaging"
@@ -10994,7 +10994,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-analyzer"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-analyzer — Components component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-analyzer"
 engine = "component"
 category = "Components"
@@ -11005,7 +11005,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-anchor"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-anchor — Components component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-anchor"
 engine = "component"
 category = "Components"
@@ -11027,7 +11027,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-android-java"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-android-java — Languages component for SigmaOS, inspired by Android SDK. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-android-java"
 engine = "language_runtime"
 category = "Languages"
@@ -11050,7 +11050,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-android-ndk"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-android-ndk — Languages component for SigmaOS, inspired by Android NDK. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-android-ndk"
 engine = "language_runtime"
 category = "Languages"
@@ -11062,7 +11062,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-android-sdk"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-android-sdk — Languages component for SigmaOS, inspired by Debian android-sdk. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-android-sdk"
 engine = "language_runtime"
 category = "Languages"
@@ -11085,7 +11085,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-animation"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-animation — Graphics component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-animation"
 engine = "graphics_lib"
 category = "Graphics"
@@ -11096,7 +11096,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-anjuta"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-anjuta — Development Tools component for SigmaOS, inspired by Debian Anjuta. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-anjuta"
 engine = "ide"
 category = "Development Tools"
@@ -11108,7 +11108,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-annotation"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-annotation — Cloud component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-annotation"
 engine = "cloud_provider"
 category = "Cloud"
@@ -11119,7 +11119,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-anomaly-detection"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-anomaly-detection — Science component for SigmaOS, inspired by Zabbix. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-anomaly-detection"
 engine = "ml_framework"
 category = "Science"
@@ -11131,7 +11131,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-anonymity-gateway"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-anonymity-gateway — Web Services component for SigmaOS, inspired by Tor. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-anonymity-gateway"
 engine = "web_server"
 category = "Web Services"
@@ -11143,7 +11143,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ansible"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-ansible — Virtualization component for SigmaOS, inspired by Debian ansible. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ansible"
 engine = "virtualization"
 category = "Virtualization"
@@ -11155,7 +11155,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ant"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-ant — DevOps component for SigmaOS, inspired by Debian ant. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ant"
 engine = "build_tool"
 category = "DevOps"
@@ -11177,7 +11177,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-antora"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-antora — Documentation component for SigmaOS, inspired by Debian Antora. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-antora"
 engine = "documentation"
 category = "Documentation"
@@ -11189,7 +11189,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-anydesk"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-anydesk — Remote Access component for SigmaOS, inspired by Debian AnyDesk. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-anydesk"
 engine = "remote_desktop"
 category = "Remote Access"
@@ -11201,7 +11201,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-anyrun"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-anyrun — Desktop component for SigmaOS, inspired by Anyrun. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-anyrun"
 engine = "launcher"
 category = "Desktop"
@@ -11223,7 +11223,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apache"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-apache — Web Services component for SigmaOS, inspired by Apache httpd. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apache"
 engine = "web_server"
 category = "Web Services"
@@ -11235,7 +11235,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-apache-airflow"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-apache-airflow — Web Services component for SigmaOS, inspired by Debian Airflow. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apache-airflow"
 engine = "web_server"
 category = "Web Services"
@@ -11247,7 +11247,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-apache-beam"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-apache-beam — Web Services component for SigmaOS, inspired by Apache Beam. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apache-beam"
 engine = "web_server"
 category = "Web Services"
@@ -11271,7 +11271,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-apache-exporter"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-apache-exporter — Web Services component for SigmaOS, inspired by Prometheus Apache exporter. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apache-exporter"
 engine = "web_server"
 category = "Web Services"
@@ -11283,7 +11283,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-apache-kafka"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-apache-kafka — Web Services component for SigmaOS, inspired by Apache Kafka. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apache-kafka"
 engine = "web_server"
 category = "Web Services"
@@ -11305,7 +11305,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-api-client"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-api-client — Web Services component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-api-client"
 engine = "api_framework"
 category = "Web Services"
@@ -11338,7 +11338,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apiary"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-apiary — Web Services component for SigmaOS, inspired by Apiary. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apiary"
 engine = "api_framework"
 category = "Web Services"
@@ -11350,7 +11350,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-apm"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-apm — Debugging component for SigmaOS, inspired by Prometheus. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apm"
 engine = "observability"
 category = "Debugging"
@@ -11373,7 +11373,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apm-server"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-apm-server — System Services component for SigmaOS, inspired by Debian APM Server. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apm-server"
 engine = "service_daemon"
 category = "System Services"
@@ -11385,7 +11385,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-apollo"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-apollo — Web Services component for SigmaOS, inspired by Apollo GraphQL. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apollo"
 engine = "api_framework"
 category = "Web Services"
@@ -11421,7 +11421,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-app-menu"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-app-menu — Desktop component for SigmaOS, inspired by GlobalMenu. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-app-menu"
 engine = "desktop_component"
 category = "Desktop"
@@ -11433,7 +11433,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-app-platform"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-app-platform — Applications component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-app-platform"
 engine = "app_framework"
 category = "Applications"
@@ -11466,7 +11466,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-apparmor"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-apparmor — Security component for SigmaOS, inspired by Debian apparmor. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apparmor"
 engine = "security"
 category = "Security"
@@ -11548,7 +11548,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-approval"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-approval — Documentation component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-approval"
 engine = "meta_concept"
 category = "Documentation"
@@ -11559,7 +11559,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-appsec"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-appsec — Security component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-appsec"
 engine = "security_tool"
 category = "Security"
@@ -11779,7 +11779,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-aptitude-states"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-aptitude-states — Package Management component for SigmaOS, inspired by Debian aptitude. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aptitude-states"
 engine = "package_manager"
 category = "Package Management"
@@ -11802,7 +11802,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ar-runtime"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-ar-runtime — Compilers component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ar-runtime"
 engine = "compiler_toolchain"
 category = "Compilers"
@@ -11834,7 +11834,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ash"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-ash — Messaging component for SigmaOS, inspired by Debian ash. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ash"
 engine = "messaging"
 category = "Messaging"
@@ -11846,7 +11846,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-assembly"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-assembly — Messaging component for SigmaOS, inspired by binutils. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-assembly"
 engine = "messaging"
 category = "Messaging"
@@ -11858,7 +11858,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-autotools"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-autotools — Messaging component for SigmaOS, inspired by Debian autotools-dev. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-autotools"
 engine = "messaging"
 category = "Messaging"
@@ -11870,7 +11870,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-binaryen"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-binaryen — Messaging component for SigmaOS, inspired by Debian binaryen. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-binaryen"
 engine = "messaging"
 category = "Messaging"
@@ -11904,7 +11904,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-build-scripts"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-build-scripts — DevOps component for SigmaOS, inspired by Debian debhelper. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-build-scripts"
 engine = "build_ci"
 category = "DevOps"
@@ -11927,7 +11927,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-bundler"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-bundler — Messaging component for SigmaOS, inspired by Debian bundler. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bundler"
 engine = "messaging"
 category = "Messaging"
@@ -11939,7 +11939,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-c"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-c — Messaging component for SigmaOS, inspired by GCC. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-c"
 engine = "messaging"
 category = "Messaging"
@@ -11951,7 +11951,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-check"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-check — Messaging component for SigmaOS, inspired by coreutils. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-check"
 engine = "messaging"
 category = "Messaging"
@@ -11963,7 +11963,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-checksec"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-checksec — Messaging component for SigmaOS, inspired by Debian checksec. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-checksec"
 engine = "messaging"
 category = "Messaging"
@@ -11975,7 +11975,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-clang"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-clang — Compilers component for SigmaOS, inspired by Debian clang. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-clang"
 engine = "compiler_toolchain"
 category = "Compilers"
@@ -11987,7 +11987,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-cmake"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-cmake — Compilers component for SigmaOS, inspired by Debian cmake. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cmake"
 engine = "compiler_toolchain"
 category = "Compilers"
@@ -11999,7 +11999,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-compilation"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-compilation — Messaging component for SigmaOS, inspired by Debian GCC. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-compilation"
 engine = "messaging"
 category = "Messaging"
@@ -12011,7 +12011,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-conflicts"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-conflicts — Messaging component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-conflicts"
 engine = "messaging"
 category = "Messaging"
@@ -12022,7 +12022,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-cpp"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-cpp — Messaging component for SigmaOS, inspired by Debian cpp. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cpp"
 engine = "messaging"
 category = "Messaging"
@@ -12045,7 +12045,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-dart"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-dart — Languages component for SigmaOS, inspired by Dart. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dart"
 engine = "language_runtime"
 category = "Languages"
@@ -12057,7 +12057,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-dependency-manager"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-dependency-manager — Messaging component for SigmaOS, inspired by apt. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dependency-manager"
 engine = "messaging"
 category = "Messaging"
@@ -12069,7 +12069,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-deps"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-deps — Messaging component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deps"
 engine = "messaging"
 category = "Messaging"
@@ -12080,7 +12080,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-distribution"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-distribution — Messaging component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-distribution"
 engine = "messaging"
 category = "Messaging"
@@ -12104,7 +12104,7 @@ consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
 [[component]]
 name = "SigmaOS-elixir"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-elixir — Languages component for SigmaOS, inspired by Elixir. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-elixir"
 engine = "language_runtime"
 category = "Languages"
@@ -12116,7 +12116,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-emscripten"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-emscripten — Messaging component for SigmaOS, inspired by Debian emscripten. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emscripten"
 engine = "messaging"
 category = "Messaging"
@@ -12128,7 +12128,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-environment"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-environment — Messaging component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-environment"
 engine = "messaging"
 category = "Messaging"
@@ -12139,7 +12139,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-environment-manager"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-environment-manager — Messaging component for SigmaOS, inspired by environment-modules. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-environment-manager"
 engine = "messaging"
 category = "Messaging"
@@ -12151,7 +12151,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-erlang"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-erlang — Languages component for SigmaOS, inspired by Debian erlang. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-erlang"
 engine = "language_runtime"
 category = "Languages"
@@ -12163,7 +12163,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-experimental"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-experimental — Messaging component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-experimental"
 engine = "messaging"
 category = "Messaging"
@@ -12174,7 +12174,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-extra"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-extra — Messaging component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-extra"
 engine = "messaging"
 category = "Messaging"
@@ -12185,7 +12185,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-flatpak"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-flatpak — Package Management component for SigmaOS, inspired by Debian flatpak. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak"
 engine = "package_manager"
 category = "Package Management"
@@ -12210,7 +12210,7 @@ consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
 [[component]]
 name = "SigmaOS-fortran"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-fortran — Messaging component for SigmaOS, inspired by GFortran. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fortran"
 engine = "messaging"
 category = "Messaging"
@@ -12222,7 +12222,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-go"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-go — Compilers component for SigmaOS, inspired by Go. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-go"
 engine = "compiler_toolchain"
 category = "Compilers"
@@ -12234,7 +12234,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-group"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-group — User Management component for SigmaOS, inspired by shadow. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-group"
 engine = "user_management"
 category = "User Management"
@@ -12246,7 +12246,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-hardened"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-hardened — Messaging component for SigmaOS, inspired by Debian hardening. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hardened"
 engine = "messaging"
 category = "Messaging"
@@ -12258,7 +12258,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-haskell"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-haskell — Languages component for SigmaOS, inspired by GHC. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-haskell"
 engine = "language_runtime"
 category = "Languages"
@@ -12270,7 +12270,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-info"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-info — Documentation component for SigmaOS, inspired by GNU info. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-info"
 engine = "documentation"
 category = "Documentation"
@@ -12293,7 +12293,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kotlin"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-kotlin — Languages component for SigmaOS, inspired by Debian kotlin. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kotlin"
 engine = "language_runtime"
 category = "Languages"
@@ -12305,7 +12305,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-lisp"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-lisp — Messaging component for SigmaOS, inspired by SBCL. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lisp"
 engine = "messaging"
 category = "Messaging"
@@ -12317,7 +12317,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-list"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-list — Messaging component for SigmaOS, inspired by coreutils ls. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-list"
 engine = "messaging"
 category = "Messaging"
@@ -12685,7 +12685,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-arctime"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-arctime — Multimedia component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-arctime"
 engine = "audio_tool"
 category = "Multimedia"
@@ -12696,7 +12696,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ardour"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-ardour — Multimedia component for SigmaOS, inspired by Debian ardour. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ardour"
 engine = "audio_tool"
 category = "Multimedia"
@@ -12708,7 +12708,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-argocd"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-argocd — DevOps component for SigmaOS, inspired by ArgoCD. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-argocd"
 engine = "build_ci"
 category = "DevOps"
@@ -12720,7 +12720,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ark"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-ark — File Manager component for SigmaOS, inspired by Debian ark. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ark"
 engine = "file_manager"
 category = "File Manager"
@@ -12754,7 +12754,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-astrovim"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-astrovim — Text Editors component for SigmaOS, inspired by Debian AstroNvim. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-astrovim"
 engine = "text_editor"
 category = "Text Editors"
@@ -12777,7 +12777,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-atril"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-atril — Office component for SigmaOS, inspired by Debian atril. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-atril"
 engine = "document_viewer"
 category = "Office"
@@ -12822,7 +12822,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-aufs"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-aufs — Filesystems component for SigmaOS, inspired by Debian aufs-tools. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aufs"
 engine = "filesystem"
 category = "Filesystems"
@@ -12834,7 +12834,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-auracle"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-auracle — Package Management component for SigmaOS, inspired by Arch Linux AUR. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-auracle"
 engine = "package_helper"
 category = "Package Management"
@@ -12846,7 +12846,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-aursplit"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-aursplit — Cloud component for SigmaOS, inspired by Arch Linux AUR. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aursplit"
 engine = "cloud_provider"
 category = "Cloud"
@@ -12858,7 +12858,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-aurvote"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-aurvote — Package Management component for SigmaOS, inspired by Arch Linux AUR. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aurvote"
 engine = "package_helper"
 category = "Package Management"
@@ -12894,7 +12894,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-autossh"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-autossh — Networking component for SigmaOS, inspired by Debian autossh. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-autossh"
 engine = "network_tool"
 category = "Networking"
@@ -12906,7 +12906,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-avidemux"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-avidemux — Multimedia component for SigmaOS, inspired by Debian Avidemux. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-avidemux"
 engine = "media_tool"
 category = "Multimedia"
@@ -12918,7 +12918,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-awesome"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-awesome — Window Manager component for SigmaOS, inspired by Debian awesome. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-awesome"
 engine = "window_manager"
 category = "Window Manager"
@@ -12941,7 +12941,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-awn"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-awn — Desktop component for SigmaOS, inspired by Avant Window Navigator. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-awn"
 engine = "dock"
 category = "Desktop"
@@ -12953,7 +12953,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-b2sum"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-b2sum — System Utilities component for SigmaOS, inspired by Debian coreutils. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-b2sum"
 engine = "system_tool"
 category = "System Utilities"
@@ -12965,7 +12965,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-backintime"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-backintime — Storage component for SigmaOS, inspired by Debian Back In Time. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-backintime"
 engine = "backup_tool"
 category = "Storage"
@@ -12977,7 +12977,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-balooctl"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-balooctl — System Utilities component for SigmaOS, inspired by KDE Baloo. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-balooctl"
 engine = "indexer"
 category = "System Utilities"
@@ -12989,7 +12989,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-baobab"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-baobab — System Utilities component for SigmaOS, inspired by Debian baobab. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-baobab"
 engine = "disk_analyzer"
 category = "System Utilities"
@@ -13086,7 +13086,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-broot"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-broot — File Manager component for SigmaOS, inspired by Debian broot. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-broot"
 engine = "file_manager"
 category = "File Manager"
@@ -13109,7 +13109,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-btrfs-progs"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-btrfs-progs — Filesystems component for SigmaOS, inspired by Debian btrfs-progs. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs-progs"
 engine = "filesystem"
 category = "Filesystems"
@@ -13121,7 +13121,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-bug-reporter"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-bug-reporter — Version Control component for SigmaOS, inspired by Debian reportbug. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bug-reporter"
 engine = "vcs"
 category = "Version Control"
@@ -13133,7 +13133,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-buildah"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-buildah — DevOps component for SigmaOS, inspired by Debian buildah. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-buildah"
 engine = "build_ci"
 category = "DevOps"
@@ -13156,7 +13156,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-burp"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-burp — Security component for SigmaOS, inspired by Debian burp. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-burp"
 engine = "security_tool"
 category = "Security"
@@ -13168,7 +13168,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-bzr"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-bzr — Version Control component for SigmaOS, inspired by Debian bzr. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bzr"
 engine = "vcs"
 category = "Version Control"
@@ -13204,7 +13204,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-caja"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-caja — File Manager component for SigmaOS, inspired by Debian caja. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-caja"
 engine = "file_manager"
 category = "File Manager"
@@ -13228,7 +13228,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-clamav"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-clamav — Security component for SigmaOS, inspired by Debian clamav. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-clamav"
 engine = "security_tool"
 category = "Security"
@@ -13240,7 +13240,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-collabora-online"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-collabora-online — Office component for SigmaOS, inspired by Collabora Online. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-collabora-online"
 engine = "office_suite"
 category = "Office"
@@ -13525,7 +13525,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-crictl"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-crictl — Virtualization component for SigmaOS, inspired by crictl. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-crictl"
 engine = "virtualization"
 category = "Virtualization"
@@ -13537,7 +13537,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-cset"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-cset — Components component for SigmaOS, inspired by cpuset. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cset"
 engine = "component"
 category = "Components"
@@ -13549,7 +13549,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-curl"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-curl — Networking component for SigmaOS, inspired by Debian curl. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-curl"
 engine = "network_tool"
 category = "Networking"
@@ -13561,7 +13561,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-cvs"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-cvs — Version Control component for SigmaOS, inspired by Debian cvs. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cvs"
 engine = "vcs"
 category = "Version Control"
@@ -13573,7 +13573,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-darcs"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-darcs — Version Control component for SigmaOS, inspired by Darcs. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-darcs"
 engine = "vcs"
 category = "Version Control"
@@ -13585,7 +13585,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-access-check"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-access-check — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-access-check"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13596,7 +13596,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-access-check-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-access-check-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-access-check-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13639,7 +13639,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-adaptation-check"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-adaptation-check — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-adaptation-check"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13650,7 +13650,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-adaptation-check-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-adaptation-check-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-adaptation-check-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13661,7 +13661,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-aggregation"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-aggregation — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-aggregation"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13672,7 +13672,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-aggregation-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-aggregation-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-aggregation-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13696,7 +13696,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-data-binning"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-binning — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-binning"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13707,7 +13707,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-booking-check"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-booking-check — Documentation component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-booking-check"
 engine = "documentation"
 category = "Documentation"
@@ -13718,7 +13718,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-booking-check-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-booking-check-engine — Documentation component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-booking-check-engine"
 engine = "documentation"
 category = "Documentation"
@@ -13729,7 +13729,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-boundaries"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-boundaries — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-boundaries"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13740,7 +13740,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-boundary-check"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-boundary-check — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-boundary-check"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13751,7 +13751,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-boundary-check-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-boundary-check-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-boundary-check-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13762,7 +13762,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-bucketing"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-bucketing — Compilers component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-bucketing"
 engine = "compiler_toolchain"
 category = "Compilers"
@@ -13773,7 +13773,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-capacity-check"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-capacity-check — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-capacity-check"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13784,7 +13784,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-capacity-check-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-capacity-check-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-capacity-check-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13805,7 +13805,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-categorization"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-categorization — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-categorization"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13816,7 +13816,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-change-log"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-change-log — Storage component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-change-log"
 engine = "storage"
 category = "Storage"
@@ -13827,7 +13827,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-change-log-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-change-log-engine — Storage component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-change-log-engine"
 engine = "storage"
 category = "Storage"
@@ -13838,7 +13838,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-classification"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-classification — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-classification"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13859,7 +13859,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-clustering"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-clustering — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-clustering"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13870,7 +13870,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-compare"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-compare — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-compare"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13881,7 +13881,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-compare-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-compare-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-compare-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13914,7 +13914,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-data-deletion"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-deletion — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-deletion"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13925,7 +13925,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-destruction"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-destruction — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-destruction"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13936,7 +13936,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-development"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-development — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-development"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13947,7 +13947,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-diff"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-diff — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-diff"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13958,7 +13958,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-diff-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-diff-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-diff-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13969,7 +13969,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-directory"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-directory — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-directory"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -13992,7 +13992,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-data-erasure"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-erasure — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-erasure"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14013,7 +14013,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-fault-tolerance"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-fault-tolerance — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-fault-tolerance"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14024,7 +14024,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-forecasting-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-forecasting-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-forecasting-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14035,7 +14035,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-format"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-format — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-format"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14046,7 +14046,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-formatting-check"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-formatting-check — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-formatting-check"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14057,7 +14057,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-formatting-check-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-formatting-check-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-formatting-check-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14078,7 +14078,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-governance-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-governance-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-governance-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14089,7 +14089,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-grouping"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-grouping — User Management component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-grouping"
 engine = "user_management"
 category = "User Management"
@@ -14100,7 +14100,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-migration"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-migration — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-migration"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14111,7 +14111,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-migration-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-migration-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-migration-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14122,7 +14122,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-mining"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-mining — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-mining"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14133,7 +14133,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-mining-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-mining-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-mining-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14144,7 +14144,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-mirroring"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-mirroring — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-mirroring"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14165,7 +14165,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-ml-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-ml-engine — Science component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-ml-engine"
 engine = "scientific"
 category = "Science"
@@ -14176,7 +14176,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-model"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-model — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-model"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14211,7 +14211,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-data-privacy-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-privacy-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-privacy-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14222,7 +14222,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-privileges"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-privileges — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-privileges"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14243,7 +14243,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-processing-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-processing-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-processing-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14264,7 +14264,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-protection-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-protection-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-protection-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14275,7 +14275,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-protocol"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-protocol — Messaging component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-protocol"
 engine = "messaging"
 category = "Messaging"
@@ -14296,7 +14296,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-pseudonymization"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-pseudonymization — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-pseudonymization"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14307,7 +14307,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-purging"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-purging — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-purging"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14318,7 +14318,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-quality-engine"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-quality-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-quality-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14329,7 +14329,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-quality-improvement"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-quality-improvement — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-quality-improvement"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14340,7 +14340,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-quality-metrics"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-quality-metrics — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-quality-metrics"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14363,7 +14363,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-data-quality-optimization"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-quality-optimization — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-quality-optimization"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14374,7 +14374,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-quality-reports"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-quality-reports — Version Control component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-quality-reports"
 engine = "vcs"
 category = "Version Control"
@@ -14385,7 +14385,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-quota-check"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-quota-check — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-quota-check"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14396,7 +14396,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-quota-check-engine"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-quota-check-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-quota-check-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14407,7 +14407,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-recommendation-engine"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-recommendation-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-recommendation-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14418,7 +14418,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-reconciliation"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-reconciliation — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-reconciliation"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14441,7 +14441,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-data-redo"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-redo — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-redo"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14452,7 +14452,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-redo-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-redo-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-redo-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14463,7 +14463,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-redundancy"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-redundancy — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-redundancy"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14506,7 +14506,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-rendering-check"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-rendering-check — Graphics component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-rendering-check"
 engine = "image_graphics"
 category = "Graphics"
@@ -14517,7 +14517,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-rendering-check-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-rendering-check-engine — Graphics component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-rendering-check-engine"
 engine = "image_graphics"
 category = "Graphics"
@@ -14528,7 +14528,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-replication"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-replication — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-replication"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14539,7 +14539,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-security-engine"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-security-engine — Security component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-security-engine"
 engine = "security"
 category = "Security"
@@ -14550,7 +14550,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-segregation"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-segregation — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-segregation"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14600,7 +14600,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-data-sharding"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-sharding — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-sharding"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14621,7 +14621,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-signing"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-signing — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-signing"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14632,7 +14632,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-sla-check"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-sla-check — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-sla-check"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14643,7 +14643,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-sla-check-engine"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-data-sla-check-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-sla-check-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14654,7 +14654,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-slo-check"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-slo-check — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-slo-check"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14665,7 +14665,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-slo-check-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-slo-check-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-slo-check-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14676,7 +14676,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-specification"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-specification — Documentation component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-specification"
 engine = "documentation"
 category = "Documentation"
@@ -14687,7 +14687,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-standard"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-standard — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-standard"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14708,7 +14708,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-validation-check"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-validation-check — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-validation-check"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14719,7 +14719,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-validation-check-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-validation-check-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-validation-check-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14750,7 +14750,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-data-verification-check"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-verification-check — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-verification-check"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14761,7 +14761,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-verification-check-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-verification-check-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-verification-check-engine"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -14772,7 +14772,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-versioning"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-versioning — Messaging component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-versioning"
 engine = "messaging"
 category = "Messaging"
@@ -14783,7 +14783,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-data-versioning-engine"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-data-versioning-engine — Messaging component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-versioning-engine"
 engine = "messaging"
 category = "Messaging"
@@ -14863,7 +14863,7 @@ provides = ["dpkg-genchanges", "sigmaos-dpkg-genchanges"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dselect"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-dselect — Package Management component for SigmaOS, inspired by Debian dselect. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dselect"
 engine = "package_manager"
 category = "Package Management"
@@ -14875,7 +14875,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-dstat"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-dstat — System Utilities component for SigmaOS, inspired by dstat. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dstat"
 engine = "system_monitor"
 category = "System Utilities"
@@ -14887,7 +14887,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-dtach"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-dtach — Terminal component for SigmaOS, inspired by Debian dtach. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dtach"
 engine = "terminal_tool"
 category = "Terminal"
@@ -14912,7 +14912,7 @@ note = "Published to GitHub 2026-12-12."
 
 [[component]]
 name = "SigmaOS-dua"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-dua — System Utilities component for SigmaOS, inspired by dua-cli. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dua"
 engine = "disk_usage_tool"
 category = "System Utilities"
@@ -14924,7 +14924,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-duf"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-duf — System Utilities component for SigmaOS, inspired by Debian duf. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-duf"
 engine = "disk_usage_tool"
 category = "System Utilities"
@@ -14948,7 +14948,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-dust"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-dust — System Utilities component for SigmaOS, inspired by dust. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dust"
 engine = "disk_usage_tool"
 category = "System Utilities"
@@ -14960,7 +14960,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-dwarfdump"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-dwarfdump — Debugging component for SigmaOS, inspired by Debian dwarfdump. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dwarfdump"
 engine = "debugging_tool"
 category = "Debugging"
@@ -14972,7 +14972,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-emacs"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-emacs — Text Editors component for SigmaOS, inspired by Debian emacs. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs"
 engine = "text_editor"
 category = "Text Editors"
@@ -16264,7 +16264,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-engrampa"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-engrampa — Storage component for SigmaOS, inspired by Debian engrampa. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-engrampa"
 engine = "archive_tool"
 category = "Storage"
@@ -16289,7 +16289,7 @@ note = "Published to GitHub 2026-12-12."
 
 [[component]]
 name = "SigmaOS-envoy"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-envoy — Web Services component for SigmaOS, inspired by Envoy. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-envoy"
 engine = "web_server"
 category = "Web Services"
@@ -16301,7 +16301,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-eog"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-eog — Graphics component for SigmaOS, inspired by Debian eog. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-eog"
 engine = "image_viewer"
 category = "Graphics"
@@ -16313,7 +16313,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-fetchmail"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-fetchmail — System Utilities component for SigmaOS, inspired by Debian fetchmail. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fetchmail"
 engine = "mail_agent"
 category = "System Utilities"
@@ -16372,7 +16372,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gedit"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-gedit — Text Editors component for SigmaOS, inspired by Debian gedit. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gedit"
 engine = "text_editor"
 category = "Text Editors"
@@ -16478,7 +16478,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gimp"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-gimp — Graphics component for SigmaOS, inspired by Debian gimp. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gimp"
 engine = "image_graphics"
 category = "Graphics"
@@ -16501,7 +16501,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-gnome-system-monitor"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-gnome-system-monitor — Desktop Environment component for SigmaOS, inspired by Debian gnome-system-monitor. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gnome-system-monitor"
 engine = "desktop_env"
 category = "Desktop Environment"
@@ -16513,7 +16513,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gnumeric"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-gnumeric — Office component for SigmaOS, inspired by Debian gnumeric. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gnumeric"
 engine = "spreadsheet"
 category = "Office"
@@ -16525,7 +16525,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-graphicsmagick"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-graphicsmagick — Graphics component for SigmaOS, inspired by Debian graphicsmagick. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-graphicsmagick"
 engine = "image_graphics"
 category = "Graphics"
@@ -16561,7 +16561,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-httpd"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-httpd — Web Services component for SigmaOS, inspired by Apache httpd. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-httpd"
 engine = "web_server"
 category = "Web Services"
@@ -16573,7 +16573,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-https"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-https — Networking component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-https"
 engine = "protocol_lib"
 category = "Networking"
@@ -16596,7 +16596,7 @@ note = "Consolidated into SigmaOS-meta; repository not published."
 
 [[component]]
 name = "SigmaOS-hydrogen"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-hydrogen — Multimedia component for SigmaOS, inspired by Debian hydrogen. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hydrogen"
 engine = "audio_tool"
 category = "Multimedia"
@@ -16619,7 +16619,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-hyprpaper"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-hyprpaper — Desktop component for SigmaOS, inspired by hyprpaper. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hyprpaper"
 engine = "wallpaper_daemon"
 category = "Desktop"
@@ -16631,7 +16631,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-hyprshot"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-hyprshot — System Utilities component for SigmaOS, inspired by hyprshot. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hyprshot"
 engine = "screenshot_tool"
 category = "System Utilities"
@@ -16655,7 +16655,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-i3bar"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-i3bar — Desktop component for SigmaOS, inspired by i3. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-i3bar"
 engine = "panel"
 category = "Desktop"
@@ -16667,7 +16667,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-imagemagick"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-imagemagick — Graphics component for SigmaOS, inspired by Debian imagemagick. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-imagemagick"
 engine = "image_graphics"
 category = "Graphics"
@@ -16679,7 +16679,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-incus"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-incus — Virtualization component for SigmaOS, inspired by Debian incus. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-incus"
 engine = "virtualization"
 category = "Virtualization"
@@ -16702,7 +16702,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ip"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-ip — Networking component for SigmaOS, inspired by iproute2. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ip"
 engine = "network_tool"
 category = "Networking"
@@ -16725,7 +16725,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-irssi"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-irssi — Messaging component for SigmaOS, inspired by Debian irssi. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-irssi"
 engine = "irc_client"
 category = "Messaging"
@@ -16748,7 +16748,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-istio"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-istio — Cloud component for SigmaOS, inspired by Istio. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-istio"
 engine = "service_mesh"
 category = "Cloud"
@@ -16771,7 +16771,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-iwconfig"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-iwconfig — Cloud component for SigmaOS, inspired by wireless-tools. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iwconfig"
 engine = "cloud_provider"
 category = "Cloud"
@@ -16783,7 +16783,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-jaeger"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-jaeger — Debugging component for SigmaOS, inspired by Jaeger. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-jaeger"
 engine = "debugging"
 category = "Debugging"
@@ -16795,7 +16795,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-jenkins"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-jenkins — DevOps component for SigmaOS, inspired by Debian Jenkins. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-jenkins"
 engine = "build_ci"
 category = "DevOps"
@@ -16807,7 +16807,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-jitsi"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-jitsi — Applications component for SigmaOS, inspired by Jitsi Meet. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-jitsi"
 engine = "conferencing_tool"
 category = "Applications"
@@ -16819,7 +16819,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-jitsi-meet"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-jitsi-meet — Applications component for SigmaOS, inspired by Jitsi Meet. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-jitsi-meet"
 engine = "conferencing_tool"
 category = "Applications"
@@ -16831,7 +16831,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kate"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-kate — Text Editors component for SigmaOS, inspired by Debian kate. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kate"
 engine = "text_editor"
 category = "Text Editors"
@@ -16854,7 +16854,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ksysguard"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-ksysguard — System Utilities component for SigmaOS, inspired by ksysguard. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ksysguard"
 engine = "system_monitor"
 category = "System Utilities"
@@ -16888,7 +16888,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-librecad"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-librecad — Graphics component for SigmaOS, inspired by Debian librecad. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-librecad"
 engine = "cad_tool"
 category = "Graphics"
@@ -16900,7 +16900,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-libreoffice"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-libreoffice — Office component for SigmaOS, inspired by Debian libreoffice. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice"
 engine = "office"
 category = "Office"
@@ -16912,7 +16912,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-libreswan"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-libreswan — Networking component for SigmaOS, inspired by Debian libreswan. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libreswan"
 engine = "vpn_daemon"
 category = "Networking"
@@ -16946,7 +16946,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-libvirt"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-libvirt — Virtualization component for SigmaOS, inspired by Debian libvirt. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libvirt"
 engine = "virtualization"
 category = "Virtualization"
@@ -16958,7 +16958,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-liferea"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-liferea — Applications component for SigmaOS, inspired by Debian liferea. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-liferea"
 engine = "feed_reader"
 category = "Applications"
@@ -16981,7 +16981,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-lighttpd"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-lighttpd — Web Services component for SigmaOS, inspired by Debian lighttpd. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lighttpd"
 engine = "web_server"
 category = "Web Services"
@@ -16993,7 +16993,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-limiting"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-limiting — Documentation component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-limiting"
 engine = "meta_concept"
 category = "Documentation"
@@ -17108,7 +17108,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-linux-linux-from-scratch"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-linux-linux-from-scratch — Linux component for SigmaOS, inspired by Linux From Scratch. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-linux-from-scratch"
 engine = "distro_reference"
 category = "Linux"
@@ -17238,7 +17238,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-lxc"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-lxc — Virtualization component for SigmaOS, inspired by Debian lxc. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lxc"
 engine = "virtualization"
 category = "Virtualization"
@@ -17250,7 +17250,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-lxd"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-lxd — Virtualization component for SigmaOS, inspired by LXD. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lxd"
 engine = "virtualization"
 category = "Virtualization"
@@ -17262,7 +17262,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-lxtask"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-lxtask — DevOps component for SigmaOS, inspired by None. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lxtask"
 engine = "build_task"
 category = "DevOps"
@@ -17274,7 +17274,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-lxterminal"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-lxterminal — Shell component for SigmaOS, inspired by Debian lxterminal. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lxterminal"
 engine = "shell"
 category = "Shell"
@@ -17297,7 +17297,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-lyx"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-lyx — Office component for SigmaOS, inspired by Debian lyx. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lyx"
 engine = "document_processor"
 category = "Office"
@@ -17309,7 +17309,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-machinectl"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-machinectl — System Utilities component for SigmaOS, inspired by systemd. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-machinectl"
 engine = "system_tool"
 category = "System Utilities"
@@ -17321,7 +17321,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-maim"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-maim — System Utilities component for SigmaOS, inspired by Debian maim. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-maim"
 engine = "screenshot_tool"
 category = "System Utilities"
@@ -17368,7 +17368,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-makepkg-pkg"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-makepkg-pkg — Package Management component for SigmaOS, inspired by makepkg. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg-pkg"
 engine = "package_manager"
 category = "Package Management"
@@ -17380,7 +17380,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-makepkg-tmpl"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-makepkg-tmpl — Package Management component for SigmaOS, inspired by makepkg. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg-tmpl"
 engine = "package_manager"
 category = "Package Management"
@@ -17405,7 +17405,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-micro"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-micro — Text Editors component for SigmaOS, inspired by None. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-micro"
 engine = "text_editor"
 category = "Text Editors"
@@ -17440,7 +17440,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-nano"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-nano — Text Editors component for SigmaOS, inspired by Debian nano. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nano"
 engine = "text_editor"
 category = "Text Editors"
@@ -17463,7 +17463,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-nerdctl"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-nerdctl — Virtualization component for SigmaOS, inspired by nerdctl. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nerdctl"
 engine = "container_runtime"
 category = "Virtualization"
@@ -17639,7 +17639,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-pam"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-pam — Security component for SigmaOS, inspired by Debian PAM. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pam"
 engine = "security"
 category = "Security"
@@ -17697,7 +17697,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-papirus"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-papirus — Desktop component for SigmaOS, inspired by Papirus icon theme. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-papirus"
 engine = "icon_theme"
 category = "Desktop"
@@ -17709,7 +17709,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-parole"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-parole — Multimedia component for SigmaOS, inspired by Debian parole. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-parole"
 engine = "media_player"
 category = "Multimedia"
@@ -17778,7 +17778,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-plank"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-plank — Desktop component for SigmaOS, inspired by Debian plank. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plank"
 engine = "dock"
 category = "Desktop"
@@ -17790,7 +17790,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-pluma"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-pluma — Text Editors component for SigmaOS, inspired by Debian pluma. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pluma"
 engine = "text_editor"
 category = "Text Editors"
@@ -17851,7 +17851,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-popd"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-popd — Shell component for SigmaOS, inspired by Debian bash. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-popd"
 engine = "shell_tool"
 category = "Shell"
@@ -17863,7 +17863,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-portablectl"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-portablectl — Robotics component for SigmaOS, inspired by systemd-portable. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-portablectl"
 engine = "robotics"
 category = "Robotics"
@@ -17875,7 +17875,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-posix"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "SigmaOS-posix — Documentation component for SigmaOS, inspired by POSIX. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-posix"
 engine = "specification"
 category = "Documentation"
@@ -17887,7 +17887,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-postfix"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-postfix — System Services component for SigmaOS, inspired by Debian postfix. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-postfix"
 engine = "mail_server"
 category = "System Services"
@@ -17899,7 +17899,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-postgis"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-postgis — Databases component for SigmaOS, inspired by Debian postgis. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-postgis"
 engine = "database_extension"
 category = "Databases"
@@ -17911,7 +17911,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-postgres"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-postgres — Databases component for SigmaOS, inspired by PostgreSQL. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-postgres"
 engine = "database"
 category = "Databases"
@@ -17923,7 +17923,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-procmail"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-procmail — System Services component for SigmaOS, inspired by Debian procmail. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-procmail"
 engine = "mail_filter"
 category = "System Services"
@@ -17970,7 +17970,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-readelf"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-readelf — Debugging component for SigmaOS, inspired by Debian binutils. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-readelf"
 engine = "debugging"
 category = "Debugging"
@@ -18003,7 +18003,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-redis"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-redis — Databases component for SigmaOS, inspired by Debian redis. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-redis"
 engine = "database"
 category = "Databases"
@@ -18015,7 +18015,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-refind"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-refind — Boot component for SigmaOS, inspired by Debian refind. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-refind"
 engine = "bootloader"
 category = "Boot"
@@ -18082,7 +18082,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-renice"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-renice — System Utilities component for SigmaOS, inspired by Debian util-linux. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-renice"
 engine = "process_tool"
 category = "System Utilities"
@@ -18140,7 +18140,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-sendmail"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-sendmail — System Services component for SigmaOS, inspired by Debian sendmail. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sendmail"
 engine = "mail_server"
 category = "System Services"
@@ -18152,7 +18152,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-sieve"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-sieve — System Services component for SigmaOS, inspired by Debian sieve. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sieve"
 engine = "mail_filter"
 category = "System Services"
@@ -18264,7 +18264,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-softmaker-freeoffice"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-softmaker-freeoffice — Office component for SigmaOS, inspired by FreeOffice. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-softmaker-freeoffice"
 engine = "office"
 category = "Office"
@@ -18276,7 +18276,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-sons-of-forest"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-sons-of-forest — Components component for SigmaOS. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sons-of-forest"
 engine = "component"
 category = "Components"
@@ -18287,7 +18287,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-spamassassin"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-spamassassin — Security component for SigmaOS, inspired by Debian spamassassin. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-spamassassin"
 engine = "spam_filter"
 category = "Security"
@@ -18299,7 +18299,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-spectacle"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-spectacle — Documentation component for SigmaOS, inspired by Spectacle. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-spectacle"
 engine = "documentation"
 category = "Documentation"
@@ -18311,7 +18311,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-spice"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-spice — Remote Access component for SigmaOS, inspired by SPICE. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-spice"
 engine = "remote_display"
 category = "Remote Access"
@@ -18323,7 +18323,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-sqlite"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-sqlite — Databases component for SigmaOS, inspired by Debian SQLite. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sqlite"
 engine = "database"
 category = "Databases"
@@ -18346,7 +18346,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-sshuttle"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-sshuttle — Networking component for SigmaOS, inspired by Debian sshuttle. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sshuttle"
 engine = "vpn_tool"
 category = "Networking"
@@ -18358,7 +18358,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-standard-notes"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-standard-notes — Applications component for SigmaOS, inspired by Debian Standard Notes. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-standard-notes"
 engine = "note_app"
 category = "Applications"
@@ -18370,7 +18370,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-starbound"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-starbound — Games component for SigmaOS, inspired by Starbound. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-starbound"
 engine = "game"
 category = "Games"
@@ -18382,7 +18382,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-starship"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-starship — Shell component for SigmaOS, inspired by Debian starship. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-starship"
 engine = "shell_prompt"
 category = "Shell"
@@ -18473,7 +18473,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-teamviewer"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-teamviewer — Remote Access component for SigmaOS, inspired by Debian TeamViewer. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-teamviewer"
 engine = "remote_desktop"
 category = "Remote Access"
@@ -18497,7 +18497,7 @@ provides = ["tee"]
 
 [[component]]
 name = "SigmaOS-telegraf"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-telegraf — Debugging component for SigmaOS, inspired by Debian Telegraf. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-telegraf"
 engine = "debugging"
 category = "Debugging"
@@ -18509,7 +18509,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-telegram"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-telegram — Messaging component for SigmaOS, inspired by Debian Telegram Desktop. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-telegram"
 engine = "chat_client"
 category = "Messaging"
@@ -18534,7 +18534,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-telnet"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-telnet — Networking component for SigmaOS, inspired by Debian telnet. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-telnet"
 engine = "network_tool"
 category = "Networking"
@@ -18546,7 +18546,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-tempo"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-tempo — Components component for SigmaOS, inspired by Tempo. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tempo"
 engine = "component"
 category = "Components"
@@ -18569,7 +18569,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-terraform"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-terraform — Virtualization component for SigmaOS, inspired by Debian Terraform. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-terraform"
 engine = "virtualization"
 category = "Virtualization"
@@ -18677,7 +18677,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-vagrant"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-vagrant — Virtualization component for SigmaOS, inspired by Debian Vagrant. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vagrant"
 engine = "virtualization"
 category = "Virtualization"
@@ -18701,7 +18701,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-vit"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-vit — Components component for SigmaOS, inspired by None. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vit"
 engine = "component"
 category = "Components"
@@ -18713,7 +18713,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-vivaldi"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-vivaldi — Browser component for SigmaOS, inspired by Vivaldi. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vivaldi"
 engine = "browser"
 category = "Browser"
@@ -18725,7 +18725,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-vlan"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-vlan — Networking component for SigmaOS, inspired by Debian vlan. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vlan"
 engine = "network_tool"
 category = "Networking"
@@ -18760,7 +18760,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-vnc"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-vnc — Remote Access component for SigmaOS, inspired by TigerVNC. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vnc"
 engine = "remote_desktop"
 category = "Remote Access"
@@ -18772,7 +18772,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-vnc-viewer"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-vnc-viewer — Remote Access component for SigmaOS, inspired by TigerVNC. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vnc-viewer"
 engine = "remote_desktop"
 category = "Remote Access"
@@ -18784,7 +18784,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-vncserver"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-vncserver — System Services component for SigmaOS, inspired by TigerVNC. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vncserver"
 engine = "service_daemon"
 category = "System Services"
@@ -18807,7 +18807,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-vokoscreen"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-vokoscreen — Multimedia component for SigmaOS, inspired by Debian vokoscreen. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vokoscreen"
 engine = "screen_recorder"
 category = "Multimedia"
@@ -18853,7 +18853,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-zabbix"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-zabbix — Debugging component for SigmaOS, inspired by Zabbix. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zabbix"
 engine = "observability"
 category = "Debugging"
@@ -18865,7 +18865,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-zathura"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-zathura — Printing component for SigmaOS, inspired by Debian zathura. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zathura"
 engine = "printing"
 category = "Printing"
@@ -18899,7 +18899,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-zettlr"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-zettlr — Office component for SigmaOS, inspired by Debian Zettlr. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zettlr"
 engine = "markdown_editor"
 category = "Office"
@@ -18933,7 +18933,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-zipkin"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-zipkin — Debugging component for SigmaOS, inspired by Zipkin. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zipkin"
 engine = "debugging"
 category = "Debugging"
@@ -18945,7 +18945,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-zookeeper"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-zookeeper — System Services component for SigmaOS, inspired by Debian zookeeper. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zookeeper"
 engine = "coordination_service"
 category = "System Services"
@@ -18957,7 +18957,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-zotero"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS-zotero — Office component for SigmaOS, inspired by Zotero. Declared scope; repository pending publication."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zotero"
 engine = "reference_manager"
 category = "Office"
