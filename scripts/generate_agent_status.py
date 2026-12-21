@@ -45,23 +45,34 @@ def inspiration(_repo):
     return "SigmaOS engineering conventions"
 
 
+SKIP_DIRS = {".git", "target", "node_modules", "vendor", "pkgs_archive", "out"}
+
+
 def impl_evidence(repo):
-    src = os.path.join(repo, "src")
     loc = 0
     nfiles = 0
-    if os.path.isdir(src):
-        for root, _, files in os.walk(src):
-            for fn in files:
-                if fn.endswith(".rs"):
-                    nfiles += 1
-                    try:
-                        loc += sum(1 for _ in open(os.path.join(root, fn), errors="replace"))
-                    except OSError:
-                        pass
+    sh_loc = 0
+    sh_files = 0
+    for root, dirs, files in os.walk(repo):
+        dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
+        for fn in files:
+            path = os.path.join(root, fn)
+            if fn.endswith(".rs"):
+                nfiles += 1
+                try:
+                    loc += sum(1 for _ in open(path, errors="replace"))
+                except OSError:
+                    pass
+            elif fn.endswith(".sh"):
+                sh_files += 1
+                try:
+                    sh_loc += sum(1 for _ in open(path, errors="replace"))
+                except OSError:
+                    pass
     has_cargo = os.path.exists(os.path.join(repo, "Cargo.toml"))
     scripts = [f for f in os.listdir(repo) if f.startswith("sigmaos-") and not f.endswith((".rs", ".toml", ".md"))]
     tests = os.path.isdir(os.path.join(repo, "tests"))
-    return loc, nfiles, has_cargo, scripts, tests
+    return loc, nfiles, has_cargo, scripts, tests, sh_loc, sh_files
 
 
 def main():
@@ -97,7 +108,7 @@ def main():
         contract = manifest.get("contract", {}) if isinstance(manifest.get("contract"), dict) else {}
         maturity = manifest.get("maturity", {}) if isinstance(manifest.get("maturity"), dict) else {}
 
-        loc, nfiles, has_cargo, scripts, has_tests = impl_evidence(repo)
+        loc, nfiles, has_cargo, scripts, has_tests, sh_loc, sh_files = impl_evidence(repo)
         origin = git(repo, "remote", "get-url", "origin") or "(no origin)"
         dirty = len([
             line
@@ -137,16 +148,20 @@ def main():
 
         parts = []
         if has_cargo and nfiles:
-            parts.append(f"Rust crate — {nfiles} source file(s), ~{loc} LOC")
+            parts.append(f"Rust — {nfiles} source file(s), ~{loc} LOC")
+        elif nfiles:
+            parts.append(f"{nfiles} source file(s), ~{loc} LOC")
+        if sh_files:
+            parts.append(f"{sh_files} shell script(s), ~{sh_loc} LOC")
         if scripts:
             parts.append("shell tool(s): " + ", ".join(f"`{s}`" for s in scripts[:4]))
-        if nfiles and not has_cargo:
-            parts.append(f"{nfiles} source file(s), ~{loc} LOC")
         impl = " + ".join(parts) if parts else "No source files detected (meta/docs only)"
 
         insp = inspiration(repo)
 
-        desc = comp.get("description") or manifest.get("description") or "(no description)"
+        meta_tbl = comp.get("metadata", {}) if isinstance(comp.get("metadata"), dict) else {}
+        desc = (meta_tbl.get("description") or comp.get("description")
+                or manifest.get("description") or "(no description)")
         status = maturity.get("status") or comp.get("status") or "unknown"
         lang = comp.get("language") or ("rust" if has_cargo else "shell")
         provides = contract.get("provides") or manifest.get("provides") or []
