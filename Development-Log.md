@@ -610,3 +610,22 @@
   left unchanged pending per-repo verification rather than
   mass-downgrading on a weak LOC proxy.
 - `make verify` in the connector: 31/31 PASS after all changes.
+
+## README See Also + CHANGELOG backfill (2026-12-21)
+
+- **See Also coverage 100%**: 124 hand-written READMEs lacked the
+  `## See Also` section required by repo conventions — appended the
+  standard fleet block (SigmaOS connector, SigmaOS-meta, SigmaOS-ISO)
+  plus declared-dependency links resolved from each repo's
+  `COMPONENT.toml`.
+- **CHANGELOG truth pass**: 1,801 of 1,954 changelogs were the
+  generated stub ("- Initial implementation."). New
+  `scripts/generate_changelog.py` backfilled **1,237** repos with real
+  `## Unreleased` entries grouped Added/Fixed/Changed from
+  conventional-commit subjects (dates + SHAs), excluding docs/chore
+  sweep noise. 717 repos kept their stub — their history is entirely
+  docs/generated commits, so "Initial implementation." remains the
+  honest entry. Rich changelogs (e.g. SigmaOS-apt, SigmaOS-herdr)
+  untouched.
+- Fleet audit after both sweeps + parallel agent's Cargo.toml
+  description pass: **0 dirty worktrees, 0 unpushed commits**.
