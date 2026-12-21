@@ -221,7 +221,6 @@ Add to COMPONENTS.toml:
 [[component]]
 name = "SigmaOS-component-name"
 description = "Component description"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-component-name"
 engine = "component"
 category = "Category"
 language = "rust"
