@@ -16,6 +16,9 @@ import subprocess
 import sys
 import tomllib
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from generate_readme import next_steps, NON_ACTIONABLE_MILESTONES  # noqa: E402
+
 FLEET_DEFAULT = os.path.expanduser("~/sigmaos-work")
 OUT_NAME = "AI-AGENT-STATUS.md"
 
@@ -163,6 +166,8 @@ def main():
         desc = (meta_tbl.get("description") or comp.get("description")
                 or manifest.get("description") or "(no description)")
         status = maturity.get("status") or comp.get("status") or "unknown"
+        next_ms = maturity.get("next_milestone") or ""
+        test_ev = maturity.get("test_evidence") or ""
         lang = comp.get("language") or ("rust" if has_cargo else "shell")
         provides = contract.get("provides") or manifest.get("provides") or []
         depends = contract.get("depends_on") or manifest.get("depends_on") or []
@@ -170,6 +175,20 @@ def main():
 
         dirty_line = "clean" if dirty == 0 else f"{dirty} uncommitted change(s)"
         unpushed_line = "0" if unpushed == 0 else str(unpushed)
+
+        actionable_ms = (
+            next_ms.strip()
+            and next_ms.strip().lower() not in NON_ACTIONABLE_MILESTONES
+        )
+        milestone_line = (
+            f"- **Next milestone:** {next_ms.strip()}\n" if actionable_ms else ""
+        )
+        test_ev_line = (
+            f"- **Test evidence:** {test_ev.strip()}\n" if test_ev.strip() else ""
+        )
+        next_bullets = "".join(
+            f"- {s}\n" for s in next_steps(status, next_ms)
+        )
 
         md = f"""# {d} — Agent Status & Rules
 
@@ -196,6 +215,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Provides:** {', '.join(map(str, provides)) if provides else '—'}
 - **Depends on:** {', '.join(map(str, depends)) if depends else '—'}
 
+## What's next
+
+- **Declared maturity:** `{status}`
+{milestone_line}{test_ev_line}{next_bullets}
 ## AI agent rules for future development
 
 SigmaOS engineering baseline: {insp}.
