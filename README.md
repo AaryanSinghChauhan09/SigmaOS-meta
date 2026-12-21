@@ -76,3 +76,9 @@ also experimental until their CI/hardware evidence is published.
 
 GPL-3.0-or-later. See the repository `LICENSE` file and each component's
 `COMPONENT.toml` for component-level metadata.
+
+## See Also
+
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
+- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
