@@ -704,3 +704,30 @@
   verified dpkg components).
 - Dependabot: openpgpkey#7 and plugin-registry#24 still MERGEABLE
   with CI pending at last check.
+
+## 2026-12-21 — fleet `.md` placeholder sweep + installer e2e green
+
+- **Placeholder descriptions eliminated fleet-wide**: every variant of
+  "GitHub description is a placeholder…" / "No GitHub description is
+  set; component scope remains unclassified" (with/without trailing
+  period, in `STATUS.md`, `COMPONENT.toml`, `README.md`,
+  `wiki/Home.md`, `wiki/*_Wiki.md`) replaced across ~400 repos.
+  Sources: `*_Wiki.md` real lines → crate docs → README prose →
+  `COMPONENTS.toml` registry descriptions; honest
+  "(declared scaffold; see STATUS.md)" fallbacks where nothing
+  truthful exists. Verified 0 remaining matches.
+- **`SigmaOS-ISO-Wiki` Debian coverage completed**: Home,
+  Installation, Package-Management, Updates-and-Rollback, Security all
+  document the trixie edition (preseed install, unattended-upgrades,
+  LVM/ext4 rollback story, signed `trixie-sigmaos` overlay trust).
+- **`SigmaOS.wiki`**: Home.md now documents both shipping editions;
+  Fleet-Status gained a 2026-12-21 snapshot; parity checklist marks
+  unattended install ✅; gap plan synced through §16.
+- **Release gate #1 done**: `SigmaOS-ISO` `debian-installer-e2e` green
+  end-to-end (run `50739144257`) — unattended d-i install → fs verify
+  → installed-system boot. `STATUS.md` gate list and
+  `REMAINING_WORK.md` updated; main-tip confirmation `50845221369`
+  dispatched.
+- Remaining gates are maintainer/infra-gated: `trixie-sigmaos` HTTPS
+  endpoint + first signed publish, GPG custody, point-release upgrade
+  path docs, installed-system `apt install` verification.
