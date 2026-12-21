@@ -81,7 +81,7 @@ depends_on = ["SigmaOS-filesystem", "SigmaOS-kernel", "SigmaOS-network", "SigmaO
 
 [[component]]
 name = "SigmaOS-packages"
-description = " packages component for SigmaOS"
+description = "SigmaOS-packages — Package Management component for SigmaOS, inspired by Debian archive / apt."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-packages"
 engine = "pkg_core"
 category = "Package Management"
@@ -151,7 +151,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-display-manager"
-description = " display manager component for SigmaOS"
+description = "SigmaOS-display-manager — Desktop/UI component for SigmaOS, inspired by Debian gdm3."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-display-manager"
 engine = "greeter"
 category = "Desktop/UI"
@@ -232,7 +232,7 @@ depends_on = ["SigmaOS-common", "SigmaOS-packages", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-upgrade"
-description = " upgrade component for SigmaOS"
+description = "SigmaOS-upgrade — Package Management component for SigmaOS, inspired by Debian do-release-upgrade."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade"
 engine = "upgrade"
 category = "Package Management"
@@ -244,7 +244,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-upgrade-info"
-description = " upgrade info component for SigmaOS"
+description = "SigmaOS-upgrade-info — Package Management component for SigmaOS, inspired by Debian do-release-upgrade."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade-info"
 engine = "upgrade"
 category = "Package Management"
@@ -402,7 +402,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-desktop-configuration"
-description = " desktop configuration component for SigmaOS"
+description = "SigmaOS-desktop-configuration — System Services component for SigmaOS, inspired by Debian gnome-control-center."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-configuration"
 engine = "configurator"
 category = "System Services"
@@ -602,7 +602,7 @@ depends_on = ["SigmaOS-desktop", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-screen-saver"
-description = " screen saver component for SigmaOS"
+description = "SigmaOS-screen-saver — Desktop/UI component for SigmaOS, inspired by Debian xscreensaver."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screen-saver"
 engine = "screensaver"
 category = "Desktop/UI"
@@ -648,7 +648,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-spreadsheet"
-description = " spreadsheet component for SigmaOS"
+description = "SigmaOS-spreadsheet — Creative component for SigmaOS, inspired by Debian LibreOffice Calc."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-spreadsheet"
 engine = "spreadsheet"
 category = "Creative"
@@ -1037,7 +1037,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-cursor"
-description = " theme cursor component for SigmaOS"
+description = "SigmaOS-theme-cursor — Desktop/UI component for SigmaOS, inspired by Debian xcursor-themes."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-cursor"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -1104,7 +1104,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-marketplace"
-description = " theme marketplace component for SigmaOS"
+description = "SigmaOS-theme-marketplace — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-marketplace"
 engine = "theme_marketplace"
 category = "Desktop/UI"
@@ -1115,7 +1115,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-registry"
-description = " theme registry component for SigmaOS"
+description = "SigmaOS-theme-registry — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry"
 engine = "theme_marketplace"
 category = "Desktop/UI"
@@ -1126,7 +1126,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-sync"
-description = " theme sync component for SigmaOS"
+description = "SigmaOS-theme-sync — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-sync"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -1364,7 +1364,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-audio-tuner"
-description = " audio tuner component for SigmaOS"
+description = "SigmaOS-audio-tuner — System Services component for SigmaOS, inspired by Debian gtune."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audio-tuner"
 engine = "audio_tuner"
 category = "System Services"
@@ -1596,7 +1596,7 @@ consolidated_into = "SigmaOS-api-documentation"
 archived = true
 [[component]]
 name = "SigmaOS-guide-troubleshooting"
-description = " guide troubleshooting component for SigmaOS"
+description = "SigmaOS-guide-troubleshooting — Documentation component for SigmaOS, inspired by Debian yelp."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-guide-troubleshooting"
 engine = "docs_site"
 category = "Documentation"
@@ -1608,7 +1608,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-guide-user"
-description = " guide user component for SigmaOS"
+description = "SigmaOS-guide-user — Documentation component for SigmaOS, inspired by Debian yelp."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-guide-user"
 engine = "docs_site"
 category = "Documentation"
@@ -1808,7 +1808,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-cinnamon-session"
-description = " cinnamon session component for SigmaOS"
+description = "SigmaOS-cinnamon-session — System Services component for SigmaOS, inspired by Debian cinnamon-session."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-session"
 engine = "session_manager"
 category = "System Services"
@@ -1987,7 +1987,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gdebi"
-description = " gdebi component for SigmaOS"
+description = "SigmaOS-gdebi — Developer Tools component for SigmaOS, inspired by Debian gdebi."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gdebi"
 engine = "common_lib"
 category = "Developer Tools"
@@ -2124,7 +2124,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-mintbackup"
-description = " mintbackup component for SigmaOS"
+description = "SigmaOS-mintbackup — Utilities component for SigmaOS, inspired by Debian mintbackup."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mintbackup"
 engine = "backup"
 category = "Utilities"
@@ -2513,7 +2513,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-package-manager"
-description = " package manager component for SigmaOS"
+description = "SigmaOS-package-manager — Package Management component for SigmaOS, inspired by Debian gnome-software."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager"
 engine = "sources_manager"
 category = "Package Management"
@@ -2780,7 +2780,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-restore"
-description = " restore component for SigmaOS"
+description = "SigmaOS-restore — Developer Tools component for SigmaOS, inspired by Debian Timeshift."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-restore"
 engine = "common_lib"
 category = "Developer Tools"
@@ -3335,7 +3335,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kernel-module"
-description = " kernel module component for SigmaOS"
+description = "SigmaOS-kernel-module — System Services component for SigmaOS, inspired by Debian kmod."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-module"
 engine = "kernel_core"
 category = "System Services"
@@ -3478,7 +3478,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kernel-headers"
-description = " kernel headers component for SigmaOS"
+description = "SigmaOS-kernel-headers — System Services component for SigmaOS, inspired by Debian linux-libc-dev."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-headers"
 engine = "kernel_core"
 category = "System Services"
@@ -3940,7 +3940,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kernel-apis"
-description = " kernel apis component for SigmaOS"
+description = "SigmaOS-kernel-apis — System Services component for SigmaOS, inspired by Debian linux-libc-dev."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-apis"
 engine = "kernel_core"
 category = "System Services"
@@ -4317,7 +4317,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-systemd-units"
-description = " systemd units component for SigmaOS"
+description = "SigmaOS-systemd-units — System Services component for SigmaOS, inspired by Debian systemd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-units"
 engine = "system_core"
 category = "System Services"
@@ -6228,7 +6228,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-call"
-description = " kernel call component for SigmaOS"
+description = "SigmaOS-kernel-call — System Services component for SigmaOS, inspired by Debian strace."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-call"
 engine = "kernel_core"
 category = "System Services"
@@ -6510,7 +6510,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd-integration"
-description = " systemd integration component for SigmaOS"
+description = "SigmaOS-systemd-integration — System Services component for SigmaOS, inspired by Debian systemd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-integration"
 engine = "systemd_integration"
 category = "System Services"
@@ -6522,7 +6522,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kernel-optimization"
-description = " kernel optimization component for SigmaOS"
+description = "SigmaOS-kernel-optimization — System Services component for SigmaOS, inspired by Debian sysctl."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-optimization"
 engine = "kernel_optimization"
 category = "System Services"
@@ -7058,7 +7058,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd-service-manager"
-description = " systemd service manager component for SigmaOS"
+description = "SigmaOS-systemd-service-manager — Utilities component for SigmaOS, inspired by Debian systemd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-service-manager"
 engine = "service_manager"
 category = "Utilities"
@@ -7093,7 +7093,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman-db-updater"
-description = " pacman db updater component for SigmaOS"
+description = "SigmaOS-pacman-db-updater — Package Management component for SigmaOS, inspired by Arch Linux pacman."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-db-updater"
 engine = "package_manager"
 category = "Package Management"
@@ -7139,7 +7139,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-systemd-presets"
-description = " systemd presets component for SigmaOS"
+description = "SigmaOS-systemd-presets — System Services component for SigmaOS, inspired by Debian systemd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-presets"
 engine = "systemd_presets"
 category = "System Services"
@@ -7207,7 +7207,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman-color"
-description = " pacman color component for SigmaOS"
+description = "SigmaOS-pacman-color — Package Management component for SigmaOS, inspired by Arch Linux pacman."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-color"
 engine = "package_manager"
 category = "Package Management"
@@ -7242,7 +7242,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-systemd-service"
-description = " systemd service component for SigmaOS"
+description = "SigmaOS-systemd-service — System Services component for SigmaOS, inspired by Debian systemd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-service"
 engine = "systemd_service"
 category = "System Services"
@@ -7338,7 +7338,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman-frontend"
-description = " pacman frontend component for SigmaOS"
+description = "SigmaOS-pacman-frontend — Package Management component for SigmaOS, inspired by Debian pacman."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-frontend"
 engine = "package_manager"
 category = "Package Management"
@@ -7421,7 +7421,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman-alternatives"
-description = " pacman alternatives component for SigmaOS"
+description = "SigmaOS-pacman-alternatives — Package Management component for SigmaOS, inspired by Debian pacman."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-alternatives"
 engine = "package_manager"
 category = "Package Management"
@@ -8399,7 +8399,7 @@ depends_on = ["SigmaOS-filesystem", "SigmaOS-packages", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-kernel-builder"
-description = " kernel builder component for SigmaOS"
+description = "SigmaOS-kernel-builder — System Services component for SigmaOS, inspired by linux-source."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-builder"
 engine = "kernel_builder"
 category = "System Services"
@@ -8659,7 +8659,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-thingy"
-description = " thingy component for SigmaOS"
+description = "SigmaOS-thingy — Utilities component for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-thingy"
 engine = "thingy"
 category = "Utilities"
@@ -9242,7 +9242,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-bar_widgets"
-description = " bar_widgets component for SigmaOS"
+description = "SigmaOS-bar_widgets — Utilities component for SigmaOS, inspired by polybar."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bar_widgets"
 engine = "plugin_registry"
 category = "Utilities"
@@ -9293,7 +9293,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-boot_config"
-description = " boot_config component for SigmaOS"
+description = "SigmaOS-boot_config — System Services component for SigmaOS, inspired by kernel cmdline."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-boot_config"
 engine = "kernel_core"
 category = "System Services"
@@ -9332,7 +9332,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-browser_handoff"
-description = " browser_handoff component for SigmaOS"
+description = "SigmaOS-browser_handoff — System Services component for SigmaOS, inspired by xdg-utils."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-browser_handoff"
 engine = "configurator"
 category = "System Services"
@@ -9500,7 +9500,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-continue-check"
-description = "continue check"
+description = "SigmaOS-continue-check — Developer Tools component for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-continue-check"
 engine = "common_lib"
 category = "Developer Tools"
@@ -9916,7 +9916,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-mintupdate"
-description = " mintupdate component for SigmaOS"
+description = "SigmaOS-mintupdate — Package Management component for SigmaOS, inspired by Debian mintupdate."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mintupdate"
 engine = "update_checker"
 category = "Package Management"
@@ -10029,7 +10029,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-tools"
-description = " tools component for SigmaOS"
+description = "SigmaOS-tools — Utilities component for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools"
 engine = "installer"
 category = "Utilities"
@@ -10089,7 +10089,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-nodejs-binary"
-description = " nodejs binary component for SigmaOS"
+description = "SigmaOS-nodejs-binary — Developer Tools component for SigmaOS, inspired by Node.js."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nodejs-binary"
 engine = "node_binary"
 category = "Developer Tools"
@@ -10231,7 +10231,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-active-directory"
-description = " active directory component for SigmaOS"
+description = "SigmaOS-active-directory — User Management component for SigmaOS, inspired by Samba."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-active-directory"
 engine = "directory_service"
 category = "User Management"
@@ -10537,7 +10537,7 @@ consolidated_into = "SigmaOS-kernel"
 archived = true
 [[component]]
 name = "SigmaOS-ai-assistant"
-description = " ai assistant component for SigmaOS"
+description = "SigmaOS-ai-assistant — Science component for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ai-assistant"
 engine = "scientific"
 category = "Science"
@@ -10548,7 +10548,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ai-governance"
-description = " ai governance component for SigmaOS"
+description = "SigmaOS-ai-governance — Science component for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ai-governance"
 engine = "scientific"
 category = "Science"
@@ -10559,7 +10559,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ai-models"
-description = " ai models component for SigmaOS"
+description = "SigmaOS-ai-models — Science component for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ai-models"
 engine = "scientific"
 category = "Science"
@@ -12409,7 +12409,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-backgrounds"
-description = " archlinux backgrounds component for SigmaOS"
+description = "SigmaOS-archlinux-backgrounds — Messaging component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-backgrounds"
 engine = "messaging"
 category = "Messaging"
@@ -12421,7 +12421,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-bashrc"
-description = " archlinux bashrc component for SigmaOS"
+description = "SigmaOS-archlinux-bashrc — Shell component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bashrc"
 engine = "shell"
 category = "Shell"
@@ -12433,7 +12433,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-bitdefender"
-description = " archlinux bitdefender component for SigmaOS"
+description = "SigmaOS-archlinux-bitdefender — Messaging component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bitdefender"
 engine = "messaging"
 category = "Messaging"
@@ -12445,7 +12445,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-bitwarden"
-description = " archlinux bitwarden component for SigmaOS"
+description = "SigmaOS-archlinux-bitwarden — Messaging component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bitwarden"
 engine = "messaging"
 category = "Messaging"
@@ -12457,7 +12457,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-bootstrap"
-description = " archlinux bootstrap component for SigmaOS"
+description = "SigmaOS-archlinux-bootstrap — Boot component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bootstrap"
 engine = "boot"
 category = "Boot"
@@ -12469,7 +12469,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-branding"
-description = " archlinux branding component for SigmaOS"
+description = "SigmaOS-archlinux-branding — Messaging component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-branding"
 engine = "messaging"
 category = "Messaging"
@@ -12481,7 +12481,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-build"
-description = " archlinux build component for SigmaOS"
+description = "SigmaOS-archlinux-build — DevOps component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-build"
 engine = "build_ci"
 category = "DevOps"
@@ -12493,7 +12493,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-bzr"
-description = " archlinux bzr component for SigmaOS"
+description = "SigmaOS-archlinux-bzr — Version Control component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-bzr"
 engine = "vcs"
 category = "Version Control"
@@ -12505,7 +12505,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-cairo"
-description = " archlinux cairo component for SigmaOS"
+description = "SigmaOS-archlinux-cairo — System Libraries component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cairo"
 engine = "system_library"
 category = "System Libraries"
@@ -12517,7 +12517,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-cgit"
-description = " archlinux cgit component for SigmaOS"
+description = "SigmaOS-archlinux-cgit — Messaging component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cgit"
 engine = "messaging"
 category = "Messaging"
@@ -12529,7 +12529,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-checksec"
-description = " archlinux checksec component for SigmaOS"
+description = "SigmaOS-archlinux-checksec — Messaging component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-checksec"
 engine = "messaging"
 category = "Messaging"
@@ -12541,7 +12541,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-ci"
-description = " archlinux ci component for SigmaOS"
+description = "SigmaOS-archlinux-ci — DevOps component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ci"
 engine = "build_ci"
 category = "DevOps"
@@ -12553,7 +12553,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-circleci"
-description = " archlinux circleci component for SigmaOS"
+description = "SigmaOS-archlinux-circleci — DevOps component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-circleci"
 engine = "build_ci"
 category = "DevOps"
@@ -12565,7 +12565,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-clamav"
-description = " archlinux clamav component for SigmaOS"
+description = "SigmaOS-archlinux-clamav — Messaging component for SigmaOS, inspired by Debian ClamAV."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-clamav"
 engine = "messaging"
 category = "Messaging"
@@ -12577,7 +12577,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-clang"
-description = " archlinux clang component for SigmaOS"
+description = "SigmaOS-archlinux-clang — Compilers component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-clang"
 engine = "compiler_toolchain"
 category = "Compilers"
@@ -12589,7 +12589,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-codecs"
-description = " archlinux codecs component for SigmaOS"
+description = "SigmaOS-archlinux-codecs — Text Editors component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-codecs"
 engine = "text_editor"
 category = "Text Editors"
@@ -12601,7 +12601,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-compile"
-description = " archlinux compile component for SigmaOS"
+description = "SigmaOS-archlinux-compile — Messaging component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-compile"
 engine = "messaging"
 category = "Messaging"
@@ -12613,7 +12613,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-config"
-description = " archlinux config component for SigmaOS"
+description = "SigmaOS-archlinux-config — Cloud component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-config"
 engine = "cloud_provider"
 category = "Cloud"
@@ -12625,7 +12625,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-configs"
-description = " archlinux configs component for SigmaOS"
+description = "SigmaOS-archlinux-configs — Cloud component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-configs"
 engine = "cloud_provider"
 category = "Cloud"
@@ -12637,7 +12637,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-cryptsetup"
-description = " archlinux cryptsetup component for SigmaOS"
+description = "SigmaOS-archlinux-cryptsetup — Messaging component for SigmaOS, inspired by Debian cryptsetup."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cryptsetup"
 engine = "messaging"
 category = "Messaging"
@@ -12649,7 +12649,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-repro"
-description = " archlinux repro component for SigmaOS"
+description = "SigmaOS-archlinux-repro — Messaging component for SigmaOS, inspired by archlinux/archlinux-repro."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-repro"
 engine = "messaging"
 category = "Messaging"
@@ -13287,7 +13287,7 @@ consolidated_into = "SigmaOS-craft-core"
 archived = true
 [[component]]
 name = "SigmaOS-craft-animation"
-description = " craft animation component for SigmaOS"
+description = "SigmaOS-craft-animation — Office component for SigmaOS, inspired by Blender."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft-animation"
 engine = "creative_suite"
 category = "Office"
@@ -14841,7 +14841,7 @@ note = "Declared component; repository not yet published to GitHub."
 [[component]]
 name = "SigmaOS-dpkg"
 inspirations = "Debian dpkg"
-description = " dpkg component for SigmaOS"
+description = "SigmaOS-dpkg — Package Management component for SigmaOS, inspired by Debian dpkg."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg"
 engine = "package_manager"
 category = "Package Management"
@@ -14936,7 +14936,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-duplicity"
-description = " duplicity component for SigmaOS"
+description = "SigmaOS-duplicity — Storage component for SigmaOS, inspired by Debian duplicity."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-duplicity"
 engine = "storage"
 category = "Storage"
@@ -16467,7 +16467,7 @@ consolidated_into = "SigmaOS-office"
 archived = true
 [[component]]
 name = "SigmaOS-genoffice-tests"
-description = " genoffice tests component for SigmaOS"
+description = "SigmaOS-genoffice-tests — Office component for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-tests"
 engine = "office"
 category = "Office"
@@ -17488,7 +17488,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-office-integration"
-description = " office integration component for SigmaOS"
+description = "SigmaOS-office-integration — Office component for SigmaOS, inspired by LibreOffice UNO."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-office-integration"
 engine = "office"
 category = "Office"
@@ -17511,7 +17511,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-office-packaging"
-description = " office packaging component for SigmaOS"
+description = "SigmaOS-office-packaging — Office component for SigmaOS, inspired by LibreOffice."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-office-packaging"
 engine = "office"
 category = "Office"
@@ -17523,7 +17523,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-office-tests"
-description = " office tests component for SigmaOS"
+description = "SigmaOS-office-tests — Office component for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-office-tests"
 engine = "office"
 category = "Office"
@@ -17556,7 +17556,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-openoffice-base"
-description = " openoffice base component for SigmaOS"
+description = "SigmaOS-openoffice-base — Office component for SigmaOS, inspired by OpenOffice."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-base"
 engine = "office"
 category = "Office"
@@ -17592,7 +17592,7 @@ consolidated_into = "SigmaOS-office"
 archived = true
 [[component]]
 name = "SigmaOS-openoffice-impress"
-description = " openoffice impress component for SigmaOS"
+description = "SigmaOS-openoffice-impress — Office component for SigmaOS, inspired by OpenOffice Impress."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-impress"
 engine = "office"
 category = "Office"
@@ -17616,7 +17616,7 @@ consolidated_into = "SigmaOS-office"
 archived = true
 [[component]]
 name = "SigmaOS-openoffice-writer"
-description = " openoffice writer component for SigmaOS"
+description = "SigmaOS-openoffice-writer — Office component for SigmaOS, inspired by OpenOffice Writer."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-writer"
 engine = "office"
 category = "Office"
@@ -18038,7 +18038,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-release"
-description = "test"
+description = "SigmaOS-release — DevOps component for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-release"
 engine = "build_ci"
 category = "DevOps"
@@ -19077,7 +19077,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kernel-modules"
-description = " kernel modules component for SigmaOS"
+description = "SigmaOS-kernel-modules — Kernel component for SigmaOS, inspired by kmod."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-modules"
 engine = "common_lib"
 category = "Kernel"
@@ -19286,7 +19286,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-systemd-compat"
-description = " systemd compat component for SigmaOS"
+description = "SigmaOS-systemd-compat — Init System component for SigmaOS, inspired by Debian systemd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-compat"
 engine = "Rust"
 category = "Init System"
@@ -23490,7 +23490,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archlinux-aide"
-description = " archlinux aide component for SigmaOS"
+description = "SigmaOS-archlinux-aide — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-aide"
 engine = "component"
 category = "Components"
@@ -23502,7 +23502,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-alsa"
-description = " archlinux alsa component for SigmaOS"
+description = "SigmaOS-archlinux-alsa — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-alsa"
 engine = "component"
 category = "Components"
@@ -23514,7 +23514,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-apparmor"
-description = " archlinux apparmor component for SigmaOS"
+description = "SigmaOS-archlinux-apparmor — Components component for SigmaOS, inspired by Debian apparmor."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-apparmor"
 engine = "component"
 category = "Components"
@@ -23526,7 +23526,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-archiso"
-description = " archlinux archiso component for SigmaOS"
+description = "SigmaOS-archlinux-archiso — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-archiso"
 engine = "component"
 category = "Components"
@@ -23538,7 +23538,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-artwork"
-description = " archlinux artwork component for SigmaOS"
+description = "SigmaOS-archlinux-artwork — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-artwork"
 engine = "component"
 category = "Components"
@@ -23550,7 +23550,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-atril"
-description = " archlinux atril component for SigmaOS"
+description = "SigmaOS-archlinux-atril — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-atril"
 engine = "component"
 category = "Components"
@@ -23562,7 +23562,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-audit"
-description = " archlinux audit component for SigmaOS"
+description = "SigmaOS-archlinux-audit — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-audit"
 engine = "component"
 category = "Components"
@@ -23574,7 +23574,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-avast"
-description = " archlinux avast component for SigmaOS"
+description = "SigmaOS-archlinux-avast — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-avast"
 engine = "component"
 category = "Components"
@@ -23586,7 +23586,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-build-scripts"
-description = " archlinux build scripts component for SigmaOS"
+description = "SigmaOS-archlinux-build-scripts — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-build-scripts"
 engine = "component"
 category = "Components"
@@ -23598,7 +23598,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-cvs"
-description = " archlinux cvs component for SigmaOS"
+description = "SigmaOS-archlinux-cvs — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cvs"
 engine = "component"
 category = "Components"
@@ -23610,7 +23610,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-darcs"
-description = " archlinux darcs component for SigmaOS"
+description = "SigmaOS-archlinux-darcs — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-darcs"
 engine = "component"
 category = "Components"
@@ -23622,7 +23622,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-denyhosts"
-description = " archlinux denyhosts component for SigmaOS"
+description = "SigmaOS-archlinux-denyhosts — Components component for SigmaOS, inspired by Debian denyhosts."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-denyhosts"
 engine = "component"
 category = "Components"
@@ -23634,7 +23634,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-docker"
-description = " archlinux docker component for SigmaOS"
+description = "SigmaOS-archlinux-docker — Components component for SigmaOS, inspired by Debian Docker."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-docker"
 engine = "component"
 category = "Components"
@@ -23646,7 +23646,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-dotfiles"
-description = " archlinux dotfiles component for SigmaOS"
+description = "SigmaOS-archlinux-dotfiles — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-dotfiles"
 engine = "component"
 category = "Components"
@@ -23658,7 +23658,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-drone"
-description = " archlinux drone component for SigmaOS"
+description = "SigmaOS-archlinux-drone — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-drone"
 engine = "component"
 category = "Components"
@@ -23670,7 +23670,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-ecryptfs"
-description = " archlinux ecryptfs component for SigmaOS"
+description = "SigmaOS-archlinux-ecryptfs — Components component for SigmaOS, inspired by Debian ecryptfs-utils."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ecryptfs"
 engine = "component"
 category = "Components"
@@ -23682,7 +23682,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-emacs"
-description = " archlinux emacs component for SigmaOS"
+description = "SigmaOS-archlinux-emacs — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-emacs"
 engine = "component"
 category = "Components"
@@ -23694,7 +23694,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-enpass"
-description = " archlinux enpass component for SigmaOS"
+description = "SigmaOS-archlinux-enpass — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-enpass"
 engine = "component"
 category = "Components"
@@ -23706,7 +23706,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-evince"
-description = " archlinux evince component for SigmaOS"
+description = "SigmaOS-archlinux-evince — Components component for SigmaOS, inspired by Debian Evince."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-evince"
 engine = "component"
 category = "Components"
@@ -23718,7 +23718,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-evm"
-description = " archlinux evm component for SigmaOS"
+description = "SigmaOS-archlinux-evm — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-evm"
 engine = "component"
 category = "Components"
@@ -23730,7 +23730,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-exiftool"
-description = " archlinux exiftool component for SigmaOS"
+description = "SigmaOS-archlinux-exiftool — Components component for SigmaOS, inspired by Debian libimage-exiftool-perl."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-exiftool"
 engine = "component"
 category = "Components"
@@ -23742,7 +23742,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-fail2ban"
-description = " archlinux fail2ban component for SigmaOS"
+description = "SigmaOS-archlinux-fail2ban — Components component for SigmaOS, inspired by Debian Fail2ban."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fail2ban"
 engine = "component"
 category = "Components"
@@ -23754,7 +23754,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-fossil"
-description = " archlinux fossil component for SigmaOS"
+description = "SigmaOS-archlinux-fossil — Components component for SigmaOS, inspired by Debian Fossil."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fossil"
 engine = "component"
 category = "Components"
@@ -23766,7 +23766,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-freetype"
-description = " archlinux freetype component for SigmaOS"
+description = "SigmaOS-archlinux-freetype — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-freetype"
 engine = "component"
 category = "Components"
@@ -23778,7 +23778,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-freshclam"
-description = " archlinux freshclam component for SigmaOS"
+description = "SigmaOS-archlinux-freshclam — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-freshclam"
 engine = "component"
 category = "Components"
@@ -23790,7 +23790,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-fscrypt"
-description = " archlinux fscrypt component for SigmaOS"
+description = "SigmaOS-archlinux-fscrypt — Components component for SigmaOS, inspired by Debian fscrypt."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fscrypt"
 engine = "component"
 category = "Components"
@@ -23802,7 +23802,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-gcc"
-description = " archlinux gcc component for SigmaOS"
+description = "SigmaOS-archlinux-gcc — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gcc"
 engine = "component"
 category = "Components"
@@ -23814,7 +23814,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-gd"
-description = " archlinux gd component for SigmaOS"
+description = "SigmaOS-archlinux-gd — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gd"
 engine = "component"
 category = "Components"
@@ -23826,7 +23826,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-ghostscript"
-description = " archlinux ghostscript component for SigmaOS"
+description = "SigmaOS-archlinux-ghostscript — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ghostscript"
 engine = "component"
 category = "Components"
@@ -23838,7 +23838,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-git"
-description = " archlinux git component for SigmaOS"
+description = "SigmaOS-archlinux-git — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-git"
 engine = "component"
 category = "Components"
@@ -23850,7 +23850,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-gitea"
-description = " archlinux gitea component for SigmaOS"
+description = "SigmaOS-archlinux-gitea — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitea"
 engine = "component"
 category = "Components"
@@ -23862,7 +23862,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-github"
-description = " archlinux github component for SigmaOS"
+description = "SigmaOS-archlinux-github — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-github"
 engine = "component"
 category = "Components"
@@ -23874,7 +23874,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-github-actions"
-description = " archlinux github actions component for SigmaOS"
+description = "SigmaOS-archlinux-github-actions — Components component for SigmaOS, inspired by Debian GitHub Actions."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-github-actions"
 engine = "component"
 category = "Components"
@@ -23886,7 +23886,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-gitlab"
-description = " archlinux gitlab component for SigmaOS"
+description = "SigmaOS-archlinux-gitlab — Components component for SigmaOS, inspired by Debian GitLab."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitlab"
 engine = "component"
 category = "Components"
@@ -23898,7 +23898,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-gitlab-runner"
-description = " archlinux gitlab runner component for SigmaOS"
+description = "SigmaOS-archlinux-gitlab-runner — Components component for SigmaOS, inspired by Debian GitLab Runner."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitlab-runner"
 engine = "component"
 category = "Components"
@@ -23910,7 +23910,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-gitolite"
-description = " archlinux gitolite component for SigmaOS"
+description = "SigmaOS-archlinux-gitolite — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gitolite"
 engine = "component"
 category = "Components"
@@ -23922,7 +23922,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-gnupg"
-description = " archlinux gnupg component for SigmaOS"
+description = "SigmaOS-archlinux-gnupg — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gnupg"
 engine = "component"
 category = "Components"
@@ -23934,7 +23934,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-go"
-description = " archlinux go component for SigmaOS"
+description = "SigmaOS-archlinux-go — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-go"
 engine = "component"
 category = "Components"
@@ -23946,7 +23946,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-graphicsmagick"
-description = " archlinux graphicsmagick component for SigmaOS"
+description = "SigmaOS-archlinux-graphicsmagick — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-graphicsmagick"
 engine = "component"
 category = "Components"
@@ -23958,7 +23958,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-grsec"
-description = " archlinux grsec component for SigmaOS"
+description = "SigmaOS-archlinux-grsec — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-grsec"
 engine = "component"
 category = "Components"
@@ -23970,7 +23970,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-gst-rpi"
-description = " archlinux gst rpi component for SigmaOS"
+description = "SigmaOS-archlinux-gst-rpi — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gst-rpi"
 engine = "component"
 category = "Components"
@@ -23982,7 +23982,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-gst-vaapi"
-description = " archlinux gst vaapi component for SigmaOS"
+description = "SigmaOS-archlinux-gst-vaapi — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gst-vaapi"
 engine = "component"
 category = "Components"
@@ -23994,7 +23994,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-gst-vdpau"
-description = " archlinux gst vdpau component for SigmaOS"
+description = "SigmaOS-archlinux-gst-vdpau — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gst-vdpau"
 engine = "component"
 category = "Components"
@@ -24006,7 +24006,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-gstreamer0.10"
-description = " archlinux gstreamer0.10 component for SigmaOS"
+description = "SigmaOS-archlinux-gstreamer0.10 — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gstreamer0.10"
 engine = "component"
 category = "Components"
@@ -24018,7 +24018,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-gstreamer1"
-description = " archlinux gstreamer1 component for SigmaOS"
+description = "SigmaOS-archlinux-gstreamer1 — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gstreamer1"
 engine = "component"
 category = "Components"
@@ -24030,7 +24030,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-hardening"
-description = " archlinux hardening component for SigmaOS"
+description = "SigmaOS-archlinux-hardening — Components component for SigmaOS, inspired by Debian debian-hardening."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hardening"
 engine = "component"
 category = "Components"
@@ -24042,7 +24042,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-hardware"
-description = " archlinux hardware component for SigmaOS"
+description = "SigmaOS-archlinux-hardware — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hardware"
 engine = "component"
 category = "Components"
@@ -24054,7 +24054,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-harfbuzz"
-description = " archlinux harfbuzz component for SigmaOS"
+description = "SigmaOS-archlinux-harfbuzz — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-harfbuzz"
 engine = "component"
 category = "Components"
@@ -24066,7 +24066,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-haskell"
-description = " archlinux haskell component for SigmaOS"
+description = "SigmaOS-archlinux-haskell — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-haskell"
 engine = "component"
 category = "Components"
@@ -24078,7 +24078,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-hg"
-description = " archlinux hg component for SigmaOS"
+description = "SigmaOS-archlinux-hg — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hg"
 engine = "component"
 category = "Components"
@@ -24090,7 +24090,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-hsm-keyring"
-description = " archlinux hsm keyring component for SigmaOS"
+description = "SigmaOS-archlinux-hsm-keyring — Components component for SigmaOS, inspired by Debian gnome-keyring."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hsm-keyring"
 engine = "component"
 category = "Components"
@@ -24102,7 +24102,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-icons"
-description = " archlinux icons component for SigmaOS"
+description = "SigmaOS-archlinux-icons — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-icons"
 engine = "component"
 category = "Components"
@@ -24114,7 +24114,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-ima"
-description = " archlinux ima component for SigmaOS"
+description = "SigmaOS-archlinux-ima — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ima"
 engine = "component"
 category = "Components"
@@ -24126,7 +24126,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-imagemagick"
-description = " archlinux imagemagick component for SigmaOS"
+description = "SigmaOS-archlinux-imagemagick — Components component for SigmaOS, inspired by Debian ImageMagick."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-imagemagick"
 engine = "component"
 category = "Components"
@@ -24138,7 +24138,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-initialize"
-description = " archlinux initialize component for SigmaOS"
+description = "SigmaOS-archlinux-initialize — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-initialize"
 engine = "component"
 category = "Components"
@@ -24150,7 +24150,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-initramfs"
-description = " archlinux initramfs component for SigmaOS"
+description = "SigmaOS-archlinux-initramfs — Components component for SigmaOS, inspired by Debian initramfs-tools."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-initramfs"
 engine = "component"
 category = "Components"
@@ -24162,7 +24162,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-install"
-description = " archlinux install component for SigmaOS"
+description = "SigmaOS-archlinux-install — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-install"
 engine = "component"
 category = "Components"
@@ -24174,7 +24174,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-install-scripts"
-description = " archlinux install scripts component for SigmaOS"
+description = "SigmaOS-archlinux-install-scripts — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-install-scripts"
 engine = "component"
 category = "Components"
@@ -24186,7 +24186,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-iptables"
-description = " archlinux iptables component for SigmaOS"
+description = "SigmaOS-archlinux-iptables — Components component for SigmaOS, inspired by Debian iptables."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-iptables"
 engine = "component"
 category = "Components"
@@ -24198,7 +24198,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-keyring"
-description = " archlinux keyring component for SigmaOS"
+description = "SigmaOS-archlinux-keyring — Components component for SigmaOS, inspired by archlinux/archlinux-keyring."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-keyring"
 engine = "component"
 category = "Components"
@@ -24210,7 +24210,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-kvm"
-description = " archlinux kvm component for SigmaOS"
+description = "SigmaOS-archlinux-kvm — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-kvm"
 engine = "component"
 category = "Components"
@@ -24222,7 +24222,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-landlock"
-description = " archlinux landlock component for SigmaOS"
+description = "SigmaOS-archlinux-landlock — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-landlock"
 engine = "component"
 category = "Components"
@@ -24234,7 +24234,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-lastpass"
-description = " archlinux lastpass component for SigmaOS"
+description = "SigmaOS-archlinux-lastpass — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lastpass"
 engine = "component"
 category = "Components"
@@ -24246,7 +24246,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-libav"
-description = " archlinux libav component for SigmaOS"
+description = "SigmaOS-archlinux-libav — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-libav"
 engine = "component"
 category = "Components"
@@ -24258,7 +24258,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-link"
-description = " archlinux link component for SigmaOS"
+description = "SigmaOS-archlinux-link — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-link"
 engine = "component"
 category = "Components"
@@ -24270,7 +24270,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-llvm"
-description = " archlinux llvm component for SigmaOS"
+description = "SigmaOS-archlinux-llvm — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-llvm"
 engine = "component"
 category = "Components"
@@ -24282,7 +24282,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-lockdown"
-description = " archlinux lockdown component for SigmaOS"
+description = "SigmaOS-archlinux-lockdown — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lockdown"
 engine = "component"
 category = "Components"
@@ -24294,7 +24294,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-logos"
-description = " archlinux logos component for SigmaOS"
+description = "SigmaOS-archlinux-logos — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-logos"
 engine = "component"
 category = "Components"
@@ -24306,7 +24306,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-luks"
-description = " archlinux luks component for SigmaOS"
+description = "SigmaOS-archlinux-luks — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-luks"
 engine = "component"
 category = "Components"
@@ -24318,7 +24318,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-lxc"
-description = " archlinux lxc component for SigmaOS"
+description = "SigmaOS-archlinux-lxc — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lxc"
 engine = "component"
 category = "Components"
@@ -24330,7 +24330,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-lxd"
-description = " archlinux lxd component for SigmaOS"
+description = "SigmaOS-archlinux-lxd — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-lxd"
 engine = "component"
 category = "Components"
@@ -24342,7 +24342,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-m-codecs"
-description = " archlinux m codecs component for SigmaOS"
+description = "SigmaOS-archlinux-m-codecs — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-m-codecs"
 engine = "component"
 category = "Components"
@@ -24354,7 +24354,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-makepkg"
-description = " archlinux makepkg component for SigmaOS"
+description = "SigmaOS-archlinux-makepkg — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-makepkg"
 engine = "component"
 category = "Components"
@@ -24366,7 +24366,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-mascot"
-description = " archlinux mascot component for SigmaOS"
+description = "SigmaOS-archlinux-mascot — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mascot"
 engine = "component"
 category = "Components"
@@ -24378,7 +24378,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-mcafee"
-description = " archlinux mcafee component for SigmaOS"
+description = "SigmaOS-archlinux-mcafee — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mcafee"
 engine = "component"
 category = "Components"
@@ -24390,7 +24390,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-mcomix"
-description = " archlinux mcomix component for SigmaOS"
+description = "SigmaOS-archlinux-mcomix — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mcomix"
 engine = "component"
 category = "Components"
@@ -24402,7 +24402,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-mediainfo"
-description = " archlinux mediainfo component for SigmaOS"
+description = "SigmaOS-archlinux-mediainfo — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mediainfo"
 engine = "component"
 category = "Components"
@@ -24414,7 +24414,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-mirrorlist"
-description = " archlinux mirrorlist component for SigmaOS"
+description = "SigmaOS-archlinux-mirrorlist — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-mirrorlist"
 engine = "component"
 category = "Components"
@@ -24426,7 +24426,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-nftables"
-description = " archlinux nftables component for SigmaOS"
+description = "SigmaOS-archlinux-nftables — Components component for SigmaOS, inspired by Debian nftables."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-nftables"
 engine = "component"
 category = "Components"
@@ -24438,7 +24438,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-node"
-description = " archlinux node component for SigmaOS"
+description = "SigmaOS-archlinux-node — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-node"
 engine = "component"
 category = "Components"
@@ -24450,7 +24450,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-norton"
-description = " archlinux norton component for SigmaOS"
+description = "SigmaOS-archlinux-norton — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-norton"
 engine = "component"
 category = "Components"
@@ -24462,7 +24462,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-nvimrc"
-description = " archlinux nvimrc component for SigmaOS"
+description = "SigmaOS-archlinux-nvimrc — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-nvimrc"
 engine = "component"
 category = "Components"
@@ -24474,7 +24474,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-okular"
-description = " archlinux okular component for SigmaOS"
+description = "SigmaOS-archlinux-okular — Components component for SigmaOS, inspired by Debian Okular."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-okular"
 engine = "component"
 category = "Components"
@@ -24486,7 +24486,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-opencv"
-description = " archlinux opencv component for SigmaOS"
+description = "SigmaOS-archlinux-opencv — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-opencv"
 engine = "component"
 category = "Components"
@@ -24498,7 +24498,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-oss"
-description = " archlinux oss component for SigmaOS"
+description = "SigmaOS-archlinux-oss — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-oss"
 engine = "component"
 category = "Components"
@@ -24510,7 +24510,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-pacman"
-description = " archlinux pacman component for SigmaOS"
+description = "SigmaOS-archlinux-pacman — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-pacman"
 engine = "component"
 category = "Components"
@@ -24522,7 +24522,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-pass"
-description = " archlinux pass component for SigmaOS"
+description = "SigmaOS-archlinux-pass — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-pass"
 engine = "component"
 category = "Components"
@@ -24534,7 +24534,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-patch"
-description = " archlinux patch component for SigmaOS"
+description = "SigmaOS-archlinux-patch — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-patch"
 engine = "component"
 category = "Components"
@@ -24546,7 +24546,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-pax"
-description = " archlinux pax component for SigmaOS"
+description = "SigmaOS-archlinux-pax — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-pax"
 engine = "component"
 category = "Components"
@@ -24558,7 +24558,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-php"
-description = " archlinux php component for SigmaOS"
+description = "SigmaOS-archlinux-php — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-php"
 engine = "component"
 category = "Components"
@@ -24570,7 +24570,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-portsentry"
-description = " archlinux portsentry component for SigmaOS"
+description = "SigmaOS-archlinux-portsentry — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-portsentry"
 engine = "component"
 category = "Components"
@@ -24582,7 +24582,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-profile"
-description = " archlinux profile component for SigmaOS"
+description = "SigmaOS-archlinux-profile — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-profile"
 engine = "component"
 category = "Components"
@@ -24594,7 +24594,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-rkhunter"
-description = " archlinux rkhunter component for SigmaOS"
+description = "SigmaOS-archlinux-rkhunter — Components component for SigmaOS, inspired by Debian rkhunter."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-rkhunter"
 engine = "component"
 category = "Components"
@@ -24606,7 +24606,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-screen"
-description = " archlinux screen component for SigmaOS"
+description = "SigmaOS-archlinux-screen — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-screen"
 engine = "component"
 category = "Components"
@@ -24618,7 +24618,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-selinux"
-description = " archlinux selinux component for SigmaOS"
+description = "SigmaOS-archlinux-selinux — Components component for SigmaOS, inspired by Debian selinux-basics."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-selinux"
 engine = "component"
 category = "Components"
@@ -24630,7 +24630,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-settings"
-description = " archlinux settings component for SigmaOS"
+description = "SigmaOS-archlinux-settings — Components component for SigmaOS, inspired by Debian gnome-control-center."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-settings"
 engine = "component"
 category = "Components"
@@ -24642,7 +24642,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-snort"
-description = " archlinux snort component for SigmaOS"
+description = "SigmaOS-archlinux-snort — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-snort"
 engine = "component"
 category = "Components"
@@ -24654,7 +24654,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-sophos"
-description = " archlinux sophos component for SigmaOS"
+description = "SigmaOS-archlinux-sophos — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-sophos"
 engine = "component"
 category = "Components"
@@ -24666,7 +24666,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-svn"
-description = " archlinux svn component for SigmaOS"
+description = "SigmaOS-archlinux-svn — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-svn"
 engine = "component"
 category = "Components"
@@ -24678,7 +24678,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-themes-gnome"
-description = " archlinux themes gnome component for SigmaOS"
+description = "SigmaOS-archlinux-themes-gnome — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-gnome"
 engine = "component"
 category = "Components"
@@ -24690,7 +24690,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-themes-kde"
-description = " archlinux themes kde component for SigmaOS"
+description = "SigmaOS-archlinux-themes-kde — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-kde"
 engine = "component"
 category = "Components"
@@ -24702,7 +24702,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-themes-lxde"
-description = " archlinux themes lxde component for SigmaOS"
+description = "SigmaOS-archlinux-themes-lxde — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-lxde"
 engine = "component"
 category = "Components"
@@ -24714,7 +24714,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-themes-lxqt"
-description = " archlinux themes lxqt component for SigmaOS"
+description = "SigmaOS-archlinux-themes-lxqt — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-lxqt"
 engine = "component"
 category = "Components"
@@ -24726,7 +24726,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-themes-mate"
-description = " archlinux themes mate component for SigmaOS"
+description = "SigmaOS-archlinux-themes-mate — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-mate"
 engine = "component"
 category = "Components"
@@ -24738,7 +24738,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-themes-slim"
-description = " archlinux themes slim component for SigmaOS"
+description = "SigmaOS-archlinux-themes-slim — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-slim"
 engine = "component"
 category = "Components"
@@ -24750,7 +24750,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-themes-xfce"
-description = " archlinux themes xfce component for SigmaOS"
+description = "SigmaOS-archlinux-themes-xfce — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-xfce"
 engine = "component"
 category = "Components"
@@ -24762,7 +24762,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-thumbnailer"
-description = " archlinux thumbnailer component for SigmaOS"
+description = "SigmaOS-archlinux-thumbnailer — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-thumbnailer"
 engine = "component"
 category = "Components"
@@ -24774,7 +24774,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-tmux"
-description = " archlinux tmux component for SigmaOS"
+description = "SigmaOS-archlinux-tmux — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tmux"
 engine = "component"
 category = "Components"
@@ -24786,7 +24786,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-tomoyo"
-description = " archlinux tomoyo component for SigmaOS"
+description = "SigmaOS-archlinux-tomoyo — Components component for SigmaOS, inspired by Debian tomoyo-tools."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tomoyo"
 engine = "component"
 category = "Components"
@@ -24798,7 +24798,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-tpm"
-description = " archlinux tpm component for SigmaOS"
+description = "SigmaOS-archlinux-tpm — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm"
 engine = "component"
 category = "Components"
@@ -24810,7 +24810,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-tpm2-abrmd"
-description = " archlinux tpm2 abrmd component for SigmaOS"
+description = "SigmaOS-archlinux-tpm2-abrmd — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm2-abrmd"
 engine = "component"
 category = "Components"
@@ -24822,7 +24822,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-tpm2-pkcs11"
-description = " archlinux tpm2 pkcs11 component for SigmaOS"
+description = "SigmaOS-archlinux-tpm2-pkcs11 — Components component for SigmaOS, inspired by Debian OpenSC."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm2-pkcs11"
 engine = "component"
 category = "Components"
@@ -24834,7 +24834,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-tpm2-tools"
-description = " archlinux tpm2 tools component for SigmaOS"
+description = "SigmaOS-archlinux-tpm2-tools — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm2-tools"
 engine = "component"
 category = "Components"
@@ -24846,7 +24846,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-tripwire"
-description = " archlinux tripwire component for SigmaOS"
+description = "SigmaOS-archlinux-tripwire — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tripwire"
 engine = "component"
 category = "Components"
@@ -24858,7 +24858,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-truecrypt"
-description = " archlinux truecrypt component for SigmaOS"
+description = "SigmaOS-archlinux-truecrypt — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-truecrypt"
 engine = "component"
 category = "Components"
@@ -24870,7 +24870,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-tweak-tool"
-description = " archlinux tweak tool component for SigmaOS"
+description = "SigmaOS-archlinux-tweak-tool — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tweak-tool"
 engine = "component"
 category = "Components"
@@ -24882,7 +24882,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-vagrant"
-description = " archlinux vagrant component for SigmaOS"
+description = "SigmaOS-archlinux-vagrant — Components component for SigmaOS, inspired by Debian Vagrant."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-vagrant"
 engine = "component"
 category = "Components"
@@ -24894,7 +24894,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-veracrypt"
-description = " archlinux veracrypt component for SigmaOS"
+description = "SigmaOS-archlinux-veracrypt — Components component for SigmaOS, inspired by Debian veracrypt."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-veracrypt"
 engine = "component"
 category = "Components"
@@ -24906,7 +24906,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-vimrc"
-description = " archlinux vimrc component for SigmaOS"
+description = "SigmaOS-archlinux-vimrc — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-vimrc"
 engine = "component"
 category = "Components"
@@ -24918,7 +24918,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-vlc"
-description = " archlinux vlc component for SigmaOS"
+description = "SigmaOS-archlinux-vlc — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-vlc"
 engine = "component"
 category = "Components"
@@ -24930,7 +24930,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-wallpaper"
-description = " archlinux wallpaper component for SigmaOS"
+description = "SigmaOS-archlinux-wallpaper — Components component for SigmaOS, inspired by Debian nitrogen."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-wallpaper"
 engine = "component"
 category = "Components"
@@ -24942,7 +24942,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-workflows"
-description = " archlinux workflows component for SigmaOS"
+description = "SigmaOS-archlinux-workflows — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-workflows"
 engine = "component"
 category = "Components"
@@ -24954,7 +24954,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-yama"
-description = " archlinux yama component for SigmaOS"
+description = "SigmaOS-archlinux-yama — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-yama"
 engine = "component"
 category = "Components"
@@ -24966,7 +24966,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-zathura"
-description = " archlinux zathura component for SigmaOS"
+description = "SigmaOS-archlinux-zathura — Components component for SigmaOS, inspired by Debian Zathura."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-zathura"
 engine = "component"
 category = "Components"
@@ -24978,7 +24978,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-zshrc"
-description = " archlinux zshrc component for SigmaOS"
+description = "SigmaOS-archlinux-zshrc — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-zshrc"
 engine = "component"
 category = "Components"
@@ -25996,7 +25996,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-pciutils"
-description = " pciutils component for SigmaOS"
+description = "SigmaOS-pciutils — Components component for SigmaOS, inspired by Debian pciutils."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pciutils"
 engine = "component"
 category = "Components"
@@ -26146,7 +26146,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-test-probe"
-description = "probe"
+description = "SigmaOS-test-probe — Components component for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-test-probe"
 engine = "component"
 category = "Components"
@@ -26812,7 +26812,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-parameter"
-description = " kernel parameter component for SigmaOS"
+description = "SigmaOS-kernel-parameter — Kernel component for SigmaOS, inspired by Linux kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-parameter"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -26824,7 +26824,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kernel-version"
-description = " kernel version component for SigmaOS"
+description = "SigmaOS-kernel-version — Kernel component for SigmaOS, inspired by Linux kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-version"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27087,7 +27087,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-timer"
-description = " kernel timer component for SigmaOS"
+description = "SigmaOS-kernel-timer — Kernel component for SigmaOS, inspired by Linux kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-timer"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27157,7 +27157,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kernel-threads"
-description = " kernel threads component for SigmaOS"
+description = "SigmaOS-kernel-threads — Kernel component for SigmaOS, inspired by Linux kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-threads"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27169,7 +27169,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kernel-preemption"
-description = " kernel preemption component for SigmaOS"
+description = "SigmaOS-kernel-preemption — Kernel component for SigmaOS, inspired by Linux kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-preemption"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27226,7 +27226,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-semaphores"
-description = " kernel semaphores component for SigmaOS"
+description = "SigmaOS-kernel-semaphores — Kernel component for SigmaOS, inspired by Linux kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-semaphores"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27261,7 +27261,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kernel-signals"
-description = " kernel signals component for SigmaOS"
+description = "SigmaOS-kernel-signals — Kernel component for SigmaOS, inspired by Linux kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-signals"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27354,7 +27354,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kernel-swap"
-description = " kernel swap component for SigmaOS"
+description = "SigmaOS-kernel-swap — Kernel component for SigmaOS, inspired by Linux kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-swap"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27400,7 +27400,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kernel-security-hooks"
-description = " kernel security hooks component for SigmaOS"
+description = "SigmaOS-kernel-security-hooks — Kernel component for SigmaOS, inspired by Linux kernel LSM."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-security-hooks"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27570,7 +27570,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-kernel-panic-handler"
-description = " kernel panic handler component for SigmaOS"
+description = "SigmaOS-kernel-panic-handler — Kernel component for SigmaOS, inspired by Linux kernel."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-panic-handler"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -27594,7 +27594,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-agetty"
-description = " agetty"
+description = "SigmaOS-agetty — User Management component for SigmaOS, inspired by Debian util-linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-agetty"
 engine = "user_management"
 category = "User Management"
@@ -27649,7 +27649,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-clipboard-sync"
-description = " clipboard sync component for SigmaOS"
+description = "SigmaOS-clipboard-sync — Desktop component for SigmaOS, inspired by Debian CopyQ."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard-sync"
 engine = "desktop"
 category = "Desktop"
@@ -27881,7 +27881,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-enlightenment"
-description = " enlightenment"
+description = "SigmaOS-enlightenment — Desktop component for SigmaOS, inspired by Debian enlightenment."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-enlightenment"
 engine = "desktop"
 category = "Desktop"
@@ -27959,7 +27959,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-getty"
-description = " getty"
+description = "SigmaOS-getty — User Management component for SigmaOS, inspired by util-linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-getty"
 engine = "user_management"
 category = "User Management"
@@ -27983,7 +27983,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-hidpi"
-description = " hidpi"
+description = "SigmaOS-hidpi — Desktop component for SigmaOS, inspired by libinput."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hidpi"
 engine = "desktop"
 category = "Desktop"
@@ -28016,7 +28016,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-login"
-description = " login"
+description = "SigmaOS-login — User Management component for SigmaOS, inspired by Debian login."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-login"
 engine = "user_management"
 category = "User Management"
@@ -28049,7 +28049,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-mingetty"
-description = " mingetty"
+description = "SigmaOS-mingetty — User Management component for SigmaOS, inspired by Debian mingetty."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mingetty"
 engine = "user_management"
 category = "User Management"
@@ -28105,7 +28105,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-nsswitch"
-description = " nsswitch"
+description = "SigmaOS-nsswitch — User Management component for SigmaOS, inspired by Debian glibc."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nsswitch"
 engine = "user_management"
 category = "User Management"
@@ -28176,7 +28176,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-river"
-description = " river"
+description = "SigmaOS-river — Desktop component for SigmaOS, inspired by Debian river."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-river"
 engine = "desktop"
 category = "Desktop"
@@ -28701,7 +28701,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ulimit"
-description = " ulimit"
+description = "SigmaOS-ulimit — User Management component for SigmaOS, inspired by Debian prlimit."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ulimit"
 engine = "user_management"
 category = "User Management"
@@ -28781,7 +28781,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-wayfire"
-description = " wayfire"
+description = "SigmaOS-wayfire — Desktop component for SigmaOS, inspired by Debian wayfire."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wayfire"
 engine = "desktop"
 category = "Desktop"
@@ -28805,7 +28805,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-weston"
-description = " weston"
+description = "SigmaOS-weston — Desktop component for SigmaOS, inspired by Debian weston."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-weston"
 engine = "desktop"
 category = "Desktop"
@@ -29076,7 +29076,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-iwd"
-description = "iwd"
+description = "SigmaOS-iwd — Networking component for SigmaOS, inspired by Debian iwd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iwd"
 engine = "networking"
 category = "Networking"
@@ -29243,7 +29243,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-dm-integrity"
-description = "dm-integrity"
+description = "SigmaOS-dm-integrity — Filesystem component for SigmaOS, inspired by Debian IMA."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dm-integrity"
 engine = "filesystem"
 category = "Filesystem"
@@ -29254,7 +29254,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-dm-verity"
-description = "dm-verity"
+description = "SigmaOS-dm-verity — Filesystem component for SigmaOS, inspired by Linux kernel dm-verity."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dm-verity"
 engine = "filesystem"
 category = "Filesystem"
@@ -29605,7 +29605,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-evdev"
-description = "evdev"
+description = "SigmaOS-evdev — Hardware component for SigmaOS, inspired by libevdev."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-evdev"
 engine = "hardware"
 category = "Hardware"
@@ -30739,7 +30739,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-libubsan"
-description = "libubsan"
+description = "SigmaOS-libubsan — Development component for SigmaOS, inspired by libubsan1."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libubsan"
 engine = "development"
 category = "Development"
@@ -30751,7 +30751,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-libtsan"
-description = "libtsan"
+description = "SigmaOS-libtsan — Development component for SigmaOS, inspired by libtsan0."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libtsan"
 engine = "development"
 category = "Development"
@@ -30923,7 +30923,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-virsh"
-description = "virsh"
+description = "SigmaOS-virsh — Virtualization component for SigmaOS, inspired by Debian libvirt."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-virsh"
 engine = "virtualization"
 category = "Virtualization"
@@ -30990,7 +30990,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-crun"
-description = "crun"
+description = "SigmaOS-crun — Virtualization component for SigmaOS, inspired by Debian crun."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-crun"
 engine = "virtualization"
 category = "Virtualization"
@@ -31001,7 +31001,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-youki"
-description = "youki"
+description = "SigmaOS-youki — Virtualization component for SigmaOS, inspired by Youki."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-youki"
 engine = "virtualization"
 category = "Virtualization"
@@ -31060,7 +31060,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-restic"
-description = " restic component for SigmaOS"
+description = "SigmaOS-restic — Backup component for SigmaOS, inspired by Debian restic."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-restic"
 engine = "backup"
 category = "Backup"
@@ -34270,7 +34270,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-wavemon-ng"
-description = " wavemon ng component for SigmaOS"
+description = "SigmaOS-wavemon-ng — Applications component for SigmaOS, inspired by wavemon WiFi monitor."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wavemon-ng"
 engine = "app_integration"
 category = "Applications"
@@ -34314,7 +34314,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-zenmap"
-description = " zenmap component for SigmaOS"
+description = "SigmaOS-zenmap — Applications component for SigmaOS, inspired by Zenmap GUI scanner."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zenmap"
 engine = "app_integration"
 category = "Applications"
@@ -35951,7 +35951,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-ffmpegthumbs"
-description = " ffmpegthumbs component for SigmaOS"
+description = "SigmaOS-ffmpegthumbs — Applications component for SigmaOS, inspired by ffmpegthumbs."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpegthumbs"
 engine = "app_integration"
 category = "Applications"
@@ -36635,7 +36635,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux-tss2"
-description = " archlinux tss2 component for SigmaOS"
+description = "SigmaOS-archlinux-tss2 — Components component for SigmaOS, inspired by Arch Linux."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tss2"
 engine = "component"
 category = "Components"
@@ -36962,7 +36962,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-gvfs-afc"
-description = " gvfs afc component for SigmaOS"
+description = "SigmaOS-gvfs-afc — Applications component for SigmaOS, inspired by gvfs AFC backend."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-afc"
 engine = "app_integration"
 category = "Applications"
@@ -36974,7 +36974,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gvfs-goa"
-description = " gvfs goa component for SigmaOS"
+description = "SigmaOS-gvfs-goa — Applications component for SigmaOS, inspired by gvfs GNOME Online Accounts."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-goa"
 engine = "app_integration"
 category = "Applications"
@@ -36986,7 +36986,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gvfs-gphoto2"
-description = " gvfs gphoto2 component for SigmaOS"
+description = "SigmaOS-gvfs-gphoto2 — Applications component for SigmaOS, inspired by gvfs camera backend."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-gphoto2"
 engine = "app_integration"
 category = "Applications"
@@ -36998,7 +36998,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gvfs-mtp"
-description = " gvfs mtp component for SigmaOS"
+description = "SigmaOS-gvfs-mtp — Applications component for SigmaOS, inspired by gvfs MTP backend."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-mtp"
 engine = "app_integration"
 category = "Applications"
@@ -37010,7 +37010,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gvfs-nfs"
-description = " gvfs nfs component for SigmaOS"
+description = "SigmaOS-gvfs-nfs — Applications component for SigmaOS, inspired by gvfs NFS backend."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-nfs"
 engine = "app_integration"
 category = "Applications"
@@ -37022,7 +37022,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gvfs-smb"
-description = " gvfs smb component for SigmaOS"
+description = "SigmaOS-gvfs-smb — Applications component for SigmaOS, inspired by gvfs SMB backend."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-smb"
 engine = "app_integration"
 category = "Applications"
@@ -37538,7 +37538,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-clipboard-history"
-description = " clipboard history component for SigmaOS"
+description = "SigmaOS-clipboard-history — Applications component for SigmaOS, inspired by Clipboard history."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard-history"
 engine = "app_integration"
 category = "Applications"
@@ -37759,7 +37759,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-brightness"
-description = " brightness component for SigmaOS"
+description = "SigmaOS-brightness — Applications component for SigmaOS, inspired by SigmaOS brightness."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-brightness"
 engine = "app_integration"
 category = "Applications"
@@ -38364,7 +38364,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-screenshot"
-description = " screenshot component for SigmaOS"
+description = "SigmaOS-screenshot — Applications component for SigmaOS, inspired by Debian flameshot."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screenshot"
 engine = "app_integration"
 category = "Applications"
@@ -38638,7 +38638,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-wayvnc-server"
-description = " wayvnc server component for SigmaOS"
+description = "SigmaOS-wayvnc-server — Applications component for SigmaOS, inspired by WayVNC server."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wayvnc-server"
 engine = "app_integration"
 category = "Applications"
@@ -39290,7 +39290,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-kdeconnect-gui"
-description = " kdeconnect gui component for SigmaOS"
+description = "SigmaOS-kdeconnect-gui — Applications component for SigmaOS, inspired by SigmaOS-kdeconnect-gui."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect-gui"
 engine = "app_integration"
 category = "Applications"
@@ -39532,7 +39532,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-remmina-vnc"
-description = " remmina vnc component for SigmaOS"
+description = "SigmaOS-remmina-vnc — Applications component for SigmaOS, inspired by SigmaOS-remmina-vnc."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-remmina-vnc"
 engine = "app_integration"
 category = "Applications"
@@ -39587,7 +39587,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-sshfs-manager"
-description = " sshfs manager component for SigmaOS"
+description = "SigmaOS-sshfs-manager — Applications component for SigmaOS, inspired by SigmaOS-sshfs-manager."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sshfs-manager"
 engine = "app_integration"
 category = "Applications"
@@ -40048,7 +40048,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-kdeconnectd"
-description = " kdeconnectd component for SigmaOS"
+description = "SigmaOS-kdeconnectd — Applications component for SigmaOS, inspired by KDE Connect daemon."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnectd"
 engine = "app_integration"
 category = "Applications"
@@ -40256,7 +40256,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-network-manager-applet"
-description = " network manager applet component for SigmaOS"
+description = "SigmaOS-network-manager-applet — Applications component for SigmaOS, inspired by NM applet."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network-manager-applet"
 engine = "app_integration"
 category = "Applications"
@@ -40797,7 +40797,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-stickynotes"
-description = " stickynotes component for SigmaOS"
+description = "SigmaOS-stickynotes — Applications component for SigmaOS, inspired by Sticky Notes."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stickynotes"
 engine = "app_integration"
 category = "Applications"
