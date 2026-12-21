@@ -106,6 +106,71 @@ def extract_usage(repo):
     return best.strip()
 
 
+def extract_bash_usage(repo):
+    """Pull usage text out of root-level sigmaos-* shell tools and
+    scripts/*.sh — usage() heredocs first, '# Commands:' header
+    comments as fallback. Returns cleaned text or ""."""
+    candidates = []
+    for fn in sorted(os.listdir(repo)):
+        p = os.path.join(repo, fn)
+        if (
+            fn.startswith("sigmaos-")
+            and not fn.endswith((".rs", ".toml", ".md", ".py", ".sh"))
+            and os.path.isfile(p)
+        ):
+            candidates.append(p)
+    scripts_dir = os.path.join(repo, "scripts")
+    if os.path.isdir(scripts_dir):
+        for fn in sorted(os.listdir(scripts_dir)):
+            if fn.endswith((".sh", ".bash")):
+                candidates.append(os.path.join(scripts_dir, fn))
+
+    best = ""
+    for path in candidates:
+        try:
+            text = open(path, errors="replace").read()
+        except OSError:
+            continue
+        # usage() { cat <<EOF ... EOF } heredoc
+        for m in re.finditer(
+            r"usage\s*\(\s*\)\s*\{[^}]*?cat\s*<<-?\s*['\"]?(\w+)['\"]?\s*\n(.*?)\n\1",
+            text,
+            re.S,
+        ):
+            cand = m.group(2).strip()
+            if len(cand) > len(best):
+                best = cand
+        # '# Commands:' header comment block
+        for m in re.finditer(
+            r"(?m)^#\s*Commands:\s*\n((?:#\s+.+\n?)+)", text
+        ):
+            cand = "\n".join(
+                re.sub(r"^#\s?", "", l) for l in m.group(1).splitlines()
+            ).strip()
+            if len(cand) > len(best) and len(cand) < 3000:
+                best = cand
+    return best.strip()
+
+
+def is_thin_template(text):
+    """True for fleet-generated thin READMEs: < 40 lines, no marker,
+    and every '## ' section is boilerplate (Usage/Commands/Build/
+    License/See Also/Agent notes/Contributing)."""
+    if MARKER in text:
+        return False
+    lines = [l for l in text.splitlines() if l.strip()]
+    if len(lines) >= STUB_MAX_LINES:
+        return False
+    heads = re.findall(r"^##\s+(\S.*)$", text, re.M)
+    if not heads:
+        return False
+    allowed = {
+        "usage", "commands", "build", "build & test", "license",
+        "see also", "agent notes", "contributing", "notes", "overview",
+    }
+    return all(h.strip().lower() in allowed for h in heads)
+
+
 def unescape_rust(s):
     # Rust line-continuation: backslash-newline skips leading whitespace
     s = re.sub(r"\\\n\s*", "", s)
@@ -256,12 +321,18 @@ def main():
         if os.path.exists(readme):
             cur = open(readme, errors="replace").read()
             if not is_stub(cur):
-                skipped_rich += 1
-                continue
+                # Thin fleet-template READMEs (<40 lines, boilerplate
+                # sections only) are regenerable when we can extract
+                # real usage text — strictly better than `--help`.
+                probe = extract_usage(repo) or extract_bash_usage(repo)
+                if not (probe and is_thin_template(cur)):
+                    skipped_rich += 1
+                    continue
         else:
             cur = ""
         ev = impl_evidence(repo)
-        new = render(d, manifest, ev, extract_usage(repo))
+        usage = extract_usage(repo) or extract_bash_usage(repo)
+        new = render(d, manifest, ev, usage)
         if cur == new:
             skipped_clean += 1
             continue
