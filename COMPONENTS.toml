@@ -7002,7 +7002,7 @@ depends_on = ["SigmaOS-desktop", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-pacman-contrib"
-description = "Pacman contrib tools with ALPM version checks, cache pruning, and SHA-256 PKGBUILD checksums (upstream: archlinux/pacman-contrib)"
+description = "Pacman contrib tools with ALPM version checks, cache pruning, and SHA-256 PKGBUILD checksums"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-contrib"
 engine = "package_tools"
 category = "Package Management"
@@ -12374,7 +12374,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-archbbs"
-description = "SigmaOS archbbs component (Arch Linux inspired) (upstream: archlinux/archbbs)"
+description = "SigmaOS archbbs component (Arch Linux inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archbbs"
 engine = "messaging"
 category = "Messaging"
@@ -12397,7 +12397,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archivetools"
-description = "SigmaOS archivetools component (Arch Linux inspired) (upstream: archlinux/archivetools)"
+description = "SigmaOS archivetools component (Arch Linux inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archivetools"
 engine = "storage"
 category = "Storage"
@@ -12661,7 +12661,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archmanweb"
-description = "SigmaOS archmanweb component (Arch Linux inspired) (upstream: archlinux/archmanweb)"
+description = "SigmaOS archmanweb component (Arch Linux inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archmanweb"
 engine = "messaging"
 category = "Messaging"
@@ -12673,7 +12673,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archwiki"
-description = "SigmaOS archwiki component (Arch Linux inspired) (upstream: archlinux/archwiki)"
+description = "SigmaOS archwiki component (Arch Linux inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archwiki"
 engine = "documentation"
 category = "Documentation"
@@ -18405,7 +18405,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-svntogit-community"
-description = "SigmaOS svntogit-community component (Arch Linux inspired) (upstream: archlinux/svntogit-community)"
+description = "SigmaOS svntogit-community component (Arch Linux inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-svntogit-community"
 engine = "gui_toolkit"
 category = "GUI Frameworks"
@@ -25741,7 +25741,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-linux-aether"
-description = "SigmaOS Linux Aether - Native theming engine (omacom/aether parity) (upstream: omacom/aether)"
+description = "SigmaOS Linux Aether - Native theming engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-aether"
 engine = "component"
 category = "Components"
@@ -25879,7 +25879,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-userland"
-description = "SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution (Omarchy-derived)"
+description = "SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-userland"
 engine = "component"
 category = "Components"
@@ -26224,7 +26224,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tools-folio"
-description = "SigmaOS Tools folio - Fast native file manager (omacom/folio parity) (upstream: omacom/folio)"
+description = "SigmaOS Tools folio - Fast native file manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-folio"
 engine = "component"
 category = "Components"
@@ -26268,7 +26268,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tools-hype"
-description = "SigmaOS Tools hype - Markdown presentation engine (omacom/hype parity) (upstream: omacom/hype)"
+description = "SigmaOS Tools hype - Markdown presentation engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hype"
 engine = "component"
 category = "Components"
@@ -26335,7 +26335,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tools-calc"
-description = "SigmaOS Tools calc - Desktop calculator engine (omacom/omacalc parity) (upstream: omacom/omacalc)"
+description = "SigmaOS Tools calc - Desktop calculator engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-calc"
 engine = "component"
 category = "Components"
@@ -26346,7 +26346,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tools-cut"
-description = "SigmaOS Tools cut - Video and audio trimming engine (omacom/omacut parity) (upstream: omacom/omacut)"
+description = "SigmaOS Tools cut - Video and audio trimming engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-cut"
 engine = "component"
 category = "Components"
@@ -26368,7 +26368,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tools-reel"
-description = "SigmaOS Tools reel - Screen recording engine (omacom/omareel parity) (upstream: omacom/omareel)"
+description = "SigmaOS Tools reel - Screen recording engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-reel"
 engine = "component"
 category = "Components"
@@ -26379,7 +26379,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tools-snap"
-description = "SigmaOS Tools snap - Wayland screenshot utility (omacom/omasnap parity) (upstream: omacom/omasnap)"
+description = "SigmaOS Tools snap - Wayland screenshot utility"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-snap"
 engine = "component"
 category = "Components"
@@ -26390,7 +26390,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tools-write"
-description = "SigmaOS Tools write - Writing and text editor (omacom/omawrite parity) (upstream: omacom/omawrite)"
+description = "SigmaOS Tools write - Writing and text editor"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-write"
 engine = "component"
 category = "Components"
@@ -26456,7 +26456,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tools-signed"
-description = "SigmaOS Tools signed - Cryptographic PDF signing utility (omacom/signed parity) (upstream: omacom/signed)"
+description = "SigmaOS Tools signed - Cryptographic PDF signing utility"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-signed"
 engine = "component"
 category = "Components"
@@ -26500,7 +26500,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tools-speedtest"
-description = "SigmaOS Tools speedtest - Network speed test client (omacom/omarchy-speedtest parity) (upstream: omacom/omarchy-speedtest)"
+description = "SigmaOS Tools speedtest - Network speed test client"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-speedtest"
 engine = "component"
 category = "Components"
@@ -26544,7 +26544,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-tools-ttfx"
-description = "SigmaOS Tools ttfx - Terminal text animation effects (omacom/ttfx parity) (upstream: omacom/ttfx)"
+description = "SigmaOS Tools ttfx - Terminal text animation effects"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-ttfx"
 engine = "component"
 category = "Components"
@@ -42629,7 +42629,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-plain"
-description = "Plaintext notes vault (omacom/plain port) — tags, wiki-links, backlinks, search"
+description = "Plaintext notes vault — tags, wiki-links, backlinks, search"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plain"
 engine = "rust_lib"
 category = "Applications"
@@ -42640,7 +42640,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-cards"
-description = "Flashcard decks with SM-2 spaced repetition (omacom/cards port)"
+description = "Flashcard decks with SM-2 spaced repetition"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cards"
 engine = "rust_lib"
 category = "Applications"
@@ -42651,7 +42651,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-checkmate"
-description = "Chess rules engine (omacom/checkmate port) — movegen, check/mate, FEN"
+description = "Chess rules engine — movegen, check/mate, FEN"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-checkmate"
 engine = "rust_lib"
 category = "Applications"
@@ -42662,7 +42662,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-view"
-description = "Media library viewer (omacom/omaview port) — items, filters, navigation"
+description = "Media library viewer — items, filters, navigation"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-view"
 engine = "rust_lib"
 category = "Applications"
@@ -42673,7 +42673,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ui-tokens"
-description = "UI design tokens + components (omacom/ui-tokens port)"
+description = "UI design tokens + components"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ui-tokens"
 engine = "rust_lib"
 category = "Developer Tools"
@@ -42684,7 +42684,7 @@ depends_on = ["SigmaOS-userland"]
 
 [[component]]
 name = "SigmaOS-mirror-sync"
-description = "Pacman mirror management (omacom/mirror-sync port)"
+description = "Pacman mirror management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mirror-sync"
 engine = "rust_lib"
 category = "System"
@@ -42695,7 +42695,7 @@ depends_on = ["SigmaOS-userland"]
 
 [[component]]
 name = "SigmaOS-pkgs"
-description = "Omarchy package set model (omacom/sigmaos-pkgs port)"
+description = "SigmaOS package set model"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs"
 engine = "rust_lib"
 category = "System"
