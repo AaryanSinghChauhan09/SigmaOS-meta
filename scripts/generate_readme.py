@@ -6,6 +6,7 @@ Reads real repo state — never invents content:
   maturity, next milestone      <- COMPONENT.toml [maturity]
   contract wiring               <- COMPONENT.toml [contract]
   implementation shape          <- src/, Cargo.toml, scripts, tests/
+  CLI usage text                <- USAGE consts / usage() strings in src/*.rs
 
 Safety rules:
   * NEVER overwrites a hand-written README. A README is considered
@@ -64,6 +65,55 @@ def impl_evidence(repo):
     return loc, nfiles, has_cargo, scripts, has_tests, has_deb
 
 
+def extract_usage(repo):
+    """Pull real usage text out of src/*.rs — USAGE consts and usage()
+    string literals. Returns cleaned text or ""."""
+    src = os.path.join(repo, "src")
+    if not os.path.isdir(src):
+        return ""
+    best = ""
+    for root, _, files in os.walk(src):
+        for fn in files:
+            if not fn.endswith(".rs"):
+                continue
+            try:
+                text = open(os.path.join(root, fn), errors="replace").read()
+            except OSError:
+                continue
+            for m in re.finditer(
+                r'const\s+(?:USAGE|HELP)[^=]*=\s*r#*"(.*?)"#*;',
+                text,
+                re.S,
+            ):
+                cand = m.group(1).strip()
+                if len(cand) > len(best):
+                    best = cand
+            for m in re.finditer(
+                r'const\s+USAGE[^=]*=\s*"((?:[^"\\]|\\.)*)"', text, re.S
+            ):
+                cand = unescape_rust(m.group(1))
+                if len(cand) > len(best):
+                    best = cand
+            # fn usage() bodies that print a literal
+            for m in re.finditer(
+                r'(?:eprintln|println|print)!\(\s*"((?:[^"\\]|\\.)*usage[^"\\]*)"',
+                text,
+                re.S | re.I,
+            ):
+                cand = unescape_rust(m.group(1))
+                if len(cand) > len(best) and len(cand) < 4000:
+                    best = cand
+    return best.strip()
+
+
+def unescape_rust(s):
+    # Rust line-continuation: backslash-newline skips leading whitespace
+    s = re.sub(r"\\\n\s*", "", s)
+    s = s.replace("\\x20", " ").replace("\\n", "\n").replace("\\t", "\t")
+    s = s.replace('\\"', '"').replace("\\\\", "\\")
+    return s
+
+
 def is_stub(text):
     if MARKER in text:
         return True
@@ -82,7 +132,7 @@ def build_cmds(has_cargo, scripts):
     return "(no build recipe detected — see AGENTS.md)"
 
 
-def render(repo_name, manifest, ev):
+def render(repo_name, manifest, ev, usage=""):
     comp = manifest.get("component", {})
     if not isinstance(comp, dict):
         comp = {}
@@ -132,6 +182,9 @@ def render(repo_name, manifest, ev):
         bullets.append("- **Depends on:** " + ", ".join(f"`{d}`" for d in depends))
 
     md = [f"# {repo_name}", "", *bullets, ""]
+    if usage:
+        usage_lines = usage.splitlines()[:30]
+        md += ["## CLI", "", "```", *usage_lines, "```", ""]
     if milestone:
         md += ["## Next milestone", "", milestone, ""]
     if test_ev:
@@ -199,7 +252,7 @@ def main():
         else:
             cur = ""
         ev = impl_evidence(repo)
-        new = render(d, manifest, ev)
+        new = render(d, manifest, ev, extract_usage(repo))
         if cur == new:
             skipped_clean += 1
             continue
