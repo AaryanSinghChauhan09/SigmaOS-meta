@@ -167,7 +167,8 @@ def is_thin_template(text):
     allowed = {
         "usage", "commands", "build", "build & test", "license",
         "see also", "agent notes", "contributing", "notes", "overview",
-        "documentation", "status",
+        "documentation", "status", "cli", "next milestone",
+        "test evidence", "quick start", "what's next",
     }
     return all(h.strip().lower() in allowed for h in heads)
 
