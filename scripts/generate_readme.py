@@ -168,7 +168,7 @@ def is_thin_template(text):
         "usage", "commands", "build", "build & test", "license",
         "see also", "agent notes", "contributing", "notes", "overview",
         "documentation", "status", "cli", "next milestone",
-        "test evidence", "quick start", "what's next",
+        "test evidence", "quick start", "what's next", "depends on",
     }
     return all(h.strip().lower() in allowed for h in heads)
 
@@ -192,7 +192,7 @@ def is_stub(text):
     # content section to count as rich.
     if re.search(
         r"^##\s+(?!Build\b|License\b|See Also\b|Agent notes\b|Contributing\b"
-        r"|Overview\b|Documentation\b|Status\b)"
+        r"|Overview\b|Documentation\b|Status\b|Depends on\b)"
         r"\S",
         text,
         re.M | re.I,
@@ -307,7 +307,26 @@ def quick_start(repo, ev, usage):
     return "## Quick start\n\n" + "\n\n".join(blocks) + "\n"
 
 
-def render(repo_name, manifest, ev, usage="", repo=""):
+def dep_repo(dep, fleet_dirs=None):
+    """Map a depends_on entry to a fleet repo dir name, or None.
+
+    Only `sigmaos-*`/`SigmaOS-*` entries are treated as repo references;
+    bare names (crates, tools) are skipped. Matching is case-insensitive
+    and returns the actual checkout dir name when `fleet_dirs` is given.
+    """
+    d = (dep or "").strip()
+    if not d.lower().startswith("sigmaos-"):
+        return None
+    candidate = "SigmaOS-" + d.split("-", 1)[1]
+    if fleet_dirs is None:
+        return candidate
+    for fd in fleet_dirs:
+        if fd.lower() == candidate.lower():
+            return fd
+    return None
+
+
+def render(repo_name, manifest, ev, usage="", repo="", fleet_dirs=None):
     comp = manifest.get("component", {})
     if not isinstance(comp, dict):
         comp = {}
@@ -408,6 +427,16 @@ def render(repo_name, manifest, ev, usage="", repo=""):
         f"- [SigmaOS-meta](https://github.com/{OWNER}/SigmaOS-meta) — fleet status & agent guide",
         f"- [SigmaOS-ISO](https://github.com/{OWNER}/SigmaOS-ISO) — bootable images + installers",
     ]
+    if fleet_dirs:
+        dep_links = []
+        for d in depends:
+            rn = dep_repo(d, fleet_dirs)
+            if rn and rn != repo_name:
+                dep_links.append(
+                    f"- [{rn}](https://github.com/{OWNER}/{rn}) — declared dependency"
+                )
+        if dep_links:
+            md += ["", "## Depends on", ""] + dep_links
     return "\n".join(md) + "\n"
 
 
@@ -426,6 +455,7 @@ def main():
         and os.path.isdir(os.path.join(root, d))
         and os.path.exists(os.path.join(root, d, ".git"))
     )
+    fleet_dirs = set(dirs)
     if args.only:
         want = set(args.only)
         dirs = [d for d in dirs if d in want]
@@ -447,14 +477,19 @@ def main():
                 probe = extract_usage(repo) or extract_bash_usage(repo)
                 cons = manifest.get("consolidation") or {}
                 has_cons = isinstance(cons, dict) and bool(cons.get("status"))
-                if not ((probe or has_cons) and is_thin_template(cur)):
+                contract = manifest.get("contract") or {}
+                deps = contract.get("depends_on") if isinstance(contract, dict) else None
+                has_dep_links = any(
+                    dep_repo(x, fleet_dirs) for x in (deps or [])
+                )
+                if not ((probe or has_cons or has_dep_links) and is_thin_template(cur)):
                     skipped_rich += 1
                     continue
         else:
             cur = ""
         ev = impl_evidence(repo)
         usage = extract_usage(repo) or extract_bash_usage(repo)
-        new = render(d, manifest, ev, usage, repo)
+        new = render(d, manifest, ev, usage, repo, fleet_dirs=fleet_dirs)
         if cur == new:
             skipped_clean += 1
             continue
