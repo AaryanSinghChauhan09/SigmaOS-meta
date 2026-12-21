@@ -167,14 +167,14 @@ def render(repo_name, manifest, ev, usage=""):
     depends = contract.get("depends_on") or []
 
     loc, nfiles, has_cargo, scripts, has_tests, has_deb = ev
+    parts = []
     if has_cargo and nfiles:
-        impl = f"Rust crate — {nfiles} source file(s), ~{loc} non-empty LOC"
-    elif scripts:
-        impl = "Shell tool(s): " + ", ".join(f"`{s}`" for s in scripts[:4])
-    elif nfiles:
-        impl = f"{nfiles} source file(s), ~{loc} non-empty LOC"
-    else:
-        impl = "No source files detected yet (meta/docs scaffold)"
+        parts.append(f"Rust crate — {nfiles} source file(s), ~{loc} non-empty LOC")
+    if scripts:
+        parts.append("shell tool(s): " + ", ".join(f"`{s}`" for s in scripts[:4]))
+    if nfiles and not has_cargo:
+        parts.append(f"{nfiles} source file(s), ~{loc} non-empty LOC")
+    impl = " + ".join(parts) if parts else "No source files detected yet (meta/docs scaffold)"
 
     bullets = [f"- **Description:** {desc}"]
     if kind:

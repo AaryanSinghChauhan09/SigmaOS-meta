@@ -135,14 +135,14 @@ def main():
         interconnect = os.path.exists(os.path.join(repo, "tools-sigmaos.sh"))
         workflows = len([f for f in os.listdir(os.path.join(repo, ".github/workflows")) if f.endswith((".yml", ".yaml"))]) if os.path.isdir(os.path.join(repo, ".github/workflows")) else 0
 
+        parts = []
         if has_cargo and nfiles:
-            impl = f"Rust crate — {nfiles} source file(s), ~{loc} LOC"
-        elif scripts:
-            impl = f"Shell tool(s): {', '.join(scripts[:4])}"
-        elif nfiles:
-            impl = f"{nfiles} source file(s), ~{loc} LOC"
-        else:
-            impl = "No source files detected (meta/docs only)"
+            parts.append(f"Rust crate — {nfiles} source file(s), ~{loc} LOC")
+        if scripts:
+            parts.append("shell tool(s): " + ", ".join(f"`{s}`" for s in scripts[:4]))
+        if nfiles and not has_cargo:
+            parts.append(f"{nfiles} source file(s), ~{loc} LOC")
+        impl = " + ".join(parts) if parts else "No source files detected (meta/docs only)"
 
         insp = inspiration(repo)
 
