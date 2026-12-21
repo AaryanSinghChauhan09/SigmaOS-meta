@@ -87,12 +87,19 @@ def main():
             missing += 1
             continue
         manifest = read_toml(os.path.join(repo, "COMPONENT.toml"))
-        maturity = manifest.get("maturity") or {}
-        if not isinstance(maturity, dict):
+        maturity = manifest.get("maturity")
+        if isinstance(maturity, str):
+            # flat-schema variant: maturity = "beta"
+            maturity = {"status": maturity}
+        elif not isinstance(maturity, dict):
             maturity = {}
-        status = maturity.get("status") or ""
+        status = maturity.get("status") or maturity.get("level") or ""
         milestone = maturity.get("next_milestone") or ""
-        test_ev = maturity.get("test_evidence") or ""
+        test_ev = maturity.get("test_evidence") or maturity.get("tests") or ""
+        if not isinstance(test_ev, str):
+            test_ev = "tests declared in COMPONENT.toml" if maturity.get("tested") else ""
+        status = status if isinstance(status, str) else str(status)
+        milestone = milestone if isinstance(milestone, str) else str(milestone)
         if not (status or milestone or test_ev):
             missing += 1
             continue
