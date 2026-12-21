@@ -65,6 +65,12 @@ the connector itself is shell + TOML only.
 > `build-iso.yml` / `boot-smoke.yml` workflows. Releases publish under
 > `SigmaOS-ISO` releases going forward. The notes below are kept for
 > historical context.
+>
+> **Debian track:** `SigmaOS-ISO` also owns the Debian trixie live image —
+> `iso/debian-live/` (live-build config + d-i preseed) and
+> `scripts/build_debian_live.sh`, gated by `debian-live-build.yml` and
+> `debian-installer-e2e.yml`. Debian overlay packages live in
+> `SigmaOS-pkgs-deb` (`trixie-sigmaos` apt suite).
 
 SigmaOS provides a turnkey Arch-based live ISO via the archiso profile in
 `iso/archiso/` (now `SigmaOS-ISO/iso/archiso/`). This uses the stock Arch
