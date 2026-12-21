@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** fix(generators): report rust+shell dual implementations (2026-12-21)
+- **Last commit:** feat(generate_readme): emit Status section for consolidated repos; treat Overview/Documentation as boilerplate (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
