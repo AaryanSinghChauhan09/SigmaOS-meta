@@ -441,3 +441,29 @@
 - Gates green: 6 tests, `clippy --all-targets -D warnings`,
   `fmt --check`. Pushed `c19df76` + `c77c280`; wiki staging `7d3bfe7`
   + umbrella synced.
+
+## SigmaOS-dpkg-split: parity complete + byte-faithful argv; backlog docs refreshed
+
+- Completed the faithful port of `dpkg-split` 1.22.6 (C rewrite) and
+  closed the last differential gaps: `--msdos` stem mangling required
+  disassembling the installed binary — `clean_msdos_filename` is an
+  in-place filter where rejected bytes advance the source by TWO and
+  the dest by one, leaving stale original buffer bytes at skipped dest
+  slots (explains `my.k`, `a.cc`, `a.bd` stems). Reproduced exactly,
+  including the trailing-rejected-char heap-UB edge (dominant behavior
+  matched; ~20% of real runs emit nondeterministic heap bytes).
+- argv is now parsed as raw bytes (`args_os` + `OsStrExt`): non-UTF-8
+  filenames/prefixes no longer panic and produce byte-identical
+  `--msdos` names vs the reference; `.deb` default-prefix strip is
+  byte-level too. Error paths that embed argv emit raw bytes.
+- ~180 differential scenarios byte-identical (stdout/stderr/rc +
+  generated part bytes); 17 tests, clippy `-D warnings`, fmt clean.
+  Pushed `38a1db0` + `d5950aa`.
+- Docs: rewrote wiki `REMAINING_WORK` as a prioritized agent-actionable
+  backlog — P0 Debian-track release gates (ISO e2e, reprepro overlay,
+  GPG custody, lintian sweep, upgrade path, Arch ISO rebuild, Secure
+  Boot), P1 dpkg/apt parity queue (18 verified components table +
+  14-repo remaining queue + apt-family audit), P2 fleet breadth, P3
+  research. Linked from both wiki Home pages; dpkg-split component
+  page records verification status. Staging `4367892`, umbrella
+  `b72e73bad7`.
