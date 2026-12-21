@@ -89,8 +89,9 @@ infrastructure - NOT a custom Rust microkernel (that's a separate research track
 
 Build the ISO on an Arch Linux system OR use Docker on any Linux host:
 
-**Option A: Native Arch Linux build**
+**Option A: Native Arch Linux build** (run inside `SigmaOS-ISO`)
 ```bash
+cd ../SigmaOS-ISO   # or the SigmaOS-ISO checkout
 # On Arch Linux host
 sudo pacman -S archiso
 sudo scripts/build_archiso.sh --native
@@ -103,12 +104,14 @@ sudo apt-get install -y docker.io
 sudo systemctl start docker
 sudo usermod -aG docker $USER  # log out and in
 
-# Build ISO
+# Build ISO (inside SigmaOS-ISO)
+cd ../SigmaOS-ISO
 scripts/build_archiso.sh --docker
 ```
 
-**Option C: Validate profile only**
+**Option C: Validate profile only** (inside `SigmaOS-ISO`)
 ```bash
+cd ../SigmaOS-ISO
 scripts/build_archiso.sh --validate-only
 ```
 
