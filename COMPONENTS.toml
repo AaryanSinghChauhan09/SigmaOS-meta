@@ -1,16 +1,15 @@
 # SigmaOS Component Registry
 # Generated single source of truth for the multi-repository ecosystem.
 # Modelled on modular distro sub-repository architecture.
-# Registry audit (2026-11-09): 2,495 declarations / 2,444 unique names.
-# 45 names have repeated declarations with conflicting metadata and remain
-# visible for explicit reconciliation; consumers must not silently choose one.
-# GitHub account audit (2026-11-09 10:43 UTC): all 1,180 live SigmaOS-prefixed
-# repositories are represented; 1,235 of 2,415 declared URLs are not present.
-# 850 imported account repositories remain Unclassified pending review.
+# Registry audit (2026-12-21, scripts/audit_component_fleet.py --github):
+# 4,349 declarations / 4,349 unique names, zero duplicates.
+# 1,953 live SigmaOS-prefixed GitHub repos — every one is registered;
+# 2,387 declared URLs are aspirational/planned and absent from the account.
+# 1,964 local git checkouts; 2,385 declared components have no local checkout.
 # See `scripts/audit_component_fleet.py --github` for the read-only audit.
 #
-# All 2,495 declarations have explicit engine and category metadata.
-# Last updated by classify.py (Phase 1 Task 1.2)
+# All declarations have explicit engine and category metadata.
+# Last updated by classify.py (Phase 1 Task 1.2); header stats refreshed 2026-12-21.
 
 [[component]]
 name = "SigmaOS-kernel"
