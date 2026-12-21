@@ -555,3 +555,37 @@
   unpushed commits** across the fleet after a 4-worker commit/push
   sweep (~1,850 repos) plus a serial push-retry pass for transient
   failures.
+
+## GitHub-side hygiene: wikis, visibility, PRs, branches (2026-12-21)
+
+- **Wiki enablement**: 10 SigmaOS repos had GitHub wikis disabled
+  (SigmaOS-wall, -upower, -timer2, -sosreport, -script, -openssh,
+  -pkgs-deb, -msgfmt, -mesg, -dep3changelog) — all enabled via
+  `gh repo edit --enable-wiki`. Note: GitHub materialises `<repo>.wiki.git`
+  only on first Wiki-tab visit in a browser; `wiki_push.sh` documents
+  this. Per-repo `wiki/` staging dirs already carry the content.
+- **Private→public**: `rev` (empty placeholder repo) flipped public —
+  zero private SigmaOS repos remain.
+- **Per-repo wiki coverage**: 4 repos lacked `wiki/Home.md`
+  (dep3changelog, diff2patches, dpkg-genbuilddeps,
+  suspicious-source) — wrote Home + component pages in the fleet
+  format. **All 1,954 repos now have `wiki/Home.md`.**
+- **PR merges**: merged 8 green dependabot PRs — SigmaOS-pager#12,
+  SigmaOS-iso-builder#2, SigmaOS-openpgpkey#5,
+  SigmaOS-plugin-registry#21/22/23/25/26. Triggered
+  `@dependabot rebase` on 9 stale/conflicting PRs (pager#10/11/13/14,
+  pkgs#2, openpgpkey#6/7, plugin-registry#20/24). Left SigmaOS-pkgs#4
+  (owner's PGP-key refresh) open — CI red incl. 24h kernel-build
+  timeouts that also affect main.
+- **Branch consolidation**: SigmaOS-base32/base64/basenc had stale
+  `master` branches 15 commits behind `main` — default branch switched
+  to `main`, `master` deleted. SigmaOS-openssh renamed `master`→`main`
+  (local + remote + upstream). SigmaOS-ISO's 9 merged/closed `fix/*`
+  branches and SigmaOS-changelog's merged `add-debian-components`
+  deleted. Remaining non-main branches are open-PR dependabot branches
+  and SigmaOS-kernel's intentional `unpublished-kernel-history` archive.
+- **Releases/tags**: only SigmaOS-ISO carries releases
+  (`sigmaos-debian-rolling`, `sigmaos-rolling`). Kept deliberately —
+  they are the only download artifacts for the rolling ISO and
+  deleting them conflicts with the ready-to-use/easy-to-download
+  requirement; revisit if a CI-published rolling artifact replaces them.
