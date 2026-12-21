@@ -515,3 +515,20 @@
   casing variants) — the correctly-named skill in each is now filled.
 - Final audit: **0 dirty worktrees, 0 unpushed commits across all
   1,954 repos**; `make verify` in the connector passes 31/31.
+
+## Registry + GitHub description truth pass
+
+- `COMPONENTS.toml`: replaced **319** placeholder descriptions
+  ("No GitHub description is set; component scope remains unclassified.")
+  and **259** scraped stubs (bare tool names, " X component for
+  SigmaOS", test/probe junk) with descriptions derived from each
+  entry's category + inspirations + publication note — 578 total.
+- Reverse-synced **7** entries where the live GitHub About text was
+  richer than the registry (SigmaOS-package-manager, SigmaOS-dpkg,
+  SigmaOS-zoxide, …).
+- **GitHub About descriptions**: audited all 3,208 repos via
+  `gh repo list`; rebuilt and pushed **205** stub/empty descriptions
+  (40 from STATUS.md/registry-rich sources, 165 formulaic
+  category-derived). Registry updated to match.
+- Regenerated both wikis (`sigmaos-wiki-staging` + `SigmaOS.wiki`)
+  after each registry change — 4,349 component pages stay in sync.
