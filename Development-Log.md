@@ -653,3 +653,31 @@
   (`sigmaos-rolling`, `sigmaos-debian-rolling`) — kept deliberately;
   they are the fleet's only downloadable ISO artifacts and deleting
   them would conflict with the ready-to-use goal.
+
+## dpkg-maintscript-helper parity + fleet audit (2026-12-21)
+
+- **SigmaOS-dpkg-maintscript-helper differential-verified** vs
+  `dpkg-maintscript-helper` 1.22.6: built a two-sided harness
+  (real script vs Rust port, same `DPKG_ROOT` fixture trees, fake
+  `dpkg-query` PATH shim, real `dpkg --compare-versions`) — **103/103
+  scenarios byte-identical** across stdout/stderr/exit/fs-tree,
+  covering all four commands, maintainer-script phases, version
+  gating, ownership checks, symlink/dir transitions, and
+  `DPKG_COLORS`/`DPKG_DEBUG`/`DPKG_DATADIR`/`DPKG_ROOT` edges.
+  Confirms the earlier recorded 124/124 port-session evidence;
+  docs now read "124/124 + re-verified 103/103". Removed from the
+  `REMAINING_WORK.md` P1 queue (19 verified dpkg components).
+- **Fleet audit**: org holds 3,284 repos — 1,948 `SigmaOS-*`
+  (all checked out locally), `Sigma`/`SigmaOauth`/`SigmaOCaml`,
+  5 archived `SigmaOps-*` placeholders, and ~1,323 public
+  upstream-source forks (0 private, 0 archived — pristine
+  reference sources, intentionally unmodified).
+- **SigmaOauth + SigmaOCaml unarchived** (were read-only stubs) and
+  brought to fleet doc standards: README/AGENTS/STATUS/CHANGELOG/
+  LICENSE/wiki-Home, honestly marked Scaffold pending real
+  implementation.
+- Secret audit earlier this session: only false positives
+  (scanner regexes, throwaway test keys) — no real credentials.
+- Dependabot: pager fully merged (0 open PRs); openpgpkey#7 and
+  plugin-registry#24 conflicts resolved by hand (lockfile merges),
+  CI pending.
