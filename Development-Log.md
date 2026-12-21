@@ -629,3 +629,27 @@
   untouched.
 - Fleet audit after both sweeps + parallel agent's Cargo.toml
   description pass: **0 dirty worktrees, 0 unpushed commits**.
+
+## Dependabot PR consolidation + secret audit (2026-12-21)
+
+- Manually rebased and force-pushed stale dependabot branches onto
+  current `main` for SigmaOS-pager#10/#11/#14, SigmaOS-openpgpkey#6,
+  SigmaOS-plugin-registry#20 — all merged after CI went green.
+- Resolved lockfile conflicts by hand: SigmaOS-openpgpkey#7
+  (package.json kept main's new `description` field + wrangler
+  4.176.0) and SigmaOS-plugin-registry#24 (Gemfile.lock: applied only
+  the aws-sdk-s3 1.247.0 / aws-sdk-core 3.276.0 / kms 1.147.0 /
+  partitions 1.1320.0 bumps onto main's lockfile, preserving newer
+  reline/rexml pins). Both pushed, awaiting CI.
+- SigmaOS-pager now has **0 open PRs**; fleet-wide open dependabot PRs
+  reduced to the two lockfile cases plus SigmaOS-pkgs#4 (owner's
+  PGP-keys PR — CI blocked by 24h kernel-build timeouts affecting
+  main too; left open intentionally).
+- Secret-pattern audit across all ~1,954 worktrees (private keys,
+  ghp_/github_pat_/AKIA/xox*/sk- tokens): only false positives —
+  scanner regexes, test fixtures with throwaway keys, doc examples.
+  No real credentials found.
+- Git tags/releases: only SigmaOS-ISO carries tags
+  (`sigmaos-rolling`, `sigmaos-debian-rolling`) — kept deliberately;
+  they are the fleet's only downloadable ISO artifacts and deleting
+  them would conflict with the ready-to-use goal.
