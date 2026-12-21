@@ -208,7 +208,105 @@ def build_cmds(has_cargo, scripts):
     return "(no build recipe detected — see AGENTS.md)"
 
 
-def render(repo_name, manifest, ev, usage=""):
+def cargo_bin_names(repo):
+    """Real binary target names declared in Cargo.toml."""
+    manifest = read_toml(os.path.join(repo, "Cargo.toml"))
+    names = []
+    bins = manifest.get("bin")
+    if isinstance(bins, list):
+        for b in bins:
+            if isinstance(b, dict) and b.get("name"):
+                names.append(str(b["name"]))
+    if not names:
+        pkg = manifest.get("package")
+        if isinstance(pkg, dict) and pkg.get("name"):
+            names.append(str(pkg["name"]))
+    return names
+
+
+# Maturity values that carry no actionable information — never shown
+# as the "next milestone"; the status-derived guidance replaces them.
+NON_ACTIONABLE_MILESTONES = {
+    "", "maintained", "done", "n/a", "na", "stable", "complete",
+    "completed", "production", "ready",
+}
+
+
+def next_steps(status, milestone):
+    """Concrete 'what to do next' guidance for agents/contributors,
+    derived from declared maturity — Debian/Mint-style: say what
+    works, then what remains."""
+    s = (status or "").strip().lower()
+    actionable = milestone and milestone.strip().lower() not in NON_ACTIONABLE_MILESTONES
+    steps = []
+    if actionable:
+        steps.append(f"Declared next milestone: {milestone.strip()}")
+    if any(k in s for k in ("stub", "scaffold", "planned", "design")):
+        steps.append(
+            "Implement the declared `[contract] provides` surface with "
+            "real, tested code — no placeholders (see AGENTS.md)."
+        )
+    elif any(k in s for k in ("implement", "beta", "alpha", "partial", "wip")):
+        steps.append(
+            "Harden edge cases, extend differential tests against the "
+            "reference behavior, and wire the component into the ISO "
+            "image / dependent suites."
+        )
+    elif any(k in s for k in ("stable", "maintained", "production", "release")):
+        steps.append(
+            "Regression-watch: keep parity audits green, respond to "
+            "fleet issues, and document behavior changes in `wiki/`."
+        )
+    else:
+        steps.append(
+            "Verify declared maturity against `cargo test` evidence in "
+            "STATUS.md; close any gap before claiming a higher tier."
+        )
+    steps.append(
+        "Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current "
+        "state + fleet connections), `COMPONENT.toml` (contract), "
+        "`wiki/` (full docs)."
+    )
+    return steps
+
+
+def quick_start(repo, ev, usage):
+    """'Ready to use' section — real commands derived from repo state:
+    source build/run, cargo install, .deb build+install, or direct
+    shell-tool invocation."""
+    loc, nfiles, has_cargo, scripts, has_tests, has_deb = ev
+    blocks = []
+    if has_cargo:
+        bins = cargo_bin_names(repo)
+        run_args = " --help" if usage else ""
+        lines = ["cargo build --release"]
+        if len(bins) == 1:
+            lines.append(f"cargo run --release --{run_args}")
+            lines.append("# or install: cargo install --path .")
+        elif bins:
+            lines.append(f"cargo run --release -p <member> --{run_args}")
+            lines.append("# binaries: " + ", ".join(f"`{b}`" for b in bins[:6]))
+            lines.append("# or install: cargo install --path .")
+        else:
+            lines.append(f"cargo run --release --{run_args}")
+        blocks.append("```sh\n" + "\n".join(lines) + "\n```")
+    if scripts:
+        first = scripts[0]
+        lines = [f"./{first} --help"]
+        if usage and "dry-run" in usage.lower():
+            lines.append(f"./{first} --dry-run   # safe preview where supported")
+        blocks.append("```sh\n" + "\n".join(lines) + "\n```")
+    if has_deb:
+        blocks.append(
+            "```sh\nscripts/build-deb.sh        # emits ./<pkg>_<ver>_*.deb\n"
+            "sudo apt install ./*.deb      # Debian-track install\n```"
+        )
+    if not blocks:
+        return ""
+    return "## Quick start\n\n" + "\n\n".join(blocks) + "\n"
+
+
+def render(repo_name, manifest, ev, usage="", repo=""):
     comp = manifest.get("component", {})
     if not isinstance(comp, dict):
         comp = {}
@@ -274,10 +372,16 @@ def render(repo_name, manifest, ev, usage=""):
     if usage:
         usage_lines = usage.splitlines()[:30]
         md += ["## CLI", "", "```", *usage_lines, "```", ""]
-    if milestone:
-        md += ["## Next milestone", "", milestone, ""]
+    if milestone and milestone.strip().lower() not in NON_ACTIONABLE_MILESTONES:
+        md += ["## Next milestone", "", milestone.strip(), ""]
     if test_ev:
         md += ["## Test evidence", "", test_ev, ""]
+    qs = quick_start(repo, ev, usage) if repo else ""
+    if qs:
+        md += [qs]
+    md += ["## What's next", ""]
+    md += [f"- {s}" for s in next_steps(status, milestone)]
+    md.append("")
     md += [
         "## Build & Test",
         "",
@@ -349,7 +453,7 @@ def main():
             cur = ""
         ev = impl_evidence(repo)
         usage = extract_usage(repo) or extract_bash_usage(repo)
-        new = render(d, manifest, ev, usage)
+        new = render(d, manifest, ev, usage, repo)
         if cur == new:
             skipped_clean += 1
             continue
