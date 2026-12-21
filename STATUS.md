@@ -65,3 +65,16 @@ produced by `scripts/generate_agent_status.py` (`make agent-status`) and
 `scripts/generate_readme.py` (`make readme-gen`, `--dry-run` first).
 Regenerate rather than hand-editing generated files; keep `COMPONENT.toml`
 truthful since both generators derive content from it.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Next milestone:** Component fleet completion and bootable image verification
+- **Test evidence:** Registry validation and hub health checks pass
+- Declared next milestone: Component fleet completion and bootable image verification
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
