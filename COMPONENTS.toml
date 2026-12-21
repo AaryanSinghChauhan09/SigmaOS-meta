@@ -151,7 +151,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-display-manager"
-description = "SigmaOS-display-manager — Desktop/UI component for SigmaOS, inspired by Debian gdm3."
+description = "Display manager & login greeter launcher"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-display-manager"
 engine = "greeter"
 category = "Desktop/UI"
@@ -1115,7 +1115,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-theme-registry"
-description = "SigmaOS-theme-registry — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks."
+description = "Theme registry & index"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry"
 engine = "theme_marketplace"
 category = "Desktop/UI"
@@ -1364,7 +1364,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-audio-tuner"
-description = "SigmaOS-audio-tuner — System Services component for SigmaOS, inspired by Debian gtune."
+description = "Audio tuning utilities for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audio-tuner"
 engine = "audio_tuner"
 category = "System Services"
@@ -2513,7 +2513,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-package-manager"
-description = "SigmaOS-package-manager — Package Management component for SigmaOS, inspired by Debian gnome-software."
+description = "Package backend API with pacman and Debian-compatible APT adapters and a transaction engine."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager"
 engine = "sources_manager"
 category = "Package Management"
@@ -14841,7 +14841,7 @@ note = "Declared component; repository not yet published to GitHub."
 [[component]]
 name = "SigmaOS-dpkg"
 inspirations = "Debian dpkg"
-description = "SigmaOS-dpkg — Package Management component for SigmaOS, inspired by Debian dpkg."
+description = "`dpkg`-compatible Debian package manager core for SigmaOS — `.deb` ar/tar handling, package database, and maintainer-script plumbing"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg"
 engine = "package_manager"
 category = "Package Management"
@@ -28016,7 +28016,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-login"
-description = "SigmaOS-login — User Management component for SigmaOS, inspired by Debian login."
+description = "Login/session component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-login"
 engine = "user_management"
 category = "User Management"
