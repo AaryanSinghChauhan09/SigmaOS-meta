@@ -485,3 +485,33 @@
   had a differential parity audit yet; status says so explicitly.
 - Also committed two stranded README "Quick start / What's next"
   improvements in `SigmaOS-dpkg-buildapi` and `SigmaOS-dpkg-buildtree`.
+
+## Fleet-wide agent-docs sweep: SKILL.md status + generated snapshots
+
+- Eliminated every `Not recorded` stub in the per-repo
+  `.agents/skills/*-maintenance/SKILL.md` "Current Status" section —
+  **1,954 repos** now carry truthful Working State / Maturity /
+  Test Evidence / Next Milestone / CI Workflows / Git State / Tier,
+  sourced from each repo's own `STATUS.md`, `COMPONENT.toml`, and live
+  git state (never invented).
+- Earlier pass covered dpkg (32, with real differential-parity counts),
+  apt (26), meta, and the boot/ISO/live/pacman families (25) with
+  hand-verified values; the remaining ~1,860 were filled by a
+  STATUS.md-driven script (`/tmp/fill_skills.py` pattern, values copied
+  verbatim from each repo's inspection snapshot).
+- Fixed `scripts/generate_agent_status.py`: `impl_evidence` only
+  scanned `src/` (SigmaOS-ISO reported "2 files ~78 LOC" while the real
+  payload lives in `installer/` + `scripts/`), and descriptions under
+  `[component.metadata]` were missed. Now walks the repo (skipping
+  `.git`/`target`/`out`/`pkgs_archive`), counts shell scripts
+  separately, and reads `metadata.description`. Regenerated all
+  1,954 `AI-AGENT-STATUS.md` files — e.g. ISO now correctly reports
+  "14 source file(s) ~5019 LOC + 27 shell script(s) ~4358 LOC".
+- Ran `scripts/generate_readme.py` fleet-wide: 73 thin READMEs
+  rewritten with Quick start / What's next sections; 466 rich and
+  1,415 current READMEs preserved.
+- Found and filled 5 repos with duplicate/misnamed skill dirs
+  (`sigmaos-timer`/`sigmaos-timer2` swapped names, `.nvim`/`Node.js`
+  casing variants) — the correctly-named skill in each is now filled.
+- Final audit: **0 dirty worktrees, 0 unpushed commits across all
+  1,954 repos**; `make verify` in the connector passes 31/31.
