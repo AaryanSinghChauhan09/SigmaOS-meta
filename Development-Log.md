@@ -532,3 +532,26 @@
   category-derived). Registry updated to match.
 - Regenerated both wikis (`sigmaos-wiki-staging` + `SigmaOS.wiki`)
   after each registry change — 4,349 component pages stay in sync.
+
+## skills/ mirror sync + STATUS.md stub elimination (2026-12-21)
+
+- Discovered a second tracked skill tree: every repo carries both
+  `.agents/skills/<name>-maintenance/SKILL.md` (filled in the earlier
+  sweep) and a generated mirror at `skills/<name>-maintenance/SKILL.md`
+  that still had `Not recorded` stubs in Current Status + Tier.
+- Verified the mirror diffs were confined to the status block, then
+  synced all **1,760** stale mirrors from the canonical `.agents/`
+  copies (198 already identical; 3 SigmaOS-herdr custom skills have no
+  mirror counterpart by convention).
+- New `scripts/fix_status_stubs.py`: replaces the last two stub
+  patterns in fleet STATUS.md files —
+  `Next Milestone: Not recorded in COMPONENT.toml` (663 repos) and
+  `Test Evidence: Not recorded in COMPONENT.toml` (486 repos) — with
+  `[maturity]` registry values, falling back to observable repo facts
+  (test-file counts, inline `#[test]` detection, shell test scripts)
+  or a pointer to the `## What's next` block. 662 repos updated.
+- Final audit: **0 `Not recorded` stubs** across all STATUS.md,
+  `skills/`, and `.agents/skills/` files; **0 dirty worktrees, 0
+  unpushed commits** across the fleet after a 4-worker commit/push
+  sweep (~1,850 repos) plus a serial push-retry pass for transient
+  failures.
