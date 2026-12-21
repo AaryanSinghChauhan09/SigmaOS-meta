@@ -29,7 +29,7 @@ overlay repositories on both tracks.
 | Repository | Responsibility |
 |---|---|
 | [`SigmaOS`](https://github.com/AaryanSinghChauhan09/SigmaOS) | Component registry, fleet coordination, templates, and project documentation index. |
-| [`SigmaOS-ISO`](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) | Archiso profile + Debian live-build profile (`iso/debian-live/`), live ISO builds, installer payload + d-i preseed, QEMU/firmware boot tests, and rolling ISO releases. |
+| [`SigmaOS-ISO`](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) | Archiso profile + Debian live-build profile (`SigmaOS-ISO/iso/debian-live/`), live ISO builds, installer payload + d-i preseed, QEMU/firmware boot tests, and rolling ISO releases. |
 | [`SigmaOS-repo`](https://github.com/AaryanSinghChauhan09/SigmaOS-repo) | Signed `repo.sigmaos` pacman overlay, PKGBUILDs, repository database, and release signing pipeline. |
 | [`SigmaOS-pkgs-deb`](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb) | Debian-edition overlay: reprepro `trixie-sigmaos`/`-security` suites, metapackages, GPG-signed `InRelease`. |
 | `SigmaOS-*` components | Modular Rust/shell components registered in `COMPONENTS.toml`. |
