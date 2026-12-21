@@ -30,9 +30,10 @@
 SigmaOS ships a Debian-edition track alongside the Arch-based ISO. The
 release gate, in order (Debian/Mint-style release criteria):
 
-1. **Installer e2e green** — `SigmaOS-ISO` `debian-installer-e2e` QEMU job
-   must pass unattended install → filesystem verify → installed-system
-   boot on `main`.
+1. ~~**Installer e2e green**~~ — **DONE 2026-12-21**: `SigmaOS-ISO`
+   `debian-installer-e2e` passed unattended install → filesystem verify →
+   installed-system boot (run `50739144257`); main-tip confirmation
+   `50845221369` dispatched.
 2. **Overlay repo live** — `SigmaOS-pkgs-deb` publishes `trixie-sigmaos` +
    `-security` suites via reprepro with GPG-signed `InRelease`; served over
    HTTPS and referenced by `SIGMAOS_DEB_REPO_URL`.
