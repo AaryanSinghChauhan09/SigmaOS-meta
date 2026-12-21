@@ -120,10 +120,15 @@ def is_stub(text):
     lines = [l for l in text.splitlines() if l.strip()]
     if len(lines) >= STUB_MAX_LINES:
         return False
-    # Thin docs that only carry "## See Also"-style sections are still
-    # stubs — require at least one substantive section to count as rich.
-    if re.search(r"^##\s+(Build|CLI|Usage|Commands|Install|Model|Pipeline|Features|Overview)\b",
-                 text, re.M | re.I):
+    # Thin docs that only carry boilerplate sections (Build & Test,
+    # License, See Also) are still stubs — require a substantive
+    # content section to count as rich.
+    if re.search(
+        r"^##\s+(?!Build\b|License\b|See Also\b|Agent notes\b|Contributing\b)"
+        r"\S",
+        text,
+        re.M | re.I,
+    ):
         return False
     return True
 
