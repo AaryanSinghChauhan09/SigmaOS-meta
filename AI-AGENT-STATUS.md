@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 403 source file(s), ~103406 LOC + 170 shell script(s), ~21023 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** docs(devlog): maintenance-skill status sweep across dpkg+apt families (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** fix(generate_readme): treat generated sections as boilerplate in is_thin_template (2026-12-21)
+- **Working tree:** clean
 
 ## Connection status
 
