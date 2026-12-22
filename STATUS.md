@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  component_registry  fleet_hub
+- Provides:  `component_registry`, `fleet_hub`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
