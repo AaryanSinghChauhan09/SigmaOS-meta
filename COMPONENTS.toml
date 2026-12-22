@@ -15305,7 +15305,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-emacs-3d-ambition-theme-directory"
-description = "Emacs 3D ambition theme directory"
+description = "Emacs 3D ambition theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-ambition-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15318,7 +15318,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-analysis-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D analysis learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-analysis-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15331,7 +15331,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-antarctic-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D antarctic learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-antarctic-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15344,7 +15344,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-anticyclone-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D anticyclone learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-anticyclone-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15357,7 +15357,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-architectural-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D architectural simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-architectural-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15370,7 +15370,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-architecture-theme-directory"
-description = "Emacs 3D architecture theme directory"
+description = "Emacs 3D architecture theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-architecture-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15383,7 +15383,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-archive-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D archive learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-archive-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15396,7 +15396,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-arctic-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D arctic learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-arctic-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15409,7 +15409,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-arena-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D arena learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-arena-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15422,7 +15422,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-aspiration-theme-directory"
-description = "Emacs 3D aspiration theme directory"
+description = "Emacs 3D aspiration theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-aspiration-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15500,7 +15500,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-courage-theme-directory"
-description = "Emacs 3D courage theme directory"
+description = "Emacs 3D courage theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-courage-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15513,7 +15513,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-creativity-theme-directory"
-description = "Emacs 3D creativity theme directory"
+description = "Emacs 3D creativity theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-creativity-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15526,7 +15526,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-crowd-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D crowd simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-crowd-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15539,7 +15539,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-culling-theme-directory"
-description = "Emacs 3D culling theme directory"
+description = "Emacs 3D culling theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-culling-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15552,7 +15552,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-culture-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D culture learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-culture-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15565,7 +15565,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-custom-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D custom learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-custom-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15578,7 +15578,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-cyclone-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D cyclone learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-cyclone-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15591,7 +15591,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-deep-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D deep learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-deep-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15604,7 +15604,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-demographics-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D demographics learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-demographics-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15617,7 +15617,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-depth-buffer-theme-directory"
-description = "Emacs 3D depth buffer theme directory"
+description = "Emacs 3D depth buffer theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-depth-buffer-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15825,7 +15825,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-frustum-theme-directory"
-description = "Emacs 3D frustum theme directory"
+description = "Emacs 3D frustum theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-frustum-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15838,7 +15838,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-fur-simulation-theme-directory"
-description = "Emacs 3D fur simulation theme directory"
+description = "Emacs 3D fur simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-fur-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15851,7 +15851,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-fynbos-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D fynbos learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-fynbos-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15864,7 +15864,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-gallery-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D gallery learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-gallery-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15877,7 +15877,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-garden-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D garden learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-garden-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15890,7 +15890,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-garrigue-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D garrigue learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-garrigue-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15903,7 +15903,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-geometry-shader-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D geometry shader theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-geometry-shader-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15916,7 +15916,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-goal-theme-directory"
-description = "Emacs 3D goal theme directory"
+description = "Emacs 3D goal theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-goal-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15929,7 +15929,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-governance-theme-directory"
-description = "Emacs 3D governance theme directory"
+description = "Emacs 3D governance theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-governance-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15942,7 +15942,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-grass-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D grass simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-grass-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15955,7 +15955,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-innovation-theme-directory"
-description = "Emacs 3D innovation theme directory"
+description = "Emacs 3D innovation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-innovation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15968,7 +15968,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-inspection-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D inspection learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-inspection-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15981,7 +15981,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-inspection-theme-directory"
-description = "Emacs 3D inspection theme directory"
+description = "Emacs 3D inspection theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-inspection-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -15994,7 +15994,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-inspiration-theme-directory"
-description = "Emacs 3D inspiration theme directory"
+description = "Emacs 3D inspiration theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-inspiration-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16007,7 +16007,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-instancing-theme-directory"
-description = "Emacs 3D instancing theme directory"
+description = "Emacs 3D instancing theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-instancing-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16020,7 +16020,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-intent-theme-directory"
-description = "Emacs 3D intent theme directory"
+description = "Emacs 3D intent theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-intent-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16033,7 +16033,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-introspection-theme-directory"
-description = "Emacs 3D introspection theme directory"
+description = "Emacs 3D introspection theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-introspection-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16046,7 +16046,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-invention-theme-directory"
-description = "Emacs 3D invention theme directory"
+description = "Emacs 3D invention theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-invention-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16059,7 +16059,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-investigation-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D investigation learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-investigation-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16072,7 +16072,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-journey-theme-directory"
-description = "Emacs 3D journey theme directory"
+description = "Emacs 3D journey theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-journey-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16085,7 +16085,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-neural-network-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D neural network simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-neural-network-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16098,7 +16098,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-northeast-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D northeast learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-northeast-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16111,7 +16111,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-northerly-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D northerly learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-northerly-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16124,7 +16124,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-northwest-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D northwest learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-northwest-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16137,7 +16137,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-objective-theme-directory"
-description = "Emacs 3D objective theme directory"
+description = "Emacs 3D objective theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-objective-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16150,7 +16150,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-occasion-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D occasion learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-occasion-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16163,7 +16163,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-ocean-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D ocean simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-ocean-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16176,7 +16176,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-opera-house-learning-simulation-theme-directory"
-description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
+description = "Emacs 3D opera house learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-opera-house-learning-simulation-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16189,7 +16189,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-3d-operations-theme-directory"
-description = "Emacs 3D operations theme directory"
+description = "Emacs 3D operations theme directory — asset-registry scaffold; theme content implementation pending"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-operations-theme-directory"
 engine = "text_editor"
 category = "Text Editors"
