@@ -95,9 +95,9 @@ def main():
     dirs = sorted(
         d
         for d in os.listdir(root)
-        if d.startswith("SigmaOS-")
-        and os.path.isdir(os.path.join(root, d))
+        if os.path.isdir(os.path.join(root, d))
         and os.path.exists(os.path.join(root, d, ".git"))
+        and os.path.exists(os.path.join(root, d, "COMPONENT.toml"))
     )
     if args.only:
         want = set(args.only)
