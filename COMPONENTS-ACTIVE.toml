@@ -259,7 +259,7 @@ language = "rust"
 inspirations = "Debian menu"
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["sigmaos-menu"]
 
 [[component]]
 name = "SigmaOS-hardware"
@@ -2058,7 +2058,7 @@ category = "networking"
 language = "bash"
 inspirations = "Debian ncat"
 visibility = "public"
-depends_on = ["ncat"]
+depends_on = []
 provides = ["sigmaos-ncat"]
 
 [[component]]
@@ -2070,7 +2070,7 @@ category = "networking"
 language = "bash"
 inspirations = "Debian mosh"
 visibility = "public"
-depends_on = ["mosh"]
+depends_on = []
 provides = ["sigmaos-mosh"]
 
 [[component]]
@@ -2650,7 +2650,7 @@ language = "rust"
 inspirations = ["pkgconf (freedesktop), Debian pkg-config"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["pkg-config", "sigmaos-pkg-config"]
 
 [[component]]
 name = "SigmaOS-tree"
@@ -2662,7 +2662,7 @@ language = "rust"
 inspirations = ["tree (Debian)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["tree", "sigmaos-tree"]
 
 [[component]]
 name = "SigmaOS-cpio"
@@ -2686,7 +2686,7 @@ language = "rust"
 inspirations = ["grep-dctrl (dctrl-tools / Debian dctrl-tools)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["grep-dctrl", "sigmaos-grep-dctrl"]
 
 [[component]]
 name = "SigmaOS-memtester"
@@ -2698,7 +2698,7 @@ language = "rust"
 inspirations = ["memtester (Debian)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["memtester", "sigmaos-memtester"]
 
 [[component]]
 name = "SigmaOS-dpkg-buildflags"
@@ -2723,7 +2723,7 @@ language = "rust"
 inspirations = ["dpkg-repack (Debian)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["dpkg-repack", "sigmaos-dpkg-repack"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-buildtree"
@@ -2748,7 +2748,7 @@ language = "rust"
 inspirations = ["pwgen (Debian pwgen)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["pwgen", "sigmaos-pwgen"]
 
 [[component]]
 name = "SigmaOS-finger"
@@ -2760,7 +2760,7 @@ language = "rust"
 inspirations = ["finger (Debian finger)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["finger", "sigmaos-finger"]
 
 [[component]]
 name = "SigmaOS-eject"
@@ -2772,7 +2772,7 @@ language = "rust"
 inspirations = ["eject (Debian eject)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["eject", "sigmaos-eject"]
 
 [[component]]
 name = "SigmaOS-rpm2cpio"
@@ -2784,7 +2784,7 @@ language = "rust"
 inspirations = ["rpm2cpio (rpm)", "cpio (Debian cpio)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["rpm2cpio", "sigmaos-rpm2cpio"]
 
 [[component]]
 name = "SigmaOS-ed"
@@ -2796,7 +2796,7 @@ language = "rust"
 inspirations = ["ed (Debian ed)", "GNU ed"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["ed", "sigmaos-ed"]
 
 [[component]]
 name = "SigmaOS-logsave"
@@ -2808,7 +2808,7 @@ language = "rust"
 inspirations = ["logsave (e2fsprogs)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["logsave", "sigmaos-logsave"]
 
 [[component]]
 name = "SigmaOS-unzip"
@@ -2820,7 +2820,7 @@ language = "rust"
 inspirations = ["unzip (Debian unzip)", "Info-ZIP"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["unzip", "sigmaos-unzip"]
 
 [[component]]
 name = "SigmaOS-zip"
@@ -2832,7 +2832,7 @@ language = "rust"
 inspirations = ["zip (Debian zip)", "Info-ZIP"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["zip", "sigmaos-zip"]
 
 [[component]]
 name = "SigmaOS-time"
@@ -2844,7 +2844,7 @@ language = "rust"
 inspirations = ["GNU time", "Debian time"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["time", "sigmaos-time"]
 
 [[component]]
 name = "SigmaOS-usbutils"
@@ -2856,7 +2856,7 @@ language = "rust"
 inspirations = ["usbutils (Debian usbutils)", "lsusb"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["lsusb", "sigmaos-usbutils"]
 
 [[component]]
 name = "SigmaOS-shared-mime-info"
@@ -2868,7 +2868,7 @@ language = "rust"
 inspirations = ["shared-mime-info (freedesktop)", "xdg-utils"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["update-mime-database", "sigmaos-shared-mime-info"]
 
 [[component]]
 name = "SigmaOS-m4"
@@ -2880,7 +2880,7 @@ language = "rust"
 inspirations = ["GNU m4", "m4 (Debian m4)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["m4", "sigmaos-m4"]
 
 [[component]]
 name = "SigmaOS-dosfstools"
@@ -2892,7 +2892,7 @@ language = "rust"
 inspirations = ["dosfstools (Debian dosfstools)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["mkfs.fat", "dosfstools", "sigmaos-dosfstools"]
 
 [[component]]
 name = "SigmaOS-mk-build-deps"
@@ -2943,7 +2943,7 @@ language = "rust"
 inspirations = ["util-linux (Debian util-linux)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["lsblk", "sigmaos-lsblk"]
 
 [[component]]
 name = "SigmaOS-lspci"
@@ -2955,7 +2955,7 @@ language = "rust"
 inspirations = ["pciutils (Debian pciutils)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["lspci", "sigmaos-lspci"]
 
 [[component]]
 name = "SigmaOS-lscpu"
@@ -2967,7 +2967,7 @@ language = "rust"
 inspirations = ["util-linux (Debian util-linux)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["lscpu", "sigmaos-lscpu"]
 
 [[component]]
 name = "SigmaOS-blkid"
@@ -2979,7 +2979,7 @@ language = "rust"
 inspirations = ["util-linux (Debian util-linux)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["blkid", "sigmaos-blkid"]
 
 [[component]]
 name = "SigmaOS-checkinstall"
@@ -3017,7 +3017,7 @@ language = "rust"
 inspirations = ["util-linux (Debian util-linux)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["findmnt", "sigmaos-findmnt"]
 
 [[component]]
 name = "SigmaOS-sensors"
@@ -3029,7 +3029,7 @@ language = "rust"
 inspirations = ["lm-sensors (Debian lm-sensors)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["sensors", "sigmaos-sensors"]
 
 [[component]]
 name = "SigmaOS-sfdisk"
@@ -3041,7 +3041,7 @@ language = "rust"
 inspirations = ["util-linux (Debian util-linux)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["sfdisk", "sigmaos-sfdisk"]
 
 [[component]]
 name = "SigmaOS-quilt"
@@ -3340,7 +3340,7 @@ language = "rust"
 inspirations = ["tac (GNU coreutils / Debian coreutils)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["tac", "sigmaos-tac"]
 
 [[component]]
 name = "SigmaOS-nl"
@@ -3352,7 +3352,7 @@ language = "rust"
 inspirations = ["nl (GNU coreutils / Debian coreutils)"]
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["nl", "sigmaos-nl"]
 
 [[component]]
 name = "SigmaOS-printf"
