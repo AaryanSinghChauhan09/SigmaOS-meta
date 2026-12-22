@@ -6,7 +6,7 @@ Central sovereign operating system umbrella repository linking all ecosystem com
 
 SigmaOS-meta is a SigmaOS component. **Language:** rust · **Tier:** 0 · **Stability:** stable
 
-**Provides:** `component_registry` `fleet_hub`
+**Provides:** `component_registry`, `fleet_hub`
 
 **Depends on:** (none)
 
