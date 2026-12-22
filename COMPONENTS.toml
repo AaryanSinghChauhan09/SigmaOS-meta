@@ -1238,7 +1238,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-plugin-registry"
-description = "Plugin registry & manifest index"
+description = "Plugin registry — hosted plugin catalog and metadata service (scaffold; implementation pending)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-registry"
 engine = "plugin_registry"
 category = "Utilities"
@@ -11633,7 +11633,7 @@ note = "Declared component; repository not yet published to GitHub."
 [[component]]
 name = "SigmaOS-app-center"
 note = "Consolidated into SigmaOS-app-store2 (suite 14; repo archived)."
-description = "SigmaOS Curated Application Discovery & Store GUI"
+description = "Consolidated into SigmaOS-app-store2 — curated application discovery & store GUI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-app-center"
 engine = "app_store"
 category = "Applications"
@@ -29739,7 +29739,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-video-codec-libraries"
-description = "Codec registry — fourcc/RFC6381/ffmpeg tags, stream probing"
+description = "Video codec libraries — backend-dispatch library for SigmaOS codec components"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-video-codec-libraries"
 engine = "multimedia"
 category = "Multimedia"
@@ -29859,7 +29859,7 @@ provides = ["sigmaos-mdns"]
 
 [[component]]
 name = "SigmaOS-dnssec-validation"
-description = "DNSSEC Validation"
+description = "real DNSSEC validation via `dig`/`delv`."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dnssec-validation"
 engine = "networking"
 category = "Networking"
@@ -29931,7 +29931,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-network-performance-monitoring"
-description = "Network Performance Monitoring"
+description = "real network metrics."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network-performance-monitoring"
 engine = "networking"
 category = "Networking"
@@ -29979,7 +29979,7 @@ provides = ["sigmaos-lustre"]
 
 [[component]]
 name = "SigmaOS-logical-volume-snapshotting"
-description = "Logical Volume Snapshotting"
+description = "LVM2 snapshot management."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logical-volume-snapshotting"
 engine = "filesystem"
 category = "Filesystem"
@@ -29991,7 +29991,7 @@ provides = ["sigmaos-logical-volume-snapshotting"]
 
 [[component]]
 name = "SigmaOS-thin-provisioning"
-description = "LVM thin-provisioning model — sparse chunk mapping, thin IDs"
+description = "Thin provisioning — backend-dispatch library for SigmaOS storage components"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-thin-provisioning"
 engine = "filesystem"
 category = "Filesystem"
@@ -30027,7 +30027,7 @@ provides = ["sigmaos-dm-verity"]
 
 [[component]]
 name = "SigmaOS-automatic-mount-management"
-description = "Automatic Mount Management"
+description = "block-device mount automation via `udisksctl` and `lsblk`."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-automatic-mount-management"
 engine = "filesystem"
 category = "Filesystem"
@@ -30039,7 +30039,7 @@ provides = ["sigmaos-automatic-mount-management"]
 
 [[component]]
 name = "SigmaOS-removable-media-management"
-description = "Removable media inventory — lsblk/udisksctl parsing"
+description = "removable media inventory."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-removable-media-management"
 engine = "filesystem"
 category = "Filesystem"
@@ -30063,7 +30063,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-build-isolation"
-description = "Build Isolation"
+description = "build sandboxing via bubblewrap."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-build-isolation"
 engine = "package_infra"
 category = "Package Infrastructure"
@@ -30075,7 +30075,7 @@ provides = ["sigmaos-build-isolation"]
 
 [[component]]
 name = "SigmaOS-repository-synchronization"
-description = "Repository Synchronization"
+description = "package-repository mirror sync."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repository-synchronization"
 engine = "package_infra"
 category = "Package Infrastructure"
@@ -30087,7 +30087,7 @@ provides = ["sigmaos-repository-synchronization"]
 
 [[component]]
 name = "SigmaOS-repository-signing"
-description = "Repository Signing"
+description = "APT repository metadata signing."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repository-signing"
 engine = "package_infra"
 category = "Package Infrastructure"
@@ -30099,7 +30099,7 @@ provides = ["sigmaos-repository-signing"]
 
 [[component]]
 name = "SigmaOS-dependency-conflict-resolver"
-description = "Dependency Conflict Resolver"
+description = "apt dependency analysis."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dependency-conflict-resolver"
 engine = "package_infra"
 category = "Package Infrastructure"
@@ -30111,7 +30111,7 @@ provides = ["sigmaos-dependency-conflict-resolver"]
 
 [[component]]
 name = "SigmaOS-dependency-version-solver"
-description = "Dependency Version Solver"
+description = "Dependency version solver — Debian version comparison and constraint solving"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dependency-version-solver"
 engine = "package_infra"
 category = "Package Infrastructure"
@@ -30123,7 +30123,7 @@ provides = ["sigmaos-dependency-version-solver"]
 
 [[component]]
 name = "SigmaOS-dependency-pinning"
-description = "Dependency Pinning"
+description = "apt preferences(5) pinning."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dependency-pinning"
 engine = "package_infra"
 category = "Package Infrastructure"
@@ -30183,7 +30183,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-distribution-release-engineering"
-description = "Distribution Release Engineering"
+description = "distro release metadata."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-release-engineering"
 engine = "package_infra"
 category = "Package Infrastructure"
@@ -30195,7 +30195,7 @@ provides = ["sigmaos-distribution-release-engineering"]
 
 [[component]]
 name = "SigmaOS-flatpak-sandbox-management"
-description = "Flatpak Sandbox Management"
+description = "sandbox inventory & audit."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-sandbox-management"
 engine = "deployment"
 category = "Deployment"
@@ -30207,7 +30207,7 @@ provides = ["sigmaos-flatpak-sandbox-management"]
 
 [[component]]
 name = "SigmaOS-flatpak-portals"
-description = "xdg-desktop-portal inventory (.portal DBusName/Interfaces) plus backend dispatch"
+description = "xdg-desktop-portal inventory."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-portals"
 engine = "deployment"
 category = "Deployment"
@@ -30231,7 +30231,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-flatpak-builder"
-description = "Flatpak Builder"
+description = "flatpak manifest parser & validator."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-builder"
 engine = "deployment"
 category = "Deployment"
@@ -30255,7 +30255,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-appstream-metadata"
-description = "AppStream Metadata"
+description = "AppStream metainfo validation and component metadata indexing"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-appstream-metadata"
 engine = "deployment"
 category = "Deployment"
@@ -30279,7 +30279,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-default-application-manager"
-description = "Default Application Manager"
+description = "MIME default-app registry."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-default-application-manager"
 engine = "deployment"
 category = "Deployment"
@@ -30291,7 +30291,7 @@ provides = ["sigmaos-default-application-manager"]
 
 [[component]]
 name = "SigmaOS-application-uninstallation"
-description = "Application Uninstallation"
+description = "real application removal."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-application-uninstallation"
 engine = "deployment"
 category = "Deployment"
@@ -30327,7 +30327,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-application-permission-management"
-description = "Application Permission Management"
+description = "Application permission management — Flatpak permission inspection and control"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-application-permission-management"
 engine = "deployment"
 category = "Deployment"
@@ -30339,7 +30339,7 @@ provides = ["sigmaos-application-permission-management"]
 
 [[component]]
 name = "SigmaOS-application-autostart-management"
-description = "Application Autostart Management"
+description = "XDG autostart control."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-application-autostart-management"
 engine = "deployment"
 category = "Deployment"
@@ -30351,7 +30351,7 @@ provides = ["sigmaos-application-autostart-management"]
 
 [[component]]
 name = "SigmaOS-application-crash-reporting"
-description = "Application Crash Reporting"
+description = "crash/coredump reporting via `coredumpctl` (systemd-coredump)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-application-crash-reporting"
 engine = "deployment"
 category = "Deployment"
@@ -30375,7 +30375,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-dmi-information"
-description = "DMI Information"
+description = "real DMI/SMBIOS reader via /sys/class/dmi/id."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dmi-information"
 engine = "hardware"
 category = "Hardware"
@@ -30447,7 +30447,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ambient-light-sensors"
-description = "Ambient Light Sensors"
+description = "real IIO ambient light sensor reader."
 note = "Consolidated into SigmaOS-lm-sensors"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ambient-light-sensors"
 engine = "hardware"
@@ -30460,7 +30460,7 @@ provides = ["sigmaos-ambient-light-sensors"]
 
 [[component]]
 name = "SigmaOS-laptop-platform-profiles"
-description = "Laptop Platform Profiles"
+description = "vendor platform-profile detection."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-laptop-platform-profiles"
 engine = "hardware"
 category = "Hardware"
@@ -30496,7 +30496,7 @@ provides = ["sigmaos-thermal-zones"]
 
 [[component]]
 name = "SigmaOS-extended-verification-module"
-description = "Extended Verification Module"
+description = "LSM/integrity inspection."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-extended-verification-module"
 engine = "security"
 category = "Security"
@@ -30556,7 +30556,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-system-certificate-store"
-description = "System Certificate Store"
+description = "TLS trust store inspection."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-certificate-store"
 engine = "security"
 category = "Security"
@@ -30604,7 +30604,7 @@ provides = ["sigmaos-kwallet"]
 
 [[component]]
 name = "SigmaOS-rootkit-detection"
-description = "chkrootkit/rkhunter-style integrity checks plus backend dispatch"
+description = "Rootkit detection — chkrootkit/rkhunter-style integrity checks"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rootkit-detection"
 engine = "security"
 category = "Security"
@@ -30688,7 +30688,7 @@ provides = ["sigmaos-moreutils"]
 
 [[component]]
 name = "SigmaOS-command-completion"
-description = "Command Completion"
+description = "shell completion generation and install."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-command-completion"
 engine = "system_utilities"
 category = "System Utilities"
@@ -30724,7 +30724,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-system-configuration-editor"
-description = "System Configuration Editor"
+description = "System configuration editor — structured config file editing"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-configuration-editor"
 engine = "system_utilities"
 category = "System Utilities"
@@ -30736,7 +30736,7 @@ provides = ["sigmaos-system-configuration-editor"]
 
 [[component]]
 name = "SigmaOS-configuration-backup"
-description = "Configuration Backup"
+description = "timestamped XDG config backups."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-backup"
 engine = "system_utilities"
 category = "System Utilities"
@@ -30784,7 +30784,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-prometheus-node-exporter"
-description = "Prometheus exposition parser + collector registry model"
+description = "Prometheus node_exporter metrics endpoint — backend-dispatch library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-prometheus-node-exporter"
 engine = "observability"
 category = "Observability"
@@ -30844,7 +30844,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-system-performance-profiling"
-description = "System Performance Profiling"
+description = "cumulative resource profiling."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-performance-profiling"
 engine = "observability"
 category = "Observability"
@@ -30856,7 +30856,7 @@ provides = ["sigmaos-system-performance-profiling"]
 
 [[component]]
 name = "SigmaOS-log-aggregation"
-description = "Log Aggregation"
+description = "journal log aggregation and analysis."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-log-aggregation"
 engine = "observability"
 category = "Observability"
@@ -30868,7 +30868,7 @@ provides = ["sigmaos-log-aggregation"]
 
 [[component]]
 name = "SigmaOS-metrics-collection"
-description = "Metrics collection manager model plus backend dispatch"
+description = "Metrics collection — backend-dispatch library for SigmaOS observability components"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-metrics-collection"
 engine = "observability"
 category = "Observability"
@@ -30880,7 +30880,7 @@ provides = ["sigmaos-metrics-collection"]
 
 [[component]]
 name = "SigmaOS-distributed-tracing"
-description = "Distributed Tracing"
+description = "trace context & span model."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-distributed-tracing"
 engine = "observability"
 category = "Observability"
@@ -30904,7 +30904,7 @@ provides = ["sigmaos-cups-filters"]
 
 [[component]]
 name = "SigmaOS-printer-discovery"
-description = "Printer Discovery"
+description = "real printer discovery backends."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printer-discovery"
 engine = "printing"
 category = "Printing"
@@ -30916,7 +30916,7 @@ provides = ["sigmaos-printer-discovery"]
 
 [[component]]
 name = "SigmaOS-printer-sharing"
-description = "CUPS model — cupsd.conf directives, printers.conf, PPD handling"
+description = "Printer sharing — backend-dispatch library for SigmaOS print components"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printer-sharing"
 engine = "printing"
 category = "Printing"
@@ -30928,7 +30928,7 @@ provides = ["sigmaos-printer-sharing"]
 
 [[component]]
 name = "SigmaOS-printer-queue-management"
-description = "Printer Queue Management"
+description = "CUPS print-queue administration."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printer-queue-management"
 engine = "printing"
 category = "Printing"
@@ -30952,7 +30952,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-scanner-backend"
-description = "Scanner Backend"
+description = "SANE scanner backend."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-scanner-backend"
 engine = "printing"
 category = "Printing"
@@ -30976,7 +30976,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-multifunction-printer-support"
-description = "Multifunction Printer Support"
+description = "real MFP detection."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-multifunction-printer-support"
 engine = "printing"
 category = "Printing"
@@ -30988,7 +30988,7 @@ provides = ["sigmaos-multifunction-printer-support"]
 
 [[component]]
 name = "SigmaOS-serial-port-management"
-description = "Serial Port Management"
+description = "UART/serial device inventory."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-serial-port-management"
 engine = "printing"
 category = "Printing"
@@ -31024,7 +31024,7 @@ provides = ["sigmaos-gnu-gettext"]
 
 [[component]]
 name = "SigmaOS-locale-generation"
-description = "Locale Generation"
+description = "real locale.gen management."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-locale-generation"
 engine = "localization"
 category = "Localization"
@@ -31036,7 +31036,7 @@ provides = ["sigmaos-locale-generation"]
 
 [[component]]
 name = "SigmaOS-keyboard-layout-management"
-description = "Keyboard Layout Management"
+description = "real keyboard layout backend."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-keyboard-layout-management"
 engine = "localization"
 category = "Localization"
@@ -31132,7 +31132,7 @@ provides = ["sigmantp"]
 
 [[component]]
 name = "SigmaOS-regional-format-management"
-description = "Locale & regional format audit plus backend dispatch"
+description = "locale & regional format audit."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-regional-format-management"
 engine = "localization"
 category = "Localization"
@@ -31156,7 +31156,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-emoji-font-support"
-description = "Emoji Font Support"
+description = "color emoji font detection."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emoji-font-support"
 engine = "localization"
 category = "Localization"
@@ -31216,7 +31216,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-keyboard-navigation"
-description = "Keyboard Navigation"
+description = "keyboard layout & navigation audit."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-keyboard-navigation"
 engine = "localization"
 category = "Localization"
@@ -31324,7 +31324,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-glx-vendor-libraries"
-description = "GLVND vendor/ICD inventory — egl_vendor.d/glx_vendor.d JSON manifests"
+description = "GLVND vendor/ICD inventory."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-glx-vendor-libraries"
 engine = "graphics"
 category = "Graphics"
@@ -31336,7 +31336,7 @@ provides = ["SigmaOS-glx-vendor-libraries", "sigmaos-glx-vendor-libraries"]
 
 [[component]]
 name = "SigmaOS-direct-rendering-infrastructure"
-description = "Direct Rendering Infrastructure"
+description = "DRM/KMS/GBM inventory."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-direct-rendering-infrastructure"
 engine = "graphics"
 category = "Graphics"
@@ -31480,7 +31480,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-hdr-display-support"
-description = "HDR Display Support"
+description = "display capability inspection."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hdr-display-support"
 engine = "graphics"
 category = "Graphics"
@@ -31492,7 +31492,7 @@ provides = ["sigmaos-hdr-display-support"]
 
 [[component]]
 name = "SigmaOS-display-hotplug"
-description = "Display Hotplug"
+description = "DRM connector enumeration and udev hotplug event parsing."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-display-hotplug"
 engine = "graphics"
 category = "Graphics"
@@ -31504,7 +31504,7 @@ provides = ["sigmaos-display-hotplug"]
 
 [[component]]
 name = "SigmaOS-gpu-performance-monitoring"
-description = "GPU Performance Monitoring"
+description = "NVIDIA GPU metrics via nvidia-smi."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gpu-performance-monitoring"
 engine = "graphics"
 category = "Graphics"
@@ -31612,7 +31612,7 @@ provides = ["sigmaos-elf-utilities"]
 
 [[component]]
 name = "SigmaOS-elf-symbol-management"
-description = "ELF Symbol Management"
+description = "ELF symbol table parser."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-elf-symbol-management"
 engine = "development"
 category = "Development"
@@ -31624,7 +31624,7 @@ provides = ["sigmaos-elf-symbol-management"]
 
 [[component]]
 name = "SigmaOS-debug-symbol-management"
-description = "Debug Symbol Management"
+description = "debug symbol inventory & lookup."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debug-symbol-management"
 engine = "development"
 category = "Development"
@@ -31636,7 +31636,7 @@ provides = ["sigmaos-debug-symbol-management"]
 
 [[component]]
 name = "SigmaOS-binary-stripping"
-description = "Binary Stripping"
+description = "real ELF stripping tool."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-binary-stripping"
 engine = "development"
 category = "Development"
@@ -31876,7 +31876,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-oci-distribution-specification"
-description = "OCI Distribution Spec model — registry HTTP API v2"
+description = "OCI distribution spec — backend-dispatch library for SigmaOS registry clients"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-oci-distribution-specification"
 engine = "virtualization"
 category = "Virtualization"
@@ -31984,7 +31984,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-incremental-backup"
-description = "Incremental Backup"
+description = "manifest-driven incremental snapshots."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-incremental-backup"
 engine = "backup"
 category = "Backup"
@@ -31996,7 +31996,7 @@ provides = ["sigmaos-incremental-backup"]
 
 [[component]]
 name = "SigmaOS-differential-backup"
-description = "Differential Backup"
+description = "full + differential snapshots."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-differential-backup"
 engine = "backup"
 category = "Backup"
@@ -32008,7 +32008,7 @@ provides = ["sigmaos-differential-backup"]
 
 [[component]]
 name = "SigmaOS-backup-deduplication"
-description = "Backup Deduplication"
+description = "Backup deduplication — content-defined chunking and duplicate elimination"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-backup-deduplication"
 engine = "backup"
 category = "Backup"
@@ -32020,7 +32020,7 @@ provides = ["sigmaos-backup-deduplication"]
 
 [[component]]
 name = "SigmaOS-camera-application"
-description = "Camera Application"
+description = "V4L2 camera backend."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-camera-application"
 engine = "desktop_applications"
 category = "Desktop Applications"
@@ -32044,7 +32044,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-maps-application"
-description = "Maps Application"
+description = "Maps application — geospatial data and location-services client"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-maps-application"
 engine = "desktop_applications"
 category = "Desktop Applications"
@@ -32092,7 +32092,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-backup-application"
-description = "Backup Application"
+description = "profile-driven backup/restore."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-backup-application"
 engine = "desktop_applications"
 category = "Desktop Applications"
@@ -32104,7 +32104,7 @@ provides = ["sigmaos-backup-application"]
 
 [[component]]
 name = "SigmaOS-accessibility-applications"
-description = "Accessibility Applications"
+description = "Accessibility applications — real assistive-technology launcher and settings"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-applications"
 engine = "desktop_applications"
 category = "Desktop Applications"
@@ -32224,7 +32224,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-distributed-storage"
-description = "Distributed Storage"
+description = "network filesystem inventory."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-distributed-storage"
 engine = "cloud"
 category = "Cloud"
@@ -32284,7 +32284,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-fleet-management"
-description = "Fleet Management"
+description = "component fleet inventory."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fleet-management"
 engine = "cloud"
 category = "Cloud"
@@ -32296,7 +32296,7 @@ provides = ["SigmaOS-fleet-management", "sigmaos-fleet-management"]
 
 [[component]]
 name = "SigmaOS-remote-software-deployment"
-description = "Ansible-style playbook/inventory model — plays, tasks, tags"
+description = "Remote software deployment — backend-dispatch library for SigmaOS fleet tools"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-remote-software-deployment"
 engine = "cloud"
 category = "Cloud"
@@ -32308,7 +32308,7 @@ provides = ["sigmaos-remote-software-deployment"]
 
 [[component]]
 name = "SigmaOS-automated-installation"
-description = "Unattended-install answer-file model plus backend dispatch"
+description = "Automated installation — unattended-install answer-file model plus preflight checks"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-automated-installation"
 engine = "cloud"
 category = "Cloud"
@@ -32344,7 +32344,7 @@ provides = ["sigmaos-subiquity"]
 
 [[component]]
 name = "SigmaOS-live-environment"
-description = "Live-boot environment detection (archiso cmdline/os-release) plus dispatch"
+description = "Live environment — archiso/live-boot environment detection"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-live-environment"
 engine = "installer"
 category = "Installer"
@@ -32356,7 +32356,7 @@ provides = ["sigmaos-live-environment"]
 
 [[component]]
 name = "SigmaOS-installation-wizard"
-description = "Installation Wizard"
+description = "installer preflight engine."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-installation-wizard"
 engine = "installer"
 category = "Installer"
@@ -32368,7 +32368,7 @@ provides = ["sigmaos-installation-wizard"]
 
 [[component]]
 name = "SigmaOS-bootloader-installation"
-description = "Bootloader Installation"
+description = "bootloader detection and install."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bootloader-installation"
 engine = "installer"
 category = "Installer"
@@ -32380,7 +32380,7 @@ provides = ["sigmaos-bootloader-installation"]
 
 [[component]]
 name = "SigmaOS-hostname-configuration"
-description = "Hostname Configuration"
+description = "real hostname management."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hostname-configuration"
 engine = "installer"
 category = "Installer"
@@ -32404,7 +32404,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-driver-installation"
-description = "Driver Installation"
+description = "kernel module & DKMS management."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-driver-installation"
 engine = "installer"
 category = "Installer"
@@ -32416,7 +32416,7 @@ provides = ["sigmaos-driver-installation"]
 
 [[component]]
 name = "SigmaOS-firmware-installation"
-description = "Firmware Installation"
+description = "fwupd/LVFS firmware management."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-firmware-installation"
 engine = "installer"
 category = "Installer"
@@ -32440,7 +32440,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-oem-installation-mode"
-description = "OEM Installation Mode"
+description = "OEM / factory-mode detection."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-oem-installation-mode"
 engine = "installer"
 category = "Installer"
@@ -32464,7 +32464,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-installation-logging"
-description = "Installation Logging"
+description = "installer log discovery & triage."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-installation-logging"
 engine = "installer"
 category = "Installer"
@@ -32476,7 +32476,7 @@ provides = ["sigmaos-installation-logging"]
 
 [[component]]
 name = "SigmaOS-installation-recovery"
-description = "Boot-entry inventory and recovery detection plus backend dispatch"
+description = "Installation recovery — boot-entry inventory and recovery detection"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-installation-recovery"
 engine = "installer"
 category = "Installer"
@@ -32488,7 +32488,7 @@ provides = ["sigmaos-installation-recovery"]
 
 [[component]]
 name = "SigmaOS-configuration-migration"
-description = "Configuration Migration"
+description = "config format migration planner."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-migration"
 engine = "installer"
 category = "Installer"
@@ -32524,7 +32524,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-legacy-application-support"
-description = "Legacy Application Support"
+description = "32-bit / multiarch compatibility layer audit, inspired by Debian multiarch and Linux IA32 emulation."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-legacy-application-support"
 engine = "compatibility"
 category = "Compatibility"
@@ -32536,7 +32536,7 @@ provides = ["SigmaOS-legacy-application-support", "sigmaos-legacy-application-su
 
 [[component]]
 name = "SigmaOS-declarative-operating-system-configuration"
-description = "Declarative Operating System Configuration"
+description = "desired-state engine."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-declarative-operating-system-configuration"
 engine = "declarative_config"
 category = "Declarative Config"
@@ -32548,7 +32548,7 @@ provides = ["sigmaos-declarative-operating-system-configuration"]
 
 [[component]]
 name = "SigmaOS-configuration-management-engine"
-description = "Configuration Management Engine"
+description = "layered config resolution."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-management-engine"
 engine = "declarative_config"
 category = "Declarative Config"
@@ -32560,7 +32560,7 @@ provides = ["sigmaos-configuration-management-engine"]
 
 [[component]]
 name = "SigmaOS-configuration-file-validation"
-description = "Configuration File Validation"
+description = "config syntax validator."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-file-validation"
 engine = "declarative_config"
 category = "Declarative Config"
@@ -32596,7 +32596,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-configuration-diff"
-description = "Configuration Diff"
+description = "real file and directory diffing."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-diff"
 engine = "declarative_config"
 category = "Declarative Config"
@@ -32608,7 +32608,7 @@ provides = ["sigmaos-configuration-diff"]
 
 [[component]]
 name = "SigmaOS-configuration-drift-detection"
-description = "Configuration Drift Detection"
+description = "real file-integrity drift detection (aide/etckeeper-style)."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-drift-detection"
 engine = "declarative_config"
 category = "Declarative Config"
@@ -32620,7 +32620,7 @@ provides = ["sigmaos-configuration-drift-detection"]
 
 [[component]]
 name = "SigmaOS-boot-environment-management"
-description = "Boot Environment Management"
+description = "Boot environment management — kernel command line and boot entry control"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-boot-environment-management"
 engine = "declarative_config"
 category = "Declarative Config"
@@ -32632,7 +32632,7 @@ provides = ["sigmaos-boot-environment-management"]
 
 [[component]]
 name = "SigmaOS-environment-reproducibility"
-description = "Environment Reproducibility"
+description = "environment fingerprinting."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-environment-reproducibility"
 engine = "declarative_config"
 category = "Declarative Config"
@@ -32644,7 +32644,7 @@ provides = ["sigmaos-environment-reproducibility"]
 
 [[component]]
 name = "SigmaOS-nixos-configuration"
-description = "NixOS configuration model plus backend dispatch"
+description = "NixOS configuration model + backend dispatch."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nixos-configuration"
 engine = "declarative_config"
 category = "Declarative Config"
@@ -32680,7 +32680,7 @@ provides = ["sigmaos-rpm-ostree"]
 
 [[component]]
 name = "SigmaOS-distribution-identity-manager"
-description = "Distribution Identity Manager"
+description = "OS & machine identity."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-identity-manager"
 engine = "distribution"
 category = "Distribution"
@@ -32692,7 +32692,7 @@ provides = ["sigmaos-distribution-identity-manager"]
 
 [[component]]
 name = "SigmaOS-release-engineering"
-description = "Release Engineering"
+description = "component release tooling."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-release-engineering"
 engine = "distribution"
 category = "Distribution"
@@ -32704,7 +32704,7 @@ provides = ["sigmaos-release-engineering"]
 
 [[component]]
 name = "SigmaOS-distribution-kernel-configuration"
-description = "Distribution Kernel Configuration"
+description = "kernel .config audit."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-kernel-configuration"
 engine = "distribution"
 category = "Distribution"
@@ -32716,7 +32716,7 @@ provides = ["sigmaos-distribution-kernel-configuration"]
 
 [[component]]
 name = "SigmaOS-distribution-patch-management"
-description = "Distribution Patch Management"
+description = "quilt-style patch series."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-patch-management"
 engine = "distribution"
 category = "Distribution"
@@ -32728,7 +32728,7 @@ provides = ["sigmaos-distribution-patch-management"]
 
 [[component]]
 name = "SigmaOS-community-contribution-system"
-description = "Community Contribution System"
+description = "Community contribution system — contributor attribution and recognition"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-community-contribution-system"
 engine = "distribution"
 category = "Distribution"
@@ -32740,7 +32740,7 @@ provides = ["sigmaos-community-contribution-system"]
 
 [[component]]
 name = "SigmaOS-distribution-testing-infrastructure"
-description = "Distribution Testing Infrastructure"
+description = "test suite discovery."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-testing-infrastructure"
 engine = "distribution"
 category = "Distribution"
