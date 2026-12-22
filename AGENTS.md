@@ -11,7 +11,7 @@ and the shell hub (`scripts/sigma_hub.sh`). Each component lives in its own
 - **NO DEMO & NO STUB — only actual working code.** Scaffold repos must be
   upgraded to real, tested implementations; never leave placeholder logic.
 - **TALK IS CHEAP, SHOW ME THE CODE.** Every change must build and pass tests.
-- **TEST CODE USING CI/CD.** Run `cargo test` / `make hub-test`; AAA pattern.
+- **TEST CODE USING CI/CD.** Run `make verify` before committing; AAA pattern for any added tests.
 - **ONE COMPONENT PER REPO; ONE `main` BRANCH PER REPO.**
 - **CONSOLIDATE similar repos; CREATE only necessary components.**
 
