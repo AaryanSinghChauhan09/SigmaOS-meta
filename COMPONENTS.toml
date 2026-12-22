@@ -45119,7 +45119,7 @@ provides = ["os_installation"]
 [[component]]
 name = "SigmaOS-installer-config"
 provides = ["installer-config", "sigmaos-installer-config"]
-description = "SigmaOS installer"
+description = "Installation configuration and orchestration for SigmaOS — hostname, user, disk, network, bootloader, desktop environment, and package selection"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-installer-config"
 engine = "cloud_provider"
 category = "Cloud"
@@ -46604,7 +46604,7 @@ provides = ["sigmaos-sigma-sys"]
 [[component]]
 name = "SigmaOS-site"
 provides = ["sigmaos-site"]
-description = "CLI for sigmaos-site"
+description = "Static site builder — builds a static site from a content directory: markdown-ish pages with template substitution, verbatim asset copying, and an index page"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-site"
 engine = "docs_site"
 category = "Documentation"
@@ -46641,7 +46641,7 @@ provides = ["btrfs-snapshots", "rollback", "snapshot-lifecycle"]
 [[component]]
 name = "SigmaOS-speedtest"
 provides = ["sigmaos-speedtest"]
-description = "CLI for sigmaos-speedtest"
+description = "Network latency and throughput measurement — TCP connect latency and download throughput against a target host"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-speedtest"
 engine = "network_tool"
 category = "Network"
