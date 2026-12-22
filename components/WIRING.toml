@@ -14,6 +14,10 @@ name = "SigmaOS-ISO"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-a2x"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-acme"
 depends_on = []
 
@@ -27,6 +31,18 @@ depends_on = []
 
 [[wire]]
 name = "SigmaOS-ananicy-cpp"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-annotate-output"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-apt-cacher"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-apt-rdepends"
 depends_on = []
 
 [[wire]]
@@ -50,11 +66,23 @@ name = "SigmaOS-auto-mounter"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-awk"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-axel"
 depends_on = []
 
 [[wire]]
 name = "SigmaOS-backup-tool"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-bc"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-blkid"
 depends_on = []
 
 [[wire]]
@@ -74,6 +102,14 @@ name = "SigmaOS-cache"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-checkinstall"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-chsh"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-cleaner"
 depends_on = []
 
@@ -83,6 +119,18 @@ depends_on = []
 
 [[wire]]
 name = "SigmaOS-cliphist"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-col"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-colcrt"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-colrm"
 depends_on = []
 
 [[wire]]
@@ -99,6 +147,10 @@ depends_on = []
 
 [[wire]]
 name = "SigmaOS-container"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-cpio"
 depends_on = []
 
 [[wire]]
@@ -162,6 +214,50 @@ name = "SigmaOS-crypto"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-deb-systemd-helper"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-deb-systemd-invoke"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-debc"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-debclean"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-debconf"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-debdiff"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-debhelper"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-debian-distro-info"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-debootstrap"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-debsums"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-debtags"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-defrag"
 depends_on = []
 
@@ -174,7 +270,19 @@ name = "SigmaOS-device"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-dget"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-dhcp-client"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dialog"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-diff2patches"
 depends_on = []
 
 [[wire]]
@@ -188,6 +296,138 @@ depends_on = []
 [[wire]]
 name = "SigmaOS-dns"
 depends_on = []
+
+[[wire]]
+name = "SigmaOS-dnsutils"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dosfstools"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-architecture"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-buildapi"
+depends_on = ["SigmaOS-dpkg-architecture"]
+
+[[wire]]
+name = "SigmaOS-dpkg-buildflags"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-buildpackage"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-buildtree"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-checkbuilddeps"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-deb"
+depends_on = ["SigmaOS-dpkg"]
+
+[[wire]]
+name = "SigmaOS-dpkg-distaddfile"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-divert"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-genbuilddeps"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-genbuildinfo"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-gencontrol"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-gensymbols"
+depends_on = ["SigmaOS-dpkg-shlibs", "SigmaOS-dpkg-architecture", "SigmaOS-dpkg-parsechangelog"]
+
+[[wire]]
+name = "SigmaOS-dpkg-maintscript-helper"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-md5sums"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-mergechangelogs"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-name"
+depends_on = ["SigmaOS-dpkg-scan", "SigmaOS-dpkg-architecture"]
+
+[[wire]]
+name = "SigmaOS-dpkg-parsechangelog"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-query"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-realpath"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-repack"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-scan"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-scanpackages"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-scansources"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-shlibdeps"
+depends_on = ["SigmaOS-dpkg-shlibs", "SigmaOS-dpkg-architecture", "SigmaOS-dpkg"]
+
+[[wire]]
+name = "SigmaOS-dpkg-shlibs"
+depends_on = ["SigmaOS-dpkg-architecture", "SigmaOS-dpkg"]
+
+[[wire]]
+name = "SigmaOS-dpkg-source"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-split"
+depends_on = ["SigmaOS-dpkg"]
+
+[[wire]]
+name = "SigmaOS-dpkg-statoverride"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-trigger"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dpkg-vendor"
+depends_on = ["SigmaOS-dpkg-scan"]
 
 [[wire]]
 name = "SigmaOS-driver-manager"
@@ -206,7 +446,19 @@ name = "SigmaOS-easy-rsa"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-ed"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-efi-manager"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-eject"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-equivs"
 depends_on = []
 
 [[wire]]
@@ -215,6 +467,14 @@ depends_on = []
 
 [[wire]]
 name = "SigmaOS-event"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-expand"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-factor"
 depends_on = []
 
 [[wire]]
@@ -230,11 +490,27 @@ name = "SigmaOS-filesystem"
 depends_on = ["SigmaOS-kernel"]
 
 [[wire]]
+name = "SigmaOS-findmnt"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-findutils"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-finger"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-firewall"
 depends_on = []
 
 [[wire]]
 name = "SigmaOS-flatpak-manager2"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-fmt"
 depends_on = []
 
 [[wire]]
@@ -266,6 +542,14 @@ name = "SigmaOS-greetd"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-grep"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-grep-dctrl"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-grub-configurator"
 depends_on = []
 
@@ -282,11 +566,19 @@ name = "SigmaOS-haveged"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-hexdump"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-hibernation"
 depends_on = []
 
 [[wire]]
 name = "SigmaOS-http"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-install-info"
 depends_on = []
 
 [[wire]]
@@ -326,6 +618,10 @@ name = "SigmaOS-keyboard-manager"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-last"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-launch"
 depends_on = []
 
@@ -342,7 +638,19 @@ name = "SigmaOS-lightdm"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-lintian"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-list-unreleased"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-lm-sensors"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-logger"
 depends_on = []
 
 [[wire]]
@@ -350,7 +658,35 @@ name = "SigmaOS-logrotation"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-logsave"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-look"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-ls"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-lsblk"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-lscpu"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-lspci"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-lynis"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-m4"
 depends_on = []
 
 [[wire]]
@@ -358,7 +694,15 @@ name = "SigmaOS-mako"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-man-db"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-masscan"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-memtester"
 depends_on = []
 
 [[wire]]
@@ -366,7 +710,15 @@ name = "SigmaOS-menu"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-mergechanges"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-microphone"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-mk-build-deps"
 depends_on = []
 
 [[wire]]
@@ -379,15 +731,23 @@ depends_on = []
 
 [[wire]]
 name = "SigmaOS-mosh"
-depends_on = ["mosh"]
+depends_on = []
 
 [[wire]]
 name = "SigmaOS-mpc"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-msgfmt"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-ncat"
-depends_on = ["ncat"]
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-needrestart"
+depends_on = []
 
 [[wire]]
 name = "SigmaOS-netdiag"
@@ -396,10 +756,6 @@ depends_on = []
 [[wire]]
 name = "SigmaOS-nethogs"
 depends_on = []
-
-[[wire]]
-name = "SigmaOS-network"
-depends_on = ["SigmaOS-kernel"]
 
 [[wire]]
 name = "SigmaOS-network-discovery"
@@ -414,7 +770,19 @@ name = "SigmaOS-network-manager2"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-networking"
+depends_on = ["SigmaOS-kernel"]
+
+[[wire]]
 name = "SigmaOS-nfs"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-nl"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-nmudiff"
 depends_on = []
 
 [[wire]]
@@ -442,6 +810,10 @@ name = "SigmaOS-parted"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-patch"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-pci"
 depends_on = []
 
@@ -454,6 +826,10 @@ name = "SigmaOS-perf-monitor"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-pkg-config"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-plocate"
 depends_on = []
 
@@ -462,11 +838,31 @@ name = "SigmaOS-powertop"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-printf"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-printing"
 depends_on = []
 
 [[wire]]
 name = "SigmaOS-process-monitor"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-ptx"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-pv"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-pwgen"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-quilt"
 depends_on = []
 
 [[wire]]
@@ -486,11 +882,27 @@ name = "SigmaOS-remote"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-reprepro"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-resource"
 depends_on = []
 
 [[wire]]
 name = "SigmaOS-restart"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-rev"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-rpm2cpio"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-run-parts"
 depends_on = []
 
 [[wire]]
@@ -502,7 +914,15 @@ name = "SigmaOS-scanner-backend"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-schroot"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-screen"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-script"
 depends_on = []
 
 [[wire]]
@@ -523,6 +943,30 @@ depends_on = []
 
 [[wire]]
 name = "SigmaOS-security-core"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-sed"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-sensors"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-sfdisk"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-shared-mime-info"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-shred"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-shuf"
 depends_on = []
 
 [[wire]]
@@ -562,7 +1006,15 @@ name = "SigmaOS-stall"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-start-stop-daemon"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-storage"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-suspicious-source"
 depends_on = []
 
 [[wire]]
@@ -594,7 +1046,15 @@ name = "SigmaOS-systemd-fsck"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-tac"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-task-automation"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-tasksel"
 depends_on = []
 
 [[wire]]
@@ -602,7 +1062,19 @@ name = "SigmaOS-tcpdump"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-tee"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-tempfile"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-tftp"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-time"
 depends_on = []
 
 [[wire]]
@@ -626,7 +1098,15 @@ name = "SigmaOS-toggle"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-tree"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-trim"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-ucf"
 depends_on = []
 
 [[wire]]
@@ -634,11 +1114,43 @@ name = "SigmaOS-udisks2"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-ul"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-unexpand"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-uninstaller"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-units"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-unzip"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-update-alternatives"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-usbutils"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-uscan"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-user-manager"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-utmpdump"
 depends_on = []
 
 [[wire]]
@@ -670,7 +1182,31 @@ name = "SigmaOS-webcam"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-what-patch"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-whereis"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-which"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-who"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-whois"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-wl-clipboard"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-write"
 depends_on = []
 
 [[wire]]
@@ -687,5 +1223,9 @@ depends_on = []
 
 [[wire]]
 name = "SigmaOS-zeromq"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-zip"
 depends_on = []
 
