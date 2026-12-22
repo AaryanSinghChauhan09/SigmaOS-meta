@@ -450,7 +450,7 @@ status = "pending"
 [[fork]]
 upstream = "canonical/dotnet-source-build"
 fork = "AaryanSinghChauhan09/dotnet-source-build"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/encrypt-cloud-image"
@@ -460,12 +460,12 @@ status = "pending"
 [[fork]]
 upstream = "canonical/firefox-snap"
 fork = "AaryanSinghChauhan09/firefox-snap"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/firmware-updater"
 fork = "AaryanSinghChauhan09/firmware-updater"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/flutter-snap"
@@ -500,7 +500,7 @@ status = "pending"
 [[fork]]
 upstream = "canonical/gimp-plugins-gmic-snap"
 fork = "AaryanSinghChauhan09/gimp-plugins-gmic-snap"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/glauth-k8s-operator"
@@ -1770,12 +1770,12 @@ status = "pending"
 [[fork]]
 upstream = "elementary/mail"
 fork = "AaryanSinghChauhan09/mail-elementary"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "elementary/maps"
 fork = "AaryanSinghChauhan09/maps"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "elementary/metapackages"
@@ -1790,7 +1790,7 @@ status = "pending"
 [[fork]]
 upstream = "elementary/monitor"
 fork = "AaryanSinghChauhan09/monitor"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "elementary/music"
@@ -1815,7 +1815,7 @@ status = "pending"
 [[fork]]
 upstream = "elementary/os-patches"
 fork = "AaryanSinghChauhan09/os-patches"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "elementary/panel-bluetooth"
@@ -2365,7 +2365,7 @@ status = "pending"
 [[fork]]
 upstream = "linuxmint/linuxmint"
 fork = "AaryanSinghChauhan09/linuxmint"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "linuxmint/live-installer"
@@ -2380,7 +2380,7 @@ status = "pending"
 [[fork]]
 upstream = "linuxmint/mate-packages-betsy"
 fork = "AaryanSinghChauhan09/mate-packages-betsy"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "linuxmint/mdm-themes"
@@ -2405,7 +2405,7 @@ status = "pending"
 [[fork]]
 upstream = "linuxmint/mint-l-icons"
 fork = "AaryanSinghChauhan09/mint-l-icons"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "linuxmint/mint-l-theme"
@@ -3060,7 +3060,7 @@ status = "pending"
 [[fork]]
 upstream = "nix-community/nix-index-database"
 fork = "AaryanSinghChauhan09/nix-index-database"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "nix-community/nix-installers"
@@ -3075,7 +3075,7 @@ status = "pending"
 [[fork]]
 upstream = "nix-community/nix-ld"
 fork = "AaryanSinghChauhan09/nix-ld"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "nix-community/nix-melt"
@@ -3110,7 +3110,7 @@ status = "pending"
 [[fork]]
 upstream = "nix-community/nix-ts-mode"
 fork = "AaryanSinghChauhan09/nix-ts-mode"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "nix-community/nix-unit"
@@ -4120,7 +4120,7 @@ status = "pending"
 [[fork]]
 upstream = "pop-os/dbusmenu-zbus"
 fork = "AaryanSinghChauhan09/dbusmenu-zbus"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "pop-os/deb-control"
@@ -4130,7 +4130,7 @@ status = "pending"
 [[fork]]
 upstream = "pop-os/debrepbuild"
 fork = "AaryanSinghChauhan09/debrepbuild"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "pop-os/default-settings"
@@ -5115,7 +5115,7 @@ status = "pending"
 [[fork]]
 upstream = "ublue-os/uupd"
 fork = "AaryanSinghChauhan09/uupd"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "ublue-os/waydroid-scripts"
@@ -5125,7 +5125,7 @@ status = "pending"
 [[fork]]
 upstream = "ublue-os/waydroid_script"
 fork = "AaryanSinghChauhan09/waydroid_script"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "ublue-os/yafti-go"
@@ -18410,7 +18410,7 @@ status = "pending"
 [[fork]]
 upstream = "debian/tally"
 fork = "AaryanSinghChauhan09/tally"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "debian/polybar.github.io"
@@ -18420,12 +18420,12 @@ status = "pending"
 [[fork]]
 upstream = "debian/curl"
 fork = "AaryanSinghChauhan09/curl"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "debian/parallel"
 fork = "AaryanSinghChauhan09/parallel"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "debian/flexmock"
@@ -18445,7 +18445,7 @@ status = "pending"
 [[fork]]
 upstream = "debian/redis-activesupport"
 fork = "AaryanSinghChauhan09/redis-activesupport"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "debian/packable"
@@ -18455,12 +18455,12 @@ status = "pending"
 [[fork]]
 upstream = "debian/hamster"
 fork = "AaryanSinghChauhan09/hamster"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "debian/html-proofer"
 fork = "AaryanSinghChauhan09/html-proofer"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "debian/rspec-memory"
@@ -19730,7 +19730,7 @@ status = "forked"
 [[fork]]
 upstream = "openSUSE/obs-shared-resources"
 fork = "AaryanSinghChauhan09/obs-shared-resources"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "openSUSE/opensuse-themes"
@@ -19760,7 +19760,7 @@ status = "pending"
 [[fork]]
 upstream = "openSUSE/vdsm"
 fork = "AaryanSinghChauhan09/vdsm"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "openSUSE/artwork"
@@ -24575,7 +24575,7 @@ status = "pending"
 [[fork]]
 upstream = "ubuntu/cheese"
 fork = "AaryanSinghChauhan09/cheese"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "ubuntu/iagno"
@@ -25180,62 +25180,62 @@ status = "forked"
 [[fork]]
 upstream = "clearlinux/clr-man-pages"
 fork = "AaryanSinghChauhan09/clr-man-pages-clearlinux"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "clearlinux/clear-linux-documentation"
 fork = "AaryanSinghChauhan09/clear-linux-documentation-clearlinux"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "clearlinux/telemetrics-backend"
 fork = "AaryanSinghChauhan09/telemetrics-backend-clearlinux"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "clearlinux/clrtrust"
 fork = "AaryanSinghChauhan09/clrtrust-clearlinux"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "clearlinux/distribution"
 fork = "AaryanSinghChauhan09/distribution-clearlinux"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "clearlinux/common"
 fork = "AaryanSinghChauhan09/common-clearlinux"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "clearlinux/clr-service-restart"
 fork = "AaryanSinghChauhan09/clr-service-restart-clearlinux"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "clearlinux/clr-update-triggers"
 fork = "AaryanSinghChauhan09/clr-update-triggers-clearlinux"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "clearlinux/clr-init"
 fork = "AaryanSinghChauhan09/clr-init-clearlinux"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "clearlinux/unbundle"
 fork = "AaryanSinghChauhan09/unbundle-clearlinux"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "clearlinux/how-to-clear"
 fork = "AaryanSinghChauhan09/how-to-clear-clearlinux"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "clearlinux/kernel-install"
 fork = "AaryanSinghChauhan09/kernel-install-clearlinux"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "clearlinux/clr-avx-tools"
@@ -26170,7 +26170,7 @@ status = "pending"
 [[fork]]
 upstream = "gentoo/pax-utils"
 fork = "AaryanSinghChauhan09/pax-utils"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "gentoo/portage-utils"
@@ -26180,12 +26180,12 @@ status = "pending"
 [[fork]]
 upstream = "gentoo/systemd"
 fork = "AaryanSinghChauhan09/systemd-gentoo"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "gentoo/jenport"
 fork = "AaryanSinghChauhan09/jenport"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "gentoo/rubycsv"
@@ -26210,7 +26210,7 @@ status = "pending"
 [[fork]]
 upstream = "gentoo/gentoo"
 fork = "AaryanSinghChauhan09/gentoo"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "gentoo/grss"
@@ -26905,12 +26905,12 @@ status = "pending"
 [[fork]]
 upstream = "deepin-community/autoconf2.64"
 fork = "AaryanSinghChauhan09/autoconf2.64"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/avahi"
 fork = "AaryanSinghChauhan09/avahi"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/avfs"
@@ -26945,7 +26945,7 @@ status = "pending"
 [[fork]]
 upstream = "deepin-community/bash"
 fork = "AaryanSinghChauhan09/bash"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/bash-completion"
@@ -74685,7 +74685,7 @@ status = "pending"
 [[fork]]
 upstream = "cachix/haskell-wishlist"
 fork = "AaryanSinghChauhan09/haskell-wishlist"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "cachix/elm-hashcash"
@@ -74695,12 +74695,12 @@ status = "pending"
 [[fork]]
 upstream = "cachix/devenv-nixpkgs"
 fork = "AaryanSinghChauhan09/devenv-nixpkgs"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "cachix/gptcomment"
 fork = "AaryanSinghChauhan09/gptcomment"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "cachix/ekg-ghc"
@@ -74725,7 +74725,7 @@ status = "pending"
 [[fork]]
 upstream = "cachix/mkdocs-awesome-pages-plugin"
 fork = "AaryanSinghChauhan09/mkdocs-awesome-pages-plugin"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "cachix/wai"
@@ -74735,7 +74735,7 @@ status = "pending"
 [[fork]]
 upstream = "cachix/nixcon-2024-workshop"
 fork = "AaryanSinghChauhan09/nixcon-2024-workshop"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "cachix/nar-toolbox"
@@ -76751,7 +76751,7 @@ status = "forked"
 [[fork]]
 upstream = "BlackArch/torctl"
 fork = "AaryanSinghChauhan09/torctl"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "BlackArch/treasure"
@@ -77036,7 +77036,7 @@ status = "forked"
 [[fork]]
 upstream = "CachyOS/cachyos-st-config"
 fork = "AaryanSinghChauhan09/cachyos-st-config"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "CachyOS/cachyos-umbriel-settings"
@@ -77076,7 +77076,7 @@ status = "pending"
 [[fork]]
 upstream = "CachyOS/cachyos-zsh-config"
 fork = "AaryanSinghChauhan09/cachyos-zsh-config"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "CachyOS/calamares-config"
@@ -77596,7 +77596,7 @@ status = "forked"
 [[fork]]
 upstream = "Debian/HINGE"
 fork = "AaryanSinghChauhan09/HINGE"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "Debian/html-proofer"
@@ -77611,7 +77611,7 @@ status = "pending"
 [[fork]]
 upstream = "Debian/intel-mkl"
 fork = "AaryanSinghChauhan09/intel-mkl"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "Debian/intervaltree-bio"
@@ -77621,7 +77621,7 @@ status = "pending"
 [[fork]]
 upstream = "Debian/istgt"
 fork = "AaryanSinghChauhan09/istgt"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "Debian/java-package"
@@ -77631,32 +77631,32 @@ status = "forked"
 [[fork]]
 upstream = "Debian/jwm"
 fork = "AaryanSinghChauhan09/jwm"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "Debian/kfreebsd-10"
 fork = "AaryanSinghChauhan09/kfreebsd-10"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "Debian/kfreebsd-11"
 fork = "AaryanSinghChauhan09/kfreebsd-11"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "Debian/kfreebsd-defaults"
 fork = "AaryanSinghChauhan09/kfreebsd-defaults"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "Debian/kfreebsd-downloader-10"
 fork = "AaryanSinghChauhan09/kfreebsd-downloader-10"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "Debian/kfreebsd-kernel-headers"
 fork = "AaryanSinghChauhan09/kfreebsd-kernel-headers"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "Debian/libgtextutils"
@@ -78216,12 +78216,12 @@ status = "pending"
 [[fork]]
 upstream = "fedora-infra/fedmsg-migration-tools"
 fork = "AaryanSinghChauhan09/fedmsg-migration-tools"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "fedora-infra/fedmsg-notify"
 fork = "AaryanSinghChauhan09/fedmsg-notify"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "fedora-infra/fedmsg-pkgdb-sync-git"
@@ -78231,7 +78231,7 @@ status = "pending"
 [[fork]]
 upstream = "fedora-infra/fedmsg-wp"
 fork = "AaryanSinghChauhan09/fedmsg-wp"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "fedora-infra/fedocal"
@@ -78256,7 +78256,7 @@ status = "pending"
 [[fork]]
 upstream = "fedora-infra/fedorainfra-ansible-messages"
 fork = "AaryanSinghChauhan09/fedorainfra-ansible-messages"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "fedora-infra/fedora-infra-messages"
@@ -79186,12 +79186,12 @@ status = "pending"
 [[fork]]
 upstream = "funtoo/portage-classic"
 fork = "AaryanSinghChauhan09/portage-classic"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "funtoo/portage-funtoo"
 fork = "AaryanSinghChauhan09/portage-funtoo"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "funtoo/portage-gentoo"
@@ -79201,7 +79201,7 @@ status = "pending"
 [[fork]]
 upstream = "funtoo/pybot"
 fork = "AaryanSinghChauhan09/pybot"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "funtoo/python-kit"
@@ -79226,7 +79226,7 @@ status = "pending"
 [[fork]]
 upstream = "funtoo/realdev"
 fork = "AaryanSinghChauhan09/realdev"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "funtoo/ruby-kit"
@@ -79571,7 +79571,7 @@ status = "forked"
 [[fork]]
 upstream = "MX-Linux/live-usb-maker-cli"
 fork = "AaryanSinghChauhan09/live-usb-maker-cli"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "MX-Linux/localize-repo-mx"
@@ -79611,7 +79611,7 @@ status = "pending"
 [[fork]]
 upstream = "MX-Linux/mx18-artwork"
 fork = "AaryanSinghChauhan09/mx18-artwork"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "MX-Linux/mx19-artwork"
@@ -80496,7 +80496,7 @@ status = "pending"
 [[fork]]
 upstream = "ParrotSec/fluxion"
 fork = "AaryanSinghChauhan09/fluxion"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "ParrotSec/freenet"
@@ -80511,7 +80511,7 @@ status = "pending"
 [[fork]]
 upstream = "ParrotSec/gcc-14"
 fork = "AaryanSinghChauhan09/gcc-14"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "ParrotSec/gdb-gef"
@@ -80536,7 +80536,7 @@ status = "pending"
 [[fork]]
 upstream = "ParrotSec/gitmirror"
 fork = "AaryanSinghChauhan09/gitmirror"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "ParrotSec/glaze"
@@ -81516,7 +81516,7 @@ status = "pending"
 [[fork]]
 upstream = "QubesOS/qubes-builderv2-github"
 fork = "AaryanSinghChauhan09/qubes-builderv2-github"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "QubesOS/qubes-builder-windows"
@@ -81531,7 +81531,7 @@ status = "pending"
 [[fork]]
 upstream = "QubesOS/qubes-continuous-integration"
 fork = "AaryanSinghChauhan09/qubes-continuous-integration"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "QubesOS/qubes-core-admin"
@@ -81556,7 +81556,7 @@ status = "pending"
 [[fork]]
 upstream = "QubesOS/qubes-core-admin-linux"
 fork = "AaryanSinghChauhan09/qubes-core-admin-linux"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "QubesOS/qubes-core-agent-linux"
@@ -82616,7 +82616,7 @@ status = "pending"
 [[fork]]
 upstream = "Sabayon/sabayon-greeter"
 fork = "AaryanSinghChauhan09/sabayon-greeter"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "Sabayon/sabayon-live"
@@ -82631,7 +82631,7 @@ status = "pending"
 [[fork]]
 upstream = "Sabayon/sabayon-sark"
 fork = "AaryanSinghChauhan09/sabayon-sark"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "Sabayon/sabayon-website-next"
@@ -82656,7 +82656,7 @@ status = "pending"
 [[fork]]
 upstream = "Sabayon/Sark-Plugin-Dweet"
 fork = "AaryanSinghChauhan09/Sark-Plugin-Dweet"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "Sabayon/sbi-tasks"
