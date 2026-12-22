@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 403 source file(s), ~103406 LOC + 170 shell script(s), ~21023 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** docs(status): add generated What's-next block (maturity + milestone) (2026-12-21)
-- **Working tree:** 3 uncommitted change(s)
+- **Last commit:** registry: real descriptions for 95 title-case scaffold manifests (2026-12-22)
+- **Working tree:** clean
 
 ## Connection status
 
