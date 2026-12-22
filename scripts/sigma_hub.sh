@@ -139,7 +139,7 @@ cmd_status() {
     fi
     for name in "${TARGETS[@]}"; do
         local row; row="$(component_get "$name")"
-        if [[ -z "$row" ]]; then hub_err "$name: not in COMPONENTS.toml"; continue; fi
+        if [[ -z "$row" ]]; then hub_err "$name: not in fleet registry (COMPONENTS.toml)"; continue; fi
         IFS=$'\t' read -r cname repo engine cat lang vis deps <<<"$row"
         local path; path="$(component_local_path "$name")"
         printf '\n%s\n' "$name"
@@ -522,7 +522,7 @@ cmd_info() {
     [[ ${#TARGETS[@]} -eq 0 ]] && hub_die "info requires a component name"
     local name="${TARGETS[0]}" row
     row="$(component_get "$name")"
-    [[ -z "$row" ]] && hub_die "$name not in COMPONENTS.toml"
+    [[ -z "$row" ]] && hub_die "$name not in fleet registry (COMPONENTS.toml)"
     local repo engine cat lang vis dep desc
     IFS=$'\t' read -r _ repo engine cat lang vis dep desc <<<"$row"
     local path; path="$(component_local_path "$name")"
@@ -547,7 +547,7 @@ cmd_depends() {
     [[ ${#TARGETS[@]} -eq 0 ]] && hub_die "depends requires a component name"
     local name="${TARGETS[0]}" row dep
     row="$(component_get "$name")"
-    [[ -z "$row" ]] && hub_die "$name not in COMPONENTS.toml"
+    [[ -z "$row" ]] && hub_die "$name not in fleet registry (COMPONENTS.toml)"
     IFS=$'\t' read -r _ _ _ _ _ _ dep _ <<<"$row"
     [[ "$dep" == "-" || -z "$dep" ]] && { echo "$name depends on: (none)"; return; }
     echo "$name depends on:"

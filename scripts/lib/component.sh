@@ -12,6 +12,7 @@
 # --- paths -------------------------------------------------------------------
 SIGMA_HUB_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 SIGMA_COMPONENTS_TOML="${SIGMA_HUB_ROOT}/COMPONENTS-ACTIVE.toml"
+SIGMA_COMPONENTS_FULL_TOML="${SIGMA_HUB_ROOT}/COMPONENTS.toml"
 SIGMA_REGISTRY_TOML="${SIGMA_HUB_ROOT}/components/SIGMAOS_COMPONENT_REGISTRY.toml"
 SIGMA_OWNERSHIP_TOML="${SIGMA_HUB_ROOT}/components/MODULE_OWNERSHIP.toml"
 SIGMA_GITMODULES="${SIGMA_HUB_ROOT}/.gitmodules"
@@ -68,8 +69,44 @@ PY
 # Look up one component by exact name -> same tab-separated fields, or nothing.
 # Consumes all input (no early awk exit) so the producer never sees SIGPIPE.
 component_get() {
+    local want="$1" row
+    row="$(components_all | awk -F'\t' -v w="$want" '$1==w {print}')"
+    if [[ -z "$row" ]]; then
+        row="$(component_get_full "$want")"
+    fi
+    printf '%s\n' "$row"
+}
+
+# Fallback lookup in the full fleet registry (COMPONENTS.toml, ~4.3k entries)
+# for components not curated into COMPONENTS-ACTIVE.toml. Emits the same
+# tab-separated fields; fields absent from the full schema get defaults.
+component_get_full() {
     local want="$1"
-    components_all | awk -F'\t' -v w="$want" '$1==w {print}'
+    python3 - "$SIGMA_COMPONENTS_FULL_TOML" "$want" <<'PY'
+import sys, tomllib
+try:
+    data = tomllib.load(open(sys.argv[1], "rb"))
+except Exception:
+    sys.exit(0)
+want = sys.argv[2]
+for c in data.get("component", []):
+    if str(c.get("name","")) != want:
+        continue
+    dep = ",".join(c.get("depends_on", [])) or "-"
+    desc = str(c.get("description","")).replace("\t"," ").replace("\n"," ")
+    repo = str(c.get("repo",""))
+    if not repo and c.get("repo_url"):
+        repo = str(c["repo_url"])
+    print("\t".join([
+        str(c.get("name","")), repo,
+        str(c.get("engine","common_lib")),
+        str(c.get("category","")),
+        str(c.get("language","rust")),
+        str(c.get("visibility","public")),
+        dep, desc,
+    ]))
+    break
+PY
 }
 
 # True if a component name is declared in COMPONENTS.toml.
