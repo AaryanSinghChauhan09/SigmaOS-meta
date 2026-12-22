@@ -20257,7 +20257,7 @@ note = "Declared component; repository not yet published to GitHub."
 [[component]]
 name = "SigmaOS-betteroffice"
 provides = ["sigmaos-betteroffice"]
-description = "BetterOffice office suite compatibility layer for SigmaOS with document, spreadsheet, and presentation management"
+description = "Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice"
 engine = "Rust"
 category = "Office"
@@ -20269,7 +20269,7 @@ inspirations = "Debian LibreOffice"
 [[component]]
 name = "SigmaOS-rdbms"
 provides = ["sigmaos-rdbms"]
-description = "RDBMS compatibility layer for SigmaOS with database management and query execution"
+description = "Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms"
 engine = "Rust"
 category = "Database"
@@ -33472,7 +33472,7 @@ visibility = "public"
 depends_on = []
 [[component]]
 name = "SigmaOS-snapshot"
-description = "SigmaOS integration for GNOME Snapshot: package management, config deployment, and CLI helpers."
+description = "Btrfs system snapshot and rollback controller — create, list, restore, delete, diff, and clean snapshots with pacman hook integration"
 note = "Consolidated into SigmaOS-launch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-snapshot"
 engine = "app_integration"
@@ -43944,7 +43944,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-app-env"
 provides = ["sigmaos-app-env"]
-description = "CLI for sigmaos-app-env"
+description = "Application runtime environment manager — sandboxed app profiles (env vars, filesystem mounts, network access, resource hints) that generate launch commands"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-app-env"
 engine = "messaging"
 category = "Messaging"
@@ -44137,7 +44137,7 @@ provides = ["betteroffice-sheets", "sigmaos-betteroffice-sheets"]
 [[component]]
 name = "SigmaOS-bi-analytics"
 provides = ["sigmaos-bi-analytics"]
-description = "CLI for sigmaos-bi-analytics"
+description = "Business intelligence metrics and dashboards — count/sum/avg/min/max/group-by aggregations over JSON record datasets"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bi-analytics"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -44149,7 +44149,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-bigdata"
 provides = ["sigmaos-bigdata"]
-description = "CLI for sigmaos-bigdata"
+description = "Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bigdata"
 engine = "data_engineering"
 category = "Big Data"
@@ -44379,7 +44379,7 @@ provides = ["oci-runtime", "container-lifecycle"]
 [[component]]
 name = "SigmaOS-craft"
 provides = ["sigmaos-craft"]
-description = "CLI for sigmaos-craft"
+description = "Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persistence"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft"
 engine = "craft_core"
 category = "Creative"
@@ -44576,7 +44576,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-dos"
 provides = ["sigmaos-dos"]
-description = "sigmaos-dos CLI — inspect a DOS executable"
+description = "PC-DOS/MS-DOS/FreeDOS compatibility layer — parses MZ .EXE and raw .COM executables into structured metadata"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dos"
 engine = "compatibility"
 category = "Compatibility"
@@ -44612,7 +44612,7 @@ provides = ["driver-framework", "device-matching", "driver-lifecycle"]
 [[component]]
 name = "SigmaOS-eda"
 provides = ["sigmaos-eda"]
-description = "sigmaos-eda CLI — summarize a CSV file"
+description = "Exploratory data analysis primitives — CSV parsing, column statistics, correlation, and missing-value counts"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-eda"
 engine = "data_engineering"
 category = "Data Science"
@@ -45496,7 +45496,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-ml-dl"
 provides = ["sigmaos-ml-dl"]
-description = "SigmaOS-ml-dl — linear regression CLI"
+description = "Foundational ML primitives — linear regression with batch gradient descent, feature standardization, and regression metrics"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ml-dl"
 engine = "scientific"
 category = "Science"
@@ -45709,7 +45709,7 @@ provides = ["nodejs_helper"]
 [[component]]
 name = "SigmaOS-notebooks"
 provides = ["sigmaos-notebooks"]
-description = "sigmaos-notebooks — Notebooks for SigmaOS"
+description = "Jupyter notebook (.ipynb) handling — parses notebook JSON into structured cells; includes a Jupyter launcher"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-notebooks"
 engine = "office"
 category = "Office"
@@ -46001,7 +46001,7 @@ provides = ["package_manager"]
 [[component]]
 name = "SigmaOS-platform"
 provides = ["sigmaos-platform"]
-description = "CLI for sigmaos-platform"
+description = "Hardware and platform capability detection — CPU, memory, GPU hints, init system, and session type via /proc, /sys, os-release"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-platform"
 engine = "hardware"
 category = "Hardware"
@@ -46024,7 +46024,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-pockets"
-description = "Debian-style release pockets with apt-style pin priorities"
+description = "Debian-style release pockets — packages in named pockets with apt-style pin priorities"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pockets"
 engine = "package_manager"
 category = "Package Management"
@@ -48246,7 +48246,7 @@ provides = ["tls-certificates"]
 
 [[component]]
 name = "SigmaOS-data-wrangling"
-description = "SigmaOS data wrangling / ETL pipeline engine (JSON/CSV transforms)."
+description = "ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling.git"
 engine = "data_engineering"
 category = "Data Engineering"
