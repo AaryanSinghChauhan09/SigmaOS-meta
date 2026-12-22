@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-meta
 - **Description:** Central sovereign operating system umbrella repository linking all ecosystem components
-- **Implementation:** 403 source file(s), ~103406 LOC + 170 shell script(s), ~21023 LOC
+- **Implementation:** 403 source file(s), ~103406 LOC + 170 shell script(s), ~21024 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** registry: real descriptions for 95 title-case scaffold manifests (2026-12-22)
-- **Working tree:** clean
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
