@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 403 source file(s), ~103406 LOC + 170 shell script(s), ~21024 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore: regenerate WIRING.toml after contract sync (2026-12-22)
+- **Working tree:** clean
 
 ## Connection status
 
