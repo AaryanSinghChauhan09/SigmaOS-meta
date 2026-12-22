@@ -32,8 +32,8 @@ release gate, in order (Debian/Mint-style release criteria):
 
 1. ~~**Installer e2e green**~~ — **DONE 2026-12-21**: `SigmaOS-ISO`
    `debian-installer-e2e` passed unattended install → filesystem verify →
-   installed-system boot (run `50739144257`); main-tip confirmation
-   `50845221369` dispatched.
+   installed-system boot — confirmed green on main tip `b2e5f1a`
+   (runs `50739144257` + `50845221369`).
 2. **Overlay repo live** — `SigmaOS-pkgs-deb` publishes `trixie-sigmaos` +
    `-security` suites via reprepro with GPG-signed `InRelease`; served over
    HTTPS and referenced by `SIGMAOS_DEB_REPO_URL`.
