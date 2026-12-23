@@ -61,8 +61,27 @@ def impl_evidence(repo):
         and os.path.isfile(os.path.join(repo, f))
     )
     has_tests = os.path.isdir(os.path.join(repo, "tests"))
+    test_kind = "`tests/` present" if has_tests else ""
+    if not has_tests:
+        src = os.path.join(repo, "src")
+        if os.path.isdir(src):
+            for root, _, files in os.walk(src):
+                for fn in files:
+                    if fn.endswith(".rs"):
+                        try:
+                            with open(os.path.join(root, fn),
+                                      encoding="utf-8", errors="ignore") as fh:
+                                body = fh.read()
+                                if "#[cfg(test)]" in body or "#[test]" in body:
+                                    test_kind = "inline/unit tests detected"
+                                    has_tests = True
+                                    break
+                        except OSError:
+                            pass
+                if has_tests:
+                    break
     has_deb = os.path.exists(os.path.join(repo, "scripts", "build-deb.sh"))
-    return loc, nfiles, has_cargo, scripts, has_tests, has_deb
+    return loc, nfiles, has_cargo, scripts, has_tests, has_deb, test_kind
 
 
 def extract_usage(repo):
@@ -275,7 +294,7 @@ def quick_start(repo, ev, usage):
     """'Ready to use' section — real commands derived from repo state:
     source build/run, cargo install, .deb build+install, or direct
     shell-tool invocation."""
-    loc, nfiles, has_cargo, scripts, has_tests, has_deb = ev
+    loc, nfiles, has_cargo, scripts, has_tests, has_deb, test_kind = ev
     blocks = []
     if has_cargo:
         bins = cargo_bin_names(repo)
@@ -354,7 +373,7 @@ def render(repo_name, manifest, ev, usage="", repo="", fleet_dirs=None):
     provides = contract.get("provides") or []
     depends = contract.get("depends_on") or []
 
-    loc, nfiles, has_cargo, scripts, has_tests, has_deb = ev
+    loc, nfiles, has_cargo, scripts, has_tests, has_deb, test_kind = ev
     parts = []
     if has_cargo and nfiles:
         parts.append(f"Rust crate — {nfiles} source file(s), ~{loc} non-empty LOC")
@@ -370,7 +389,7 @@ def render(repo_name, manifest, ev, usage="", repo="", fleet_dirs=None):
     bullets += [
         f"- **Language:** {lang} · **Maturity:** {status}",
         f"- **Implementation:** {impl}",
-        f"- **Tests:** {'`tests/` present' if has_tests else 'none detected'}"
+        f"- **Tests:** {test_kind if has_tests else 'none detected'}"
         + (" · ships a `.deb` via `scripts/build-deb.sh`" if has_deb else ""),
     ]
     if provides:
