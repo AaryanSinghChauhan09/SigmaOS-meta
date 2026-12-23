@@ -945,7 +945,7 @@ status = "pending"
 [[fork]]
 upstream = "canonical/opensearch-dashboards-single-kernel-library"
 fork = "AaryanSinghChauhan09/opensearch-dashboards-single-kernel-library"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/opensearch-single-kernel-library"
@@ -965,7 +965,7 @@ status = "pending"
 [[fork]]
 upstream = "canonical/openvino-model-server-snap"
 fork = "AaryanSinghChauhan09/openvino-model-server-snap"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/openvino-toolkit-snap"
@@ -4615,7 +4615,7 @@ status = "pending"
 [[fork]]
 upstream = "pop-os/support-panel"
 fork = "AaryanSinghChauhan09/support-panel"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "pop-os/switcheroo-control"
@@ -4635,7 +4635,7 @@ status = "pending"
 [[fork]]
 upstream = "pop-os/system76-acpi-dkms"
 fork = "AaryanSinghChauhan09/system76-acpi-dkms"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "pop-os/system76-constellations"
@@ -18710,7 +18710,7 @@ status = "pending"
 [[fork]]
 upstream = "elementary/gnome-bluetooth-contract"
 fork = "AaryanSinghChauhan09/gnome-bluetooth-contract"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "elementary/evince"
@@ -18800,7 +18800,7 @@ status = "pending"
 [[fork]]
 upstream = "linuxmint/mint20.3-beta"
 fork = "AaryanSinghChauhan09/mint20.3-beta"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "linuxmint/lmde-5-cinnamon-beta"
@@ -18820,7 +18820,7 @@ status = "pending"
 [[fork]]
 upstream = "linuxmint/lmde6-beta"
 fork = "AaryanSinghChauhan09/lmde6-beta"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "linuxmint/mint21.3-beta"
@@ -19335,7 +19335,7 @@ status = "pending"
 [[fork]]
 upstream = "nix-community/dream2nix-pypi-most-popular"
 fork = "AaryanSinghChauhan09/dream2nix-pypi-most-popular"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "nix-community/nixos-facter-modules"
@@ -20205,7 +20205,7 @@ status = "pending"
 [[fork]]
 upstream = "openSUSE/polkit-default-privs"
 fork = "AaryanSinghChauhan09/polkit-default-privs"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "openSUSE/susefirewall2"
@@ -20225,7 +20225,7 @@ status = "pending"
 [[fork]]
 upstream = "openSUSE/obs-service-recompress"
 fork = "AaryanSinghChauhan09/obs-service-recompress"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "openSUSE/checkmedia"
@@ -26630,7 +26630,7 @@ status = "pending"
 [[fork]]
 upstream = "gentoo/livecd-tools"
 fork = "AaryanSinghChauhan09/livecd-tools"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "gentoo/soko-metadata"
@@ -26650,7 +26650,7 @@ status = "pending"
 [[fork]]
 upstream = "gentoo/config-site"
 fork = "AaryanSinghChauhan09/config-site"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "gentoo/hypothesis-gentoo"
@@ -27365,7 +27365,7 @@ status = "pending"
 [[fork]]
 upstream = "deepin-community/enchant-2"
 fork = "AaryanSinghChauhan09/enchant-2"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/ent"
@@ -27385,7 +27385,7 @@ status = "pending"
 [[fork]]
 upstream = "deepin-community/espeak-ng"
 fork = "AaryanSinghChauhan09/espeak-ng"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/exfat-utils"
@@ -78676,7 +78676,7 @@ status = "pending"
 [[fork]]
 upstream = "fedora-infra/packagedb-cli"
 fork = "AaryanSinghChauhan09/packagedb-cli"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "fedora-infra/pagure-cli"
@@ -78696,7 +78696,7 @@ status = "pending"
 [[fork]]
 upstream = "fedora-infra/pagure-hook-receiver"
 fork = "AaryanSinghChauhan09/pagure-hook-receiver"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "fedora-infra/pdc-updater"
@@ -80066,7 +80066,7 @@ status = "pending"
 [[fork]]
 upstream = "MX-Linux/nordvpn-sysvinit-compat"
 fork = "AaryanSinghChauhan09/nordvpn-sysvinit-compat"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "MX-Linux/ntpsec-modified-init"
@@ -80986,7 +80986,7 @@ status = "pending"
 [[fork]]
 upstream = "ParrotSec/proot-distro"
 fork = "AaryanSinghChauhan09/proot-distro"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "ParrotSec/proxmark3"
@@ -81991,7 +81991,7 @@ status = "pending"
 [[fork]]
 upstream = "QubesOS/qubes-openssh"
 fork = "AaryanSinghChauhan09/qubes-openssh"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "QubesOS/qubesos.github.io"
@@ -82011,7 +82011,7 @@ status = "pending"
 [[fork]]
 upstream = "QubesOS/qubes-policy-control"
 fork = "AaryanSinghChauhan09/qubes-policy-control"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "QubesOS/qubes-posts"
