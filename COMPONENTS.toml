@@ -6677,6 +6677,7 @@ provides = ["filesystem"]
 
 [[component]]
 name = "SigmaOS-grub"
+provides = ["bootloader", "boot-entries", "sigmaos-grub"]
 description = "SigmaOS GRUB bootloader configuration manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grub"
 engine = "bootloader"
