@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-meta
 - **Description:** Central sovereign operating system umbrella repository linking all ecosystem components
-- **Implementation:** 403 source file(s), ~103406 LOC + 170 shell script(s), ~21024 LOC
+- **Implementation:** 403 source file(s), ~103406 LOC + 170 shell script(s), ~21061 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** chore: regenerate WIRING.toml after contract sync (2026-12-22)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** registry: sync all component descriptions with manifests (679 entries) (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 
