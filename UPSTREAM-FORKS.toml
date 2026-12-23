@@ -815,7 +815,7 @@ status = "forked"
 [[fork]]
 upstream = "canonical/mongo-single-kernel-library"
 fork = "AaryanSinghChauhan09/mongo-single-kernel-library"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/mongodb-artifacts"
@@ -2705,7 +2705,7 @@ status = "pending"
 [[fork]]
 upstream = "linuxmint/xdg-desktop-portal-xapp"
 fork = "AaryanSinghChauhan09/xdg-desktop-portal-xapp"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "linuxmint/xed"
@@ -18580,7 +18580,7 @@ status = "pending"
 [[fork]]
 upstream = "elementary/liftoff"
 fork = "AaryanSinghChauhan09/liftoff"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "elementary/app-template"
@@ -19155,7 +19155,7 @@ status = "pending"
 [[fork]]
 upstream = "nix-community/nixops-datadog"
 fork = "AaryanSinghChauhan09/nixops-datadog"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "nix-community/infra"
@@ -20075,7 +20075,7 @@ status = "pending"
 [[fork]]
 upstream = "openSUSE/kiwi-deployment-tools"
 fork = "AaryanSinghChauhan09/kiwi-deployment-tools"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "openSUSE/rstuk"
@@ -26500,7 +26500,7 @@ status = "pending"
 [[fork]]
 upstream = "gentoo/riscv"
 fork = "AaryanSinghChauhan09/riscv"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "gentoo/gcc-patches"
@@ -27235,7 +27235,7 @@ status = "pending"
 [[fork]]
 upstream = "deepin-community/debian-archive-keyring"
 fork = "AaryanSinghChauhan09/debian-archive-keyring"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/debianutils"
@@ -78546,7 +78546,7 @@ status = "pending"
 [[fork]]
 upstream = "fedora-infra/maubot-fedora"
 fork = "AaryanSinghChauhan09/maubot-fedora"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "fedora-infra/maubot-fedora-messages"
@@ -80836,7 +80836,7 @@ status = "pending"
 [[fork]]
 upstream = "ParrotSec/parrot-core"
 fork = "AaryanSinghChauhan09/parrot-core"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "ParrotSec/parrot-drivers"
@@ -81861,7 +81861,7 @@ status = "pending"
 [[fork]]
 upstream = "QubesOS/qubes-linux-dom0-updates"
 fork = "AaryanSinghChauhan09/qubes-linux-dom0-updates"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "QubesOS/qubes-linux-firmware"
