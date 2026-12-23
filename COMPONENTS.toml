@@ -22446,7 +22446,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-accessibility-manager"
-provides = ["sigmaos-accessibility-manager"]
+provides = ["braille", "high-contrast", "keyboard-nav", "magnifier", "screen-reader", "sigmaos-accessibility-manager", "tts", "voice-control"]
 description = "Desktop accessibility features"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-manager"
 engine = "app_integration"
@@ -22485,7 +22485,7 @@ inspirations = "None"
 provides = ["app-manager:gpu-manager"]
 [[component]]
 name = "SigmaOS-thermal-manager"
-provides = ["sigmaos-thermal-manager"]
+provides = ["fan-control", "fan-curves", "sigmaos-thermal-manager", "thermal-zones"]
 description = "Thermal management and fan control"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-thermal-manager"
 engine = "app_integration"
@@ -22670,7 +22670,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-security-scanner"
-provides = ["sigmaos-security-scanner"]
+provides = ["integrity-check", "sigmaos-security-scanner", "vulnerability-scan"]
 description = "Security vulnerability scanning"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-security-scanner"
 engine = "app_integration"
@@ -25168,7 +25168,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-mkinitcpio"
-provides = ["sigmaos-mkinitcpio"]
+provides = ["compression", "initramfs-hooks", "presets", "sigmaos-mkinitcpio"]
 description = "Initramfs generation with hooks"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio"
 engine = "component"
@@ -40399,7 +40399,7 @@ language = "rust"
 inspirations = "fwupd (LVFS)"
 visibility = "public"
 depends_on = []
-provides = ["sigmaos-fwupd"]
+provides = ["fwupd", "sigmaos-fwupd"]
 note = "Published to GitHub 2026-12-11; real Rust implementation (previously mis-declared as integration stub consolidated into SigmaOS-launch)."
 
 [[component]]
@@ -47356,7 +47356,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-app-manager"
-provides = ["sigmaos-app-manager"]
+provides = ["app-registry", "desktop-entries", "launch-tracking", "sigmaos-app-manager"]
 description = "Application and desktop entry management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-app-manager"
 engine = "desktop"
@@ -47440,7 +47440,7 @@ provides = ["sigmaos-audio-mixer"]
 
 [[component]]
 name = "SigmaOS-audit-manager"
-provides = ["sigmaos-audit-manager"]
+provides = ["audit-log", "integrity-chain", "sigmaos-audit-manager"]
 description = "Security audit event logging"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audit-manager"
 engine = "security"
@@ -47464,7 +47464,7 @@ provides = ["package_manager"]
 
 [[component]]
 name = "SigmaOS-backup-manager"
-provides = ["sigmaos-backup-manager"]
+provides = ["backup-jobs", "sigmaos-backup-manager", "snapshots"]
 description = "Backup job and restore point management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-backup-manager"
 engine = "storage"
@@ -47489,7 +47489,7 @@ provides = ["basic-interpreter", "sigmaos-basic"]
 
 [[component]]
 name = "SigmaOS-battery-manager"
-provides = ["sigmaos-battery-manager"]
+provides = ["battery-status", "power-profiles", "sigmaos-battery-manager"]
 description = "Battery monitoring and power management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-battery-manager"
 engine = "sysadmin"
@@ -47645,7 +47645,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-build-manager"
-provides = ["sigmaos-build-manager"]
+provides = ["build-history", "build-profiles", "parallel-jobs", "sigmaos-build-manager"]
 description = "Build system management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-build-manager"
 engine = "build_ci"
@@ -47669,7 +47669,7 @@ provides = ["cache_management"]
 
 [[component]]
 name = "SigmaOS-cgroup-manager"
-provides = ["sigmaos-cgroup-manager"]
+provides = ["cgroups", "resource-limits", "sigmaos-cgroup-manager"]
 description = "cgroup v2 resource control management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cgroup-manager"
 engine = "user_management"
@@ -47892,7 +47892,7 @@ provides = ["chroot-build", "db-update", "commit-pkg"]
 
 [[component]]
 name = "SigmaOS-disk-encryption"
-provides = ["sigmaos-disk-encryption"]
+provides = ["dm-crypt", "keyfile-management", "luks-encryption", "sigmaos-disk-encryption"]
 description = "Disk encryption management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-disk-encryption"
 engine = "security"
@@ -47964,7 +47964,7 @@ provides = ["network_management"]
 
 [[component]]
 name = "SigmaOS-dns-manager"
-provides = ["sigmaos-dns-manager"]
+provides = ["dns-cache", "dns-config", "sigmaos-dns-manager"]
 description = "DNS resolver configuration and caching"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dns-manager"
 engine = "network"
@@ -48197,7 +48197,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-fstrim"
-provides = ["sigmaos-fstrim"]
+provides = ["discard", "sigmaos-fstrim", "trim"]
 description = "TRIM/discard management for SSDs"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fstrim"
 engine = "storage"
@@ -48383,7 +48383,7 @@ provides = ["power_management"]
 
 [[component]]
 name = "SigmaOS-hostnamectl"
-provides = ["sigmaos-hostnamectl"]
+provides = ["hostname", "sigmaos-hostnamectl", "system-identity"]
 description = "System hostname and identity management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hostnamectl"
 engine = "sysadmin"
@@ -48395,7 +48395,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-ide-manager"
-provides = ["sigmaos-ide-manager"]
+provides = ["file-associations", "ide-management", "project-templates", "sigmaos-ide-manager"]
 description = "IDE and editor configuration"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ide-manager"
 engine = "dev_tools"
@@ -48592,7 +48592,7 @@ provides = ["kernel", "initramfs", "boot"]
 
 [[component]]
 name = "SigmaOS-key-manager"
-provides = ["sigmaos-key-manager"]
+provides = ["key-lifecycle", "key-metadata", "sigmaos-key-manager"]
 description = "Encryption key lifecycle management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-key-manager"
 engine = "security"
@@ -48800,7 +48800,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-mail-manager"
-provides = ["sigmaos-mail-manager"]
+provides = ["email-accounts", "email-filters", "imap-smtp", "sigmaos-mail-manager", "signatures"]
 description = "Email client configuration"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mail-manager"
 engine = "messaging"
@@ -49207,7 +49207,7 @@ provides = ["package_manager"]
 
 [[component]]
 name = "SigmaOS-package-builder"
-provides = ["sigmaos-package-builder"]
+provides = ["build-envs", "package-formats", "package-recipes", "sigmaos-package-builder"]
 description = "Package building and bundling"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-package-builder"
 engine = "package_manager"
@@ -49243,7 +49243,7 @@ provides = ["package_manager"]
 
 [[component]]
 name = "SigmaOS-pacman-conf"
-provides = ["sigmaos-pacman-conf"]
+provides = ["pacman-config", "repository-management", "siglevel", "sigmaos-pacman-conf"]
 description = "Pacman configuration management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-conf"
 engine = "package_manager"
@@ -49533,7 +49533,7 @@ provides = ["first_boot_provisioning"]
 
 [[component]]
 name = "SigmaOS-proxy-manager"
-provides = ["sigmaos-proxy-manager"]
+provides = ["app-proxy", "http-proxy", "https-proxy", "sigmaos-proxy-manager", "socks-proxy"]
 description = "System proxy configuration"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-proxy-manager"
 engine = "web_server"
@@ -49884,7 +49884,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-seccomp"
-provides = ["sigmaos-seccomp"]
+provides = ["seccomp-profiles", "sigmaos-seccomp", "syscall-filters"]
 description = "Seccomp syscall filter profile management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-seccomp"
 engine = "security"
@@ -49920,7 +49920,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-sensor-manager"
-provides = ["sigmaos-sensor-manager"]
+provides = ["sensors", "sigmaos-sensor-manager", "threshold-alerts"]
 description = "Hardware sensor monitoring"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sensor-manager"
 engine = "iot"
@@ -49944,7 +49944,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-settings-manager"
-provides = ["sigmaos-settings-manager"]
+provides = ["group-management", "schema-validation", "settings-registry", "sigmaos-settings-manager"]
 description = "System-wide settings management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-settings-manager"
 engine = "configurator"
@@ -50125,7 +50125,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-sysctl"
-provides = ["sigmaos-sysctl"]
+provides = ["kernel-params", "sigmaos-sysctl", "sysctl"]
 description = "Kernel runtime parameter management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sysctl"
 engine = "kernel_subsystem"
@@ -50277,7 +50277,7 @@ provides = ["app-manager:timer"]
 
 [[component]]
 name = "SigmaOS-timesync"
-provides = ["sigmaos-timesync"]
+provides = ["ntp-client", "sigmaos-timesync", "time-sync"]
 description = "Time synchronization service (NTP-style)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-timesync"
 engine = "storage"
@@ -50361,7 +50361,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-udevd"
-provides = ["sigmaos-udevd"]
+provides = ["device-events", "sigmaos-udevd", "udev-rules"]
 description = "Device event daemon and rule engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-udevd"
 engine = "device_manager"
@@ -50422,7 +50422,7 @@ provides = ["text_to_speech", "speech_output"]
 
 [[component]]
 name = "SigmaOS-vpn-manager"
-provides = ["sigmaos-vpn-manager"]
+provides = ["sigmaos-vpn-manager", "vpn-connections", "vpn-profiles"]
 description = "VPN profile and connection management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vpn-manager"
 engine = "network"
@@ -51617,7 +51617,7 @@ language = "rust"
 inspirations = "GTK+"
 visibility = "public"
 depends_on = []
-provides = ["component"]
+provides = ["component", "sigmaos-gtk", "sigmaos-gtk-"]
 consolidated_into = "SigmaOS-gtk4"
 archived = true
 
@@ -51631,7 +51631,7 @@ language = "shell"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-provides = []
+provides = ["sigmaos-iso-wiki"]
 
 [[component]]
 name = "SigmaOS-acme"
@@ -51655,7 +51655,7 @@ language = "rust"
 inspirations = "pandas"
 visibility = "public"
 depends_on = []
-provides = []
+provides = ["sigmaos-data-wrangling"]
 
 [[component]]
 name = "SigmaOS-deb-to-pkg"
@@ -51727,7 +51727,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-provides = []
+provides = ["layer-2", "sigmaos-layer-2"]
 
 [[component]]
 name = "SigmaOS-layer-3"
@@ -51739,7 +51739,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-provides = []
+provides = ["layer-3", "sigmaos-layer-3"]
 
 [[component]]
 name = "SigmaOS-layer-4"
@@ -51751,7 +51751,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-provides = []
+provides = ["layer-4", "sigmaos-layer-4"]
 
 [[component]]
 name = "SigmaOS-layer-5"
@@ -51763,7 +51763,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-provides = []
+provides = ["layer-5", "sigmaos-layer-5"]
 
 [[component]]
 name = "SigmaOS-layer-6"
@@ -51775,7 +51775,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-provides = []
+provides = ["layer-6", "sigmaos-layer-6"]
 
 [[component]]
 name = "SigmaOS-layer-7"
@@ -51787,7 +51787,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-provides = []
+provides = ["layer-7", "sigmaos-layer-7"]
 
 [[component]]
 name = "SigmaOS-layer-8"
@@ -51799,7 +51799,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-provides = []
+provides = ["layer-8", "sigmaos-layer-8"]
 
 [[component]]
 name = "SigmaOS-netdiag"
@@ -52080,7 +52080,7 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = []
-provides = ["sigmaos-units"]
+provides = ["sigmaos-units", "unit-conversion"]
 
 [[component]]
 name = "SigmaOS-pv"
@@ -52119,7 +52119,7 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = []
-provides = ["sigmaos-grep", "sigmaos-egrep", "sigmaos-fgrep"]
+provides = ["sigmaos-egrep", "sigmaos-fgrep", "sigmaos-grep", "sigmaos-rgrep"]
 
 [[component]]
 name = "SigmaOS-patch"
@@ -52171,7 +52171,7 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = []
-provides = ["sigmaos-ucf"]
+provides = ["sigmaos-ucf", "ucfr"]
 
 [[component]]
 name = "SigmaOS-man-db"
@@ -52209,7 +52209,7 @@ language = "rust"
 visibility = "public"
 canonical_branch = "main"
 depends_on = []
-provides = ["sigmaos-bc", "sigmaos-dc"]
+provides = ["bc", "dc", "sigmaos-bc", "sigmaos-dc"]
 
 [[component]]
 name = "SigmaOS-dnsutils"
@@ -53086,7 +53086,7 @@ language = "rust"
 inspirations = "dosfstools (Debian)"
 visibility = "public"
 depends_on = []
-provides = ["mkfs.fat", "dosfstools", "sigmaos-dosfstools"]
+provides = ["dosfstools", "mkfs-fat", "mkfs.fat", "sigmaos-dosfstools"]
 note = "Published to GitHub."
 
 [[component]]
@@ -53138,7 +53138,7 @@ language = "rust"
 inspirations = "expand (GNU coreutils)"
 visibility = "public"
 depends_on = []
-provides = ["expand", "sigmaos-expand"]
+provides = ["expand", "sigmaos-expand", "tab-expansion"]
 note = "Published to GitHub."
 
 [[component]]
@@ -53476,7 +53476,7 @@ language = "rust"
 inspirations = "unexpand (GNU coreutils)"
 visibility = "public"
 depends_on = []
-provides = ["unexpand", "sigmaos-unexpand"]
+provides = ["blank-to-tab-conversion", "sigmaos-unexpand", "unexpand"]
 note = "Published to GitHub."
 
 [[component]]
@@ -53637,7 +53637,7 @@ language = "bash"
 inspirations = "arch-update (Arch Linux)"
 visibility = "public"
 depends_on = ["SigmaOS-pacman", "SigmaOS-checkupdates"]
-provides = ["sigmaos-arch-update"]
+provides = ["sigmaos-arch-update", "system_service"]
 note = "Renamed from arch-update 2026-12-11; default branch normalized to main."
 
 [[component]]
@@ -53650,7 +53650,7 @@ language = "markdown"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-provides = ["wiki-staging"]
+provides = ["documentation"]
 note = "Published to GitHub; fleet wiki staging area per AGENTS.md docs policy."
 
 [[component]]
