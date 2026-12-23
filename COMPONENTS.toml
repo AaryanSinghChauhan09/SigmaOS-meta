@@ -203,7 +203,7 @@ note = "Consolidated into SigmaOS-install; repository not published."
 
 [[component]]
 name = "SigmaOS-ISO"
-description = "Build the SigmaOS live ISOs (Arch archiso + Debian trixie live-build) from manifests"
+description = "Bootable SigmaOS live images and installer pipeline for Arch and Debian trixie"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ISO"
 engine = "iso_builder"
 category = "Utilities"
@@ -7942,7 +7942,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-pm"
-description = "Package manager for SigmaOS"
+description = "Universal package manager dispatcher for SigmaOS \u2014 delegates to the system's native package manager (apt, dnf, pacman, emerge, xbps, zypper) while tracking installs in the SigmaOS solver DB"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pm"
 engine = "package_manager"
 category = "Package Management"
@@ -17829,7 +17829,7 @@ provides = ["make", "sigmaos-make"]
 [[component]]
 name = "SigmaOS-makepkg"
 inspirations = "Debian makepkg"
-description = "[[SigmaOS-pm]] - Package manager dispatcher [[SigmaOS-pkg-solver]] - Dependency solver"
+description = "Arch PKGBUILD parser and package-build model \u2014 parses PKGBUILD bash-assignment syntax into a validated Pkgbuild struct and renders back deterministically"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg"
 engine = "package_manager"
 category = "Package Management"
@@ -18682,7 +18682,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-sigma-bootloader"
-description = "SigmaOS sigma-bootloader - modular Rust crate for the SigmaOS system"
+description = "Multiboot2 boot header and tag generation \u2014 produces the MB2 header embedded in the kernel image (magic, arch, header length, checksum, header tags for framebuffer, memory map, and module loading)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-bootloader"
 engine = "boot"
 category = "Boot"
@@ -18716,7 +18716,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-sigma-kernel"
-description = "SigmaOS sigma-kernel - modular Rust crate for the SigmaOS system"
+description = "no_std operating system core \u2014 boot info parsing (Multiboot2/Limine), physical memory management, VFS with cpio initramfs, 16550 UART, VirtIO-MMIO queues, syscall ABI, and linear framebuffer output"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-kernel"
 engine = "kernel_core"
 category = "Kernel"
