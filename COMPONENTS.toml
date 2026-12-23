@@ -28334,7 +28334,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-tools-airbyte"
-description = "SigmaOS Tools Airbyte - ELT data pipeline connector engine"
+description = "ELT data pipeline connector engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-airbyte"
 engine = "component"
 category = "Components"
@@ -28346,7 +28346,7 @@ provides = ["sigmaos-tools-airbyte"]
 
 [[component]]
 name = "SigmaOS-tools-bigquery"
-description = "SigmaOS Tools BigQuery - Columnar SQL query planner and cost estimator"
+description = "Columnar SQL query planner and cost estimator"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-bigquery"
 engine = "component"
 category = "Components"
@@ -28370,7 +28370,7 @@ provides = ["tools-codex-cli", "sigmaos-tools-codex-cli"]
 
 [[component]]
 name = "SigmaOS-tools-databricks"
-description = "SigmaOS Tools Databricks - Interactive notebook cell execution environment"
+description = "Interactive notebook cell execution environment"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-databricks"
 engine = "component"
 category = "Components"
@@ -28382,7 +28382,7 @@ provides = ["sigmaos-tools-databricks"]
 
 [[component]]
 name = "SigmaOS-tools-dbt"
-description = "SigmaOS Tools dbt - DAG compiler and model topological sorter"
+description = "DAG compiler and model topological sorter"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-dbt"
 engine = "component"
 category = "Components"
@@ -28394,7 +28394,7 @@ provides = ["sigmaos-tools-dbt"]
 
 [[component]]
 name = "SigmaOS-tools-fivetran"
-description = "SigmaOS Tools Fivetran - Connector schema validation and sync engine"
+description = "Connector schema validation and sync engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-fivetran"
 engine = "component"
 category = "Components"
@@ -28406,7 +28406,7 @@ provides = ["sigmaos-tools-fivetran"]
 
 [[component]]
 name = "SigmaOS-tools-folio"
-description = "SigmaOS Tools folio - Fast native file manager (AaryanSinghChauhan09/folio parity)"
+description = "Fast native file manager (AaryanSinghChauhan09/folio parity)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-folio"
 engine = "component"
 category = "Components"
@@ -28418,7 +28418,7 @@ provides = ["file-browser-model", "nav-history", "places"]
 
 [[component]]
 name = "SigmaOS-tools-gliff"
-description = "SigmaOS Tools Gliff - Hyprland remote desktop protocol and stream orchestrator"
+description = "Hyprland remote desktop protocol and stream orchestrator"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-gliff"
 engine = "component"
 category = "Components"
@@ -28430,7 +28430,7 @@ provides = ["sigmaos-tools-gliff"]
 
 [[component]]
 name = "SigmaOS-tools-hadoop"
-description = "SigmaOS Tools Hadoop - HDFS distributed block manager and replicator"
+description = "HDFS distributed block manager and replicator"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hadoop"
 engine = "component"
 category = "Components"
@@ -28454,7 +28454,7 @@ provides = ["tools-hermes", "sigmaos-tools-hermes"]
 
 [[component]]
 name = "SigmaOS-tools-hype"
-description = "SigmaOS Tools hype - Markdown presentation engine (AaryanSinghChauhan09/hype parity)"
+description = "Markdown presentation engine (AaryanSinghChauhan09/hype parity)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hype"
 engine = "component"
 category = "Components"
@@ -28503,7 +28503,7 @@ note = "Published to GitHub."
 
 [[component]]
 name = "SigmaOS-tools-monologue"
-description = "SigmaOS Tools Monologue - Webcam & Audio recording engine with timeline trimming"
+description = "Webcam & Audio recording engine with timeline trimming"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-monologue"
 engine = "component"
 category = "Components"
@@ -28527,7 +28527,7 @@ provides = ["tools-ms-powerbi", "sigmaos-tools-ms-powerbi"]
 
 [[component]]
 name = "SigmaOS-tools-calc"
-description = "SigmaOS Tools omacalc - Desktop calculator engine (AaryanSinghChauhan09/omacalc parity)"
+description = "Desktop calculator engine (AaryanSinghChauhan09/omacalc parity)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-calc"
 engine = "component"
 category = "Components"
@@ -28539,7 +28539,7 @@ provides = ["expr-engine", "calculator", "history"]
 
 [[component]]
 name = "SigmaOS-tools-cut"
-description = "SigmaOS Tools omacut - Video and audio trimming engine (AaryanSinghChauhan09/omacut parity)"
+description = "Video and audio trimming engine (AaryanSinghChauhan09/omacut parity)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-cut"
 engine = "component"
 category = "Components"
@@ -28563,7 +28563,7 @@ provides = ["sigmaos-tools-find"]
 
 [[component]]
 name = "SigmaOS-tools-reel"
-description = "SigmaOS Tools omareel - Screen recording engine (AaryanSinghChauhan09/omareel parity)"
+description = "Screen recording engine (AaryanSinghChauhan09/omareel parity)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-reel"
 engine = "component"
 category = "Components"
@@ -28575,7 +28575,7 @@ provides = ["timeline-model", "zoom-keyframes", "ffmpeg-render-plan"]
 
 [[component]]
 name = "SigmaOS-tools-snap"
-description = "SigmaOS Tools omasnap - Wayland screenshot utility (AaryanSinghChauhan09/omasnap parity)"
+description = "Wayland screenshot utility (AaryanSinghChauhan09/omasnap parity)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-snap"
 engine = "component"
 category = "Components"
@@ -28587,7 +28587,7 @@ provides = ["capture-regions", "annotation-layer", "monitor-geometry"]
 
 [[component]]
 name = "SigmaOS-tools-write"
-description = "SigmaOS Tools omawrite - Writing and text editor (AaryanSinghChauhan09/omawrite parity)"
+description = "Writing and text editor (AaryanSinghChauhan09/omawrite parity)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-write"
 engine = "component"
 category = "Components"
@@ -28599,7 +28599,7 @@ provides = ["doc-model", "markdown-io", "writing-stats"]
 
 [[component]]
 name = "SigmaOS-tools-owe"
-description = "SigmaOS Tools Owe - Hyprland live wallpaper engine"
+description = "Hyprland live wallpaper engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-owe"
 engine = "component"
 category = "Components"
@@ -28611,7 +28611,7 @@ provides = ["sigmaos-tools-owe"]
 
 [[component]]
 name = "SigmaOS-tools-plain"
-description = "SigmaOS Tools Plain - Configuration file text editor"
+description = "Configuration file text editor"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-plain"
 engine = "component"
 category = "Components"
@@ -28659,7 +28659,7 @@ provides = ["tools-sas", "sigmaos-tools-sas"]
 
 [[component]]
 name = "SigmaOS-tools-signed"
-description = "SigmaOS Tools signed - Cryptographic PDF signing utility (AaryanSinghChauhan09/signed parity)"
+description = "Cryptographic PDF signing utility (AaryanSinghChauhan09/signed parity)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-signed"
 engine = "component"
 category = "Components"
@@ -28695,7 +28695,7 @@ provides = ["sigmaos-tools-snowflake"]
 
 [[component]]
 name = "SigmaOS-tools-spark"
-description = "SigmaOS Tools Spark - Apache Spark RDD transformation and action engine"
+description = "Apache Spark RDD transformation and action engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-spark"
 engine = "component"
 category = "Components"
@@ -28707,7 +28707,7 @@ provides = ["sigmaos-tools-spark"]
 
 [[component]]
 name = "SigmaOS-tools-speedtest"
-description = "SigmaOS Tools speedtest - Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity)"
+description = "Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-speedtest"
 engine = "component"
 category = "Components"
@@ -28755,7 +28755,7 @@ provides = ["tools-tensorflow", "sigmaos-tools-tensorflow"]
 
 [[component]]
 name = "SigmaOS-tools-ttfx"
-description = "SigmaOS Tools ttfx - Terminal text animation effects (AaryanSinghChauhan09/ttfx parity)"
+description = "Terminal text animation effects (AaryanSinghChauhan09/ttfx parity)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-ttfx"
 engine = "component"
 category = "Components"
