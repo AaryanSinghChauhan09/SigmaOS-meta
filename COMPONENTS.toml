@@ -16806,7 +16806,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-gcc"
-description = "SigmaOS SigmaOS-gcc"
+description = "gcc integration for SigmaOS (Debian gcc inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gcc"
 engine = "compiler_toolchain"
 category = "Compilers"
@@ -23957,7 +23957,7 @@ provides = ["amd-ucode", "sigmaos-amd-ucode"]
 
 [[component]]
 name = "SigmaOS-lock"
-description = "SigmaOS SigmaOS-arch-lock component"
+description = "swaylock integration for SigmaOS (swaylock inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lock"
 engine = "component"
 category = "Components"
@@ -23969,7 +23969,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-lts"
-description = "SigmaOS SigmaOS-arch-lts component"
+description = "Arch Linux integration for SigmaOS (Arch Linux inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lts"
 engine = "component"
 category = "Components"
@@ -23981,7 +23981,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-meson"
-description = "SigmaOS SigmaOS-arch-meson component"
+description = "meson integration for SigmaOS (Debian meson inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-meson"
 engine = "component"
 category = "Components"
@@ -24005,7 +24005,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-multilib"
-description = "SigmaOS SigmaOS-arch-multilib component"
+description = "glibc integration for SigmaOS (glibc inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-multilib"
 engine = "component"
 category = "Components"
@@ -24017,7 +24017,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ninja"
-description = "SigmaOS SigmaOS-arch-ninja component"
+description = "ninja-build integration for SigmaOS (ninja-build inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ninja"
 engine = "component"
 category = "Components"
@@ -24029,7 +24029,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-nspawn"
-description = "SigmaOS SigmaOS-arch-nspawn component"
+description = "systemd-nspawn integration for SigmaOS (systemd-nspawn inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nspawn"
 engine = "component"
 category = "Components"
@@ -24041,7 +24041,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ocaml"
-description = "SigmaOS SigmaOS-arch-ocaml component"
+description = "ocaml integration for SigmaOS (Debian ocaml inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ocaml"
 engine = "component"
 category = "Components"
@@ -24053,7 +24053,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-optimization"
-description = "SigmaOS SigmaOS-arch-optimization component"
+description = "Arch Linux integration for SigmaOS (Arch Linux inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-optimization"
 engine = "component"
 category = "Components"
@@ -24065,7 +24065,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-owned"
-description = "SigmaOS SigmaOS-arch-owned component"
+description = "None integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-owned"
 engine = "component"
 category = "Components"
@@ -24077,7 +24077,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-packaging"
-description = "SigmaOS SigmaOS-arch-packaging component"
+description = "debhelper integration for SigmaOS (Debian debhelper inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-packaging"
 engine = "component"
 category = "Components"
@@ -24101,7 +24101,7 @@ provides = ["mirror-management", "package-mirrors", "speed-ranking"]
 
 [[component]]
 name = "SigmaOS-perl"
-description = "SigmaOS SigmaOS-arch-perl component"
+description = "perl integration for SigmaOS (Debian perl inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-perl"
 engine = "component"
 category = "Components"
@@ -24113,7 +24113,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-php"
-description = "SigmaOS SigmaOS-arch-php component"
+description = "php integration for SigmaOS (Debian php inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-php"
 engine = "component"
 category = "Components"
@@ -24149,7 +24149,7 @@ provides = ["system-profiling", "hardware-info", "system-metrics"]
 
 [[component]]
 name = "SigmaOS-provides"
-description = "SigmaOS SigmaOS-arch-provides component"
+description = "dpkg integration for SigmaOS (dpkg inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-provides"
 engine = "component"
 category = "Components"
@@ -24187,7 +24187,7 @@ provides = ["package-query", "metadata-search"]
 
 [[component]]
 name = "SigmaOS-rate-mirrors"
-description = "SigmaOS SigmaOS-arch-rate-mirrors component"
+description = "apt-mirror integration for SigmaOS (Debian apt-mirror inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rate-mirrors"
 engine = "component"
 category = "Components"
@@ -25771,7 +25771,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinux32-keyring"
-description = "SigmaOS SigmaOS-archlinux32-keyring component"
+description = "gnome-keyring integration for SigmaOS (Debian gnome-keyring inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux32-keyring"
 engine = "component"
 category = "Components"
@@ -25783,7 +25783,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-archlinuxarm-keyring"
-description = "SigmaOS SigmaOS-archlinuxarm-keyring component"
+description = "gnome-keyring integration for SigmaOS (Debian gnome-keyring inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archlinuxarm-keyring"
 engine = "component"
 category = "Components"
@@ -25795,7 +25795,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-asp-rs"
-description = "SigmaOS SigmaOS-asp-rs component"
+description = "None integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-asp-rs"
 engine = "component"
 category = "Components"
@@ -25807,7 +25807,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-avahi"
-description = "SigmaOS SigmaOS-avahi component"
+description = "Avahi integration for SigmaOS (Debian Avahi inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-avahi"
 engine = "component"
 category = "Components"
@@ -25843,7 +25843,7 @@ provides = ["bash-completion", "sigmaos-bash-completion"]
 
 [[component]]
 name = "SigmaOS-block"
-description = "SigmaOS SigmaOS-block component"
+description = "Linux kernel integration for SigmaOS (Linux kernel inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-block"
 engine = "component"
 category = "Components"
@@ -25855,7 +25855,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-bluez-tools"
-description = "SigmaOS SigmaOS-bluez-tools component"
+description = "bluez-tools integration for SigmaOS (Debian bluez-tools inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bluez-tools"
 engine = "component"
 category = "Components"
@@ -25867,7 +25867,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-bolt"
-description = "SigmaOS SigmaOS-bolt component"
+description = "bolt integration for SigmaOS (Debian bolt inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bolt"
 engine = "component"
 category = "Components"
@@ -25927,7 +25927,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-btop-gui"
-description = "SigmaOS SigmaOS-btop-gui component"
+description = "btop integration for SigmaOS (Debian btop inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-btop-gui"
 engine = "component"
 category = "Components"
@@ -25939,7 +25939,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-cava"
-description = "SigmaOS SigmaOS-cava component"
+description = "cava integration for SigmaOS (Debian cava inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cava"
 engine = "component"
 category = "Components"
@@ -25951,7 +25951,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-char"
-description = "SigmaOS SigmaOS-char component"
+description = "Linux kernel integration for SigmaOS (Linux kernel inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-char"
 engine = "component"
 category = "Components"
@@ -25975,7 +25975,7 @@ provides = ["desktop"]
 
 [[component]]
 name = "SigmaOS-cups-pk-helper"
-description = "SigmaOS SigmaOS-cups-pk-helper component"
+description = "cups-pk-helper integration for SigmaOS (Debian cups-pk-helper inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cups-pk-helper"
 engine = "component"
 category = "Components"
@@ -25999,7 +25999,7 @@ provides = ["dhcp_lease_management"]
 
 [[component]]
 name = "SigmaOS-dmi"
-description = "SigmaOS SigmaOS-dmi component"
+description = "dmidecode integration for SigmaOS (dmidecode inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dmi"
 engine = "component"
 category = "Components"
@@ -26023,7 +26023,7 @@ provides = ["efivar", "sigmaos-efivar"]
 
 [[component]]
 name = "SigmaOS-elfutils"
-description = "SigmaOS SigmaOS-elfutils component"
+description = "elfutils integration for SigmaOS (Debian elfutils inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-elfutils"
 engine = "component"
 category = "Components"
@@ -26047,7 +26047,7 @@ provides = ["SigmaOS-ethereum-cex", "sigmaos-ethereum-cex"]
 
 [[component]]
 name = "SigmaOS-eza"
-description = "SigmaOS SigmaOS-eza component"
+description = "eza integration for SigmaOS (Debian eza inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-eza"
 engine = "component"
 category = "Components"
@@ -26059,7 +26059,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-fakeroot"
-description = "SigmaOS SigmaOS-fakeroot component"
+description = "fakeroot integration for SigmaOS (Debian fakeroot inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fakeroot"
 engine = "component"
 category = "Components"
@@ -26119,7 +26119,7 @@ provides = ["performance_mode"]
 
 [[component]]
 name = "SigmaOS-gdb-multiarch"
-description = "SigmaOS SigmaOS-gdb-multiarch component"
+description = "gdb-multiarch integration for SigmaOS (Debian gdb-multiarch inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gdb-multiarch"
 engine = "component"
 category = "Components"
@@ -26143,7 +26143,7 @@ provides = ["genoffice-sheets", "sigmaos-genoffice-sheets"]
 
 [[component]]
 name = "SigmaOS-ghostty"
-description = "SigmaOS SigmaOS-ghostty component"
+description = "Ghostty integration for SigmaOS (Debian Ghostty inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ghostty"
 engine = "component"
 category = "Components"
@@ -26167,7 +26167,7 @@ provides = ["gpart", "sigmaos-gpart"]
 
 [[component]]
 name = "SigmaOS-gpm"
-description = "SigmaOS SigmaOS-gpm component"
+description = "gpm integration for SigmaOS (Debian gpm inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gpm"
 engine = "component"
 category = "Components"
@@ -26179,7 +26179,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-groff"
-description = "SigmaOS SigmaOS-groff component"
+description = "groff integration for SigmaOS (Debian groff inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-groff"
 engine = "component"
 category = "Components"
@@ -26205,7 +26205,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-hunspell"
-description = "SigmaOS SigmaOS-hunspell component"
+description = "hunspell integration for SigmaOS (Debian hunspell inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hunspell"
 engine = "component"
 category = "Components"
@@ -26277,7 +26277,7 @@ provides = ["inxi", "sigmaos-inxi"]
 
 [[component]]
 name = "SigmaOS-iputils"
-description = "SigmaOS SigmaOS-iputils component"
+description = "iputils-ping integration for SigmaOS (iputils-ping inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iputils"
 engine = "component"
 category = "Components"
@@ -26313,7 +26313,7 @@ provides = ["irqbalance", "sigmaos-irqbalance"]
 
 [[component]]
 name = "SigmaOS-jansson"
-description = "SigmaOS SigmaOS-jansson component"
+description = "jansson integration for SigmaOS (jansson inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-jansson"
 engine = "component"
 category = "Components"
@@ -26325,7 +26325,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-jq"
-description = "SigmaOS SigmaOS-jq component"
+description = "jq integration for SigmaOS (Debian jq inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-jq"
 engine = "component"
 category = "Components"
@@ -26337,7 +26337,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-kbd"
-description = "SigmaOS SigmaOS-kbd component"
+description = "kbd integration for SigmaOS (Debian kbd inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kbd"
 engine = "component"
 category = "Components"
@@ -26409,7 +26409,7 @@ consolidated_into = "SigmaOS-kernel"
 archived = true
 [[component]]
 name = "SigmaOS-krb5"
-description = "SigmaOS SigmaOS-krb5 component"
+description = "Kerberos integration for SigmaOS (Debian Kerberos inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-krb5"
 engine = "component"
 category = "Components"
@@ -26421,7 +26421,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-libnotify"
-description = "SigmaOS SigmaOS-libnotify component"
+description = "libnotify integration for SigmaOS (libnotify inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libnotify"
 engine = "component"
 category = "Components"
@@ -26511,7 +26511,7 @@ consolidated_into = "SigmaOS-office"
 archived = true
 [[component]]
 name = "SigmaOS-libsecret"
-description = "SigmaOS SigmaOS-libsecret component"
+description = "libsecret integration for SigmaOS (Debian libsecret inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libsecret"
 engine = "component"
 category = "Components"
@@ -26537,7 +26537,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-libxkbcommon"
-description = "SigmaOS SigmaOS-libxkbcommon component"
+description = "libxkbcommon integration for SigmaOS (libxkbcommon inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libxkbcommon"
 engine = "component"
 category = "Components"
@@ -26609,7 +26609,7 @@ provides = ["sigmaos-modules-load"]
 
 [[component]]
 name = "SigmaOS-nat"
-description = "SigmaOS SigmaOS-nat component"
+description = "nftables integration for SigmaOS (Debian nftables inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nat"
 engine = "component"
 category = "Components"
@@ -26659,7 +26659,7 @@ provides = ["sigmaos-noctalia"]
 
 [[component]]
 name = "SigmaOS-nspr"
-description = "SigmaOS SigmaOS-nspr component"
+description = "NSPR integration for SigmaOS (Debian NSPR inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nspr"
 engine = "component"
 category = "Components"
@@ -26671,7 +26671,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-nss"
-description = "SigmaOS SigmaOS-nss component"
+description = "NSS integration for SigmaOS (Debian NSS inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nss"
 engine = "component"
 category = "Components"
@@ -26791,7 +26791,7 @@ provides = ["app-manager:openjpeg"]
 
 [[component]]
 name = "SigmaOS-p11-kit"
-description = "SigmaOS SigmaOS-p11-kit component"
+description = "p11-kit integration for SigmaOS (Debian p11-kit inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-p11-kit"
 engine = "component"
 category = "Components"
@@ -26803,7 +26803,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-pamixer"
-description = "SigmaOS SigmaOS-pamixer component"
+description = "pamixer integration for SigmaOS (Debian pamixer inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pamixer"
 engine = "component"
 category = "Components"
@@ -26827,7 +26827,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-playerctl"
-description = "SigmaOS SigmaOS-playerctl component"
+description = "playerctl integration for SigmaOS (Debian playerctl inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-playerctl"
 engine = "component"
 category = "Components"
@@ -26959,7 +26959,7 @@ provides = ["sigmaos-swaync"]
 
 [[component]]
 name = "SigmaOS-syslinux"
-description = "SigmaOS SigmaOS-syslinux component"
+description = "syslinux integration for SigmaOS (Debian syslinux inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-syslinux"
 engine = "component"
 category = "Components"
@@ -27476,7 +27476,7 @@ provides = ["sigmaos-xkeyboard-config"]
 
 [[component]]
 name = "SigmaOS-xorg-xauth"
-description = "SigmaOS SigmaOS-xorg-xauth component"
+description = "xauth integration for SigmaOS (Debian xauth inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xorg-xauth"
 engine = "component"
 category = "Components"
@@ -27488,7 +27488,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-yazi"
-description = "SigmaOS SigmaOS-yazi component"
+description = "Yazi integration for SigmaOS (Yazi inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-yazi"
 engine = "component"
 category = "Components"
@@ -27500,7 +27500,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-zlib"
-description = "SigmaOS SigmaOS-zlib component"
+description = "zlib integration for SigmaOS (Debian zlib inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zlib"
 engine = "component"
 category = "Components"
