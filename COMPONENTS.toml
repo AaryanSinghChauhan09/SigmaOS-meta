@@ -14,7 +14,7 @@
 [[component]]
 name = "SigmaOS-kernel"
 provides = ["sigmaos-kernel"]
-description = "Kernel component for SigmaOS \u2014 currently a minimal scaffold; see STATUS.md for maturity"
+description = "Kernel interface for SigmaOS userspace — read-only inspection: release/version, boot cmdline, loaded modules, sysctl params, feature probes (namespaces, cgroups, eBPF, io_uring, LSM)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel"
 engine = "kernel_core"
 category = "System Services"
@@ -74,7 +74,7 @@ provides = ["sigmaos-system"]
 
 [[component]]
 name = "SigmaOS-desktop"
-description = "Desktop environment component for SigmaOS \u2014 currently a minimal scaffold; see STATUS.md for maturity"
+description = "Desktop session helper for SigmaOS — Hyprland session doctor, config validation, wallpaper/theme management, lock/idle, session info (compositor itself is SigmaOS-wayland-compositor)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-desktop"
 engine = "desktop_core"
 category = "Desktop/UI"
@@ -409,7 +409,7 @@ depends_on = ["SigmaOS-common", "SigmaOS-daemon-settings", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-configurator"
-description = "First-boot system configurator for SigmaOS ISO installs — interactive installer script run by sigmaos-install"
+description = "First-boot system configurator for SigmaOS ISO installs — interactive installer script (network, timezone, locale) run by sigmaos-install"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-configurator"
 engine = "configurator"
 category = "System Services"
@@ -642,7 +642,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-calculator"
-description = "Calculator utility for SigmaOS \u2014 currently a minimal scaffold; see STATUS.md for maturity"
+description = "Safe arithmetic expression evaluator for SigmaOS — CLI one-shot + stdin REPL, 18 functions, 3 constants"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-calculator"
 engine = "calc"
 category = "Utilities"
@@ -993,7 +993,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-bluetooth"
-description = "Bluetooth component for SigmaOS \u2014 currently a minimal scaffold; see STATUS.md for maturity"
+description = "Bluetooth control CLI for SigmaOS over org.bluez D-Bus — devices/info/power/pairable/discoverable/scan/pair/connect/disconnect/remove"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth"
 engine = "bluetooth"
 category = "Drivers & Hardware"
@@ -9868,7 +9868,7 @@ note = "Declared component; repository not yet published to GitHub."
 [[component]]
 name = "SigmaOS-audio"
 inspirations = "Debian pipewire"
-description = "Audio stack component for SigmaOS \u2014 currently a minimal scaffold; see STATUS.md for maturity"
+description = "Audio control for SigmaOS — pactl/wpctl-style CLI over PipeWire/PulseAudio: sink/source listing, volume, mute, default-device routing, server info"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audio"
 engine = "audio_tuner"
 category = "System Services"
@@ -10104,7 +10104,7 @@ status = "planned"
 [[component]]
 name = "SigmaOS-clipboard"
 inspirations = "Debian clipman"
-description = "Clipboard manager component for SigmaOS \u2014 currently a minimal scaffold; see STATUS.md for maturity"
+description = "Clipboard manager for SigmaOS — get/set/history/watch over the system clipboard with persistent capped history"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard"
 engine = "sysadmin"
 category = "System Services"
@@ -12471,7 +12471,7 @@ provides = ["apt-config", "sigmaos-apt-config"]
 note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-apt-extracttemplates"
-description = "debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup."
+description = "apt-extracttemplates(1)-compatible .deb template/config extractor for debconf; faithful port of the APT 2.8.4 tool."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-extracttemplates"
 engine = "package_manager"
 category = "Package Management"
@@ -18117,7 +18117,7 @@ status = "planned"
 [[component]]
 name = "SigmaOS-keyring"
 provides = ["sigmaos-keyring"]
-description = "Credential/keyring component for SigmaOS (security & identity domain)"
+description = "Credential store CLI for SigmaOS over the freedesktop Secret Service — store/get/list/delete with secret-tool-style attributes"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-keyring"
 engine = "user_management"
 category = "User Management"
@@ -20768,7 +20768,7 @@ status = "planned"
 [[component]]
 name = "SigmaOS-coreutils"
 provides = ["sigmaos-coreutils"]
-description = "Core utilities component for SigmaOS \u2014 currently a minimal scaffold; see STATUS.md for maturity"
+description = "Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-<applet> binaries on PATH"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-coreutils"
 engine = "component"
 language = "rust"
@@ -29965,7 +29965,7 @@ provides = ["sigmaos-labwc"]
 [[component]]
 name = "SigmaOS-login"
 provides = ["sigmaos-login"]
-description = "Login/session component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity"
+description = "Console login/authentication for SigmaOS — crypt(3) password verification (sha512crypt/md5crypt, pure Rust), /etc/passwd+/etc/shadow lookup, login-shell spawn"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-login"
 engine = "user_management"
 category = "User Management"
@@ -47683,7 +47683,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-email"
 provides = ["sigmaos-email"]
-description = "Email/mail component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity"
+description = "Local mail reader for SigmaOS — maildir + mbox list/read/count with MIME text/plain extraction (QP + base64)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-email"
 engine = "messaging"
 category = "Messaging"
@@ -50417,7 +50417,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-hyprland-titlebars"
 provides = ["sigmaos-hyprland-titlebars"]
-description = "Hyprland titlebar/border plugin for SigmaOS — C++ plugin with bar rendering, pointer tools, and verify harness"
+description = "Hyprland titlebar/border plugin for SigmaOS — C++ plugin with SSD1306/pass-element bar rendering, pointer tools, and verify harness"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hyprland-titlebars"
 engine = "window_manager"
 category = "Desktop"
@@ -50817,7 +50817,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-port-forward"
 provides = ["sigmaos-port-forward"]
-description = "Network port-forwarding panel for SigmaOS shell — Quickshell app for managing forwarded ports"
+description = "Network port-forwarding panel for SigmaOS shell — Quickshell app (Panel.qml/Service.qml) for managing forwarded ports"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-port-forward"
 engine = "network_tool"
 category = "Network"
@@ -51899,7 +51899,7 @@ provides = ["dialog", "whiptail", "sigmaos-dialog"]
 
 [[component]]
 name = "SigmaOS-dpkg-scan"
-description = "dpkg-scanpackages/dpkg-scanbinaries: Packages/Sources index generation"
+description = ".deb control extraction and deb822 parsing; delegates Packages/Sources index generation to dpkg-scanpackages/dpkg-scansources"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scan"
 engine = "packaging"
 category = "System"
