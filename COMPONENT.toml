@@ -1,5 +1,5 @@
 [component]
-name = "SigmaOS"
+name = "SigmaOS-meta"
 tier = 0
 stability = "stable"
 language = "rust"
