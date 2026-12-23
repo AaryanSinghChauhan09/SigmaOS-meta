@@ -24065,7 +24065,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-owned"
-description = "None integration for SigmaOS"
+description = "arch-owned owned-file tracking integration for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-owned"
 engine = "component"
 category = "Components"
@@ -25795,7 +25795,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-asp-rs"
-description = "None integration for SigmaOS"
+description = "asp-rs ASP runtime component for SigmaOS (Rust)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-asp-rs"
 engine = "component"
 category = "Components"
