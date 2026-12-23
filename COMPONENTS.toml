@@ -401,7 +401,7 @@ depends_on = ["SigmaOS-common", "SigmaOS-daemon-settings", "SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-configurator"
-description = "This has been rolled into the [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) project"
+description = "First-boot system configurator for SigmaOS ISO installs — interactive installer script run by sigmaos-install"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-configurator"
 engine = "configurator"
 category = "System Services"
@@ -1247,7 +1247,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-plugin-registry"
-description = "Plugin registry — hosted plugin catalog and metadata service (scaffold; implementation pending)"
+description = "Plugin registry — hosted plugin catalog and metadata service (Rails app with conformance test corpus)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-registry"
 engine = "plugin_registry"
 category = "Utilities"
@@ -47485,7 +47485,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-chee"
 provides = ["sigmaos-chee"]
-description = "Scaffold stub - chee component (implementation pending)"
+description = "chee component for SigmaOS — Cloudflare Worker static page (implementation pending)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-chee"
 engine = "web_server"
 category = "Web Services"
@@ -47605,7 +47605,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-hyprland-titlebars"
 provides = ["sigmaos-hyprland-titlebars"]
-description = "Scaffold stub - Hyprland titlebar/border component (implementation pending)"
+description = "Hyprland titlebar/border plugin for SigmaOS — C++ plugin with bar rendering, pointer tools, and verify harness"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hyprland-titlebars"
 engine = "window_manager"
 category = "Desktop"
@@ -48005,7 +48005,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-port-forward"
 provides = ["sigmaos-port-forward"]
-description = "Scaffold stub - network port-forwarding component (implementation pending)"
+description = "Network port-forwarding panel for SigmaOS shell — Quickshell app for managing forwarded ports"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-port-forward"
 engine = "network_tool"
 category = "Network"
