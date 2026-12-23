@@ -835,7 +835,7 @@ status = "pending"
 [[fork]]
 upstream = "canonical/nemotron-3-nano-omni-snap"
 fork = "AaryanSinghChauhan09/nemotron-3-nano-omni-snap"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/nemotron-3-nano-snap"
@@ -855,7 +855,7 @@ status = "pending"
 [[fork]]
 upstream = "canonical/nemotron-3.5-lightning-snap"
 fork = "AaryanSinghChauhan09/nemotron-3.5-lightning-snap"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/nemotron-3.5-super-vl-snap"
@@ -2725,7 +2725,7 @@ status = "pending"
 [[fork]]
 upstream = "linuxmint/xfce4-screensaver"
 fork = "AaryanSinghChauhan09/xfce4-screensaver"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "linuxmint/xfce4-xapp-status-plugin"
@@ -4515,7 +4515,7 @@ status = "pending"
 [[fork]]
 upstream = "pop-os/proc-mounts"
 fork = "AaryanSinghChauhan09/proc-mounts"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "pop-os/raspi-img"
@@ -18600,7 +18600,7 @@ status = "pending"
 [[fork]]
 upstream = "elementary/wingpanel-indicator-session"
 fork = "AaryanSinghChauhan09/wingpanel-indicator-session"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "elementary/switchboard-plug-a11y"
@@ -18620,7 +18620,7 @@ status = "pending"
 [[fork]]
 upstream = "elementary/wingpanel-indicator-privacy"
 fork = "AaryanSinghChauhan09/wingpanel-indicator-privacy"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "elementary/wingpanel-indicator-ayatana"
@@ -24140,7 +24140,7 @@ status = "pending"
 [[fork]]
 upstream = "ublue-os/auto-power-profile"
 fork = "AaryanSinghChauhan09/auto-power-profile"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "ublue-os/hwe-bootc"
@@ -24160,7 +24160,7 @@ status = "pending"
 [[fork]]
 upstream = "ublue-os/kernel-cache"
 fork = "AaryanSinghChauhan09/kernel-cache"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "ublue-os/push-to-registry"
@@ -26520,7 +26520,7 @@ status = "pending"
 [[fork]]
 upstream = "gentoo/glibc-patches"
 fork = "AaryanSinghChauhan09/glibc-patches"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "gentoo/glibc-systemd"
@@ -26540,7 +26540,7 @@ status = "pending"
 [[fork]]
 upstream = "gentoo/elt-patches"
 fork = "AaryanSinghChauhan09/elt-patches"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "gentoo/crossdev"
@@ -27255,7 +27255,7 @@ status = "pending"
 [[fork]]
 upstream = "deepin-community/dh-runit"
 fork = "AaryanSinghChauhan09/dh-runit"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/dialog"
@@ -27275,7 +27275,7 @@ status = "pending"
 [[fork]]
 upstream = "deepin-community/distro-info-data"
 fork = "AaryanSinghChauhan09/distro-info-data"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/dkms"
@@ -78566,7 +78566,7 @@ status = "pending"
 [[fork]]
 upstream = "fedora-infra/maubot-meeting-summary"
 fork = "AaryanSinghChauhan09/maubot-meeting-summary"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "fedora-infra/maubot-pagure-notifications"
@@ -78586,7 +78586,7 @@ status = "pending"
 [[fork]]
 upstream = "fedora-infra/maubot-webhook"
 fork = "AaryanSinghChauhan09/maubot-webhook"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "fedora-infra/mbbox"
@@ -79931,7 +79931,7 @@ status = "pending"
 [[fork]]
 upstream = "MX-Linux/mx-samba-config"
 fork = "AaryanSinghChauhan09/mx-samba-config"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "MX-Linux/mx-select-sound"
@@ -79951,7 +79951,7 @@ status = "pending"
 [[fork]]
 upstream = "MX-Linux/mx-snapshot"
 fork = "AaryanSinghChauhan09/mx-snapshot"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "MX-Linux/mx-sound-theme-borealis"
@@ -80856,7 +80856,7 @@ status = "pending"
 [[fork]]
 upstream = "ParrotSec/parrot-iso-build"
 fork = "AaryanSinghChauhan09/parrot-iso-build"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "ParrotSec/parrot-menu"
@@ -80876,7 +80876,7 @@ status = "pending"
 [[fork]]
 upstream = "ParrotSec/parrot-packages-hub"
 fork = "AaryanSinghChauhan09/parrot-packages-hub"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "ParrotSec/parrot-plymouth"
@@ -81881,7 +81881,7 @@ status = "pending"
 [[fork]]
 upstream = "QubesOS/qubes-linux-pvgrub2"
 fork = "AaryanSinghChauhan09/qubes-linux-pvgrub2"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "QubesOS/qubes-linux-repo-archlinux"
@@ -81901,7 +81901,7 @@ status = "pending"
 [[fork]]
 upstream = "QubesOS/qubes-linux-utils"
 fork = "AaryanSinghChauhan09/qubes-linux-utils"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "QubesOS/qubes-linux-yum"
