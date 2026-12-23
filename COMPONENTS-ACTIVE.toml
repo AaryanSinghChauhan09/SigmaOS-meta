@@ -4,7 +4,7 @@
 # Modelled on modular distro sub-repository architecture.
 # Following: MODULARITY, SINGLE RESPONSIBILITY, DRY, KISS, SEPARATION OF CONCERNS
 # Last updated: 2026-11-20
-# 12 core components: 1 connector + 11 implementation repos
+# 307 active components (curated subset of COMPONENTS.toml — repos with real implementation content)
 
 # ── Connector / control plane ────────────────────────────────────────────────
 [[component]]
