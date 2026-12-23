@@ -23921,7 +23921,7 @@ provides = ["audio-volume", "mixer-control", "channel-management"]
 
 [[component]]
 name = "SigmaOS-acpi-call"
-description = "SigmaOS component repository"
+description = "acpi-call ACPI helper integration for SigmaOS (acpi-call inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-acpi-call"
 engine = "component"
 category = "Components"
@@ -23933,7 +23933,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-acpica"
-description = "SigmaOS component repository"
+description = "ACPICA ACPI interpreter component for SigmaOS (ACPICA inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-acpica"
 engine = "component"
 category = "Components"
@@ -24211,7 +24211,7 @@ provides = ["ui-framework", "component-model"]
 
 [[component]]
 name = "SigmaOS-replaces"
-description = "SigmaOS component repository"
+description = "replaces(1)-compatible file-replacement tool for SigmaOS (dpkg inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-replaces"
 engine = "component"
 category = "Components"
@@ -24235,7 +24235,7 @@ provides = ["repository-management", "package-repos", "sync-operations"]
 
 [[component]]
 name = "SigmaOS-rolling"
-description = "SigmaOS component repository"
+description = "rolling-release update component for SigmaOS (Arch Linux inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rolling"
 engine = "component"
 category = "Components"
@@ -24247,7 +24247,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ruby"
-description = "SigmaOS component repository"
+description = "Ruby language runtime integration for SigmaOS (Debian ruby inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ruby"
 engine = "component"
 category = "Components"
@@ -47969,7 +47969,7 @@ archived = true
 [[component]]
 name = "SigmaOS-plugin-marketplace-site"
 provides = ["sigmaos-plugin-marketplace-site"]
-description = "**This repository has been archived.**"
+description = "Archived: plugin marketplace site — superseded by SigmaOS-plugin-marketplace"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-site"
 engine = "plugin_registry"
 category = "Utilities"
@@ -47993,7 +47993,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-plugin-marketplace-worker"
 provides = ["sigmaos-plugin-marketplace-worker"]
-description = "**This repository has been archived.**"
+description = "Archived: plugin marketplace worker — superseded by SigmaOS-plugin-marketplace"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-worker"
 engine = "plugin_marketplace"
 category = "File Manager"
