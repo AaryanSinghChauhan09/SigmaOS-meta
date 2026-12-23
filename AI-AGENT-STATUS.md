@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 403 source file(s), ~103406 LOC + 170 shell script(s), ~21061 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** registry: add provides for SigmaOS-grub (2026-12-23)
+- **Last commit:** chore(registry): drop redundant languages field duplicating language (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
