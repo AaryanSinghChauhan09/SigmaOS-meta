@@ -77,6 +77,12 @@ also experimental until their CI/hardware evidence is published.
 GPL-3.0-or-later. See the repository `LICENSE` file and each component's
 `COMPONENT.toml` for component-level metadata.
 
+## What's next
+
+- Declared next milestone: Component fleet completion and bootable image verification
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
