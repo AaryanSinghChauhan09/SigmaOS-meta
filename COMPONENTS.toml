@@ -1130,7 +1130,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-theme-marketplace"
 provides = ["sigmaos-theme-marketplace"]
-description = "SigmaOS-theme-marketplace — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks."
+description = "Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-marketplace"
 engine = "theme_marketplace"
 category = "Desktop/UI"
@@ -1154,7 +1154,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-theme-sync"
 provides = ["sigmaos-theme-sync"]
-description = "SigmaOS-theme-sync — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks."
+description = "Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-sync"
 engine = "theme_engine"
 category = "Desktop/UI"
@@ -2042,7 +2042,7 @@ note = "Declared component; repository not yet published to GitHub."
 [[component]]
 name = "SigmaOS-github-actions"
 description = "GitHub Actions component for SigmaOS"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-github-actions.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-github-actions"
 engine = "plugin_registry"
 category = "Utilities"
 language = "unknown"
@@ -2314,7 +2314,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-mac"
-description = "mac — multicall CLI over system backend(s)"
+description = "Multicall CLI over system backend(s)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mac"
 engine = "common_lib"
 category = "Developer Tools"
@@ -3739,7 +3739,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-tmp-configs"
-description = "tmp-configs — systemd-tmpfiles.d rule model and /tmp aging,"
+description = "Systemd-tmpfiles.d rule model and /tmp aging,"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tmp-configs"
 engine = "common_lib"
 category = "Developer Tools"
@@ -3847,7 +3847,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-system-plugins"
-description = "system-plugins — plugin manifest discovery and registry resolution"
+description = "Plugin manifest discovery and registry resolution"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-plugins"
 engine = "system_core"
 category = "System Services"
@@ -4087,7 +4087,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-system-tools"
-description = "system-tools — system maintenance toolkit"
+description = "System maintenance toolkit"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-tools"
 engine = "system_core"
 category = "System Services"
@@ -4351,7 +4351,7 @@ provides = ["sigmasecurityaudit"]
 
 [[component]]
 name = "SigmaOS-system-services"
-description = "system-services — SysV init script catalog and status"
+description = "SysV init script catalog and status"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-services"
 engine = "system_core"
 category = "System Services"
@@ -4459,7 +4459,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-system-scripts"
-description = "system-scripts — script inventory and hygiene audit"
+description = "Script inventory and hygiene audit"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-scripts"
 engine = "system_core"
 category = "System Services"
@@ -4639,7 +4639,7 @@ provides = ["sigmaos-runtime"]
 
 [[component]]
 name = "SigmaOS-virtualization"
-description = "Virtualization \u2014 libvirt/qemu-img wrapper: domain list/info/lifecycle, disk create/resize/info, snapshots."
+description = "Libvirt/qemu-img wrapper: domain list/info/lifecycle, disk create/resize/info, snapshots."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-virtualization"
 engine = "common_lib"
 category = "Developer Tools"
@@ -6329,7 +6329,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-system-call"
-description = "system-call — syscall inspection and tracing summaries"
+description = "Syscall inspection and tracing summaries"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-call"
 engine = "system_core"
 category = "System Services"
@@ -6401,7 +6401,7 @@ provides = ["sigmaos-tool-call"]
 
 [[component]]
 name = "SigmaOS-system-service"
-description = "system-service — systemd unit-file catalog"
+description = "Systemd unit-file catalog"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-service"
 engine = "system_core"
 category = "System Services"
@@ -6905,7 +6905,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-cinnamon"
-description = "cinnamon — asset registry CLI"
+description = "Asset registry CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon"
 engine = "desktop_env"
 category = "Desktop/UI"
@@ -7099,7 +7099,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-icon-themes"
-description = "SigmaOS-icon-themes CLI — freedesktop icon theme tool"
+description = "Freedesktop icon theme tool"
 note = "Consolidated into SigmaOS-theme-manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-icon-themes"
 engine = "theme_manager"
@@ -7184,7 +7184,7 @@ provides = ["storage"]
 
 [[component]]
 name = "SigmaOS-fstab-generator"
-description = "SigmaOS-fstab-generator \u2014 fstab tool"
+description = "fstab(5)-compatible filesystem table generator and validator"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fstab-generator"
 engine = "fstab_generator"
 category = "Utilities"
@@ -7292,7 +7292,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-update-notifier"
-description = "SigmaOS-update-notifier \u2014 pending-updates CLI"
+description = "Pending-updates CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-update-notifier"
 engine = "update_notifier"
 category = "Utilities"
@@ -7328,7 +7328,7 @@ depends_on = []
 
 [[component]]
 name = "SigmaOS-system-configs-backup"
-description = "SigmaOS-system-configs-backup \u2014 tar-based system config backup CLI"
+description = "Tar-based system config backup CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-configs-backup"
 engine = "config_backup"
 category = "Utilities"
@@ -7364,7 +7364,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-artwork-share"
-description = "SigmaOS-artwork-share \u2014 shared desktop artwork inventory"
+description = "Shared desktop artwork inventory"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-artwork-share"
 engine = "artwork_sharer"
 category = "Utilities"
@@ -7619,7 +7619,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-helpdesk"
-description = "SigmaOS-helpdesk — system support/crash-reporting audit"
+description = "System support/crash-reporting audit"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-helpdesk"
 engine = "support_system"
 category = "System Services"
@@ -7774,7 +7774,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-help"
-description = "SigmaOS-help \u2014 system help-content index"
+description = "System help-content index"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-help"
 engine = "support_system"
 category = "System Services"
@@ -7846,7 +7846,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-themes-manager"
-description = "SigmaOS-themes-manager \u2014 GTK/icon/cursor theme inventory"
+description = "GTK/icon/cursor theme inventory"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-themes-manager"
 engine = "themes_manager"
 category = "Desktop/UI"
@@ -7882,7 +7882,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-audio-manager"
-description = "sigmaos-audio-manager \u2014 PipeWire/PulseAudio control via pactl"
+description = "PipeWire/PulseAudio control via pactl"
 note = "Consolidated into SigmaOS-sound"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audio-manager"
 engine = "audio_manager"
@@ -7907,7 +7907,7 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-bluetooth-manager"
-description = "sigmaos-bluetooth-manager \u2014 Bluetooth adapter control via bluetoothctl"
+description = "Bluetooth adapter control via bluetoothctl"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth-manager"
 engine = "bluetooth_manager"
 category = "Drivers & Hardware"
@@ -7991,7 +7991,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-appstream"
-description = "sigmaos-appstream \u2014 query the installed application catalog"
+description = "Query the installed application catalog"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-appstream"
 engine = "appstream"
 category = "Utilities"
@@ -8316,7 +8316,7 @@ provides = ["kernel-modules"]
 
 [[component]]
 name = "SigmaOS-service-wrapper"
-description = "sigmaos-service-wrapper \u2014 generate SysV/systemd service wrappers"
+description = "Generate SysV/systemd service wrappers"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-service-wrapper"
 engine = "service_wrapper"
 category = "Utilities"
@@ -9541,7 +9541,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-bulk-renamer"
-description = "SigmaOS-bulk-renamer — batch file rename planner"
+description = "Batch file rename planner"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bulk-renamer"
 engine = "bulk_renamer"
 category = "Utilities"
@@ -10327,7 +10327,7 @@ depends_on = ["SigmaOS-core"]
 [[component]]
 name = "SigmaOS-main"
 provides = ["sigmaos-main"]
-description = "SigmaOS-main is a component of the SigmaOS operating system"
+description = "Central connector repo for the SigmaOS component fleet — registry, hub tooling, and fleet coordination."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-main"
 engine = "os_root"
 category = "System Services"
@@ -10828,7 +10828,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-airflow"
-description = "SigmaOS-airflow — minimal DAG runner for SigmaOS."
+description = "Minimal DAG runner for SigmaOS."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-airflow"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -11020,7 +11020,7 @@ provides = ["sigmaos-alpm-python"]
 
 [[component]]
 name = "SigmaOS-alpm-rs"
-description = "sigmaos-alpm-rs CLI — ALPM algorithms toolkit"
+description = "ALPM algorithms toolkit"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-rs"
 engine = "package_manager"
 category = "Package Management"
@@ -15190,7 +15190,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-dpkg-genchanges"
 description = "dpkg-genchanges-compatible .changes file generator"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genchanges.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genchanges"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -16479,7 +16479,7 @@ consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
 [[component]]
 name = "SigmaOS-emacs-config-directory"
-description = "sigmaos-emacs-config-directory — Emacs configuration CLI"
+description = "Emacs configuration CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-config-directory"
 engine = "text_editor"
 category = "Text Editors"
@@ -16491,7 +16491,7 @@ provides = ["sigmaos-emacs-config-directory"]
 
 [[component]]
 name = "SigmaOS-emacs-config-file"
-description = "emacs-config-file — INI config file CLI"
+description = "INI config file CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-config-file"
 engine = "text_editor"
 category = "Text Editors"
@@ -19362,7 +19362,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-workspace"
-description = "SigmaOS-workspace — Cargo workspace consolidation for core components."
+description = "Cargo workspace consolidation for core components."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-workspace"
 engine = "workspace_manager"
 category = "Desktop"
@@ -23945,7 +23945,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-amd-ucode"
-description = "amd-ucode — AMD CPU microcode container tool"
+description = "AMD CPU microcode container tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-amd-ucode"
 engine = "component"
 category = "Components"
@@ -25831,7 +25831,7 @@ provides = ["sigmaos-avfoundation"]
 
 [[component]]
 name = "SigmaOS-bash-completion"
-description = "bash-completion — programmable completion engine for bash"
+description = "Programmable completion engine for bash"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bash-completion"
 engine = "component"
 category = "Components"
@@ -26011,7 +26011,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-efivar"
-description = "sigmaos-efivar — read/write UEFI variables via efivarfs"
+description = "Read/write UEFI variables via efivarfs"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-efivar"
 engine = "component"
 category = "Components"
@@ -26083,7 +26083,7 @@ provides = ["media"]
 
 [[component]]
 name = "SigmaOS-fprintd"
-description = "sigmaos-fprintd — fingerprint service CLI (fprintd-style)"
+description = "Fingerprint service CLI (fprintd-style)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fprintd"
 engine = "component"
 category = "Components"
@@ -26191,7 +26191,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-gsettings-desktop-schemas"
-description = "SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool"
+description = "Gschema.xml + INI tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gsettings-desktop-schemas"
 engine = "component"
 category = "Components"
@@ -26217,7 +26217,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-hwdb"
-description = "SigmaOS-hwdb — udev hardware database CLI"
+description = "Udev hardware database CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hwdb"
 engine = "component"
 category = "Components"
@@ -26229,7 +26229,7 @@ provides = ["sigmaos-hwdb"]
 
 [[component]]
 name = "SigmaOS-hypridle"
-description = "hypridle — SigmaOS idle daemon config tool"
+description = "SigmaOS idle daemon config tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hypridle"
 engine = "component"
 category = "Components"
@@ -26241,7 +26241,7 @@ provides = ["sigmaos-hypridle"]
 
 [[component]]
 name = "SigmaOS-hyprlock"
-description = "hyprlock — SigmaOS lock-screen config tool"
+description = "SigmaOS lock-screen config tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hyprlock"
 engine = "component"
 category = "Components"
@@ -26253,7 +26253,7 @@ provides = ["sigmaos-hyprlock"]
 
 [[component]]
 name = "SigmaOS-hyprpicker"
-description = "hyprpicker — SigmaOS color picker utilities"
+description = "SigmaOS color picker utilities"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hyprpicker"
 engine = "component"
 category = "Components"
@@ -26265,7 +26265,7 @@ provides = ["sigmaos-hyprpicker"]
 
 [[component]]
 name = "SigmaOS-inxi"
-description = "sigmaos-inxi — system information reporter (inxi-style)"
+description = "System information reporter (inxi-style)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-inxi"
 engine = "component"
 category = "Components"
@@ -26289,7 +26289,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-ironbar"
-description = "ironbar — SigmaOS bar configuration tool"
+description = "SigmaOS bar configuration tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ironbar"
 engine = "component"
 category = "Components"
@@ -26301,7 +26301,7 @@ provides = ["sigmaos-ironbar"]
 
 [[component]]
 name = "SigmaOS-irqbalance"
-description = "SigmaOS-irqbalance — IRQ balancing CLI over real `/proc` data"
+description = "IRQ balancing CLI over real `/proc` data"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-irqbalance"
 engine = "component"
 category = "Components"
@@ -26523,7 +26523,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-libusb"
-description = "libusb — execution plan CLI"
+description = "Execution plan CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libusb"
 engine = "component"
 category = "Components"
@@ -26573,7 +26573,7 @@ consolidated_into = "SigmaOS-userland"
 archived = true
 [[component]]
 name = "SigmaOS-mangohud"
-description = "mangohud — real-time performance overlay data source for SigmaOS"
+description = "Real-time performance overlay data source for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mangohud"
 engine = "component"
 category = "Components"
@@ -26585,7 +26585,7 @@ provides = ["mangohud", "sigmaos-mangohud"]
 
 [[component]]
 name = "SigmaOS-mesa-utils"
-description = "mesa-utils — GPU/OpenGL/Vulkan information tools"
+description = "GPU/OpenGL/Vulkan information tools"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mesa-utils"
 engine = "component"
 category = "Components"
@@ -26597,7 +26597,7 @@ provides = ["mesa-utils", "sigmaos-mesa-utils"]
 
 [[component]]
 name = "SigmaOS-modules-load"
-description = "SigmaOS-modules-load — udev/sysctl-style rule file tool"
+description = "Udev/sysctl-style rule file tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-modules-load"
 engine = "component"
 category = "Components"
@@ -26621,7 +26621,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-networkmanager-applet"
-description = "sigmaos-networkmanager-applet — registry CLI with persistent key/value store"
+description = "Registry CLI with persistent key/value store"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-networkmanager-applet"
 engine = "component"
 category = "Components"
@@ -26635,7 +26635,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-networkmanager-openvpn"
-description = "SigmaOS-networkmanager-openvpn — OpenVPN profile manager CLI"
+description = "OpenVPN profile manager CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-networkmanager-openvpn"
 engine = "component"
 category = "Components"
@@ -26647,7 +26647,7 @@ provides = ["networkmanager-openvpn", "sigmaos-networkmanager-openvpn"]
 
 [[component]]
 name = "SigmaOS-noctalia"
-description = "SigmaOS-noctalia — SigmaOS/Hyprland-style desktop config tool"
+description = "SigmaOS/Hyprland-style desktop config tool"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-noctalia"
 engine = "component"
 category = "Components"
@@ -26851,7 +26851,7 @@ provides = ["search"]
 
 [[component]]
 name = "SigmaOS-power-profiles-daemon"
-description = "SigmaOS-power-profiles-daemon — power profile CLI"
+description = "Power profile CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-power-profiles-daemon"
 engine = "component"
 category = "Components"
@@ -26863,7 +26863,7 @@ provides = ["sigmaos-power-profiles-daemon"]
 
 [[component]]
 name = "SigmaOS-qrencode"
-description = "SigmaOS-qrencode — QR code generator CLI"
+description = "QR code generator CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-qrencode"
 engine = "component"
 category = "Components"
@@ -26935,7 +26935,7 @@ consolidated_into = "SigmaOS-sql"
 archived = true
 [[component]]
 name = "SigmaOS-swaylock-effects"
-description = "swaylock-effects — SigmaOS lock-screen effect preset manager"
+description = "SigmaOS lock-screen effect preset manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-swaylock-effects"
 engine = "component"
 category = "Components"
@@ -26947,7 +26947,7 @@ provides = ["sigmaos-swaylock-effects"]
 
 [[component]]
 name = "SigmaOS-swaync"
-description = "swaync — swaync notification-daemon IPC client for SigmaOS"
+description = "Swaync notification-daemon IPC client for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-swaync"
 engine = "component"
 category = "Components"
@@ -27416,7 +27416,7 @@ provides = ["effect-framework", "frame-renderer", "effect-registry"]
 
 [[component]]
 name = "SigmaOS-udev-rules"
-description = "SigmaOS-udev-rules — CLI over udev/sysctl-style rule files"
+description = "CLI over udev/sysctl-style rule files"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-udev-rules"
 engine = "component"
 category = "Components"
@@ -27440,7 +27440,7 @@ provides = ["desktop"]
 
 [[component]]
 name = "SigmaOS-xdotool"
-description = "sigmaos-xdotool — CLI wrapper around xdotool for SigmaOS"
+description = "CLI wrapper around xdotool for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xdotool"
 engine = "component"
 category = "Components"
@@ -27452,7 +27452,7 @@ provides = ["xdotool", "sigmaos-xdotool"]
 
 [[component]]
 name = "SigmaOS-xfsprogs"
-description = "sigmaos-xfsprogs — allowlisted xfsprogs tool wrapper for SigmaOS"
+description = "Allowlisted xfsprogs tool wrapper for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xfsprogs"
 engine = "component"
 category = "Components"
@@ -27464,7 +27464,7 @@ provides = ["sigmaos-xfsprogs"]
 
 [[component]]
 name = "SigmaOS-xkeyboard-config"
-description = "sigmaos-xkeyboard-config — X11 keyboard layout control via setxkbmap"
+description = "X11 keyboard layout control via setxkbmap"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xkeyboard-config"
 engine = "component"
 category = "Components"
@@ -27548,7 +27548,7 @@ provides = ["sigmaos-bios-boot"]
 
 [[component]]
 name = "SigmaOS-boot-dependency"
-description = "boot-dependency — boot-path dependency audit"
+description = "Boot-path dependency audit"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-boot-dependency"
 engine = "boot"
 category = "Boot"
@@ -27620,7 +27620,7 @@ provides = ["sigmaos-extlinux"]
 
 [[component]]
 name = "SigmaOS-fallback-boot"
-description = "fallback-boot — boot counting and fallback entry selection"
+description = "Boot counting and fallback entry selection"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fallback-boot"
 engine = "boot"
 category = "Boot"
@@ -27632,7 +27632,7 @@ provides = ["sigmaos-fallback-boot"]
 
 [[component]]
 name = "SigmaOS-initramfs-tools"
-description = "initramfs-tools — Debian mkinitramfs/update-initramfs model"
+description = "Debian mkinitramfs/update-initramfs model"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs-tools"
 engine = "boot"
 category = "Boot"
@@ -27716,7 +27716,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-recovery-boot"
-description = "recovery-boot — failed-boot diagnosis and recovery planning"
+description = "Failed-boot diagnosis and recovery planning"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-recovery-boot"
 engine = "boot"
 category = "Boot"
@@ -28316,7 +28316,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-notifier-chains"
-description = "notifier-chains — notification routing engine plus backend dispatch"
+description = "Notification routing engine plus backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-notifier-chains"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -28352,7 +28352,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-module-deps"
-description = "module-deps — depmod `modules.dep`/`modules.order`/`modules.builtin`"
+description = "Depmod `modules.dep`/`modules.order`/`modules.builtin`"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-module-deps"
 engine = "kernel_subsystem"
 category = "Kernel"
@@ -29145,7 +29145,7 @@ provides = ["sigmaos-runit-supervision"]
 
 [[component]]
 name = "SigmaOS-s6-supervision"
-description = "s6-supervision — s6/s6-rc service-directory model plus backend"
+description = "S6/s6-rc service-directory model plus backend"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-s6-supervision"
 engine = "init_system"
 category = "Init System"
@@ -29529,7 +29529,7 @@ provides = ["sigmaos-systemd-random-seed"]
 
 [[component]]
 name = "SigmaOS-systemd-repart"
-description = "systemd-repart — `.repart` definition parsing, GPT image writing,"
+description = "`.repart` definition parsing, GPT image writing,"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-repart"
 engine = "init_system"
 category = "Init System"
@@ -30069,7 +30069,7 @@ provides = ["sigmaos-ike"]
 
 [[component]]
 name = "SigmaOS-iwd"
-description = "SigmaOS-iwd — Networking component for SigmaOS, inspired by Debian iwd."
+description = "Networking component for SigmaOS, inspired by Debian iwd."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iwd"
 engine = "networking"
 category = "Networking"
@@ -30898,7 +30898,7 @@ provides = ["sigmaos-gnu-xz"]
 
 [[component]]
 name = "SigmaOS-procps-ng"
-description = "procps-ng — procps output parsers (ps, free, uptime, w, pidof/pgrep)"
+description = "Procps output parsers (ps, free, uptime, w, pidof/pgrep)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-procps-ng"
 engine = "system_utilities"
 category = "System Utilities"
@@ -30910,7 +30910,7 @@ provides = ["sigmaos-procps-ng"]
 
 [[component]]
 name = "SigmaOS-psmisc"
-description = "psmisc — /proc-based process utilities (pstree, killall matching,"
+description = "/proc-based process utilities (pstree, killall matching,"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-psmisc"
 engine = "system_utilities"
 category = "System Utilities"
@@ -31006,7 +31006,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-journald"
-description = "journald — journalctl output parsers (short/iso/json/verbose), syslog priority mapping, journalctl backend dispatch"
+description = "Journalctl output parsers (short/iso/json/verbose), syslog priority mapping, journalctl backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-journald"
 engine = "observability"
 category = "Observability"
@@ -32086,7 +32086,7 @@ provides = ["sigmaos-bhyve"]
 
 [[component]]
 name = "SigmaOS-crun"
-description = "SigmaOS-crun — Virtualization component for SigmaOS, inspired by Debian crun."
+description = "Virtualization component for SigmaOS, inspired by Debian crun."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-crun"
 engine = "virtualization"
 category = "Virtualization"
@@ -32398,7 +32398,7 @@ provides = ["sigmaos-kerberos"]
 
 [[component]]
 name = "SigmaOS-samba"
-description = "Samba — SMB/CIFS file and printer sharing for SigmaOS"
+description = "SMB/CIFS file and printer sharing for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-samba"
 engine = "cloud"
 category = "Cloud"
@@ -32914,7 +32914,7 @@ note = "Declared component; repository not yet published to GitHub."
 
 [[component]]
 name = "SigmaOS-rpm-ostree"
-description = "rpm-ostree — ostree deployment model + backend dispatch"
+description = "Ostree deployment model + backend dispatch"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rpm-ostree"
 engine = "declarative_config"
 category = "Declarative Config"
@@ -38070,7 +38070,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-fwupd"
 description = "Firmware update daemon for SigmaOS \u2014 device firmware flashing and verification"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd"
 engine = "system"
 category = "System"
 language = "rust"
@@ -39575,7 +39575,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-screenshot"
 provides = ["sigmaos-screenshot"]
-description = "SigmaOS-screenshot — Applications component for SigmaOS, inspired by Debian flameshot."
+description = "Applications component for SigmaOS, inspired by Debian flameshot."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screenshot"
 engine = "app_integration"
 category = "Applications"
@@ -45536,7 +45536,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-logrotate"
 provides = ["sigmaos-logrotate"]
-description = "sigmaos-logrotate — log rotation policy and execution CLI"
+description = "Log rotation policy and execution CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logrotate"
 engine = "sysadmin"
 category = "System Services"
@@ -45632,7 +45632,7 @@ provides = ["audio_input"]
 
 [[component]]
 name = "SigmaOS-mint-drawing"
-description = "mint-drawing \u2014 multicall CLI over system backend(s)"
+description = "Multicall CLI over system backend(s)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drawing"
 engine = "image_graphics"
 category = "Graphics"
@@ -45644,7 +45644,7 @@ provides = ["sigmaos-mint-drawing"]
 
 [[component]]
 name = "SigmaOS-mint-drivers"
-description = "sigmaos-mint-drivers \u2014 hardware driver matcher & install planner CLI"
+description = "Hardware driver matcher & install planner CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drivers"
 engine = "storage"
 category = "Storage"
@@ -45656,7 +45656,7 @@ provides = ["sigmaos-mint-drivers"]
 
 [[component]]
 name = "SigmaOS-mint-editor"
-description = "mint-editor \u2014 multicall CLI over system backend(s)"
+description = "Multicall CLI over system backend(s)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-editor"
 engine = "text_editor"
 category = "Text Editors"
@@ -45668,7 +45668,7 @@ provides = ["sigmaos-mint-editor"]
 
 [[component]]
 name = "SigmaOS-mint-encryption-tool"
-description = "SigmaOS-mint-encryption-tool — LUKS management CLI"
+description = "LUKS management CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-encryption-tool"
 engine = "security"
 category = "Security"
@@ -46753,7 +46753,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-shell-config"
 provides = ["sigmaos-shell-config"]
-description = "sigmaos-shell-config — SigmaOS shell configuration CLI"
+description = "SigmaOS shell configuration CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shell-config"
 engine = "shell"
 category = "Shell"
@@ -46997,7 +46997,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-system-service-4"
-description = "system-service-4 — systemd unit file inspection and verification"
+description = "Systemd unit file inspection and verification"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-4"
 engine = "service_daemon"
 category = "System Services"
@@ -47461,7 +47461,7 @@ archived = true
 [[component]]
 name = "SigmaOS-base"
 provides = ["sigmaos-base"]
-description = "SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library"
+description = "Front-end over the `SigmaOS_base` integration library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-base"
 engine = "component"
 category = "Components"
@@ -47617,7 +47617,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-impress"
 provides = ["sigmaos-impress"]
-description = "SigmaOS-impress CLI — front-end over the `SigmaOS_impress` integration library"
+description = "Front-end over the `SigmaOS_impress` integration library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-impress"
 engine = "office"
 category = "Office"
@@ -47872,7 +47872,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-math"
 provides = ["sigmaos-math"]
-description = "SigmaOS-math CLI — front-end over the `SigmaOS_math` integration library"
+description = "Front-end over the `SigmaOS_math` integration library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-math"
 engine = "scientific"
 category = "Science"
@@ -47896,7 +47896,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-oligarchy"
 provides = ["sigmaos-oligarchy"]
-description = "Oligarchy — SigmaOS video/call recorder (oligarchy.fyi): Cloudflare Worker page + Qt6 camera app with clip editing"
+description = "SigmaOS video/call recorder (oligarchy.fyi): Cloudflare Worker page + Qt6 camera app with clip editing"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-oligarchy"
 engine = "messaging"
 category = "Messaging"
@@ -47920,7 +47920,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-osquery"
 provides = ["sigmaos-osquery"]
-description = "SigmaOS-osquery CLI — front-end over the `SigmaOS_osquery` integration library"
+description = "Front-end over the `SigmaOS_osquery` integration library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-osquery"
 engine = "security"
 category = "Security"
@@ -48103,7 +48103,7 @@ archived = true
 [[component]]
 name = "SigmaOS-talend"
 provides = ["sigmaos-talend"]
-description = "SigmaOS-talend CLI — front-end over the `SigmaOS_talend` integration library"
+description = "Front-end over the `SigmaOS_talend` integration library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-talend"
 engine = "data_engineering"
 category = "Data Engineering"
@@ -48284,7 +48284,7 @@ archived = true
 [[component]]
 name = "SigmaOS-write"
 description = "write(1)-compatible terminal message sender"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-write.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-write"
 engine = "system_tool"
 category = "System Utilities"
 language = "rust"
@@ -48297,7 +48297,7 @@ note = "Published to GitHub; 13 AAA integration tests green; byte-identical vs u
 [[component]]
 name = "SigmaOS-writer"
 provides = ["sigmaos-writer"]
-description = "SigmaOS-writer CLI — front-end over the `SigmaOS_writer` integration library"
+description = "Front-end over the `SigmaOS_writer` integration library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-writer"
 engine = "office"
 category = "Office"
@@ -48406,7 +48406,7 @@ provides = ["remote-shell"]
 [[component]]
 name = "SigmaOS-GTK-"
 description = "Scaffold stub \u2014 consolidated into SigmaOS-gtk4"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-"
 engine = "component"
 category = "Desktop/UI"
 language = "rust"
@@ -48420,7 +48420,7 @@ archived = true
 [[component]]
 name = "SigmaOS-ISO-Wiki"
 description = "Wiki content repository for the SigmaOS ISO handbook."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ISO-Wiki.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ISO-Wiki"
 engine = "docs_site"
 category = "Documentation"
 language = "shell"
@@ -48432,7 +48432,7 @@ provides = []
 [[component]]
 name = "SigmaOS-acme"
 description = "ACME certificate manager — certbot/acme.sh issue/renew/list."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-acme.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-acme"
 engine = "security"
 category = "Security"
 language = "bash"
@@ -48444,7 +48444,7 @@ provides = ["tls-certificates"]
 [[component]]
 name = "SigmaOS-data-wrangling"
 description = "ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling"
 engine = "data_engineering"
 category = "Data Engineering"
 language = "rust"
@@ -48456,7 +48456,7 @@ provides = []
 [[component]]
 name = "SigmaOS-deb-to-pkg"
 description = "Converts .deb binary packages into Arch-compatible PKGBUILD + pacman packages, enabling Debian applications to run on SigmaOS."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deb-to-pkg.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deb-to-pkg"
 engine = "package_manager"
 category = "Package Management"
 language = "rust"
@@ -48468,7 +48468,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-debian-app-runner"
 description = "Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation, app installation, and sandboxed launch."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-app-runner.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-app-runner"
 engine = "compatibility"
 category = "Compatibility"
 language = "rust"
@@ -48480,7 +48480,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-debian-compat"
 description = "Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat"
 engine = "compatibility"
 category = "Compatibility"
 language = "rust"
@@ -48492,7 +48492,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-ethtool"
 description = "Ethernet interface diagnostics — link, driver, stats, offload."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ethtool.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ethtool"
 engine = "network_tool"
 category = "Network"
 language = "bash"
@@ -48504,7 +48504,7 @@ provides = ["network-interfaces"]
 [[component]]
 name = "SigmaOS-iperf"
 description = "iperf3 bandwidth test helper — server/client/udp/reverse."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iperf.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iperf"
 engine = "network_tool"
 category = "Network"
 language = "bash"
@@ -48516,7 +48516,7 @@ provides = ["network-benchmark"]
 [[component]]
 name = "SigmaOS-layer-2"
 description = "OSI layer 2 (data link): Ethernet II frame codec \u2014 MAC addresses, 802.1Q VLAN tags, EtherType, wire padding"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2"
 engine = "protocol_lib"
 category = "Networking"
 language = "rust"
@@ -48528,7 +48528,7 @@ provides = []
 [[component]]
 name = "SigmaOS-layer-3"
 description = "OSI layer 3 (network): IPv4 header codec \u2014 IHL/options, fragmentation, DSCP/ECN, internet checksum"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-3.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-3"
 engine = "protocol_lib"
 category = "Networking"
 language = "rust"
@@ -48540,7 +48540,7 @@ provides = []
 [[component]]
 name = "SigmaOS-layer-4"
 description = "OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-4.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-4"
 engine = "protocol_lib"
 category = "Networking"
 language = "rust"
@@ -48552,7 +48552,7 @@ provides = []
 [[component]]
 name = "SigmaOS-layer-5"
 description = "OSI layer 5 (session): session lifecycle state machine with validated transitions and byte accounting"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-5.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-5"
 engine = "protocol_lib"
 category = "Networking"
 language = "rust"
@@ -48564,7 +48564,7 @@ provides = []
 [[component]]
 name = "SigmaOS-layer-6"
 description = "OSI layer 6 (presentation): base64, percent-encoding, and line-ending canonicalization codecs"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-6.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-6"
 engine = "protocol_lib"
 category = "Networking"
 language = "rust"
@@ -48576,7 +48576,7 @@ provides = []
 [[component]]
 name = "SigmaOS-layer-7"
 description = "OSI layer 7 (application): HTTP/1.1 message parsing - request/status lines, header block, body splitting"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7"
 engine = "protocol_lib"
 category = "Networking"
 language = "rust"
@@ -48588,7 +48588,7 @@ provides = []
 [[component]]
 name = "SigmaOS-layer-8"
 description = "SigmaOS inter-component messaging: length-prefixed framed envelope codec with type tags and CRC checksums"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-8.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-8"
 engine = "messaging"
 category = "Messaging"
 language = "rust"
@@ -48600,7 +48600,7 @@ provides = []
 [[component]]
 name = "SigmaOS-netdiag"
 description = "Network path diagnostics — ping/mtr/trace/tcping/arping/fping."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-netdiag.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-netdiag"
 engine = "network_tool"
 category = "Network"
 language = "bash"
@@ -48612,7 +48612,7 @@ provides = ["network-diagnostics"]
 [[component]]
 name = "SigmaOS-nethogs"
 description = "Per-process network bandwidth monitor."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nethogs.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nethogs"
 engine = "network_tool"
 category = "Network"
 language = "bash"
@@ -48624,7 +48624,7 @@ provides = ["bandwidth-monitor"]
 [[component]]
 name = "SigmaOS-rl-probe-2207"
 description = "System resource/load probe for workload pre-flight checks."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rl-probe-2207.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rl-probe-2207"
 engine = "system_tool"
 category = "System Utilities"
 language = "source"
@@ -48636,7 +48636,7 @@ provides = ["resource_probe"]
 [[component]]
 name = "SigmaOS-socat"
 description = "socat relay helper — TCP/UDP/exec/file/pipe relays."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-socat.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-socat"
 engine = "network_tool"
 category = "Network"
 language = "bash"
@@ -48648,7 +48648,7 @@ provides = ["network-relay"]
 [[component]]
 name = "SigmaOS-tftp"
 description = "TFTP client helper — get/put/list via tftp-hpa."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tftp.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tftp"
 engine = "network_tool"
 category = "Network"
 language = "bash"
@@ -48660,7 +48660,7 @@ provides = ["file-transfer"]
 [[component]]
 name = "SigmaOS-theme-set"
 description = "Native theme-set CLI and .theme palette engine for SigmaOS"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-set.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-set"
 engine = "theme_engine"
 category = "Desktop/UI"
 language = "rust"
@@ -48672,7 +48672,7 @@ provides = ["theme-set", "palette-engine"]
 [[component]]
 name = "SigmaOS-vnstat"
 description = "Network traffic accounting — summary/daily/monthly/live."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vnstat.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vnstat"
 engine = "network_tool"
 category = "Network"
 language = "bash"
@@ -48685,7 +48685,7 @@ provides = ["bandwidth-accounting"]
 name = "SigmaOS-ydata-profiling"
 note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
 description = "ydata-profiling automated dataset profiling for SigmaOS"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ydata-profiling.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ydata-profiling"
 engine = "data_engineering"
 category = "Data Engineering"
 language = "rust"
@@ -48869,7 +48869,7 @@ provides = ["build-queue", "worker-model", "pkg-status"]
 name = "SigmaOS-units"
 inspirations = "Debian units"
 description = "Physical unit conversion (GNU units-inspired): length, mass, temperature, data, time, speed, pressure, energy"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-units.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-units"
 engine = "unit_converter"
 category = "Utilities"
 language = "rust"
@@ -48882,7 +48882,7 @@ provides = ["sigmaos-units"]
 name = "SigmaOS-pv"
 inspirations = "Debian pv"
 description = "Pipe progress monitor (pv-inspired): rate, ETA, percentage through stdin/stdout with human-readable stats"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pv.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pv"
 engine = "pipe_monitor"
 category = "Utilities"
 language = "rust"
@@ -48895,7 +48895,7 @@ provides = ["sigmaos-pv"]
 name = "SigmaOS-findutils"
 inspirations = "Debian findutils"
 description = "File search and argument batching: find, xargs, locate"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-findutils.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-findutils"
 engine = "find_utils"
 category = "Utilities"
 language = "rust"
@@ -48908,7 +48908,7 @@ provides = ["sigmaos-find", "sigmaos-xargs", "sigmaos-locate", "sigmaos-updatedb
 name = "SigmaOS-grep"
 inspirations = "Debian grep"
 description = "Pattern search: grep/egrep/fgrep/rgrep with -i -n -v -r -l -c -w -x -A -B -C -F"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grep.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grep"
 engine = "text_search"
 category = "Utilities"
 language = "rust"
@@ -48921,7 +48921,7 @@ provides = ["sigmaos-grep", "sigmaos-egrep", "sigmaos-fgrep"]
 name = "SigmaOS-patch"
 inspirations = "Debian patch"
 description = "Unified diff parsing and application: hunks, fuzz offsets, file create/delete/rename"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-patch.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-patch"
 engine = "diff_patch"
 category = "Utilities"
 language = "rust"
@@ -48933,7 +48933,7 @@ provides = ["sigmaos-patch"]
 [[component]]
 name = "SigmaOS-run-parts"
 description = "Run-parts: execute scripts in a directory in lexical order with LSB status conventions"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-run-parts.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-run-parts"
 engine = "init_helper"
 category = "System"
 language = "rust"
@@ -48946,7 +48946,7 @@ provides = ["sigmaos-run-parts"]
 [[component]]
 name = "SigmaOS-start-stop-daemon"
 description = "Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-start-stop-daemon.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-start-stop-daemon"
 engine = "init_helper"
 category = "System"
 language = "rust"
@@ -48960,7 +48960,7 @@ provides = ["sigmaos-start-stop-daemon"]
 name = "SigmaOS-ucf"
 inspirations = "Debian ucf"
 description = "ucf-compatible conffile manager: md5sum state registry, debconf prompting, three-way merge, dpkg-divert awareness"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ucf.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ucf"
 engine = "conffile_mgr"
 category = "System"
 language = "rust"
@@ -48973,7 +48973,7 @@ provides = ["sigmaos-ucf"]
 name = "SigmaOS-man-db"
 inspirations = "Debian man-db"
 description = "Manual page system: mandb index, man page lookup, roff-subset renderer, whatis/apropos"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-man-db.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-man-db"
 engine = "documentation"
 category = "Documentation"
 language = "rust"
@@ -48998,7 +48998,7 @@ provides = ["sigmaos-sed", "sed"]
 name = "SigmaOS-bc"
 inspirations = "Debian bc"
 description = "Arbitrary-precision calculator (bc/dc): decimal math, scale, variables, functions"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bc.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bc"
 engine = "calc"
 category = "Userland"
 language = "rust"
@@ -49011,7 +49011,7 @@ provides = ["sigmaos-bc", "sigmaos-dc"]
 name = "SigmaOS-dnsutils"
 inspirations = "Debian dnsutils"
 description = "DNS resolver toolkit: dig/host/nslookup over real DNS wire protocol"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dnsutils.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dnsutils"
 engine = "network"
 category = "Network"
 language = "rust"
@@ -49024,7 +49024,7 @@ provides = ["dig", "host", "nslookup", "sigmaos-dns"]
 name = "SigmaOS-whois"
 inspirations = "Debian whois"
 description = "WHOIS client: TCP port-43 queries with IANA referral following"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-whois.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-whois"
 engine = "network"
 category = "Network"
 language = "rust"
@@ -49037,7 +49037,7 @@ provides = ["whois", "sigmaos-whois"]
 name = "SigmaOS-needrestart"
 inspirations = "Debian needrestart"
 description = "needrestart-style scan: deleted shared libs in use, outdated kernel/modules, service restart hints"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-needrestart.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-needrestart"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49050,7 +49050,7 @@ provides = ["sigmaos-needrestart", "needrestart"]
 name = "SigmaOS-debconf"
 inspirations = "Debian debconf"
 description = "debconf protocol: frontend/backend wire protocol, selections store, question database"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debconf.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debconf"
 engine = "config"
 category = "System"
 language = "rust"
@@ -49063,7 +49063,7 @@ note = "Published to GitHub; .deb pack test green."
 name = "SigmaOS-debootstrap"
 inspirations = "Debian debootstrap"
 description = "Base system builder: Packages index resolution, .deb download/extract, apt sources"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debootstrap.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debootstrap"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49076,7 +49076,7 @@ provides = ["sigmaos-debootstrap"]
 name = "SigmaOS-dialog"
 inspirations = "Debian dialog"
 description = "Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox + whiptail argv0 compat"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dialog.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dialog"
 engine = "ui"
 category = "User Interface"
 language = "rust"
@@ -49088,7 +49088,7 @@ provides = ["dialog", "whiptail", "sigmaos-dialog"]
 [[component]]
 name = "SigmaOS-dpkg-scan"
 description = "dpkg-scanpackages/dpkg-scanbinaries: Packages/Sources index generation"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scan.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scan"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49100,7 +49100,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-equivs"
 description = "equivs-style metapackage .deb builder from a control file"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-equivs.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-equivs"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49112,7 +49112,7 @@ provides = ["sigmaos-equivs", "equivs"]
 [[component]]
 name = "SigmaOS-lintian"
 description = "lintian-style Debian source package policy checker"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lintian.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lintian"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49124,7 +49124,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-parsechangelog"
 description = "dpkg-parsechangelog-compatible Debian changelog parser (JSON/deb822 output)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-parsechangelog.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-parsechangelog"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49136,7 +49136,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-debhelper"
 description = "debhelper-style dh_* sequencer for debian/rules"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debhelper.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debhelper"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49148,7 +49148,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-source"
 description = "dpkg-source-compatible Debian source package builder (.dsc + tarballs)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-source.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-source"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49160,7 +49160,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-buildpackage"
 description = "dpkg-buildpackage-compatible Debian package build orchestrator"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildpackage.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildpackage"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49172,7 +49172,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-checkbuilddeps"
 description = "dpkg-checkbuilddeps-compatible Build-Depends satisfiability checker"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-checkbuilddeps.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-checkbuilddeps"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49184,7 +49184,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-md5sums"
 description = "dpkg-md5sums-compatible DEBIAN/md5sums generator"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-md5sums.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-md5sums"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49196,7 +49196,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-architecture"
 description = "Resolves build, host, and target architecture names, GNU tuples, and multiarch paths"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49209,7 +49209,7 @@ note = "Table-backed architecture library and CLI; 6 integration tests cover var
 [[component]]
 name = "SigmaOS-dpkg-genbuildinfo"
 description = "dpkg-genbuildinfo-compatible .buildinfo generator"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuildinfo.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuildinfo"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49221,7 +49221,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-gencontrol"
 description = "dpkg-gencontrol-compatible binary control file generator"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gencontrol.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gencontrol"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49233,7 +49233,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-divert"
 description = "dpkg-divert-compatible binary control file generator"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49245,7 +49245,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-statoverride"
 description = "dpkg-statoverride-compatible binary control file generator"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-statoverride.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-statoverride"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49257,7 +49257,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-trigger"
 description = "dpkg-trigger-compatible binary control file generator"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-trigger.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-trigger"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49269,7 +49269,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-update-alternatives"
 description = "update-alternatives-compatible symlink group manager (/etc/alternatives)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-update-alternatives.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-update-alternatives"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49281,7 +49281,7 @@ provides = ["update-alternatives", "sigmaos-update-alternatives"]
 [[component]]
 name = "SigmaOS-dpkg-name"
 description = "dpkg-name-compatible .deb/.udeb renamer to the underscores convention"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-name.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-name"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49293,7 +49293,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-realpath"
 description = "dpkg-realpath-compatible userspace path canonicalizer with root prefix"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-realpath.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-realpath"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49305,7 +49305,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-vendor"
 description = "dpkg-vendor-compatible Debian vendor identification tool"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-vendor.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-vendor"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49317,7 +49317,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-distaddfile"
 description = "dpkg-distaddfile-compatible debian/files dist-list entry manager"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-distaddfile.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-distaddfile"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49329,7 +49329,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-debian-distro-info"
 description = "debian-distro-info-compatible Debian release database query tool"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-distro-info.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-distro-info"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49341,7 +49341,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-buildapi"
 description = "dpkg-buildapi-compatible dpkg build API level reporter"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildapi.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildapi"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -49353,7 +49353,7 @@ provides = ["dpkg-buildapi", "sigmaos-dpkg-buildapi"]
 [[component]]
 name = "SigmaOS-deb-systemd-helper"
 description = "deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-helper.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-helper"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49365,7 +49365,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-deb-systemd-invoke"
 description = "deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-invoke.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-invoke"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49377,7 +49377,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-maintscript-helper"
 description = "dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-maintscript-helper.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-maintscript-helper"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49389,7 +49389,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-mergechangelogs"
 description = "dpkg-mergechangelogs-compatible 3-way Debian changelog merger"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-mergechangelogs.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-mergechangelogs"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49401,7 +49401,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-buildflags"
 description = "dpkg-buildflags-compatible build flags query/export tool"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildflags.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildflags"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49413,7 +49413,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-dpkg-buildtree"
 description = "dpkg-buildtree-compatible build tree artifact cleaner"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildtree.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildtree"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49425,7 +49425,7 @@ provides = ["dpkg-buildtree", "sigmaos-dpkg-buildtree"]
 [[component]]
 name = "SigmaOS-mk-build-deps"
 description = "mk-build-deps(1)-compatible build-dependency installer"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mk-build-deps.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mk-build-deps"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49437,7 +49437,7 @@ provides = ["mk-build-deps", "sigmaos-mk-build-deps"]
 [[component]]
 name = "SigmaOS-apt-rdepends"
 description = "apt-rdepends(1)-compatible recursive dependency walker"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-rdepends.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-rdepends"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49449,7 +49449,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-debtags"
 description = "debtags(1)-compatible package tag database"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debtags.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debtags"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49461,7 +49461,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-checkinstall"
 description = "checkinstall(8)-compatible install-manifest to .deb/dpkg-record generator"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-checkinstall.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-checkinstall"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49473,7 +49473,7 @@ provides = ["checkinstall", "sigmaos-checkinstall"]
 [[component]]
 name = "SigmaOS-apt-cacher"
 description = "apt-cacher(8)-compatible configuration model"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49485,7 +49485,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-quilt"
 description = "quilt-compatible patch-series stack manager"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-quilt.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-quilt"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49497,7 +49497,7 @@ provides = ["quilt", "sigmaos-quilt"]
 [[component]]
 name = "SigmaOS-tasksel"
 description = "tasksel-compatible task selection: .desc task definitions (Task/Relevance/Section/Description), relevance ordering, task-<name> pseudo-package resolution to apt-get argv, installed-task state"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tasksel.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tasksel"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49509,7 +49509,7 @@ provides = ["tasksel", "sigmaos-tasksel"]
 [[component]]
 name = "SigmaOS-reprepro"
 description = "reprepro-compatible Debian archive manager: reprepro.conf parser (top-level fields, Update/Pull stanzas), pool/first-letter layout, dists/ index paths, Release header model, includedeb/includedsc/includechanges pool copy + conf/override component resolution + Packages/Sources/Contents/Release index + pdiff regeneration + by-hash index copies (Packages + Release level) + GPG InRelease/Release.gpg signing (apt signed-by verified)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-reprepro.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-reprepro"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49521,7 +49521,7 @@ provides = ["reprepro", "sigmaos-reprepro"]
 [[component]]
 name = "SigmaOS-uscan"
 description = "uscan-compatible debian/watch parser, upstream version extraction (regex capture groups), and dpkg version comparison"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uscan.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uscan"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49533,7 +49533,7 @@ note = "Published to GitHub; .deb pack test green."
 [[component]]
 name = "SigmaOS-nmudiff"
 description = "nmudiff-compatible Debian metadata differ: deb822/.dsc/.changes parser with multiline Files/Checksums fields, field-level diff (added/removed/changed), file-list row comparison"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nmudiff.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nmudiff"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49546,7 +49546,7 @@ note = "Published to GitHub; 9 tests green. + .deb pack test."
 [[component]]
 name = "SigmaOS-schroot"
 description = "schroot-compatible chroot config model: schroot.conf [group] sections + chroot.d/*.conf parsing, typed fields (type/location/users/groups/root-users/run-scripts/scripts), user access resolution"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-schroot.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-schroot"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49559,7 +49559,7 @@ note = "Published to GitHub; 8 tests green."
 [[component]]
 name = "SigmaOS-dget"
 description = "dget-compatible Debian source fetcher: package-spec parsing (.dsc/.changes/URL/pkg=version), Files: field extraction, Sources-index resolution, ordered download URLs, curl/wget download mode"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dget.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dget"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49572,7 +49572,7 @@ note = "Published to GitHub; 18 unit + 3 CLI tests green + .deb pack test."
 [[component]]
 name = "SigmaOS-pkgs-deb"
 description = "SigmaOS Debian binary overlay repository tooling: reprepro trixie-sigmaos suite layout, signed .deb publish pipeline, and dpkg-deb validation"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb"
 engine = "system"
 category = "System"
 language = "bash"
@@ -49585,7 +49585,7 @@ note = "Local scaffold committed; publish path maintainer-gated on reprepro + re
 [[component]]
 name = "SigmaOS-a2x"
 description = "a2x-compatible asciidoc toolchain driver: backend registry (docbook45/5, xhtml11, htmlhelp, manpage, text, pdf) with aliases, -a/-D attribute model, doctype validation, asciidoc/xmlto/dblatex argv + output-name resolution"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-a2x.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-a2x"
 engine = "docs"
 category = "Documentation"
 language = "rust"
@@ -49598,7 +49598,7 @@ note = "Published to GitHub; 6 tests green."
 [[component]]
 name = "SigmaOS-debclean"
 description = "debclean-compatible build-artifact cleaner: classifier (debhelper stamps/logs/substvars/files/.deb/.changes/.dsc/.buildinfo/.pc/diff.gz), dry-run plan, root-confined apply"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debclean.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debclean"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49611,7 +49611,7 @@ note = "Published to GitHub; 7 tests green. + .deb pack test."
 [[component]]
 name = "SigmaOS-dpkg-scanpackages"
 description = "dpkg-scanpackages-compatible Packages index generator: File::Find .deb discovery, dpkg-deb control extraction, checksums, maintainer overrides, multiversion"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scanpackages.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scanpackages"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49624,7 +49624,7 @@ note = "Published to GitHub; 6 tests green, byte-identical vs dpkg-scanpackages.
 [[component]]
 name = "SigmaOS-dpkg-scansources"
 description = "dpkg-scansources-compatible Sources index generator: .dsc parsing, Source->Package rename, Directory/checksum synthesis (verified vs dpkg 1.22)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scansources.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scansources"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49706,7 +49706,7 @@ note = "6 unit tests + 6 AAA CLI integration tests; clippy -D warnings clean; fm
 [[component]]
 name = "SigmaOS-install-info"
 description = "install-info-compatible Info dir manager: START-INFO-DIR-ENTRY/INFO-DIR-SECTION parsing, sorted sectioned dir file, add/remove/test (verified vs texinfo 7.1)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-install-info.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-install-info"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49719,7 +49719,7 @@ note = "Published to GitHub; 9 tests green, byte-identical vs install-info 7.1."
 [[component]]
 name = "SigmaOS-tempfile"
 description = "tempfile(1)-compatible safe temp file creator: TMPDIR, prefix/suffix/mode, literal -n names, O_EXCL collision retry (verified vs tempfile 5.17)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tempfile.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tempfile"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49732,7 +49732,7 @@ note = "Published to GitHub; 9 tests green, verified vs tempfile 5.17."
 [[component]]
 name = "SigmaOS-which"
 description = "which(1)-compatible PATH search: first/all matches, -s silent, slash-path direct check, executability test"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-which.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-which"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49745,7 +49745,7 @@ note = "Local implementation complete (8 tests green, verified vs debianutils wh
 [[component]]
 name = "SigmaOS-whereis"
 description = "whereis(1)-compatible binary/source/man locator: fixed+PATH bin dirs, man-section matching, /usr/src expansion, -b/-m/-s/-B/-M/-S/-f/-l/-g/-u"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-whereis.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-whereis"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49758,7 +49758,7 @@ note = "Published to GitHub 2026-12-11; 8 tests green, output verified vs debian
 [[component]]
 name = "SigmaOS-dpkg-query"
 description = "dpkg-query(1)-compatible package database query tool (-l/-W/-s/-S/-L)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-query.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-query"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49771,7 +49771,7 @@ note = "Published to GitHub; 8 unit + 9 AAA CLI tests green, clippy/fmt clean. +
 [[component]]
 name = "SigmaOS-dpkg-deb"
 description = "dpkg-deb(1)-compatible .deb archive tool (-b/-c/-I/-f/-W/-e/-x/-X/-R, tarfile ops, compression)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-deb.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-deb"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49784,7 +49784,7 @@ note = "Published to GitHub; 15 AAA CLI tests green, differential-tested vs dpkg
 [[component]]
 name = "SigmaOS-dpkg-split"
 description = "dpkg-split(1)-compatible .deb archive splitter/joiner (-s/-j/-I/-a/-l/-d)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-split.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-split"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49797,7 +49797,7 @@ note = "Published to GitHub; 9 unit + 8 AAA integration tests green, differentia
 [[component]]
 name = "SigmaOS-blkid"
 description = "blkid(8)-compatible block device filesystem prober"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-blkid.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-blkid"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49810,7 +49810,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-col"
 description = "filter reverse linefeeds/backspaces into overstrike columns"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-col.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-col"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49823,7 +49823,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-colcrt"
 description = "util-linux colcrt text filter"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-colcrt.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-colcrt"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49836,7 +49836,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-colrm"
 description = "util-linux colrm text filter"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-colrm.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-colrm"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49849,7 +49849,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-cpio"
 description = "cpio(1)-compatible archive tool: create/extract/list/copy-pass across newc/crc/odc/bin/tar/ustar/hpodc/hpbin formats"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cpio.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cpio"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49862,7 +49862,7 @@ note = "Published to GitHub; full GNU cpio 2.15 port, differential-verified."
 [[component]]
 name = "SigmaOS-dbus"
 description = "D-Bus-compatible message bus: method-call/signal routing, name ownership, activation, match rules"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dbus.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dbus"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49875,7 +49875,7 @@ note = "Published to GitHub; partial checkout (src only, no Cargo manifest yet).
 [[component]]
 name = "SigmaOS-dosfstools"
 description = "dosfstools(1)-compatible mkfs.fat filesystem creator"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dosfstools.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dosfstools"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49888,7 +49888,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-dpkg-repack"
 description = "dpkg-repack(1)-compatible repackager: installed package -> .deb archive"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-repack.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-repack"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49901,7 +49901,7 @@ note = "Published to GitHub. + .deb pack test."
 [[component]]
 name = "SigmaOS-ed"
 description = "ed(1)-compatible line editor"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ed.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ed"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49914,7 +49914,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-eject"
 description = "eject(1)-compatible removable media eject/lock tool"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-eject.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-eject"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49927,7 +49927,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-expand"
 description = "Convert tabs to spaces with configurable tab stops (GNU expand-compatible)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-expand.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-expand"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49940,7 +49940,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-findmnt"
 description = "findmnt(1)-compatible mount table tree lister"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-findmnt.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-findmnt"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49953,7 +49953,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-finger"
 description = "finger(1)-compatible user information tool"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-finger.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-finger"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49966,7 +49966,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-grep-dctrl"
 description = "grep-dctrl(1)-compatible Debian control-file search"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grep-dctrl.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grep-dctrl"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49979,7 +49979,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-last"
 description = "utmp session listing with durations and reboots"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-last.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-last"
 engine = "system"
 category = "System"
 language = "rust"
@@ -49992,7 +49992,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-log"
 description = "Structured system logging daemon for SigmaOS"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-log.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-log"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50005,7 +50005,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-logger"
 description = "syslog(1) client: /dev/log unix socket, remote UDP/TCP RFC 5424/3164/6587, journald entries"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logger.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logger"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50018,7 +50018,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-logsave"
 description = "logsave(1)-compatible command output logger (log + typescript)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logsave.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logsave"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50031,7 +50031,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-look"
 description = "binary search sorted file"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-look.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-look"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50044,7 +50044,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-lsblk"
 description = "lsblk(8)-compatible block device tree lister"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lsblk.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lsblk"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50057,7 +50057,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-lscpu"
 description = "lscpu(1)-compatible CPU information reporter"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lscpu.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lscpu"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50070,7 +50070,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-lspci"
 description = "lspci(8)-compatible PCI device lister"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lspci.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lspci"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50083,7 +50083,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-m4"
 description = "m4(1)-compatible macro processor"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-m4.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-m4"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50096,7 +50096,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-memtester"
 description = "memtester(8)-compatible memory test"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-memtester.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-memtester"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50109,7 +50109,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-nl"
 description = "nl-compatible line numbering tool (GNU nl-inspired, Rust)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nl.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nl"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50122,7 +50122,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-pkg-config"
 description = "pkg-config-compatible .pc file query tool (--cflags/--libs/--modversion/--exists)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-config.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-config"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50135,7 +50135,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-pwgen"
 description = "pwgen(1)-compatible random password generator"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pwgen.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pwgen"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50148,7 +50148,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-rpm2cpio"
 description = "rpm2cpio(1)-compatible RPM-to-cpio extractor"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rpm2cpio.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rpm2cpio"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50161,7 +50161,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-sensors"
 description = "sensors(1)-compatible hwmon sensor reader"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sensors.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sensors"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50174,7 +50174,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-sfdisk"
 description = "sfdisk(8)-compatible partition table tool"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sfdisk.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sfdisk"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50187,7 +50187,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-shared-mime-info"
 description = "shared-mime-info(1)-compatible freedesktop MIME database compiler"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shared-mime-info.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shared-mime-info"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50199,8 +50199,8 @@ note = "Published to GitHub."
 
 [[component]]
 name = "SigmaOS-tac"
-description = "tac \u2014 write each file to standard output, last line first (GNU tac-inspired)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tac.git"
+description = "Write each file to standard output, last line first (GNU tac-inspired)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tac"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50213,7 +50213,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-time"
 description = "time(1)-compatible command timing utility"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-time.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-time"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50226,7 +50226,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-tree"
 description = "tree(1)-compatible recursive directory listing"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tree.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tree"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50239,7 +50239,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-udev"
 description = "SigmaOS device event processor, udev rules engine, and persistent device naming CLI"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-udev.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-udev"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50252,7 +50252,7 @@ note = "GitHub repo created empty (placeholder); implementation pending."
 [[component]]
 name = "SigmaOS-ul"
 description = "util-linux ul text filter \u2014 nroff overstrike/underline filter with compiled-terminfo reader"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ul.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ul"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50265,7 +50265,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-unexpand"
 description = "Convert blanks to tabs with configurable tab stops (GNU unexpand-compatible)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unexpand.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unexpand"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50278,7 +50278,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-unzip"
 description = "unzip(1)-compatible ZIP archive extractor"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unzip.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unzip"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50291,7 +50291,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-usbutils"
 description = "usbutils(1)-compatible USB device listing tools (lsusb)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-usbutils.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-usbutils"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50304,7 +50304,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-utmpdump"
 description = "utmp binary dump/replay (util-linux utmpdump)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-utmpdump.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-utmpdump"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50317,7 +50317,7 @@ note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-zip"
 description = "zip(1)-compatible ZIP archive creator"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zip.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zip"
 engine = "system"
 category = "System"
 language = "rust"
@@ -50421,7 +50421,7 @@ archived = true
 [[component]]
 name = "SigmaOS-arch-update"
 description = "Update notifier and management. Check for and install system updates with desktop notifications. Inspired by Arch Linux arch-update."
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update"
 engine = "system"
 category = "System"
 language = "bash"
@@ -50434,7 +50434,7 @@ note = "Renamed from arch-update 2026-12-11; default branch normalized to main."
 [[component]]
 name = "sigmaos-wiki-staging"
 description = "Centralized wiki staging repository for SigmaOS component documentation \u2014 260+ component wiki pages."
-repo = "https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging.git"
+repo = "https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging"
 engine = "docs"
 category = "Documentation"
 language = "markdown"
@@ -50447,7 +50447,7 @@ note = "Published to GitHub; fleet wiki staging area per AGENTS.md docs policy."
 [[component]]
 name = "SigmaOS-netplan"
 description = "Declarative network configuration for SigmaOS \u2014 YAML netplan-compatible network setup"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-netplan.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-netplan"
 engine = "system"
 category = "Network"
 language = "rust"
@@ -51144,7 +51144,7 @@ provides = ["wc"]
 [[component]]
 name = "SigmaOS-who"
 description = "who(1)-compatible logged-in users reporter"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-who.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-who"
 engine = "system_tool"
 category = "System Utilities"
 language = "rust"
@@ -51204,7 +51204,7 @@ provides = ["cat"]
 
 [[component]]
 name = "SigmaOS-chmod"
-description = "chmod \u2014 change file mode bits"
+description = "Change file mode bits"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-chmod"
 engine = "system_tool"
 category = "System Utilities"
@@ -51216,7 +51216,7 @@ provides = ["chmod"]
 
 [[component]]
 name = "SigmaOS-chown"
-description = "chown \u2014 change file owner and group"
+description = "Change file owner and group"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-chown"
 engine = "system_tool"
 category = "System Utilities"
@@ -51228,7 +51228,7 @@ provides = ["chown"]
 
 [[component]]
 name = "SigmaOS-cksum"
-description = "cksum \u2014 CRC checksum and byte count"
+description = "CRC checksum and byte count"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cksum"
 engine = "system_tool"
 category = "System Utilities"
@@ -51252,7 +51252,7 @@ provides = ["comm"]
 
 [[component]]
 name = "SigmaOS-cp"
-description = "cp \u2014 copy files and directories"
+description = "Copy files and directories"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cp"
 engine = "system_tool"
 category = "System Utilities"
@@ -51264,7 +51264,7 @@ provides = ["cp"]
 
 [[component]]
 name = "SigmaOS-csplit"
-description = "csplit \u2014 split a file into pieces by context"
+description = "Split a file into pieces by context"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-csplit"
 engine = "system_tool"
 category = "System Utilities"
@@ -51276,7 +51276,7 @@ provides = ["csplit"]
 
 [[component]]
 name = "SigmaOS-date"
-description = "date \u2014 print or set the system date and time"
+description = "Print or set the system date and time"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-date"
 engine = "system_tool"
 category = "System Utilities"
@@ -51312,7 +51312,7 @@ provides = ["false"]
 
 [[component]]
 name = "SigmaOS-md5sum"
-description = "md5sum \u2014 compute MD5 message digest"
+description = "Compute MD5 message digest"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-md5sum"
 engine = "system_tool"
 category = "System Utilities"
@@ -51440,7 +51440,7 @@ note = "Wiki documentation repository; local checkout synced."
 [[component]]
 name = "SigmaOS-hexdump"
 description = "hexdump(1)-compatible file display tool (-b/-c/-C/-d/-o/-x presets, -e/-f BSD format specs)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hexdump.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hexdump"
 engine = "system"
 category = "System"
 language = "rust"
@@ -51453,7 +51453,7 @@ note = "Local implementation complete; 6 AAA integration tests green, output byt
 [[component]]
 name = "SigmaOS-annotate-output"
 description = "annotate-output-compatible runner that prefixes program stdout/stderr lines with timestamps (devscripts)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-annotate-output.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-annotate-output"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -51466,7 +51466,7 @@ note = "Local implementation complete; 11 AAA integration tests green; different
 [[component]]
 name = "SigmaOS-list-unreleased"
 description = "list-unreleased-compatible scanner for debian/changelog UNRELEASED entries (devscripts)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-list-unreleased.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-list-unreleased"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -51479,7 +51479,7 @@ note = "Published to GitHub; 6 AAA integration tests green; differential-verifie
 [[component]]
 name = "SigmaOS-mergechanges"
 description = "mergechanges-compatible merger of .changes Architecture:/Files:/checksums fields (devscripts)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mergechanges.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mergechanges"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -51492,7 +51492,7 @@ note = "Published to GitHub; 9 AAA integration tests green; differential-verifie
 [[component]]
 name = "SigmaOS-debc"
 description = "debc-compatible display of .deb/.udeb control info and contents from a .changes file"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debc.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debc"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -51505,7 +51505,7 @@ note = "Published to GitHub; 8 AAA integration tests green; differential-verifie
 [[component]]
 name = "SigmaOS-debdiff"
 description = "debdiff-compatible comparison of .deb/.udeb/.changes/.dsc package sets (file lists, moved files, control files via wdiff)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debdiff.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debdiff"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -51518,7 +51518,7 @@ note = "Published to GitHub; 7 AAA integration tests green; 27+ binary/.changes/
 [[component]]
 name = "SigmaOS-debsums"
 description = "debsums-compatible check of installed package files against dpkg md5sums metadata"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debsums.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debsums"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -51531,7 +51531,7 @@ note = "Published to GitHub; 9 AAA integration tests green; gates clean. + .deb 
 [[component]]
 name = "SigmaOS-chsh"
 description = "chsh(1)-compatible login shell changer"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-chsh.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-chsh"
 engine = "system_tool"
 category = "System Utilities"
 language = "rust"
@@ -51544,7 +51544,7 @@ note = "Published to GitHub; 15 AAA integration tests green; byte-identical vs s
 [[component]]
 name = "SigmaOS-what-patch"
 description = "what-patch-compatible Debian patch-system detector (devscripts)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-what-patch.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-what-patch"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -51557,7 +51557,7 @@ note = "Published to GitHub; 8 AAA integration tests green; 34/34 differential c
 [[component]]
 name = "SigmaOS-script"
 description = "script(1)-compatible terminal session recorder: real pty via portable-pty, typescript header/footer, -c/-q/-e/-f/-I/-O/-B/-T/-t/-E, timing v1 records"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-script.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-script"
 engine = "system"
 category = "System"
 language = "rust"
@@ -51570,7 +51570,7 @@ note = "Local implementation complete (13 tests green, typescript byte-identical
 [[component]]
 name = "SigmaOS-msgfmt"
 description = "msgfmt(1)-compatible .po to .mo binary message catalog compiler: msgctxt/msgid/msgid_plural/msgstr[N] parsing, fuzzy/untranslated filtering, PJW hash table with double hashing (byte-identical .mo vs msgfmt 0.21)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-msgfmt.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-msgfmt"
 engine = "system"
 category = "i18n"
 language = "rust"
@@ -51714,7 +51714,7 @@ depends_on = []
 [[component]]
 name = "SigmaOS-diff2patches"
 description = "diff2patches-compatible .diff.gz patch extractor (devscripts)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-diff2patches.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-diff2patches"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -51727,7 +51727,7 @@ note = "Local implementation complete; 5 AAA integration tests green; 12/12 diff
 [[component]]
 name = "SigmaOS-dpkg-genbuilddeps"
 description = "dpkg-genbuilddeps-compatible build-deps generator wrapper (devscripts)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuilddeps.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuilddeps"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -51740,7 +51740,7 @@ note = "Local implementation complete; 5 AAA integration tests green; 13/13 diff
 [[component]]
 name = "SigmaOS-suspicious-source"
 description = "suspicious-source-compatible non-free-file finder (devscripts)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-suspicious-source.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-suspicious-source"
 engine = "packaging"
 category = "System"
 language = "rust"
@@ -51753,7 +51753,7 @@ note = "Local implementation complete; 7 AAA integration tests green; 34/34 diff
 [[component]]
 name = "SigmaOS-dep3changelog"
 description = "dep3changelog-compatible DEP3 patch-header changelog updater (devscripts)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dep3changelog.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dep3changelog"
 engine = "packaging"
 category = "Package Management"
 language = "rust"
@@ -51765,7 +51765,7 @@ provides = ["dep3changelog", "sigmaos-dep3changelog"]
 [[component]]
 name = "SigmaOS-mesg"
 description = "mesg(1)-compatible terminal write-access control"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mesg.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mesg"
 engine = "system_tool"
 category = "System Utilities"
 language = "rust"
@@ -51777,7 +51777,7 @@ provides = ["mesg", "sigmaos-mesg"]
 [[component]]
 name = "SigmaOS-openssh"
 description = "SSH server and client for SigmaOS — secure remote access and file transfer"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openssh.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openssh"
 engine = "security"
 category = "Security"
 language = "rust"
@@ -51789,7 +51789,7 @@ provides = ["ssh", "sshd", "scp", "sftp", "sigmaos-openssh"]
 [[component]]
 name = "SigmaOS-pinky"
 description = "pinky(1)-compatible lightweight finger user information reporter"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pinky.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pinky"
 engine = "system_tool"
 category = "System Utilities"
 language = "rust"
@@ -51801,7 +51801,7 @@ provides = ["pinky", "sigmaos-pinky"]
 [[component]]
 name = "SigmaOS-shadow-utils"
 description = "shadow-utils tools: nologin, expiry, faillog, lastlog, chage, pwck, grpck, pwconv/pwunconv, grpconv/grpunconv, id, groups, vipw/vigr, groupadd, groupdel, groupmod, userdel, useradd, gpasswd \u2014 faithful ports of Debian shadow 4.13 (4ubuntu3.4) semantics"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shadow-utils.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shadow-utils"
 engine = "user_management"
 category = "User Management"
 language = "rust"
@@ -51813,7 +51813,7 @@ provides = ["sigmaos-nologin", "sigmaos-expiry", "sigmaos-faillog", "sigmaos-las
 [[component]]
 name = "SigmaOS-upower"
 description = "Power management daemon for SigmaOS — battery, power source, and device power monitoring"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-upower.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-upower"
 engine = "service_daemon"
 category = "System Services"
 language = "rust"
@@ -51825,7 +51825,7 @@ provides = ["upower", "sigmaos-upower"]
 [[component]]
 name = "SigmaOS-wall"
 description = "wall(1)-compatible message broadcast to all users"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wall.git"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wall"
 engine = "system_tool"
 category = "System Utilities"
 language = "rust"
