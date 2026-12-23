@@ -10286,7 +10286,7 @@ category = "Desktop/UI"
 language = "rust"
 inspirations = "Electron"
 visibility = "public"
-depends_on = ["SigmaOS-theme-engine", "SigmaOS-compositor"]
+depends_on = ["SigmaOS-theme-engine", "SigmaOS-desktop-environment"]
 provides = ["sigmaos-app-framework"]
 [[component]]
 name = "SigmaOS-herdr-runtime"
