@@ -20,7 +20,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "COMPONENTS.toml"
-FIELDS = ("description", "repo", "engine", "category", "language", "visibility")
+FIELDS = ("description", "repo", "engine", "category", "language", "visibility", "status")
 
 
 def slug(name: str) -> str:
@@ -94,6 +94,8 @@ def render_component(
     lines += ["", "## Registered metadata", "", "| Field | Registry value(s) |", "| --- | --- |"]
     for field in FIELDS:
         values = unique_values(records, field)
+        if values == ["unspecified"]:
+            continue
         rendered = "<br>".join(inline(value) for value in values)
         lines.append(f"| `{field}` | {rendered} |")
 
