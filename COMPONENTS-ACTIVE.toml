@@ -3751,7 +3751,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["diff2patches", "sigmaos-diff2patches"]
-note = "Local implementation complete; 5 AAA integration tests green; 12/12 differential cases byte-identical vs devscripts diff2patches; GitHub repo pending (creation rate limit)."
+note = "Local implementation complete; 5 AAA integration tests green; 12/12 differential cases byte-identical vs devscripts diff2patches; Published to GitHub."
 
 [[component]]
 name = "SigmaOS-dpkg-genbuilddeps"
@@ -3765,7 +3765,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["dpkg-genbuilddeps", "sigmaos-dpkg-genbuilddeps"]
-note = "Local implementation complete; 5 AAA integration tests green; 13/13 differential cases byte-identical vs devscripts dpkg-genbuilddeps; GitHub repo pending (creation rate limit)."
+note = "Local implementation complete; 5 AAA integration tests green; 13/13 differential cases byte-identical vs devscripts dpkg-genbuilddeps; Published to GitHub."
 
 [[component]]
 name = "SigmaOS-suspicious-source"
@@ -3779,4 +3779,18 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = []
 provides = ["suspicious-source", "sigmaos-suspicious-source"]
-note = "Local implementation complete; 7 AAA integration tests green; 34/34 differential cases byte-identical vs devscripts suspicious-source; GitHub repo pending (creation rate limit)."
+note = "Local implementation complete; 7 AAA integration tests green; 34/34 differential cases byte-identical vs devscripts suspicious-source; Published to GitHub."
+
+[[component]]
+name = "SigmaOS-dep3changelog"
+description = "dep3changelog-compatible DEP3 patch-header changelog updater: Getopt::Long permutation, DEP3/dpatch field extraction, Perl truthiness, UTF-8 warning quirks, system(dch) delegation (34/34 differential cases byte-identical)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dep3changelog.git"
+engine = "packaging"
+category = "Package Management"
+language = "rust"
+inspirations = "dep3changelog (devscripts)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["dep3changelog", "sigmaos-dep3changelog"]
+note = "Published to GitHub; 9 AAA integration tests green; 34/34 differential cases byte-identical vs devscripts dep3changelog."
