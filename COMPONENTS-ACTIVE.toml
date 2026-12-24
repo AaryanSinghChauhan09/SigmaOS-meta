@@ -3794,3 +3794,17 @@ canonical_branch = "main"
 depends_on = []
 provides = ["dep3changelog", "sigmaos-dep3changelog"]
 note = "Published to GitHub; 9 AAA integration tests green; 34/34 differential cases byte-identical vs devscripts dep3changelog."
+
+[[component]]
+name = "SigmaOS-archpath"
+description = "archpath-compatible tla/Bazaar archive-name helper: baz-over-tla PATH selection, tree-version/parse-package-name delegation, bash-faithful line-numbered diagnostics (11/11 differential cases byte-identical)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archpath.git"
+engine = "packaging"
+category = "System"
+language = "rust"
+inspirations = "archpath (devscripts)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["archpath", "sigmaos-archpath"]
+note = "Published to GitHub; 6 AAA integration tests green; 11/11 differential cases byte-identical vs devscripts archpath."

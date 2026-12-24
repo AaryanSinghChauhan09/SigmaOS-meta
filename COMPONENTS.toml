@@ -54699,3 +54699,16 @@ inspirations = "autopkgtest (Debian)"
 visibility = "public"
 depends_on = []
 provides = ["autopkgtest", "dep8-runner"]
+
+[[component]]
+name = "SigmaOS-archpath"
+description = "archpath-compatible tla/Bazaar archive-name helper (devscripts)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archpath"
+engine = "packaging"
+category = "Package Management"
+language = "rust"
+inspirations = "archpath (devscripts)"
+visibility = "public"
+depends_on = []
+provides = ["archpath", "sigmaos-archpath"]
+note = "Published to GitHub; 6 AAA integration tests green; 11/11 differential cases byte-identical vs devscripts archpath."
