@@ -54725,3 +54725,16 @@ visibility = "public"
 depends_on = []
 provides = ["whodepends", "sigmaos-whodepends"]
 note = "Published to GitHub; 7 AAA integration tests green; differential suite byte-identical vs devscripts whodepends (stubbed apt-cache)."
+
+[[component]]
+name = "SigmaOS-svnpath"
+description = "svnpath-compatible Subversion URL helper (devscripts)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-svnpath"
+engine = "vcs"
+category = "Version Control"
+language = "rust"
+inspirations = "svnpath (devscripts)"
+visibility = "public"
+depends_on = []
+provides = ["svnpath", "sigmaos-svnpath"]
+note = "Published to GitHub; 7 AAA integration tests green; differential suite byte-identical vs devscripts svnpath.pl (stubbed svn/svk)."
