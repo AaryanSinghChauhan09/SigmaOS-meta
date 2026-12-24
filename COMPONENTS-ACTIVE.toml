@@ -3808,3 +3808,17 @@ canonical_branch = "main"
 depends_on = []
 provides = ["archpath", "sigmaos-archpath"]
 note = "Published to GitHub; 6 AAA integration tests green; 11/11 differential cases byte-identical vs devscripts archpath."
+
+[[component]]
+name = "SigmaOS-whodepends"
+description = "whodepends-compatible dependent-maintainer reporter: apt-cache showpkg Reverse Depends parsing with reference comma/whitespace quirks, sort -u | awk -F'>' aggregation via real tool delegation, -s/--source showsrc mode (differential-verified vs devscripts)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-whodepends.git"
+engine = "packaging"
+category = "Package Management"
+language = "rust"
+inspirations = "whodepends (devscripts)"
+visibility = "public"
+canonical_branch = "main"
+depends_on = []
+provides = ["whodepends", "sigmaos-whodepends"]
+note = "Published to GitHub; 7 AAA integration tests green; differential suite byte-identical vs devscripts whodepends (stubbed apt-cache)."
