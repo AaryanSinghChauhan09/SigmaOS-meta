@@ -8928,9 +8928,10 @@ language = "rust"
 inspirations = "Debian power-profiles-daemon"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into SigmaOS-power-profiles-daemon (published; now covers profiles + boost + governors + triggers). Do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-power-profiles-daemon"
+archived = true
 [[component]]
 name = "SigmaOS-help-center"
 description = "In-app help and documentation browser"
@@ -27859,7 +27860,7 @@ provides = ["search"]
 
 [[component]]
 name = "SigmaOS-power-profiles-daemon"
-description = "Power profile CLI"
+description = "Power profile daemon: power-saver/balanced/performance profiles via platform_profile or cpufreq, turbo boost control, governor management, AC/battery/thermal triggers with dwell hysteresis"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-power-profiles-daemon"
 engine = "component"
 category = "Components"
@@ -27867,8 +27868,9 @@ language = "rust"
 inspirations = "Debian power-profiles-daemon"
 visibility = "public"
 depends_on = []
-provides = ["sigmaos-power-profiles-daemon"]
-
+provides = ["power-profiles", "power-profile-cli", "cpu-boost-control", "cpufreq-governors", "power-triggers"]
+note = "Published; 19 tests green; e2e verified on intel_pstate host (boost status, governor list, trigger mapping)."
+status = "implemented"
 [[component]]
 name = "SigmaOS-qrencode"
 description = "QR code generator CLI"
