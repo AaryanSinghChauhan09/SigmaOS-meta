@@ -6356,16 +6356,17 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-disk"
-description = "Disk management component for SigmaOS — block devices, filesystems, partitions, and mount state"
+description = "Disk/block-device inspection — lsblk device tree, findmnt mounts, smartctl SMART health"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-disk"
-engine = "common_lib"
-category = "Developer Tools"
-language = "unknown"
-inspirations = "Debian udisks2"
+engine = "disk"
+category = "System"
+language = "rust"
+inspirations = "gnome-disk-utility, lsblk, findmnt, smartmontools, udisks2"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+provides = ["sigmaos-disk"]
+status = "implemented"
+note = "Implemented locally; 13 tests green; live lsblk/findmnt verified; GitHub repo creation pending (rate limit)."
 
 [[component]]
 name = "SigmaOS-ssd"
