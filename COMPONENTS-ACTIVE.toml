@@ -3848,3 +3848,29 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = []
 provides = ["cloud-init", "cloud-config", "nocloud", "first-boot-provisioning"]
+
+[[component]]
+name = "SigmaOS-packages"
+description = "SigmaOS package manager frontend — repo sync, solver-driven install/remove/upgrade transactions, backend delegation (dpkg/pacman), journal"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-packages.git"
+engine = "packages"
+category = "Package Management"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-packages"]
+
+[[component]]
+name = "SigmaOS-seatd"
+description = "Seat management — seats, sessions, device tagging, VT activation (seatd/logind-inspired)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-seatd.git"
+engine = "seatd"
+category = "System Services"
+language = "rust"
+inspirations = ["seatd", "logind"]
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-seatd"]
+status = "implemented"
+note = "Implemented locally; 14 tests green; e2e seat/device/session/activate/reap verified; GitHub repo creation pending (rate limit)."

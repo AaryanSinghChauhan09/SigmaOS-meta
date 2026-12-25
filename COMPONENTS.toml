@@ -50,7 +50,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-seatd"
-description = "Seat management daemon — seats, sessions, device tagging, VT activation (seatd/logind-inspired)"
+description = "Seat management — seats, sessions, device tagging, VT activation (seatd/logind-inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-seatd"
 engine = "seatd"
 category = "System Services"
@@ -59,8 +59,8 @@ inspirations = "seatd, logind"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-seatd"]
-note = "Declared component; repository not yet published to GitHub."
-status = "scaffold"
+note = "Implemented locally; 14 tests green; e2e seat/device/session/activate/reap verified; GitHub repo creation pending (rate limit)."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-security"
