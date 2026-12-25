@@ -2623,6 +2623,7 @@ language = "unknown"
 inspirations = "Debian mousepad"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-text-editor"]
 note = "Declared component; repository not yet published to GitHub."
 status = "planned"
 
@@ -5058,6 +5059,7 @@ language = "unknown"
 inspirations = "Debian mpv"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-media-player"]
 note = "Declared component; repository not yet published to GitHub."
 status = "planned"
 
@@ -9332,6 +9334,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
+provides = ["substrate_core"]
 
 [[component]]
 name = "SigmaOS"
@@ -9343,6 +9346,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
+provides = ["component_registry", "fleet_hub"]
 
 [[component]]
 name = "SigmaOS-chromium"
@@ -53237,6 +53241,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
+provides = ["component"]
 consolidated_into = "SigmaOS-auth"
 archived = true
 
@@ -53250,6 +53255,7 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
+provides = ["component"]
 consolidated_into = "SigmaOS-ocaml"
 archived = true
 
