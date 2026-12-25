@@ -2701,16 +2701,17 @@ provides = ["sigmaos-text-converter"]
 
 [[component]]
 name = "SigmaOS-image-viewer"
-description = "Image viewer component for SigmaOS — raster image display, formats, and basic markup"
+description = "Image metadata engine — decoder-free format detection + header dimensions (PNG/JPEG/GIF/WebP/BMP/SVG/TIFF/AVIF)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-image-viewer"
-engine = "media_player"
-category = "Creative"
-language = "unknown"
-inspirations = "Debian gthumb"
+engine = "image-viewer"
+category = "Graphics"
+language = "rust"
+inspirations = "gwenview, eog, gthumb, file, exiftool"
 visibility = "public"
+status = "implemented"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+provides = ["sigmaos-image-viewer"]
+note = "Implemented locally; 12 tests green; live probe on system PNGs verified; GitHub repo creation pending (rate limit)."
 
 [[component]]
 name = "SigmaOS-screenshot-tool"
