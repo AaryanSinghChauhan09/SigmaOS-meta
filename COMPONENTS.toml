@@ -8880,9 +8880,10 @@ language = "rust"
 inspirations = "Debian mousepad"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into SigmaOS-text-editor (published; covers editing engine buffer/search/replace). Do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-text-editor"
+archived = true
 [[component]]
 name = "SigmaOS-pdf-viewer"
 description = "PDF Viewer for SigmaOS"
@@ -8906,9 +8907,10 @@ language = "rust"
 inspirations = "Debian system-config-printer"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into SigmaOS-printing (published; covers printer queues, drivers, jobs, IPP/IPLS/LPD). Do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-printing"
+archived = true
 [[component]]
 name = "SigmaOS-volume-controller"
 description = "Volume Controller for SigmaOS"
@@ -10776,9 +10778,10 @@ inspirations = "Prometheus"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into SigmaOS-metrics-collection (published; metrics collection backend-dispatch) + SigmaOS-prometheus. Do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-metrics-collection"
+archived = true
 [[component]]
 name = "SigmaOS-networking"
 description = "Networking stack and protocol implementations"
