@@ -22242,15 +22242,17 @@ inspirations = "Debian thermald"
 
 [[component]]
 name = "SigmaOS-firmware-manager"
-description = "Firmware Manager firmware manager compatibility layer for SigmaOS"
+description = "User-facing firmware update manager — guided install/verify/rollback workflows, update policy, and journal over the fwupd mechanism"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-firmware-manager"
-engine = "app_integration"
-language = "unknown"
+engine = "firmware-manager"
+language = "rust"
 visibility = "public"
 category = "System"
-inspirations = "fwupd"
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+inspirations = "fwupd, firmware-manager"
+depends_on = ["SigmaOS-fwupd"]
+provides = ["firmware-manager", "update-policy", "firmware-journal"]
+note = "Implemented locally; 14 tests green; e2e-verified against fake fwupd. GitHub repo pending rate-limit cooldown."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-software-updater"
