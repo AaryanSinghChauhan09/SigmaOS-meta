@@ -3836,3 +3836,15 @@ canonical_branch = "main"
 depends_on = []
 provides = ["svnpath", "sigmaos-svnpath"]
 note = "Published to GitHub; 7 AAA integration tests green; differential suite byte-identical vs devscripts svnpath.pl (stubbed svn/svk)."
+
+[[component]]
+name = "SigmaOS-cloud-init"
+description = "First-boot cloud provisioning — NoCloud datasource, cloud-config modules, per-instance semantics"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cloud-init.git"
+engine = "cloud-init"
+category = "System Services"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = []
+provides = ["component"]
