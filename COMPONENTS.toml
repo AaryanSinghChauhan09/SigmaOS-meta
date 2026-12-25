@@ -54985,3 +54985,17 @@ status = "implemented"
 depends_on = []
 provides = ["sigmaos-power"]
 note = "Implemented locally; 11 tests green; live sysfs smoke test verified; GitHub repo creation pending (rate limit)."
+
+[[component]]
+name = "SigmaOS-elogind"
+description = "elogind-compatible login/session manager — users, sessions, seats, devices, linger (loginctl/logind-inspired)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-elogind"
+engine = "elogind"
+category = "System Services"
+language = "rust"
+inspirations = "elogind, logind"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-elogind"]
+note = "Scaffold onboarded; implementation in progress locally; GitHub repo creation pending (rate limit)."
+status = "scaffold"
