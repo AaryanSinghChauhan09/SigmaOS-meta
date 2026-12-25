@@ -4082,7 +4082,7 @@ note = "Implemented locally; 8 tests green; CLI e2e verified (demo ops-consume-c
 
 [[component]]
 name = "SigmaOS-syscall-dispatcher"
-description = "Syscall dispatch layer — syscall table routing, user-space request validation, per-call handler dispatch (Linux syscall-inspired)"
+description = "Table-driven syscall routing: x86_64 nr table, handler dispatch, ENOSYS semantics, per-call audit hook"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher.git"
 engine = "syscall-dispatcher"
 category = "System Services"
@@ -4091,5 +4091,5 @@ inspirations = ["Linux syscall interface"]
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-syscall-dispatcher"]
-status = "scaffold"
-note = "Scaffold; GitHub repo creation pending (rate limit)."
+status = "implemented"
+note = "Implemented locally; 8 tests green; CLI e2e verified (demo dispatch sequence with ENOSYS, names --filter); GitHub repo creation pending (rate limit)."

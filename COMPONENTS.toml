@@ -23161,19 +23161,6 @@ note = "Declared component; repository not yet published to GitHub."
 status = "planned"
 
 [[component]]
-name = "SigmaOS-syscall-dispatcher"
-description = "System call dispatcher: table-driven syscall routing"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher"
-engine = "kernel_subsystem"
-category = "Kernel"
-language = "rust"
-inspirations = "Linux kernel"
-visibility = "public"
-depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
-[[component]]
 name = "SigmaOS-vdso"
 description = "vDSO: kernel-exported userspace fast-path pages"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vdso"
@@ -55172,7 +55159,7 @@ status = "implemented"
 
 [[component]]
 name = "SigmaOS-syscall-dispatcher"
-description = "Syscall dispatch layer — syscall table routing, user-space request validation, per-call handler dispatch (Linux syscall-inspired)"
+description = "Table-driven syscall routing: x86_64 nr table, handler dispatch, ENOSYS semantics, per-call audit hook"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher"
 engine = "syscall-dispatcher"
 category = "System Services"
@@ -55181,5 +55168,5 @@ inspirations = "Linux syscall interface"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-syscall-dispatcher"]
-note = "Scaffold; GitHub repo creation pending (rate limit)."
-status = "scaffold"
+note = "Implemented locally; 8 tests green; CLI e2e verified (demo dispatch sequence with ENOSYS, names --filter); GitHub repo creation pending (rate limit)."
+status = "implemented"
