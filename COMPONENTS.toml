@@ -3730,8 +3730,9 @@ language = "unknown"
 inspirations = "Debian linux-libc-dev"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Implemented locally; 16 tests green; CLI e2e verified (parse/render/index/find/show/demo on futex.h fixture); GitHub repo creation pending (rate limit)."
+status = "implemented"
+provides = ["uapi-parser", "symbol-index", "header-renderer"]
 
 [[component]]
 name = "SigmaOS-system-headers"
