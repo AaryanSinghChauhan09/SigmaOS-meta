@@ -2615,7 +2615,7 @@ provides = ["sigmapdf"]
 
 [[component]]
 name = "SigmaOS-text-editor"
-description = "Text editor component for SigmaOS"
+description = "Text editor component for SigmaOS — text editing surface with syntax awareness"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-text-editor"
 engine = "common_lib"
 category = "Developer Tools"
@@ -2701,7 +2701,7 @@ provides = ["sigmaos-text-converter"]
 
 [[component]]
 name = "SigmaOS-image-viewer"
-description = "Image viewer component for SigmaOS"
+description = "Image viewer component for SigmaOS — raster image display, formats, and basic markup"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-image-viewer"
 engine = "media_player"
 category = "Creative"
@@ -5035,7 +5035,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-media-player"
-description = "Media player component for SigmaOS"
+description = "Media player component for SigmaOS — audio/video playback, playlists, and media libraries"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-media-player"
 engine = "media_player"
 category = "Creative"
@@ -6342,7 +6342,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-disk"
-description = "Disk component for SigmaOS"
+description = "Disk management component for SigmaOS — block devices, filesystems, partitions, and mount state"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-disk"
 engine = "common_lib"
 category = "Developer Tools"
@@ -54849,3 +54849,75 @@ depends_on = ["SigmaOS-apt"]
 provides = ["unattended-upgrades", "security-updates", "auto-upgrade"]
 note = "Published to GitHub. 35 tests green; dry-run e2e verified against real apt-get/apt-cache."
 status = "implemented"
+
+[[component]]
+name = "SigmaOS-about"
+description = "About/system-information component for SigmaOS — OS identity, component metadata, and system facts display"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-about"
+engine = "component"
+category = "Components"
+language = "rust"
+visibility = "public"
+status = "scaffold"
+depends_on = []
+provides = ["sigmaos-about"]
+
+[[component]]
+name = "SigmaOS-archive"
+description = "Archive utilities component for SigmaOS — tar/zip/compression packaging and extraction"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archive"
+engine = "component"
+category = "Utilities"
+language = "rust"
+visibility = "public"
+status = "scaffold"
+depends_on = []
+provides = ["sigmaos-archive"]
+
+[[component]]
+name = "SigmaOS-files"
+description = "File management component for SigmaOS — navigation, file operations, previews, bookmarks, and trash"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-files"
+engine = "component"
+category = "Desktop/UI"
+language = "rust"
+visibility = "public"
+status = "scaffold"
+depends_on = []
+provides = ["sigmaos-files"]
+
+[[component]]
+name = "SigmaOS-notify"
+description = "Desktop notification component for SigmaOS — notification daemon, client API, and history"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-notify"
+engine = "component"
+category = "Desktop/UI"
+language = "rust"
+visibility = "public"
+status = "scaffold"
+depends_on = []
+provides = ["sigmaos-notify"]
+
+[[component]]
+name = "SigmaOS-pkg"
+description = "Package management component for SigmaOS — package database, install, remove, and dependency resolution"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkg"
+engine = "component"
+category = "System Services"
+language = "rust"
+visibility = "public"
+status = "scaffold"
+depends_on = []
+provides = ["sigmaos-pkg"]
+
+[[component]]
+name = "SigmaOS-power"
+description = "Power management component for SigmaOS — battery monitoring, sleep/suspend, and power profiles"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-power"
+engine = "component"
+category = "System Services"
+language = "rust"
+visibility = "public"
+status = "scaffold"
+depends_on = []
+provides = ["sigmaos-power"]
