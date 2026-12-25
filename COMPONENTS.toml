@@ -54542,7 +54542,7 @@ inspirations = "diff2patches (devscripts)"
 visibility = "public"
 depends_on = []
 provides = ["diff2patches", "sigmaos-diff2patches"]
-note = "Local implementation complete; 5 AAA integration tests green; 12/12 differential cases byte-identical vs devscripts diff2patches; GitHub repo pending (creation rate limit)."
+note = "Local implementation complete; 5 AAA integration tests green; 12/12 differential cases byte-identical vs devscripts diff2patches; Published to GitHub."
 
 [[component]]
 name = "SigmaOS-dpkg-genbuilddeps"
@@ -54555,7 +54555,7 @@ inspirations = "dpkg-genbuilddeps (devscripts)"
 visibility = "public"
 depends_on = []
 provides = ["dpkg-genbuilddeps", "sigmaos-dpkg-genbuilddeps"]
-note = "Local implementation complete; 5 AAA integration tests green; 13/13 differential cases byte-identical vs devscripts dpkg-genbuilddeps; GitHub repo pending (creation rate limit)."
+note = "Local implementation complete; 5 AAA integration tests green; 13/13 differential cases byte-identical vs devscripts dpkg-genbuilddeps; Published to GitHub."
 
 [[component]]
 name = "SigmaOS-suspicious-source"
@@ -54568,7 +54568,7 @@ inspirations = "suspicious-source (devscripts)"
 visibility = "public"
 depends_on = []
 provides = ["suspicious-source", "sigmaos-suspicious-source"]
-note = "Local implementation complete; 7 AAA integration tests green; 34/34 differential cases byte-identical vs devscripts suspicious-source; GitHub repo pending (creation rate limit)."
+note = "Local implementation complete; 7 AAA integration tests green; 34/34 differential cases byte-identical vs devscripts suspicious-source; Published to GitHub."
 
 [[component]]
 name = "SigmaOS-dep3changelog"
