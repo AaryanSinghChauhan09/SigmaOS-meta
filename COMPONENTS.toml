@@ -175,7 +175,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-live-session"
 description = "Live-session bootstrap for the try-before-install ISO"
-note = "Consolidated into SigmaOS-ISO"
+note = "Consolidated into SigmaOS-ISO (published; owns the live ISO + session bootstrap). Do not implement separately."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-live-session"
 engine = "session_manager"
 category = "System Services"
@@ -183,8 +183,9 @@ language = "shell"
 inspirations = "Debian systemd-logind"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
-
+status = "archived"
+consolidated_into = "SigmaOS-ISO"
+archived = true
 [[component]]
 name = "SigmaOS-display-manager"
 description = "Wayland/X11 greeter and seat management for user login"
@@ -2885,7 +2886,7 @@ provides = ["sigmaos-volume-manager"]
 [[component]]
 name = "SigmaOS-temperature-monitor"
 description = "Temperature monitor component for SigmaOS"
-note = "Consolidated into SigmaOS-lm-sensors"
+note = "Consolidated into SigmaOS-lm-sensors (published; covers temps/fans/volts per chip). Do not implement separately."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-temperature-monitor"
 engine = "monitoring"
 category = "System Services"
@@ -2893,8 +2894,9 @@ language = "unknown"
 inspirations = "Debian lm-sensors"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
-
+status = "archived"
+consolidated_into = "SigmaOS-lm-sensors"
+archived = true
 [[component]]
 name = "SigmaOS-software-center"
 description = "Application catalog with validated listings, exact ID lookup, title search, and Flatpak filtering; does not install applications"
@@ -7084,7 +7086,7 @@ depends_on = ["SigmaOS-system"]
 [[component]]
 name = "SigmaOS-rolling-release"
 description = "Rolling release update planning from repository snapshots, full-plan version preflight, and safe pacnew maintenance"
-note = "Consolidated into SigmaOS-userland"
+note = "Consolidated into SigmaOS-userland (published). Do not implement separately."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rolling-release"
 engine = "update_manager"
 category = "Utilities"
@@ -7092,8 +7094,9 @@ language = "shell"
 inspirations = "Arch Linux"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
-
+status = "archived"
+consolidated_into = "SigmaOS-userland"
+archived = true
 [[component]]
 name = "SigmaOS-keyserver"
 description = "GPG keyserver component for SigmaOS"
