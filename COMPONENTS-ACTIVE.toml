@@ -3924,3 +3924,17 @@ inspirations = ["cron", "systemd-timer"]
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-task-scheduler"]
+
+[[component]]
+name = "SigmaOS-session-logger"
+description = "Session and command audit logger — login/logout journal, session tracking, filtered event queries (auditd-inspired)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-session-logger.git"
+engine = "session-logger"
+category = "System Services"
+language = "rust"
+inspirations = ["auditd", "systemd-logind"]
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-session-logger"]
+status = "implemented"
+note = "Implemented locally; 8 tests green; CLI e2e verified (open/log/close/sessions/summary/events); GitHub repo creation pending (rate limit)."

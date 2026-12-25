@@ -9110,8 +9110,8 @@ inspirations = "systemd-logind"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-session-logger"]
-note = "Scaffold onboarded; implementation in progress locally; GitHub repo creation pending (rate limit)."
-status = "scaffold"
+note = "Implemented locally; 8 tests green; CLI e2e verified (open/log/close/sessions/summary/events); GitHub repo creation pending (rate limit)."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-log-rotator"
