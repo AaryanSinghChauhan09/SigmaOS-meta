@@ -36,6 +36,20 @@ depends_on = ["SigmaOS-kernel"]
 provides = ["filesystem-journal"]
 
 [[component]]
+name = "SigmaOS-mandoc"
+description = "roff/man-page formatter — mandoc-style parser rendering man pages to UTF-8 text and HTML"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mandoc"
+engine = "mandoc"
+category = "Developer Tools"
+language = "rust"
+inspirations = "mandoc, groff, man"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-mandoc"]
+note = "Declared component; repository not yet published to GitHub."
+status = "scaffold"
+
+[[component]]
 name = "SigmaOS-network"
 description = "Network manager for SigmaOS — link state, connection profiles, and interface/address management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network"
