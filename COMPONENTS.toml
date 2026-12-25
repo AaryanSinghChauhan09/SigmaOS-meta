@@ -54776,4 +54776,4 @@ inspirations = "kernelstub (Pop!_OS), kernel-install"
 visibility = "public"
 depends_on = ["SigmaOS-systemd-boot"]
 provides = ["esp-kernel-sync", "boot-entries", "kernelstub"]
-note = "Local implementation complete (10 AAA tests, fixture-ESP verified); GitHub repo publication pending create-rate-limit cooldown."
+note = "Published to GitHub; 10 AAA tests green; fixture-ESP verified end-to-end."
