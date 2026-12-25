@@ -3847,4 +3847,4 @@ language = "rust"
 inspirations = ["native"]
 visibility = "private"
 depends_on = []
-provides = ["component"]
+provides = ["cloud-init", "cloud-config", "nocloud", "first-boot-provisioning"]
