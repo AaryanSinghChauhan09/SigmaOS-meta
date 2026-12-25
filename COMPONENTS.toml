@@ -28753,8 +28753,10 @@ language = "rust"
 inspirations = "Linux kernel"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-kernel-cmdline (published; covers this scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-kernel-cmdline"
 
 [[component]]
 name = "SigmaOS-kernel-version"
@@ -29053,8 +29055,10 @@ language = "rust"
 inspirations = "Linux kernel"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-sigma-kernel (kernel core subsystems / published scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-sigma-kernel"
 
 [[component]]
 name = "SigmaOS-hrtimer"
@@ -29129,8 +29133,10 @@ language = "rust"
 inspirations = "Linux kernel"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-sigma-kernel (kernel core subsystems / published scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-sigma-kernel"
 
 [[component]]
 name = "SigmaOS-kernel-preemption"
@@ -29142,8 +29148,10 @@ language = "rust"
 inspirations = "Linux kernel"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-sigma-kernel (kernel core subsystems / published scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-sigma-kernel"
 
 [[component]]
 name = "SigmaOS-spinlocks"
@@ -29204,8 +29212,10 @@ language = "rust"
 inspirations = "Linux kernel"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-sigma-kernel (kernel core subsystems / published scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-sigma-kernel"
 
 [[component]]
 name = "SigmaOS-atomic-counters"
@@ -29242,8 +29252,10 @@ language = "rust"
 inspirations = "Linux kernel"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-sigma-kernel (kernel core subsystems / published scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-sigma-kernel"
 
 [[component]]
 name = "SigmaOS-ipc-shm"
@@ -29343,8 +29355,10 @@ language = "rust"
 inspirations = "Linux kernel"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-sigma-kernel (kernel core subsystems / published scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-sigma-kernel"
 
 [[component]]
 name = "SigmaOS-kernel-memory-accounting"
@@ -29393,8 +29407,10 @@ language = "rust"
 inspirations = "Linux kernel LSM"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-sigma-kernel (kernel core subsystems / published scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-sigma-kernel"
 
 [[component]]
 name = "SigmaOS-notifier-chains"
@@ -29578,8 +29594,10 @@ language = "rust"
 inspirations = "Linux kernel"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-sigma-kernel (kernel core subsystems / published scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-sigma-kernel"
 
 [[component]]
 name = "SigmaOS-kernel-version-selection"
