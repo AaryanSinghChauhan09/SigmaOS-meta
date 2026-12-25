@@ -54775,6 +54775,7 @@ visibility = "public"
 depends_on = ["SigmaOS-kernel"]
 provides = ["sandbox-engine", "sandbox-planner", "app-isolation"]
 note = "Local implementation complete (27 AAA tests, unshare exec verified); GitHub repo publication pending create-rate-limit cooldown."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-system76-power"
@@ -54788,6 +54789,7 @@ visibility = "public"
 depends_on = ["SigmaOS-kernel"]
 provides = ["power-profiles", "gpu-mode-switching", "platform-profile"]
 note = "Local implementation complete (11 AAA tests, fixture-sysfs verified); GitHub repo publication pending create-rate-limit cooldown."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-kernelstub"
