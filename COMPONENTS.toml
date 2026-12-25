@@ -8853,7 +8853,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-graphing-calculator"
-description = "Graphing calculator with expression evaluation"
+description = "Graphing calculator — expression parser/evaluator (~25 fns) + sparkline/SVG plotting (Qalculate-inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-graphing-calculator"
 engine = "graphing_calculator"
 category = "Utilities"
@@ -8861,8 +8861,9 @@ language = "rust"
 inspirations = "Qalculate"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Implemented locally; 12 tests green; CLI e2e verified (eval/plot/sparkline/SVG); GitHub repo creation pending (rate limit)."
+status = "implemented"
+provides = ["sigmaos-graphing-calculator"]
 
 [[component]]
 name = "SigmaOS-code-editor"
@@ -20556,9 +20557,9 @@ language = "rust"
 inspirations = "vnstat"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into published component SigmaOS-vnstat (network traffic accounting); do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-vnstat"
 [[component]]
 name = "SigmaOS-network-configuration"
 description = "Interface IP config model: CIDR, gateways, render/parse for SigmaOS"
