@@ -55012,7 +55012,7 @@ visibility = "public"
 status = "implemented"
 depends_on = []
 provides = ["sigmaos-notify"]
-note = "Implemented locally; 15 tests green; e2e send/daemon/history verified; GitHub repo creation pending (rate limit)."
+note = "Published on GitHub."
 
 [[component]]
 name = "SigmaOS-pkg"
