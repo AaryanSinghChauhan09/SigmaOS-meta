@@ -20519,7 +20519,7 @@ consolidated_into = "SigmaOS-inittab"
 archived = true
 [[component]]
 name = "SigmaOS-job-control"
-description = "POSIX job-control table: fg/bg/stopped jobs and signals for SigmaOS"
+description = "POSIX job-control table: foreground/background/stopped jobs, terminal fg pgid, SIGTSTP/SIGTTIN/SIGTTOU/SIGCONT routing decisions"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-job-control"
 engine = "common_lib"
 category = "System"
@@ -20527,9 +20527,9 @@ language = "rust"
 inspirations = "bash"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Implemented locally; 20 tests green; CLI e2e verified (demo lifecycle); GitHub repo creation pending (rate limit)."
+status = "implemented"
+provides = ["job-table", "job-control-model", "signal-routing"]
 [[component]]
 name = "SigmaOS-ethernet"
 description = "Ethernet II frame codec and ARP packet encode/decode for SigmaOS"

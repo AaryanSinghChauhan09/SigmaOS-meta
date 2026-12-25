@@ -4130,3 +4130,15 @@ inspirations = ["native"]
 visibility = "public"
 depends_on = []
 provides = ["inittab-parser", "runlevel-planner", "init-actions"]
+
+[[component]]
+name = "SigmaOS-job-control"
+description = "POSIX job-control table: foreground/background/stopped jobs, terminal fg pgid, SIGTSTP/SIGTTIN/SIGTTOU/SIGCONT routing decisions"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-job-control.git"
+engine = "job-control"
+category = "System Services"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["job-table", "job-control-model", "signal-routing"]
