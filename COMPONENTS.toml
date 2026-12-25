@@ -40185,7 +40185,7 @@ depends_on = []
 provides = ["filesystem"]
 [[component]]
 name = "SigmaOS-gvfs-afc"
-description = "Gvfs-afc — Applications component for SigmaOS, inspired by gvfs AFC backend."
+description = "Gvfs-afc — Applications component for SigmaOS, inspired by gvfs AFC backend. (consolidated into SigmaOS-gvfs)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-afc"
 engine = "app_integration"
 category = "Applications"
@@ -40193,12 +40193,13 @@ language = "shell"
 inspirations = "gvfs AFC backend"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into published component; do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-gvfs"
+archived = true
 [[component]]
 name = "SigmaOS-gvfs-goa"
-description = "Gvfs-goa — Applications component for SigmaOS, inspired by gvfs GNOME Online Accounts."
+description = "Gvfs-goa — Applications component for SigmaOS, inspired by gvfs GNOME Online Accounts. (consolidated into SigmaOS-gvfs)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-goa"
 engine = "app_integration"
 category = "Applications"
@@ -40206,12 +40207,13 @@ language = "shell"
 inspirations = "gvfs GNOME Online Accounts"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into published component; do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-gvfs"
+archived = true
 [[component]]
 name = "SigmaOS-gvfs-gphoto2"
-description = "Gvfs-gphoto2 — Applications component for SigmaOS, inspired by gvfs camera backend."
+description = "Gvfs-gphoto2 — Applications component for SigmaOS, inspired by gvfs camera backend. (consolidated into SigmaOS-gvfs)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-gphoto2"
 engine = "app_integration"
 category = "Applications"
@@ -40219,12 +40221,13 @@ language = "shell"
 inspirations = "gvfs camera backend"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into published component; do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-gvfs"
+archived = true
 [[component]]
 name = "SigmaOS-gvfs-mtp"
-description = "Gvfs-mtp — Applications component for SigmaOS, inspired by gvfs MTP backend."
+description = "Gvfs-mtp — Applications component for SigmaOS, inspired by gvfs MTP backend. (consolidated into SigmaOS-gvfs)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-mtp"
 engine = "app_integration"
 category = "Applications"
@@ -40232,12 +40235,13 @@ language = "shell"
 inspirations = "gvfs MTP backend"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into published component; do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-gvfs"
+archived = true
 [[component]]
 name = "SigmaOS-gvfs-nfs"
-description = "Gvfs-nfs — Applications component for SigmaOS, inspired by gvfs NFS backend."
+description = "Gvfs-nfs — Applications component for SigmaOS, inspired by gvfs NFS backend. (consolidated into SigmaOS-gvfs)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-nfs"
 engine = "app_integration"
 category = "Applications"
@@ -40245,12 +40249,13 @@ language = "shell"
 inspirations = "gvfs NFS backend"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into published component; do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-gvfs"
+archived = true
 [[component]]
 name = "SigmaOS-gvfs-smb"
-description = "Gvfs-smb — Applications component for SigmaOS, inspired by gvfs SMB backend."
+description = "Gvfs-smb — Applications component for SigmaOS, inspired by gvfs SMB backend. (consolidated into SigmaOS-gvfs)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-smb"
 engine = "app_integration"
 category = "Applications"
@@ -40258,9 +40263,10 @@ language = "shell"
 inspirations = "gvfs SMB backend"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into published component; do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-gvfs"
+archived = true
 [[component]]
 name = "SigmaOS-idprime"
 description = "Integration for idPrime driver: package management, config deployment, and CLI helpers."
@@ -40851,7 +40857,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-clipboard-history"
-description = "Clipboard-history — Applications component for SigmaOS, inspired by Clipboard history."
+description = "Clipboard-history — Applications component for SigmaOS, inspired by Clipboard history. (consolidated into SigmaOS-clipboard)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard-history"
 engine = "app_integration"
 category = "Applications"
@@ -40859,9 +40865,10 @@ language = "shell"
 inspirations = "Clipboard history"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into published component; do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-clipboard"
+archived = true
 [[component]]
 name = "SigmaOS-cliphist-picker"
 description = "Integration for Cliphist picker: package management, config deployment, and CLI helpers."
