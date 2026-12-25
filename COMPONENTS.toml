@@ -54847,5 +54847,5 @@ inspirations = "Debian unattended-upgrades, apt periodic, Tails auto-update"
 visibility = "public"
 depends_on = ["SigmaOS-apt"]
 provides = ["unattended-upgrades", "security-updates", "auto-upgrade"]
-note = "Local implementation complete (29 tests green, dry-run e2e verified against real apt-get/apt-cache); GitHub repo pending create-rate-limit cooldown."
+note = "Published to GitHub. 35 tests green; dry-run e2e verified against real apt-get/apt-cache."
 status = "implemented"
