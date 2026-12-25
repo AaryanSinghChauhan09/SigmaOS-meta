@@ -3873,7 +3873,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-seatd"]
 status = "implemented"
-note = "Implemented locally; 14 tests green; e2e seat/device/session/activate/reap verified; GitHub repo creation pending (rate limit)."
+note = "Implemented locally; 14 tests green; e2e seat/device/session/activate/reap verified; Published on GitHub."
 
 [[component]]
 name = "SigmaOS-mandoc"
@@ -3899,7 +3899,7 @@ status = "implemented"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-elogind"]
-note = "Implemented locally; 14 tests green; loginctl-style CLI e2e verified; GitHub repo creation pending (rate limit)."
+note = "Implemented locally; 14 tests green; loginctl-style CLI e2e verified; Published on GitHub."
 
 [[component]]
 name = "SigmaOS-pve-manager"
