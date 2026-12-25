@@ -54999,3 +54999,17 @@ depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-elogind"]
 note = "Implemented locally; 14 tests green; loginctl-style CLI e2e verified; GitHub repo creation pending (rate limit)."
 status = "implemented"
+
+[[component]]
+name = "SigmaOS-pve-manager"
+description = "Virtualization/cluster management plane — nodes, KVM guests, LXC containers, storage, backup jobs (Proxmox-inspired)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pve-manager"
+engine = "pve-manager"
+category = "System Services"
+language = "rust"
+inspirations = "Proxmox VE"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-pve-manager"]
+note = "Scaffold onboarded; implementation in progress locally; GitHub repo creation pending (rate limit)."
+status = "scaffold"
