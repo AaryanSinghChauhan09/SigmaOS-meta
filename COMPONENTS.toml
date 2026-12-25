@@ -54905,15 +54905,17 @@ provides = ["sigmaos-files"]
 
 [[component]]
 name = "SigmaOS-notify"
-description = "Desktop notification component for SigmaOS — notification daemon, client API, and history"
+description = "Desktop notifications — daemon, client spool, dunst-style rules engine, append-only history"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-notify"
-engine = "component"
+engine = "notify"
 category = "Desktop/UI"
 language = "rust"
+inspirations = "dunst, mako, freedesktop Desktop Notifications spec"
 visibility = "public"
-status = "scaffold"
+status = "implemented"
 depends_on = []
 provides = ["sigmaos-notify"]
+note = "Implemented locally; 15 tests green; e2e send/daemon/history verified; GitHub repo creation pending (rate limit)."
 
 [[component]]
 name = "SigmaOS-pkg"
