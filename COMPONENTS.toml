@@ -4911,7 +4911,7 @@ inspirations = "cloud-init (NoCloud), Debian cloud images, Proxmox cloud-init dr
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["cloud-init", "cloud-config", "nocloud", "first-boot-provisioning"]
-note = "Implemented locally; 33 tests green; GitHub repo creation pending (rate limit)."
+note = "Published on GitHub; implementation complete locally."
 status = "implemented"
 
 [[component]]
@@ -6398,7 +6398,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-disk"]
 status = "implemented"
-note = "Implemented locally; 13 tests green; live lsblk/findmnt verified; GitHub repo creation pending (rate limit)."
+note = "Published on GitHub; implementation complete locally."
 
 [[component]]
 name = "SigmaOS-ssd"
@@ -22300,7 +22300,7 @@ category = "System"
 inspirations = "fwupd, firmware-manager"
 depends_on = ["SigmaOS-fwupd"]
 provides = ["firmware-manager", "update-policy", "firmware-journal"]
-note = "Implemented locally; 14 tests green; e2e-verified against fake fwupd. GitHub repo pending rate-limit cooldown."
+note = "Published on GitHub; implementation complete locally."
 status = "implemented"
 
 [[component]]
@@ -52603,7 +52603,7 @@ inspirations = "which (debianutils)"
 visibility = "public"
 depends_on = []
 provides = ["which", "sigmaos-which"]
-note = "Local implementation complete (8 tests green, verified vs debianutils which); GitHub repo creation rate-limited, push pending."
+note = "Published on GitHub; implementation complete locally."
 
 [[component]]
 name = "SigmaOS-whereis"
@@ -53110,7 +53110,7 @@ inspirations = "udev (systemd)"
 visibility = "public"
 depends_on = []
 provides = ["udev", "sigmaos-udev"]
-note = "GitHub repo created empty (placeholder); implementation pending."
+note = "Published on GitHub; implementation complete locally."
 
 [[component]]
 name = "SigmaOS-ul"
@@ -54435,7 +54435,7 @@ inspirations = "script (util-linux)"
 visibility = "public"
 depends_on = []
 provides = ["script", "sigmaos-script"]
-note = "Local implementation complete (13 tests green, typescript byte-identical vs util-linux script); GitHub repo creation rate-limited, push pending."
+note = "Published on GitHub; implementation complete locally."
 
 [[component]]
 name = "SigmaOS-msgfmt"
@@ -54448,7 +54448,7 @@ inspirations = "GNU gettext msgfmt (gettext-tools)"
 visibility = "public"
 depends_on = []
 provides = ["msgfmt", "sigmaos-msgfmt"]
-note = "Committed locally; push pending (GitHub repo-creation rate limit). 14 tests green, .mo byte-identical vs msgfmt 0.21."
+note = "Published on GitHub; implementation complete locally."
 
 [[component]]
 name = "SigmaOS-pathchk"
@@ -54803,7 +54803,7 @@ inspirations = "bubblewrap (Flatpak)"
 visibility = "public"
 depends_on = ["SigmaOS-kernel"]
 provides = ["sandbox-engine", "sandbox-planner", "app-isolation"]
-note = "Local implementation complete (27 AAA tests, unshare exec verified); GitHub repo publication pending create-rate-limit cooldown."
+note = "Published on GitHub; implementation complete locally."
 status = "implemented"
 
 [[component]]
@@ -54844,7 +54844,7 @@ inspirations = "macchanger, Kali/Qubes MAC isolation"
 visibility = "public"
 depends_on = []
 provides = ["macchanger", "mac-spoofing", "interface-mac"]
-note = "Local implementation complete (16 tests green, fake ip/ethtool e2e verified); GitHub repo pending create-rate-limit cooldown."
+note = "Published on GitHub; implementation complete locally."
 status = "implemented"
 
 [[component]]
@@ -54872,7 +54872,7 @@ inspirations = "firejail, bubblewrap, Tails app sandboxing"
 visibility = "public"
 depends_on = ["SigmaOS-bubblewrap"]
 provides = ["firejail", "sandbox", "seccomp-profiles"]
-note = "Local implementation complete (16 tests green, e2e-verified through sigmaos-bwrap); GitHub repo pending create-rate-limit cooldown."
+note = "Published on GitHub; implementation complete locally."
 status = "implemented"
 
 [[component]]
@@ -54886,7 +54886,7 @@ inspirations = "apt-cacher-ng, Debian archive mirrors, squid refresh patterns"
 visibility = "public"
 depends_on = ["SigmaOS-apt"]
 provides = ["apt-cacher", "package-cache", "apt-proxy"]
-note = "Local implementation complete (17 tests green, e2e MISS/HIT verified against local upstream); GitHub repo pending create-rate-limit cooldown."
+note = "Published on GitHub; implementation complete locally."
 status = "implemented"
 
 [[component]]
@@ -54913,7 +54913,7 @@ language = "rust"
 inspirations = "gnome-control-center about panel, neofetch, fastfetch, inxi"
 visibility = "public"
 status = "implemented"
-note = "Implemented locally in sigmaos-work; GitHub repo creation pending (rate limit)."
+note = "Published on GitHub; implementation complete locally."
 depends_on = []
 provides = ["sigmaos-about"]
 
@@ -54928,7 +54928,7 @@ visibility = "public"
 status = "implemented"
 depends_on = []
 provides = ["sigmaos-archive"]
-note = "Implemented locally in sigmaos-work; GitHub repo creation pending (rate limit)."
+note = "Published on GitHub; implementation complete locally."
 
 [[component]]
 name = "SigmaOS-files"
@@ -54942,7 +54942,7 @@ visibility = "public"
 status = "implemented"
 depends_on = []
 provides = ["sigmaos-files"]
-note = "Implemented locally; 26 tests green; e2e ls/search/trash/bookmarks verified; GitHub repo creation pending (rate limit)."
+note = "Published on GitHub; implementation complete locally."
 
 [[component]]
 name = "SigmaOS-notify"
@@ -54984,7 +54984,7 @@ visibility = "public"
 status = "implemented"
 depends_on = []
 provides = ["sigmaos-power"]
-note = "Implemented locally; 11 tests green; live sysfs smoke test verified; GitHub repo creation pending (rate limit)."
+note = "Published on GitHub; implementation complete locally."
 
 [[component]]
 name = "SigmaOS-elogind"

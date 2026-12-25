@@ -3480,7 +3480,7 @@ inspirations = "which (debianutils)"
 visibility = "public"
 depends_on = []
 provides = ["which", "sigmaos-which"]
-note = "Local implementation complete (8 tests green, verified vs debianutils which); GitHub repo creation rate-limited, push pending."
+note = "Published on GitHub; implementation complete locally."
 
 [[component]]
 name = "SigmaOS-whereis"
@@ -3493,7 +3493,7 @@ inspirations = "whereis (debianutils)"
 visibility = "public"
 depends_on = []
 provides = ["whereis", "sigmaos-whereis"]
-note = "Local implementation complete (8 tests green, output verified vs debianutils whereis); GitHub repo creation rate-limited, push pending."
+note = "Published on GitHub; implementation complete locally."
 
 [[component]]
 name = "SigmaOS-dpkg-query"
@@ -3724,7 +3724,7 @@ inspirations = "script (util-linux)"
 visibility = "private"
 depends_on = []
 provides = ["script", "sigmaos-script"]
-note = "Local implementation complete (13 tests green, typescript byte-identical vs util-linux script); GitHub repo creation rate-limited, push pending."
+note = "Published on GitHub; implementation complete locally."
 
 [[component]]
 name = "SigmaOS-msgfmt"
@@ -3737,7 +3737,7 @@ inspirations = "GNU gettext msgfmt (gettext-tools)"
 visibility = "public"
 depends_on = []
 provides = ["msgfmt", "sigmaos-msgfmt"]
-note = "Committed locally; push pending (GitHub repo-creation rate limit). 14 tests green, .mo byte-identical vs msgfmt 0.21."
+note = "Published on GitHub; implementation complete locally."
 
 [[component]]
 name = "SigmaOS-diff2patches"
