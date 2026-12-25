@@ -2119,8 +2119,10 @@ language = "unknown"
 inspirations = "Debian gdebi"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-dpkg (published; covers this scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-dpkg"
 
 [[component]]
 name = "SigmaOS-github-actions"
@@ -4229,8 +4231,10 @@ language = "unknown"
 inspirations = "Debian linux-libc-dev"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-kernel-headers (published; covers this scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-kernel-headers"
 
 [[component]]
 name = "SigmaOS-library-apis"
@@ -4638,8 +4642,10 @@ language = "unknown"
 inspirations = "Debian systemd"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-systemd (published; covers this scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-systemd"
 
 [[component]]
 name = "SigmaOS-service-files"
@@ -7046,8 +7052,10 @@ language = "rust"
 inspirations = "Debian sysctl"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-sysctl (published; covers this scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-sysctl"
 
 [[component]]
 name = "SigmaOS-aur"
@@ -7668,8 +7676,10 @@ language = "shell"
 inspirations = "Arch Linux pacman"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-pacman (published; covers this scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-pacman"
 
 [[component]]
 name = "SigmaOS-grub-configurator"
@@ -7792,8 +7802,10 @@ language = "shell"
 inspirations = "Arch Linux pacman"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-pacman-contrib (published; covers this scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-pacman-contrib"
 
 [[component]]
 name = "SigmaOS-artwork-share"
@@ -8024,8 +8036,9 @@ language = "shell"
 inspirations = "Debian pacman"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Implemented locally; 16 tests green; CLI e2e verified (install/remove/auto/manual/show/list, slave links, JSON persistence); GitHub repo creation pending (rate limit)."
+status = "implemented"
+provides = ["alternatives-db", "link-group", "priority-selection"]
 
 [[component]]
 name = "SigmaOS-repo-manager"
@@ -10040,8 +10053,10 @@ inspirations = "Debian gnome-control-center"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-grub (published; covers this scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-grub"
 
 [[component]]
 name = "SigmaOS-boot_config"
@@ -10054,8 +10069,10 @@ inspirations = "kernel cmdline"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-grub (published; covers this scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-grub"
 
 [[component]]
 name = "SigmaOS-branding"
@@ -12734,8 +12751,10 @@ language = "rust"
 inspirations = "Debian aptitude"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Consolidated into SigmaOS-aptitude (published; covers this scope). Do not implement separately."
+status = "archived"
+archived = true
+consolidated_into = "SigmaOS-aptitude"
 
 [[component]]
 name = "SigmaOS-ar"
