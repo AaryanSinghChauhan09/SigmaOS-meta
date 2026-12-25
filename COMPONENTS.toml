@@ -54807,3 +54807,17 @@ depends_on = []
 provides = ["tor", "sigmaos-tor", "stream-isolation"]
 note = "Local implementation complete (15 tests green, torrc round-trip + isolation audit verified); GitHub repo pending create-rate-limit cooldown."
 status = "implemented"
+
+[[component]]
+name = "SigmaOS-firejail"
+description = "Firejail-compatible application sandbox — seccomp-bpf profiles, mount/PID/namespace isolation, protocol whitelists, profile DB"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-firejail"
+engine = "firejail"
+category = "System"
+language = "rust"
+inspirations = "firejail, bubblewrap, Tails app sandboxing"
+visibility = "public"
+depends_on = ["SigmaOS-bubblewrap"]
+provides = ["firejail", "sandbox", "seccomp-profiles"]
+note = "Local implementation complete (16 tests green, e2e-verified through sigmaos-bwrap); GitHub repo pending create-rate-limit cooldown."
+status = "implemented"
