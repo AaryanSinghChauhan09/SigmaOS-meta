@@ -54866,13 +54866,15 @@ status = "implemented"
 
 [[component]]
 name = "SigmaOS-about"
-description = "About/system-information component for SigmaOS — OS identity, component metadata, and system facts display"
+description = "System information / about-dialog backend — os-release, kernel, CPU, memory, uptime; text + JSON"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-about"
-engine = "component"
-category = "Components"
+engine = "system-info"
+category = "System"
 language = "rust"
+inspirations = "gnome-control-center about panel, neofetch, fastfetch, inxi"
 visibility = "public"
-status = "scaffold"
+status = "implemented"
+note = "Implemented locally in sigmaos-work; GitHub repo creation pending (rate limit)."
 depends_on = []
 provides = ["sigmaos-about"]
 
