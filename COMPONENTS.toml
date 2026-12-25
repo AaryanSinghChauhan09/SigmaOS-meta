@@ -54852,7 +54852,7 @@ inspirations = "system76-power (Pop!_OS)"
 visibility = "public"
 depends_on = ["SigmaOS-kernel"]
 provides = ["power-profiles", "gpu-mode-switching", "platform-profile"]
-note = "Local implementation complete (11 AAA tests, fixture-sysfs verified); GitHub repo publication pending create-rate-limit cooldown."
+note = "Published on GitHub."
 status = "implemented"
 
 [[component]]
@@ -54893,7 +54893,7 @@ inspirations = "tor, Tails stream isolation, Whonix gateway model"
 visibility = "public"
 depends_on = []
 provides = ["tor", "sigmaos-tor", "stream-isolation"]
-note = "Local implementation complete (15 tests green, torrc round-trip + isolation audit verified); GitHub repo pending create-rate-limit cooldown."
+note = "Published on GitHub."
 status = "implemented"
 
 [[component]]
