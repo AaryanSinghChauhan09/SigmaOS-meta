@@ -8730,16 +8730,17 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-task-scheduler"
-description = "Task scheduler (cron/at jobs)"
+description = "Task scheduler — cron-style recurring jobs and at-style one-shot jobs with persistent job store (cron/systemd-timer-inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-task-scheduler"
-engine = "task_scheduler"
-category = "Utilities"
+engine = "task-scheduler"
+category = "System Services"
 language = "rust"
-inspirations = "Debian cron"
+inspirations = "cron, systemd.timer"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+provides = ["sigmaos-task-scheduler"]
+note = "Scaffold onboarded; implementation in progress locally; GitHub repo creation pending (rate limit)."
+status = "scaffold"
 
 [[component]]
 name = "SigmaOS-job-tracker"
