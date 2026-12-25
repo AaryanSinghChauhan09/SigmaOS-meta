@@ -16002,7 +16002,7 @@ provides = ["sigmaos-desktop-app-platform"]
 
 [[component]]
 name = "SigmaOS-docker"
-note = "Covered by SigmaOS-container-runtime + SigmaOS-containers (OCI); no separate repo required."
+note = "Consolidated into SigmaOS-container-runtime + SigmaOS-container (published; OCI runtime + docker/podman wrapper). Do not implement separately."
 description = "Docker-compatible container platform with image, container, build, compose, and volume management"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-docker"
 engine = "virtualization"
@@ -16011,8 +16011,9 @@ language = "rust"
 inspirations = "Debian Docker"
 visibility = "public"
 depends_on = []
-status = "planned"
-
+status = "archived"
+consolidated_into = "SigmaOS-container-runtime"
+archived = true
 [[component]]
 name = "SigmaOS-documentation"
 description = "Documentation hub: user guide, developer docs, API reference, troubleshooting"
@@ -20646,9 +20647,10 @@ language = "rust"
 inspirations = "Debian nitrogen"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into SigmaOS-theme-pack (published; Wallust-style dynamic theme engine). Do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-theme-pack"
+archived = true
 [[component]]
 name = "SigmaOS-quickshell"
 provides = ["sigmaos-quickshell"]
@@ -20671,8 +20673,9 @@ language = "css"
 inspirations = "Debian waybar"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Implemented locally; 17 tests green; CLI e2e verified (demo all themes, css/config/vars render); GitHub repo creation pending (rate limit)."
+status = "implemented"
+provides = ["waybar-themes", "waybar-css-renderer", "waybar-config"]
 
 [[component]]
 name = "SigmaOS-dpkg-compat"
@@ -20684,9 +20687,10 @@ language = "rust"
 inspirations = "dpkg"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into SigmaOS-dpkg + SigmaOS-apt (both published; cover dpkg/apt/repo management). Do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-dpkg"
+archived = true
 [[component]]
 name = "SigmaOS-portage"
 description = "Gentoo Portage package management compatibility layer with ebuild support, USE flags, and source-based compilation"
@@ -20894,9 +20898,10 @@ language = "rust"
 visibility = "public"
 category = "Init System"
 inspirations = "Debian s6"
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into SigmaOS-s6-supervision (published). Do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-s6-supervision"
+archived = true
 [[component]]
 name = "SigmaOS-gnome-desktop"
 description = "GNOME desktop environment compatibility layer (session, shell, windows, applications, settings, notifications, workspaces, panels, docks)"
