@@ -9101,16 +9101,17 @@ provides = ["sigmaos-service-deployer"]
 
 [[component]]
 name = "SigmaOS-session-logger"
-description = "Session and command audit logger"
+description = "Session and command audit logger — login/logout event journal, last(1)-style session queries, audit trail (systemd-logind-inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-session-logger"
-engine = "session_logger"
-category = "Utilities"
+engine = "session-logger"
+category = "System Services"
 language = "rust"
-inspirations = "Debian systemd-logind"
+inspirations = "systemd-logind"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+provides = ["sigmaos-session-logger"]
+note = "Scaffold onboarded; implementation in progress locally; GitHub repo creation pending (rate limit)."
+status = "scaffold"
 
 [[component]]
 name = "SigmaOS-log-rotator"
