@@ -49,6 +49,20 @@ consolidated_into = "SigmaOS-networking"
 archived = true
 
 [[component]]
+name = "SigmaOS-seatd"
+description = "Seat management daemon — seats, sessions, device tagging, VT activation (seatd/logind-inspired)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-seatd"
+engine = "seatd"
+category = "System Services"
+language = "rust"
+inspirations = "seatd, logind"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-seatd"]
+note = "Declared component; repository not yet published to GitHub."
+status = "scaffold"
+
+[[component]]
 name = "SigmaOS-security"
 description = "Privilege separation, mandatory access control (MAC) policy engine, and CVE vulnerability auditor"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-security"
