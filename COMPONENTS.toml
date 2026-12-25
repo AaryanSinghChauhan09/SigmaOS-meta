@@ -55169,3 +55169,17 @@ depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-io-uring"]
 note = "Implemented locally; 8 tests green; CLI e2e verified (demo ops-consume-complete-drain, user_data matching, bad sizes rejected); GitHub repo creation pending (rate limit)."
 status = "implemented"
+
+[[component]]
+name = "SigmaOS-syscall-dispatcher"
+description = "Syscall dispatch layer — syscall table routing, user-space request validation, per-call handler dispatch (Linux syscall-inspired)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher"
+engine = "syscall-dispatcher"
+category = "System Services"
+language = "rust"
+inspirations = "Linux syscall interface"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-syscall-dispatcher"]
+note = "Scaffold; GitHub repo creation pending (rate limit)."
+status = "scaffold"
