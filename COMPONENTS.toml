@@ -54835,3 +54835,17 @@ depends_on = ["SigmaOS-apt"]
 provides = ["apt-cacher", "package-cache", "apt-proxy"]
 note = "Local implementation complete (17 tests green, e2e MISS/HIT verified against local upstream); GitHub repo pending create-rate-limit cooldown."
 status = "implemented"
+
+[[component]]
+name = "SigmaOS-unattended-upgrades"
+description = "Unattended security-upgrade daemon — origin/pattern allow-lists, package blacklist, phased apt-get download+install, dry-run default, JSONL upgrade journal"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unattended-upgrades"
+engine = "unattended-upgrades"
+category = "Package Management"
+language = "rust"
+inspirations = "Debian unattended-upgrades, apt periodic, Tails auto-update"
+visibility = "public"
+depends_on = ["SigmaOS-apt"]
+provides = ["unattended-upgrades", "security-updates", "auto-upgrade"]
+note = "Local implementation complete (29 tests green, dry-run e2e verified against real apt-get/apt-cache); GitHub repo pending create-rate-limit cooldown."
+status = "implemented"
