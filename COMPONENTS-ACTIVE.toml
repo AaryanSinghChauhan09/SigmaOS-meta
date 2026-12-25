@@ -4142,3 +4142,15 @@ inspirations = ["native"]
 visibility = "public"
 depends_on = []
 provides = ["job-table", "job-control-model", "signal-routing"]
+
+[[component]]
+name = "SigmaOS-network-setup"
+description = "Network bring-up orchestrator: ordered iproute2 step plans for link/addr/gateway/MTU/DNS with rollback"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network-setup.git"
+engine = "network-setup"
+category = "System Services"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["network-bringup-planner", "network-rollback", "iproute2-renderer"]

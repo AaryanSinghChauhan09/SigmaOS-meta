@@ -20587,7 +20587,7 @@ consolidated_into = "SigmaOS-network-config"
 archived = true
 [[component]]
 name = "SigmaOS-network-setup"
-description = "Network bring-up orchestrator: link detect, addr/gw/mtu steps for SigmaOS"
+description = "Network bring-up orchestrator: ordered iproute2 step plans for link/addr/gateway/MTU/DNS with rollback"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network-setup"
 engine = "common_lib"
 category = "Network"
@@ -20595,9 +20595,9 @@ language = "rust"
 inspirations = "NetworkManager"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Implemented locally; 17 tests green; CLI e2e verified (plan→file→rollback roundtrip); GitHub repo creation pending (rate limit)."
+status = "implemented"
+provides = ["network-bringup-planner", "network-rollback", "iproute2-renderer"]
 [[component]]
 name = "SigmaOS-kernel-modules"
 description = "Kernel-modules — Kernel component for SigmaOS, inspired by kmod."
