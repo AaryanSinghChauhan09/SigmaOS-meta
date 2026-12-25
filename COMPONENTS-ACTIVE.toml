@@ -3952,3 +3952,17 @@ depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-i18n"]
 status = "implemented"
 note = "Published on GitHub; implemented locally with tests green."
+
+[[component]]
+name = "SigmaOS-binutils"
+description = "SigmaOS SigmaOS-binutils component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-binutils.git"
+engine = "binutils"
+category = "System Services"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-binutils"]
+status = "implemented"
+note = "Implemented locally; 7 tests green; GNU ar interop verified both directions; GitHub repo creation pending (rate limit)."
