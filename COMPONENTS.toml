@@ -46,8 +46,8 @@ inspirations = "mandoc, groff, man"
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-mandoc"]
-note = "Declared component; repository not yet published to GitHub."
-status = "scaffold"
+note = "Implemented locally; 33 tests green; verified against real man pages (ls.1.gz text+HTML); GitHub repo creation pending (rate limit)."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-network"

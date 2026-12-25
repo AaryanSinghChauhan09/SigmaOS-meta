@@ -3874,3 +3874,15 @@ depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-seatd"]
 status = "implemented"
 note = "Implemented locally; 14 tests green; e2e seat/device/session/activate/reap verified; GitHub repo creation pending (rate limit)."
+
+[[component]]
+name = "SigmaOS-mandoc"
+description = "roff/man-page formatter — mandoc-style parser rendering man pages to UTF-8 text and HTML"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mandoc.git"
+engine = "mandoc"
+category = "Developer Tools"
+language = "rust"
+inspirations = ["native"]
+visibility = "private"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-mandoc"]
