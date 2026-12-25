@@ -4093,3 +4093,16 @@ depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-syscall-dispatcher"]
 status = "implemented"
 note = "Implemented locally; 8 tests green; CLI e2e verified (demo dispatch sequence with ENOSYS, names --filter); GitHub repo creation pending (rate limit)."
+
+[[component]]
+name = "SigmaOS-kernel-module"
+description = "kmod-style kernel module database tooling: modules.dep/alias/builtin parsing, dependency load ordering, modalias resolution"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-module"
+engine = "kernel-module"
+category = "System Services"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["modules-dep-parser", "module-load-planner", "modalias-resolver", "kmod-data"]
+status = "implemented"
