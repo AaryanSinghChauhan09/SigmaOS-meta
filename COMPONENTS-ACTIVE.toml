@@ -3938,3 +3938,17 @@ depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-session-logger"]
 status = "implemented"
 note = "Implemented locally; 8 tests green; CLI e2e verified (open/log/close/sessions/summary/events); GitHub repo creation pending (rate limit)."
+
+[[component]]
+name = "SigmaOS-i18n"
+description = "Internationalization framework — gettext .po catalogs, locale fallback, CLDR-lite plurals, RTL detection (gettext/i18n-inspired)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-i18n.git"
+engine = "i18n"
+category = "i18n"
+language = "rust"
+inspirations = ["gettext"]
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-i18n"]
+status = "implemented"
+note = "Implemented locally; 16 tests green; CLI e2e verified (tr/plural/direction/locales/fallback/--json); GitHub repo creation pending (rate limit)."

@@ -17968,14 +17968,15 @@ status = "planned"
 name = "SigmaOS-i18n"
 description = "Internationalization: translations, locale data, keyboard layouts, RTL support"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-i18n"
-engine = "internationalization"
+engine = "i18n"
 category = "i18n"
 language = "rust"
 inspirations = "Debian keyboard-configuration"
 visibility = "public"
-depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-i18n"]
+note = "Implemented locally; 16 tests green; CLI e2e verified (tr/plural/direction/locales/fallback/--json); GitHub repo creation pending (rate limit)."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-i3bar"
@@ -23736,7 +23737,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-signature-verification"
-description = "Package signature verification: authenticity checks"
+description = "Package signature verification: authenticity checks (consolidated into SigmaOS-package-signing)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-signature-verification"
 engine = "security"
 category = "Security"
@@ -23744,9 +23745,10 @@ language = "rust"
 inspirations = "Debian GnuPG"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into published component; do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-package-signing"
+archived = true
 [[component]]
 name = "SigmaOS-runuser"
 description = "runuser: run command as another user"
