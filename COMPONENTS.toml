@@ -19228,7 +19228,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-podman"
-note = "Covered by SigmaOS-container-runtime + SigmaOS-containers (OCI); no separate repo required."
+note = "Consolidated into published component; do not implement separately."
 description = "Podman-style container runtime — covered by SigmaOS-container-runtime and SigmaOS-containers (OCI); no separate repo required."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-podman"
 engine = "virtualization"
@@ -19237,8 +19237,9 @@ language = "rust"
 inspirations = "Debian podman"
 visibility = "public"
 depends_on = []
-status = "planned"
-
+status = "archived"
+consolidated_into = "SigmaOS-container-runtime"
+archived = true
 [[component]]
 name = "SigmaOS-policy"
 description = "Polkit-compatible capability and privilege policy management"
@@ -20176,7 +20177,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-virtualbox"
-note = "Covered by SigmaOS-virtualization (libvirt/QEMU domain manager); no separate repo required."
+note = "Consolidated into published component; do not implement separately."
 description = "VirtualBox-style VM manager — covered by SigmaOS-virtualization (libvirt/QEMU domain manager); no separate repo required."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-virtualbox"
 engine = "virtualization"
@@ -20185,8 +20186,9 @@ language = "rust"
 inspirations = "Debian virtualbox"
 visibility = "public"
 depends_on = []
-status = "planned"
-
+status = "archived"
+consolidated_into = "SigmaOS-virtualization"
+archived = true
 [[component]]
 name = "SigmaOS-vit"
 description = "Vit — Components component for SigmaOS, inspired by None. Declared scope; repository pending publication."
