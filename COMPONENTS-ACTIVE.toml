@@ -4118,3 +4118,15 @@ inspirations = ["native"]
 visibility = "public"
 depends_on = []
 provides = ["cli-router", "command-registry", "argv-resolver", "cli-help"]
+
+[[component]]
+name = "SigmaOS-inittab"
+description = "SysV inittab parser and runlevel action dispatcher: 14 action keywords, per-action runlevel rules, boot+runlevel action plans"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-inittab.git"
+engine = "inittab"
+category = "System Services"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["inittab-parser", "runlevel-planner", "init-actions"]

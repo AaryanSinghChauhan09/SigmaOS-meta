@@ -20492,7 +20492,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-inittab"
-description = "SysV inittab parser and runlevel action dispatcher for SigmaOS"
+description = "SysV inittab parser and runlevel action dispatcher: 14 action keywords, per-action runlevel rules, boot+runlevel action plans"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-inittab"
 engine = "common_lib"
 category = "System"
@@ -20500,9 +20500,9 @@ language = "rust"
 inspirations = "sysvinit"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Implemented locally; 19 tests green; CLI e2e verified (demo plans, parse/plan/default); GitHub repo creation pending (rate limit)."
+status = "implemented"
+provides = ["inittab-parser", "runlevel-planner", "init-actions"]
 [[component]]
 name = "SigmaOS-runlevel"
 description = "SysV runlevel state machine and transition rules for SigmaOS"
@@ -20513,9 +20513,10 @@ language = "rust"
 inspirations = "sysvinit"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into SigmaOS-inittab (local implementation; runlevel state machine + transition planning covered by inittab plan()). Do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-inittab"
+archived = true
 [[component]]
 name = "SigmaOS-job-control"
 description = "POSIX job-control table: fg/bg/stopped jobs and signals for SigmaOS"
@@ -20580,9 +20581,10 @@ language = "rust"
 inspirations = "NetworkManager"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into SigmaOS-network-config (published; interface IP config model). Do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-network-config"
+archived = true
 [[component]]
 name = "SigmaOS-network-setup"
 description = "Network bring-up orchestrator: link detect, addr/gw/mtu steps for SigmaOS"
@@ -20771,9 +20773,10 @@ language = "rust"
 inspirations = "Debian volatility3"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into SigmaOS-allocators (implemented locally; buddy+slab allocators cover kernel memory allocation). Do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-allocators"
+archived = true
 [[component]]
 name = "SigmaOS-memory-shrinker"
 description = "Memory shrinking and cache management with page cache control and reclaim strategies"
