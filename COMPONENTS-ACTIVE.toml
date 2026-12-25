@@ -3912,3 +3912,15 @@ inspirations = ["proxmox-ve"]
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-pve-manager"]
+
+[[component]]
+name = "SigmaOS-task-scheduler"
+description = "Task scheduler — cron-style recurring jobs and at-style one-shot jobs with persistent job store (cron/systemd-timer-inspired)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-task-scheduler.git"
+engine = "task-scheduler"
+category = "System Services"
+language = "rust"
+inspirations = ["cron", "systemd-timer"]
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-task-scheduler"]

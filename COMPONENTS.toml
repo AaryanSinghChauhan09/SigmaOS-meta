@@ -8739,8 +8739,8 @@ inspirations = "cron, systemd.timer"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-task-scheduler"]
-note = "Scaffold onboarded; implementation in progress locally; GitHub repo creation pending (rate limit)."
-status = "scaffold"
+note = "Implemented locally; 18 tests green; CLI e2e verified; GitHub repo creation pending (rate limit)."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-job-tracker"
