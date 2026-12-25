@@ -6726,8 +6726,9 @@ language = "unknown"
 inspirations = "Debian strace"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Implemented locally; 16 tests green; CLI e2e verified (demo filters, JSONL replay, strace-style render); GitHub repo creation pending (rate limit)."
+status = "implemented"
+provides = ["syscall-tracer", "trace-filter", "strace-renderer"]
 
 [[component]]
 name = "SigmaOS-library-call"
