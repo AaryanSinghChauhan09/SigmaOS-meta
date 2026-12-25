@@ -4068,7 +4068,7 @@ note = "Implemented locally; 10 tests green; CLI e2e verified (priority failover
 
 [[component]]
 name = "SigmaOS-io-uring"
-description = "Linux io_uring async I/O — submission/completion rings, registered buffers/files, opcode interface"
+description = "io_uring SQ/CQ ring protocol model: SQE/CQE queues, power-of-two rings, overflow and completion-matching semantics"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-io-uring.git"
 engine = "io-uring"
 category = "System Services"
@@ -4077,5 +4077,5 @@ inspirations = ["io_uring", "Linux AIO"]
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-io-uring"]
-status = "scaffold"
-note = "Scaffold; GitHub repo creation pending (rate limit)."
+status = "implemented"
+note = "Implemented locally; 8 tests green; CLI e2e verified (demo ops-consume-complete-drain, user_data matching, bad sizes rejected); GitHub repo creation pending (rate limit)."
