@@ -8746,7 +8746,7 @@ inspirations = "cron, systemd.timer"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-task-scheduler"]
-note = "Implemented locally; 18 tests green; CLI e2e verified; GitHub repo creation pending (rate limit)."
+note = "Published on GitHub; implemented locally with tests green."
 status = "implemented"
 
 [[component]]
@@ -17975,7 +17975,7 @@ inspirations = "Debian keyboard-configuration"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-i18n"]
-note = "Implemented locally; 16 tests green; CLI e2e verified (tr/plural/direction/locales/fallback/--json); GitHub repo creation pending (rate limit)."
+note = "Published on GitHub; implemented locally with tests green."
 status = "implemented"
 
 [[component]]

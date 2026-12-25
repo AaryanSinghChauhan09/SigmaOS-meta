@@ -3951,4 +3951,4 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-i18n"]
 status = "implemented"
-note = "Implemented locally; 16 tests green; CLI e2e verified (tr/plural/direction/locales/fallback/--json); GitHub repo creation pending (rate limit)."
+note = "Published on GitHub; implemented locally with tests green."
