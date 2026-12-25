@@ -281,9 +281,9 @@ language = "shell"
 inspirations = "Debian do-release-upgrade"
 visibility = "public"
 depends_on = ["SigmaOS-packages", "SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into SigmaOS-update-system; do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-update-system"
 [[component]]
 name = "SigmaOS-upgrade-info"
 description = "Upgrade-info — Package Management component for SigmaOS, inspired by Debian do-release-upgrade."
@@ -294,9 +294,9 @@ language = "shell"
 inspirations = "Debian do-release-upgrade"
 visibility = "public"
 depends_on = ["SigmaOS-packages", "SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into SigmaOS-update-system; do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-update-system"
 [[component]]
 name = "SigmaOS-upgrade-legacy"
 description = "Legacy upgrade path for older releases"
@@ -489,7 +489,7 @@ archived = true
 [[component]]
 name = "SigmaOS-troubleshooting-tool"
 description = "System report & troubleshooting generator"
-note = "Consolidated into SigmaOS-doctor"
+note = "Consolidated into SigmaOS-sosreport; do not implement separately."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-troubleshooting-tool"
 engine = "troubleshoot"
 category = "Utilities"
@@ -497,8 +497,8 @@ language = "shell"
 inspirations = "Debian sosreport"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
-
+status = "archived"
+consolidated_into = "SigmaOS-sosreport"
 [[component]]
 name = "SigmaOS-we-can-fix-everything"
 description = "Guided fix-it support workflows"
@@ -525,16 +525,17 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-state-of-components"
-description = "Dashboard of component health & parity gaps"
-note = "Consolidated into SigmaOS-doctor"
+description = "Fleet health & parity-gap dashboard — registry status, publish backlog, drift, actionable planned, dangling consolidations"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-state-of-components"
 engine = "state_of"
 category = "Utilities"
-language = "shell"
-inspirations = "Debian systemd-logind"
+language = "rust"
+inspirations = "fleet registry audit"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
+note = "Implemented locally; 5 tests green; e2e verified on live registry (4375 components, 10 pending publish, 0 drift); GitHub repo creation pending (rate limit)."
+status = "implemented"
+provides = ["sigmaos-state-of-components"]
 
 [[component]]
 name = "SigmaOS-desktop-environment"
@@ -635,7 +636,7 @@ archived = true
 [[component]]
 name = "SigmaOS-notification"
 description = "Notification daemon (d-Bus org.freedesktop.Notifications)"
-note = "Consolidated into SigmaOS-dunst"
+note = "Consolidated into SigmaOS-notify; do not implement separately."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-notification"
 engine = "notify"
 category = "Desktop/UI"
@@ -643,8 +644,8 @@ language = "shell"
 inspirations = "Debian dunst"
 visibility = "public"
 depends_on = ["SigmaOS-common", "SigmaOS-system"]
-status = "planned"
-
+status = "archived"
+consolidated_into = "SigmaOS-notify"
 [[component]]
 name = "SigmaOS-notification-center-plugin"
 description = "Notification centre plugin (history, do-not-disturb)"
@@ -1819,9 +1820,9 @@ language = "unknown"
 inspirations = "Debian GPRename"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Consolidated into SigmaOS-renamer-bulk; do not implement separately."
+status = "archived"
+consolidated_into = "SigmaOS-renamer-bulk"
 [[component]]
 name = "SigmaOS-caligula"
 description = "Caligula component for SigmaOS"
