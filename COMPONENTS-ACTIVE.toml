@@ -4106,3 +4106,15 @@ visibility = "public"
 depends_on = []
 provides = ["modules-dep-parser", "module-load-planner", "modalias-resolver", "kmod-data"]
 status = "implemented"
+
+[[component]]
+name = "SigmaOS-cli-router"
+description = "Command-routing model: command registry, argv resolution with prefix matching, flag/positional parsing, conflict detection, help generation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cli-router.git"
+engine = "cli-router"
+category = "System Services"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["cli-router", "command-registry", "argv-resolver", "cli-help"]

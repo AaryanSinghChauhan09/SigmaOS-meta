@@ -10156,7 +10156,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-cli-router"
-description = "A Rust command-routing model. CliRouter registers command metadata, resolves routes against arguments, groups and lists commands, and records route conflicts."
+description = "Command-routing model: command registry, argv resolution with prefix matching, flag/positional parsing, conflict detection, help generation"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cli-router"
 engine = "common_lib"
 category = "Developer Tools"
@@ -10165,9 +10165,9 @@ inspirations = "Debian exiftool"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+note = "Implemented locally; 19 tests green; CLI e2e verified (demo ok=true, mixed flag forms); GitHub repo creation pending (rate limit)."
+status = "implemented"
+provides = ["cli-router", "command-registry", "argv-resolver", "cli-help"]
 [[component]]
 name = "SigmaOS-clipboard"
 inspirations = "Debian clipman"
