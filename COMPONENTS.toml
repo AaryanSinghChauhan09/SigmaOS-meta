@@ -2231,8 +2231,8 @@ language = "unknown"
 inspirations = "Debian mintbackup"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Published to GitHub."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-mintcommon"
@@ -2307,8 +2307,8 @@ language = "unknown"
 inspirations = "Debian mintsources"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Published to GitHub."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-mintstick"
@@ -9863,7 +9863,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
 provides = ["arch"]
-note = "Declared component; repository not yet published to GitHub."
+note = "Published to GitHub."
 
 [[component]]
 name = "SigmaOS-audio"
@@ -10652,8 +10652,8 @@ inspirations = "Debian mintupdate"
 visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-packages", "SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Published to GitHub."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-ml"
@@ -12310,7 +12310,7 @@ provides = ["sigmaos-app-store"]
 
 [[component]]
 name = "SigmaOS-apparmor"
-description = "Apparmor — Security component for SigmaOS, inspired by Debian apparmor. Declared scope; repository pending publication."
+description = "Apparmor — Security component for SigmaOS, inspired by Debian apparmor. Implemented and published to GitHub."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apparmor"
 engine = "security"
 category = "Security"
@@ -12318,8 +12318,8 @@ language = "rust"
 inspirations = "Debian apparmor"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Published to GitHub."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-appcode"
@@ -13984,7 +13984,7 @@ inspirations = "Debian coreutils"
 visibility = "public"
 depends_on = []
 provides = ["base64"]
-note = "Declared component; repository not yet published to GitHub."
+note = "Published to GitHub."
 
 [[component]]
 name = "SigmaOS-betteroffice-diagrams"
@@ -23433,7 +23433,7 @@ inspirations = "Debian sosreport"
 visibility = "public"
 depends_on = []
 provides = ["sosreport", "sigmaos-sosreport"]
-note = "Declared component; repository not yet published to GitHub."
+note = "Published to GitHub."
 
 [[component]]
 name = "SigmaOS-libdl"
