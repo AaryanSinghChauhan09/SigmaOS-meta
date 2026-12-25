@@ -3886,3 +3886,17 @@ inspirations = ["native"]
 visibility = "private"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-mandoc"]
+
+[[component]]
+name = "SigmaOS-elogind"
+description = "elogind-compatible login/session manager — users, sessions, seats, devices, linger (loginctl/logind-inspired)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-elogind.git"
+engine = "elogind"
+category = "System Services"
+language = "rust"
+inspirations = ["elogind", "logind"]
+status = "implemented"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-elogind"]
+note = "Implemented locally; 14 tests green; loginctl-style CLI e2e verified; GitHub repo creation pending (rate limit)."
