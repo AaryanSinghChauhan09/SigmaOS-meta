@@ -54821,3 +54821,17 @@ depends_on = ["SigmaOS-bubblewrap"]
 provides = ["firejail", "sandbox", "seccomp-profiles"]
 note = "Local implementation complete (16 tests green, e2e-verified through sigmaos-bwrap); GitHub repo pending create-rate-limit cooldown."
 status = "implemented"
+
+[[component]]
+name = "SigmaOS-apt-cacher-ng"
+description = "APT package-cache daemon — pull-through proxy for Debian repositories with local .deb cache, IPv6/IPv4 listener, noninteractive config"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher-ng"
+engine = "apt-cacher-ng"
+category = "System"
+language = "rust"
+inspirations = "apt-cacher-ng, Debian archive mirrors, squid refresh patterns"
+visibility = "public"
+depends_on = ["SigmaOS-apt"]
+provides = ["apt-cacher", "package-cache", "apt-proxy"]
+note = "Local implementation complete (17 tests green, e2e MISS/HIT verified against local upstream); GitHub repo pending create-rate-limit cooldown."
+status = "implemented"
