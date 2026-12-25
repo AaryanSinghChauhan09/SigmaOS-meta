@@ -4871,7 +4871,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-cloud-init"
-description = "First-boot provisioning engine — NoCloud datasource, cloud-config modules, per-instance/per-boot semantics"
+description = "First-boot cloud provisioning — NoCloud datasource, cloud-config modules, per-instance semantics"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cloud-init"
 engine = "cloud-init"
 category = "System Services"
@@ -54757,7 +54757,7 @@ note = "Published to GitHub; 7 AAA integration tests green; differential suite b
 
 [[component]]
 name = "SigmaOS-bubblewrap"
-description = "Application sandboxing engine — namespace/seccomp/bind-mount sandbox planner and launcher"
+description = "Application sandboxing engine — namespace/seccomp/bind-mount sandbox planner and launcher (bubblewrap-inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bubblewrap"
 engine = "sandbox"
 category = "Security"
@@ -54770,7 +54770,7 @@ note = "Local implementation complete (27 AAA tests, unshare exec verified); Git
 
 [[component]]
 name = "SigmaOS-system76-power"
-description = "Hybrid GPU and power-profile manager — battery/balanced/performance profiles, integrated/hybrid/NVIDIA GPU mode"
+description = "Hybrid GPU and power-profile manager — battery/balanced/performance profiles, integrated/hybrid/NVIDIA GPU mode planning (system76-power-inspired)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system76-power"
 engine = "system"
 category = "System"
