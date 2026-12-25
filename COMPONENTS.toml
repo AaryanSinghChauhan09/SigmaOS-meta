@@ -55011,5 +55011,5 @@ inspirations = "Proxmox VE"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-pve-manager"]
-note = "Scaffold onboarded; implementation in progress locally; GitHub repo creation pending (rate limit)."
-status = "scaffold"
+note = "Implemented locally; 8 tests green; CLI e2e verified; GitHub repo creation pending (rate limit)."
+status = "implemented"
