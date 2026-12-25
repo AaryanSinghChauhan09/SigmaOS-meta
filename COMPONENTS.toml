@@ -54793,3 +54793,17 @@ depends_on = []
 provides = ["macchanger", "mac-spoofing", "interface-mac"]
 note = "Local implementation complete (16 tests green, fake ip/ethtool e2e verified); GitHub repo pending create-rate-limit cooldown."
 status = "implemented"
+
+[[component]]
+name = "SigmaOS-tor"
+description = "Tor daemon lifecycle and stream-isolation controller — torrc management, control-port auth, circuit/stream status, bootstrap monitoring, SOCKS reachability checks"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tor"
+engine = "tor"
+category = "System"
+language = "rust"
+inspirations = "tor, Tails stream isolation, Whonix gateway model"
+visibility = "public"
+depends_on = []
+provides = ["tor", "sigmaos-tor", "stream-isolation"]
+note = "Local implementation complete (15 tests green, torrc round-trip + isolation audit verified); GitHub repo pending create-rate-limit cooldown."
+status = "implemented"
