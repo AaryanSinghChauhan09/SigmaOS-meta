@@ -62,18 +62,18 @@ def repo_name_from_url(url: str) -> str:
     return url.rstrip("/").removesuffix(".git").rsplit("/", 1)[-1]
 
 
-def render_repo_link(repo: str, fleet_dirs: set[str] | None) -> str:
-    """Link live repos; mark SigmaOS-* declarations with no checkout as pending."""
+def render_repo_link(repo: str, published: set[str] | None) -> str:
+    """Link repos verified on GitHub; mark the rest as pending publication."""
     name = repo_name_from_url(repo)
-    if fleet_dirs is not None and name.lower().startswith("sigmaos-"):
-        if name.casefold() not in fleet_dirs:
+    if published is not None and name.lower().startswith("sigmaos-"):
+        if name.casefold() not in published:
             return f"`{inline(repo)}` — declared in the registry; **repository pending publication**"
     return f"- [{repo}]({repo})"
 
 
 def render_component(
     name: str, records: list[dict], page_slugs: dict[str, str], wiki_pages: dict[str, str],
-    fleet_dirs: set[str] | None = None,
+    published: set[str] | None = None,
 ) -> str:
     lines = [
         f"# {name}",
@@ -86,7 +86,7 @@ def render_component(
     repos = unique_values(records, "repo")
     lines += ["## Repository", ""]
     for repo in repos:
-        rendered = render_repo_link(str(repo), fleet_dirs)
+        rendered = render_repo_link(str(repo), published)
         lines.append(rendered if rendered.startswith("- ") else f"- {rendered}")
     if len(records) > 1:
         lines += ["", f"> The registry contains {len(records)} declarations for this name. Distinct metadata values are listed below so conflicts remain visible."]
@@ -178,7 +178,7 @@ def render_index(
     return "\n".join(lines)
 
 
-def generated_content(wiki_pages: dict[str, str] | None = None, fleet_dirs: set[str] | None = None) -> dict[str, str]:
+def generated_content(wiki_pages: dict[str, str] | None = None, published: set[str] | None = None) -> dict[str, str]:
     wiki_pages = wiki_pages or {}
     entries = tomllib.loads(REGISTRY.read_text(encoding="utf-8"))["component"]
     grouped: dict[str, list[dict]] = defaultdict(list)
@@ -203,7 +203,7 @@ def generated_content(wiki_pages: dict[str, str] | None = None, fleet_dirs: set[
         filename = f"Component-{page_slugs[name]}.md"
         if filename in files:
             raise ValueError(f"wiki filename collision for {name!r}: {filename}")
-        files[filename] = render_component(name, records, page_slugs, wiki_pages, fleet_dirs)
+        files[filename] = render_component(name, records, page_slugs, wiki_pages, published)
         category_values = unique_values(records, "category")
         category = str(category_values[0]) if len(category_values) == 1 else "Registry metadata conflicts"
         categories[category].append(name)
@@ -218,8 +218,11 @@ def main() -> int:
     mode.add_argument("--write", action="store_true", help="write generated component pages")
     mode.add_argument("--check", action="store_true", help="fail if generated pages are missing or stale")
     parser.add_argument("--fleet-root", type=Path, default=None,
-                        help="fleet checkout root; SigmaOS-* registry repos without a matching "
-                             "directory are marked 'repository pending publication'")
+                        help="(deprecated) fleet checkout root; prefer --published-list")
+    parser.add_argument("--published-list", type=Path, default=None,
+                        help="newline-separated repo names verified to exist on GitHub; "
+                             "SigmaOS-* registry repos absent from the list are marked "
+                             "'repository pending publication'")
     args = parser.parse_args()
     if not args.wiki_dir.is_dir():
         parser.error(f"wiki directory does not exist: {args.wiki_dir}")
@@ -229,17 +232,25 @@ def main() -> int:
         str(path.relative_to(args.wiki_dir).with_suffix(""))
         for path in args.wiki_dir.rglob("*.md")
     }
-    fleet_dirs = None
-    if args.fleet_root is not None:
+    published = None
+    if args.published_list is not None:
+        if not args.published_list.is_file():
+            parser.error(f"published list does not exist: {args.published_list}")
+        published = {
+            line.strip().casefold()
+            for line in args.published_list.read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        }
+    elif args.fleet_root is not None:
         if not args.fleet_root.is_dir():
             parser.error(f"fleet root does not exist: {args.fleet_root}")
-        fleet_dirs = {
+        published = {
             d.name.casefold()
             for d in args.fleet_root.iterdir()
             if d.is_dir() and d.name.startswith("SigmaOS-") and (d / ".git").exists()
         }
     try:
-        expected = generated_content(wiki_pages, fleet_dirs)
+        expected = generated_content(wiki_pages, published)
     except (KeyError, TypeError, ValueError) as exc:
         print(f"component wiki generation failed: {exc}", file=sys.stderr)
         return 2
