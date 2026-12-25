@@ -50,6 +50,10 @@ name = "SigmaOS-archive-manager"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-archpath"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-arp"
 depends_on = []
 
@@ -119,6 +123,10 @@ depends_on = []
 
 [[wire]]
 name = "SigmaOS-cliphist"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-cloud-init"
 depends_on = []
 
 [[wire]]
@@ -259,6 +267,10 @@ depends_on = []
 
 [[wire]]
 name = "SigmaOS-defrag"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-dep3changelog"
 depends_on = []
 
 [[wire]]
@@ -1018,6 +1030,10 @@ name = "SigmaOS-suspicious-source"
 depends_on = []
 
 [[wire]]
+name = "SigmaOS-svnpath"
+depends_on = []
+
+[[wire]]
 name = "SigmaOS-system"
 depends_on = ["SigmaOS-kernel"]
 
@@ -1195,6 +1211,10 @@ depends_on = []
 
 [[wire]]
 name = "SigmaOS-who"
+depends_on = []
+
+[[wire]]
+name = "SigmaOS-whodepends"
 depends_on = []
 
 [[wire]]
