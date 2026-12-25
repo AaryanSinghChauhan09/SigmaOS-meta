@@ -54738,3 +54738,16 @@ visibility = "public"
 depends_on = []
 provides = ["svnpath", "sigmaos-svnpath"]
 note = "Published to GitHub; 7 AAA integration tests green; differential suite byte-identical vs devscripts svnpath.pl (stubbed svn/svk)."
+
+[[component]]
+name = "SigmaOS-bubblewrap"
+description = "Application sandboxing engine — namespace/seccomp/bind-mount sandbox planner and launcher"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bubblewrap"
+engine = "sandbox"
+category = "Security"
+language = "rust"
+inspirations = "bubblewrap (Flatpak)"
+visibility = "public"
+depends_on = ["SigmaOS-kernel"]
+provides = ["sandbox-engine", "sandbox-planner", "app-isolation"]
+note = "Local implementation complete (27 AAA tests, unshare exec verified); GitHub repo publication pending create-rate-limit cooldown."
