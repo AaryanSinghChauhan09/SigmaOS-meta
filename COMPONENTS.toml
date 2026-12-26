@@ -9309,6 +9309,7 @@ inspirations = "haproxy"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Implemented locally; 12 tests green; CLI e2e verified (add/pick/health/conn/list --json, exact 5:1:1 smooth-WRR); GitHub repo creation pending (rate limit)."
+provides = ["sigmaos-load-balancer"]
 status = "implemented"
 
 [[component]]
@@ -9932,6 +9933,7 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
 note = "Implemented locally; 16 tests green; CLI e2e verified (buddy full-merge after fragmentation, slab write/read-back/all-free); GitHub repo creation pending (rate limit)."
+provides = ["buddy-allocator", "slab-allocator", "memory-primitives"]
 status = "implemented"
 
 [[component]]
@@ -55089,104 +55091,6 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-pve-manager"]
 note = "Implemented locally; 8 tests green; CLI e2e verified; Published on GitHub."
-status = "implemented"
-
-[[component]]
-name = "SigmaOS-allocators"
-description = "Low-level Rust memory allocation primitives: buddy frame allocator + slab object caches"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-allocators"
-engine = "allocators"
-category = "System Services"
-language = "rust"
-inspirations = "native"
-visibility = "public"
-depends_on = []
-provides = ["buddy-allocator", "slab-allocator", "memory-primitives"]
-note = "Implemented locally; 16 tests green; CLI e2e verified; GitHub repo creation pending (rate limit)."
-status = "implemented"
-
-[[component]]
-name = "SigmaOS-binutils"
-description = "GNU binutils-inspired static archive (ar) tool — archive parse/create/list/extract/delete with long-name table and thin-archive support"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-binutils"
-engine = "binutils"
-category = "System Services"
-language = "rust"
-inspirations = "binutils, GNU ar"
-visibility = "public"
-depends_on = ["SigmaOS-system"]
-provides = ["sigmaos-binutils"]
-note = "Implemented locally; 7 tests green; GNU ar interop verified both directions; GitHub repo creation pending (rate limit)."
-status = "implemented"
-
-[[component]]
-name = "SigmaOS-ethernet"
-description = "Ethernet II frame codec and ARP packet encode/decode for SigmaOS"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ethernet"
-engine = "ethernet"
-category = "Network"
-language = "rust"
-inspirations = "IEEE 802.3, RFC 826"
-visibility = "public"
-depends_on = ["SigmaOS-system"]
-provides = ["sigmaos-ethernet"]
-note = "Implemented locally; 9 tests green; CLI e2e verified (arp-request/encode-eth/decode round-trip); GitHub repo creation pending (rate limit)."
-status = "implemented"
-
-[[component]]
-name = "SigmaOS-graphing-calculator"
-description = "Graphing calculator — expression parser/evaluator (~25 fns) + sparkline/SVG plotting (Qalculate-inspired)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-graphing-calculator"
-engine = "graphing_calculator"
-category = "Utilities"
-language = "rust"
-inspirations = "Qalculate"
-visibility = "public"
-depends_on = ["SigmaOS-system"]
-provides = ["sigmaos-graphing-calculator"]
-note = "Implemented locally; 12 tests green; CLI e2e verified (eval/plot/sparkline/SVG); GitHub repo creation pending (rate limit)."
-status = "implemented"
-
-[[component]]
-name = "SigmaOS-load-balancer"
-description = "Backend pool with health checks and selection algorithms (round-robin, smooth weighted round-robin, least-connections)"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-load-balancer"
-engine = "load-balancer"
-category = "System Services"
-language = "rust"
-inspirations = "native"
-visibility = "public"
-depends_on = []
-provides = ["sigmaos-load-balancer"]
-note = "Implemented locally; 12 tests green; CLI e2e verified (add/pick/health/conn/list --json, exact 5:1:1 smooth-WRR); GitHub repo creation pending (rate limit)."
-status = "implemented"
-
-[[component]]
-name = "SigmaOS-qos"
-description = "Token-bucket policer and strict-priority/DRR schedulers for SigmaOS"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-qos"
-engine = "qos"
-category = "Network"
-language = "rust"
-inspirations = "tc, drr"
-visibility = "public"
-depends_on = ["SigmaOS-system"]
-provides = ["sigmaos-qos"]
-note = "Implemented locally; 16 tests green; CLI e2e verified (police + sp/drr schedule); GitHub repo creation pending (rate limit)."
-status = "implemented"
-
-[[component]]
-name = "SigmaOS-state-of-components"
-description = "Fleet health & parity-gap dashboard — registry status, publish backlog, drift, actionable planned, dangling consolidations"
-repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-state-of-components"
-engine = "state_of"
-category = "Utilities"
-language = "rust"
-inspirations = "fleet registry audit"
-visibility = "public"
-depends_on = ["SigmaOS-system"]
-provides = ["sigmaos-state-of-components"]
-note = "Implemented locally; 5 tests green; e2e verified on live registry; GitHub repo creation pending (rate limit)."
 status = "implemented"
 
 [[component]]
