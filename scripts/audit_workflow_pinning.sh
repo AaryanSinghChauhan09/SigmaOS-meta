@@ -25,8 +25,11 @@ for root in "${roots[@]}"; do
     for wf in "$root".github/workflows/*.yml "$root".github/workflows/*.yaml; do
         [[ -f "$wf" ]] || continue
         while IFS= read -r ref; do
-            # Only remote actions with an explicit @ref are in scope.
-            [[ "$ref" == *@* ]] || continue
+            # Only plausible remote action refs (owner/repo@ref) are in scope;
+            # this skips `uses:`-like text inside run: blocks and comments.
+            [[ "$ref" =~ ^[A-Za-z0-9_.-]+/[A-Za-z0-9_./-]+@.+$ ]] || continue
+            # Local/path/docker uses are skipped.
+            [[ "$ref" == ./* || "$ref" == docker://* ]] && continue
             sha="${ref##*@}"
             [[ "$sha" =~ ^[0-9a-f]{40}$ ]] && continue
             printf '%s::%s::%s\n' "${root%/}" "$(basename "$wf")" "$ref"
