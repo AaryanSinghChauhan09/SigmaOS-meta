@@ -1,4 +1,4 @@
-.PHONY: all verify registry-audit consolidation-audit doctor sync-wiki sync-github lint clean help hub hub-list hub-status hub-audit hub-create hub-upgrade hub-sync hub-search hub-info hub-depends hub-families hub-consolidate hub-test hub-health hub-dupes hub-connect hub-graph hub-wire
+.PHONY: all verify registry-audit consolidation-audit doctor sync-wiki sync-github lint fleet-shellcheck clean help hub hub-list hub-status hub-audit hub-create hub-upgrade hub-sync hub-search hub-info hub-depends hub-families hub-consolidate hub-test hub-health hub-dupes hub-connect hub-graph hub-wire
 
 PYTHON ?= python3
 BASH ?= bash
@@ -98,6 +98,12 @@ lint:
 doctor:
 	@$(BASH) scripts/sigmaos_doctor.sh
 
+# Fleet-wide shell correctness lint (lintian-style): shellcheck error
+# severity across all SigmaOS-*/SigmaOps-* checkouts. Slower than `lint`
+# (~minutes); run on demand or before fleet-wide pushes.
+fleet-shellcheck:
+	@$(BASH) scripts/fleet_shellcheck.sh ..
+
 # Wiki synchronization (component wikis -> GitHub wiki).
 sync-wiki:
 	@$(BASH) scripts/sync_wiki.sh
@@ -120,6 +126,7 @@ help:
 	@echo "  make consolidation-audit - Validate canonical suite mappings"
 	@echo "  make doctor       - Repository/profile validation"
 	@echo "  make lint         - bash -n on all shell scripts"
+	@echo "  make fleet-shellcheck - shellcheck -S error across all component checkouts"
 	@echo "  make hub          - Component hub help (connect/create/upgrade/sync)"
 	@echo "  make hub-list     - List components + local git status (FILTER=--category X)"
 	@echo "  make hub-status   - Fleet or per-repo status (NAME=SigmaOS-foo)"
