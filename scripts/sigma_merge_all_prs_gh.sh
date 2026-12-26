@@ -24,7 +24,8 @@ count_failed=0
 LOG_FILE="/tmp/sigma_merge_prs_$(date +%Y%m%d_%H%M%S).log"
 
 log() {
-  local msg="[$(date '+%Y-%m-%d %H:%M:%S')] $*"
+  local msg
+  msg="[$(date '+%Y-%m-%d %H:%M:%S')] $*"
   echo "$msg" | tee -a "$LOG_FILE"
 }
 
