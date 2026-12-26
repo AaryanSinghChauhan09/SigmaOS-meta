@@ -66,7 +66,6 @@ parse_common() {
             --missing) ONLY_MISSING=1; shift ;;
             --category|--cat) CATEGORY_FILTER="${2:-}"; shift 2 ;;
             --desc) OPT_DESC="${2:-}"; shift 2 ;;
-            --cat) OPT_CAT="${2:-}"; shift 2 ;;
             --tier) OPT_TIER="${2:-}"; shift 2 ;;
             --provides) OPT_PROVIDES="${2:-}"; shift 2 ;;
             --depends-on) OPT_DEPENDS="${2:-}"; shift 2 ;;

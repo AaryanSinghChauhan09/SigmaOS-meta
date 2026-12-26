@@ -26,7 +26,7 @@ if [[ -t 1 ]]; then
     C_RED=$'\033[0;31m'; C_GRN=$'\033[0;32m'; C_YEL=$'\033[1;33m'
     C_BLU=$'\033[0;34m'; C_CYN=$'\033[0;36m'; C_DIM=$'\033[2m'; C_RST=$'\033[0m'
 else
-    C_RED= C_GRN= C_YEL= C_BLU= C_CYN= C_DIM= C_RST=
+    C_RED='' C_GRN='' C_YEL='' C_BLU='' C_CYN='' C_DIM='' C_RST=''
 fi
 
 hub_log()    { printf '%s[hub]%s %s\n' "$C_BLU" "$C_RST" "$*" >&2; }
