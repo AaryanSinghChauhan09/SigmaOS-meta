@@ -622,21 +622,21 @@ cmd_sync() {
         targets=()
         while IFS=$'\t' read -r name repo cat lang; do targets+=("$name"); done < <(iter_components)
     }
-    local pulled=0 pushed=0 failed=0
+    local pulled=0 pushed=0 nfailed=0
     for name in "${targets[@]}"; do
         local path; path="$(component_local_path "$name")"
         [[ -d "$path/.git" ]] || continue
         if [[ $DO_PULL -eq 1 ]]; then
-            if git -C "$path" pull --ff-only -q 2>/dev/null; then pulled=$((pulled+1)); else failed=$((failed+1)); fi
+            if git -C "$path" pull --ff-only -q 2>/dev/null; then pulled=$((pulled+1)); else nfailed=$((nfailed+1)); fi
         fi
         if [[ $DO_PUSH -eq 1 ]]; then
             local up; up="$(component_unpushed "$name")"
             if [[ "$up" != "0" && "$up" != "-1" ]]; then
-                git -C "$path" push -q 2>/dev/null && pushed=$((pushed+1)) || failed=$((failed+1))
+                git -C "$path" push -q 2>/dev/null && pushed=$((pushed+1)) || nfailed=$((nfailed+1))
             fi
         fi
     done
-    hub_ok "sync done: pulled=$pulled pushed=$pushed failed=$failed"
+    hub_ok "sync done: pulled=$pulled pushed=$pushed failed=$nfailed"
 }
 
 # graph [name] — generate dependency graph visualization (dot format)
@@ -834,7 +834,7 @@ cmd_batch() {
     local cmd="${TARGETS[*]}"
     local targets=()
     while IFS=$'\t' read -r name repo cat lang; do targets+=("$name"); done < <(iter_components)
-    local success=0 failed=0
+    local success=0 nfailed=0
     for name in "${targets[@]}"; do
         local path; path="$(component_local_path "$name")"
         [[ -d "$path" ]] || continue
@@ -842,11 +842,11 @@ cmd_batch() {
         if ( cd "$path" && eval "$cmd" ); then
             success=$((success+1))
         else
-            failed=$((failed+1))
+            nfailed=$((nfailed+1))
             printf "  (failed)\n"
         fi
     done
-    hub_ok "batch complete: success=$success failed=$failed"
+    hub_ok "batch complete: success=$success failed=$nfailed"
 }
 
 # --- main --------------------------------------------------------------------
