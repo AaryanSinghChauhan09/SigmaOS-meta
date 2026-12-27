@@ -186,6 +186,7 @@ depends_on = ["SigmaOS-system"]
 status = "archived"
 consolidated_into = "SigmaOS-ISO"
 archived = true
+
 [[component]]
 name = "SigmaOS-display-manager"
 description = "Wayland/X11 greeter and seat management for user login"
@@ -235,6 +236,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-install"
 archived = true
+
 [[component]]
 name = "SigmaOS-ISO"
 description = "Bootable SigmaOS live images and installer pipeline for Arch and Debian trixie"
@@ -285,6 +287,7 @@ depends_on = ["SigmaOS-packages", "SigmaOS-system"]
 note = "Consolidated into SigmaOS-update-system; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-update-system"
+
 [[component]]
 name = "SigmaOS-upgrade-info"
 description = "Upgrade-info — Package Management component for SigmaOS, inspired by Debian do-release-upgrade."
@@ -298,6 +301,7 @@ depends_on = ["SigmaOS-packages", "SigmaOS-system"]
 note = "Consolidated into SigmaOS-update-system; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-update-system"
+
 [[component]]
 name = "SigmaOS-upgrade-legacy"
 description = "Legacy upgrade path for older releases"
@@ -500,6 +504,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 status = "archived"
 consolidated_into = "SigmaOS-sosreport"
+
 [[component]]
 name = "SigmaOS-we-can-fix-everything"
 description = "Guided fix-it support workflows"
@@ -647,6 +652,7 @@ visibility = "public"
 depends_on = ["SigmaOS-common", "SigmaOS-system"]
 status = "archived"
 consolidated_into = "SigmaOS-notify"
+
 [[component]]
 name = "SigmaOS-notification-center-plugin"
 description = "Notification centre plugin (history, do-not-disturb)"
@@ -706,6 +712,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-spreadsheet"
 description = "Spreadsheet — Creative component for SigmaOS, inspired by Debian LibreOffice Calc."
@@ -845,6 +852,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-player"
 archived = true
+
 [[component]]
 name = "SigmaOS-stream"
 description = "IPTV / m3u stream player"
@@ -857,6 +865,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-player"
 archived = true
+
 [[component]]
 name = "SigmaOS-radio-stream"
 description = "Internet radio streamer"
@@ -1071,6 +1080,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-file-manager"
 archived = true
+
 [[component]]
 name = "SigmaOS-ssh-port-forward-plugin"
 description = "SSH port-forward manager plugin"
@@ -1083,6 +1093,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-ssh-server"
 archived = true
+
 [[component]]
 name = "SigmaOS-domain-blocker"
 description = "Block domains system-wide via /etc/hosts"
@@ -1275,6 +1286,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-dots"
 archived = true
+
 [[component]]
 name = "SigmaOS-forum-themes"
 description = "Community forum theme pack"
@@ -1474,6 +1486,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-nodejs"
 archived = true
+
 [[component]]
 name = "SigmaOS-mozjs"
 description = "SpiderMonkey (mozjs) build wrapper"
@@ -1571,6 +1584,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-app-indicator"
 archived = true
+
 [[component]]
 name = "SigmaOS-desktop-portal"
 description = "XDG desktop portal backend (screenshot, files)"
@@ -1594,6 +1608,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-gtk4"
 archived = true
+
 [[component]]
 name = "SigmaOS-setup"
 description = "Post-install setup (omamac-style)"
@@ -1630,6 +1645,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-ISO"
 archived = true
+
 [[component]]
 name = "SigmaOS-try-windows"
 description = "Try SigmaOS from Windows (WSL/boot)"
@@ -1666,6 +1682,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-api-documentation"
 archived = true
+
 [[component]]
 name = "SigmaOS-guide-developer"
 description = "Developer guide"
@@ -1689,6 +1706,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-api-documentation"
 archived = true
+
 [[component]]
 name = "SigmaOS-guide-troubleshooting"
 description = "Guide-troubleshooting — Documentation component for SigmaOS, inspired by Debian yelp."
@@ -1727,6 +1745,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-api-documentation"
 archived = true
+
 [[component]]
 name = "SigmaOS-translations"
 description = "Translation catalogue manager"
@@ -1739,6 +1758,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-locale-manager"
 archived = true
+
 [[component]]
 name = "SigmaOS-wiki-extra"
 description = "Supplementary wiki content"
@@ -1751,6 +1771,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-api-documentation"
 archived = true
+
 [[component]]
 name = "SigmaOS-welcome-screen"
 description = "First-run welcome screen"
@@ -1824,6 +1845,7 @@ depends_on = ["SigmaOS-system"]
 note = "Consolidated into SigmaOS-renamer-bulk; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-renamer-bulk"
+
 [[component]]
 name = "SigmaOS-caligula"
 description = "Caligula component for SigmaOS"
@@ -2899,6 +2921,7 @@ depends_on = ["SigmaOS-system"]
 status = "archived"
 consolidated_into = "SigmaOS-lm-sensors"
 archived = true
+
 [[component]]
 name = "SigmaOS-software-center"
 description = "Application catalog with validated listings, exact ID lookup, title search, and Flatpak filtering; does not install applications"
@@ -2976,6 +2999,7 @@ note = "Consolidated into SigmaOS-timeshift (published; owns system snapshot + r
 status = "archived"
 consolidated_into = "SigmaOS-timeshift"
 archived = true
+
 [[component]]
 name = "SigmaOS-clone-manager"
 description = "Clone manager component for SigmaOS"
@@ -3039,6 +3063,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-theme-icon"
 archived = true
+
 [[component]]
 name = "SigmaOS-cursor-theme"
 description = "Cursor theme component for SigmaOS"
@@ -3194,6 +3219,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-terminal-text-effects"
 archived = true
+
 [[component]]
 name = "SigmaOS-image-editor"
 description = "Image editor component for SigmaOS"
@@ -4326,6 +4352,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-creative-tools-complete"
 archived = true
+
 [[component]]
 name = "SigmaOS-monitoring-tools"
 description = "Monitoring tools component for SigmaOS"
@@ -6123,6 +6150,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-network-interface"
 archived = true
+
 [[component]]
 name = "SigmaOS-driver"
 description = "Driver component for SigmaOS"
@@ -6161,6 +6189,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-component-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-module"
 description = "Module component for SigmaOS"
@@ -7108,6 +7137,7 @@ depends_on = ["SigmaOS-system"]
 status = "archived"
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-keyserver"
 description = "GPG keyserver component for SigmaOS"
@@ -7187,6 +7217,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-pkg-solver"
 archived = true
+
 [[component]]
 name = "SigmaOS-grub-themes"
 description = "GRUB themes component for SigmaOS"
@@ -8899,6 +8930,7 @@ note = "Consolidated into SigmaOS-text-editor (published; covers editing engine 
 status = "archived"
 consolidated_into = "SigmaOS-text-editor"
 archived = true
+
 [[component]]
 name = "SigmaOS-pdf-viewer"
 description = "PDF Viewer for SigmaOS"
@@ -8926,6 +8958,7 @@ note = "Consolidated into SigmaOS-printing (published; covers printer queues, dr
 status = "archived"
 consolidated_into = "SigmaOS-printing"
 archived = true
+
 [[component]]
 name = "SigmaOS-volume-controller"
 description = "Volume Controller for SigmaOS"
@@ -8953,6 +8986,7 @@ note = "Consolidated into SigmaOS-power-profiles-daemon (published; now covers p
 status = "archived"
 consolidated_into = "SigmaOS-power-profiles-daemon"
 archived = true
+
 [[component]]
 name = "SigmaOS-help-center"
 description = "In-app help and documentation browser"
@@ -9158,6 +9192,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-logrotate"
 archived = true
+
 [[component]]
 name = "SigmaOS-icon-packer"
 description = "Icon theme packer"
@@ -9362,6 +9397,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-gtk4"
 archived = true
+
 [[component]]
 name = "SigmaOS-sign"
 description = "Digital signature and code signing tool"
@@ -9494,6 +9530,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-api-documentation"
 archived = true
+
 [[component]]
 name = "SigmaOS-nvme"
 description = "NVMe MMIO controller, queue pairs, DMA-safe submission, and completion"
@@ -10018,6 +10055,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-bar-widgets"
 archived = true
+
 [[component]]
 name = "SigmaOS-bin"
 description = "This package contains Rust command-line entry points for SigmaOS and package-management experiments. The source tree defines binaries in src/bin/, including sigmaos, sigpkg, and sigma_pkg, and exposes a SystemBinaries library module."
@@ -10132,6 +10170,7 @@ canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
 consolidated_into = "SigmaOS-renamer-bulk"
 archived = true
+
 [[component]]
 name = "SigmaOS-cinnamon-menus"
 description = "XDG desktop menu file parser and registry - submenu walk, launchable entries"
@@ -10324,6 +10363,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-creative-tools-complete"
 archived = true
+
 [[component]]
 name = "SigmaOS-crypto"
 description = "Disk encryption management \u2014 LUKS status/info/open/close via cryptsetup+lsblk; luksFormat intentionally not exposed."
@@ -10526,6 +10566,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-input-manager"
 archived = true
+
 [[component]]
 name = "SigmaOS-integration"
 description = "Component integration layer and glue code"
@@ -10803,6 +10844,7 @@ note = "Consolidated into SigmaOS-metrics-collection (published; metrics collect
 status = "archived"
 consolidated_into = "SigmaOS-metrics-collection"
 archived = true
+
 [[component]]
 name = "SigmaOS-networking"
 description = "Networking stack and protocol implementations"
@@ -11244,6 +11286,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-herdr"
 archived = true
+
 [[component]]
 name = "SigmaOS-agent-codex"
 description = "Scaffold stub \u2014 consolidated into SigmaOS-herdr"
@@ -11255,6 +11298,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-herdr"
 archived = true
+
 [[component]]
 name = "SigmaOS-agent-command"
 description = "Scaffold stub \u2014 consolidated into SigmaOS-herdr"
@@ -11266,6 +11310,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-herdr"
 archived = true
+
 [[component]]
 name = "SigmaOS-agent-crewai"
 description = "Scaffold stub \u2014 consolidated into SigmaOS-herdr"
@@ -11277,6 +11322,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-herdr"
 archived = true
+
 [[component]]
 name = "SigmaOS-agent-deepseek"
 description = "Scaffold stub \u2014 consolidated into SigmaOS-herdr"
@@ -11288,6 +11334,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-herdr"
 archived = true
+
 [[component]]
 name = "SigmaOS-agent-hermes"
 description = "Scaffold stub \u2014 consolidated into SigmaOS-herdr"
@@ -11299,6 +11346,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-herdr"
 archived = true
+
 [[component]]
 name = "SigmaOS-agent-langchain"
 description = "Scaffold stub \u2014 consolidated into SigmaOS-herdr"
@@ -11310,6 +11358,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-herdr"
 archived = true
+
 [[component]]
 name = "SigmaOS-agent-openclaw"
 description = "Scaffold stub \u2014 consolidated into SigmaOS-herdr"
@@ -11321,6 +11370,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-herdr"
 archived = true
+
 [[component]]
 name = "SigmaOS-agent-policy"
 description = "Scaffold stub \u2014 consolidated into SigmaOS-auth-agents"
@@ -11333,6 +11383,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-auth-agents"
 archived = true
+
 [[component]]
 name = "SigmaOS-agent-runtime"
 description = "Scaffold stub \u2014 consolidated into SigmaOS-herdr"
@@ -11344,6 +11395,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-herdr"
 archived = true
+
 [[component]]
 name = "SigmaOS-aggregate"
 description = "Aggregate — Documentation component for SigmaOS, inspired by Debian aggregate. Declared scope; repository pending publication."
@@ -11393,6 +11445,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-kernel"
 archived = true
+
 [[component]]
 name = "SigmaOS-ai-assistant"
 description = "Ai-assistant — Science component for SigmaOS."
@@ -12002,6 +12055,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-animation-tool"
 archived = true
+
 [[component]]
 name = "SigmaOS-anjuta"
 description = "Anjuta — Development Tools component for SigmaOS, inspired by Debian Anjuta. Declared scope; repository pending publication."
@@ -12067,6 +12121,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-ansible-bootstrap"
 archived = true
+
 [[component]]
 name = "SigmaOS-ant"
 description = "Ant — DevOps component for SigmaOS, inspired by Debian ant. Declared scope; repository pending publication."
@@ -12192,6 +12247,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-apache-exporter"
 description = "Apache-exporter — Web Services component for SigmaOS, inspired by Prometheus Apache exporter. Declared scope; repository pending publication."
@@ -12343,6 +12399,7 @@ depends_on = []
 provides = ["app-center-client", "privacy-permission-badge", "sandboxed-store"]
 consolidated_into = "SigmaOS-app-store2"
 archived = true
+
 [[component]]
 name = "SigmaOS-app-launcher"
 description = ".desktop entry parser and application launcher model"
@@ -13099,6 +13156,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-elixir"
 description = "Elixir — Languages component for SigmaOS, inspired by Elixir. Declared scope; repository pending publication."
@@ -13213,6 +13271,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-fortran"
 description = "Fortran — Messaging component for SigmaOS, inspired by GFortran. Declared scope; repository pending publication."
@@ -14096,6 +14155,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-betteroffice-documents"
 description = "BetterOffice document editor model and exporters for SigmaOS"
@@ -14108,6 +14168,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-betteroffice-slides"
 description = "BetterOffice presentation slides engine for SigmaOS"
@@ -14120,6 +14181,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-betteroffice-spreadsheets"
 description = "BetterOffice spreadsheet formula engine and CSV exporter for SigmaOS"
@@ -14132,6 +14194,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-binutils"
 description = "Binutils ar(1) static-archive tool — !<arch>/thin parse, GNU long-name table, create/extract/replace/delete (ELF inspection covered by elf-utilities/elf-symbol-management)"
@@ -14363,6 +14426,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-ani"
 description = "Craft 2D/3D animation studio for SigmaOS"
@@ -14375,6 +14439,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-animation"
 description = "Craft-animation — Office component for SigmaOS, inspired by Blender."
@@ -14400,6 +14465,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-cad"
 description = "Craft CAD drafting and engineering studio for SigmaOS"
@@ -14412,6 +14478,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-craftlibs"
 provides = ["sigmaos-craft-craftlibs"]
@@ -14434,6 +14501,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-design"
 description = "Craft UI/UX design studio for SigmaOS"
@@ -14446,6 +14514,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-effect"
 description = "Craft visual effects and compositing engine for SigmaOS"
@@ -14458,6 +14527,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-fig"
 description = "Craft collaborative vector design canvas for SigmaOS"
@@ -14470,6 +14540,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-film"
 description = "Craft non-linear video editing studio for SigmaOS"
@@ -14482,6 +14553,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-font"
 description = "Craft typography and font editor for SigmaOS"
@@ -14494,6 +14566,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-grid"
 description = "Craft layout and grid publishing system for SigmaOS"
@@ -14506,6 +14579,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-libs"
 description = "Shared creative libraries for SigmaOS — color management, ICC profiles, font loading, codec abstractions"
@@ -14532,6 +14606,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-pdf"
 description = "Craft PDF authoring and inspection studio for SigmaOS"
@@ -14544,6 +14619,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-photo"
 description = "Craft raster photo retouching studio for SigmaOS"
@@ -14556,6 +14632,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-print"
 description = "Craft print prepress and color separation studio for SigmaOS"
@@ -14568,6 +14645,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-sound"
 description = "Craft digital audio workstation for SigmaOS"
@@ -14580,6 +14658,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-vector"
 description = "Craft SVG and Bezier vector studio for SigmaOS"
@@ -14592,6 +14671,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-voice"
 description = "Craft voice synthesis and narration studio for SigmaOS"
@@ -14604,6 +14684,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-craft-word"
 description = "Craft desktop publishing and word studio for SigmaOS"
@@ -14616,6 +14697,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-crictl"
 description = "Crictl — Virtualization component for SigmaOS, inspired by crictl. Declared scope; repository pending publication."
@@ -14691,7 +14773,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-sharing"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-access-check-engine"
@@ -14703,7 +14786,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-sharing"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-access-control"
@@ -14750,7 +14834,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-adaptation-check-engine"
@@ -14762,7 +14847,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-aggregation"
@@ -14786,7 +14872,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-aggregation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-backup-engine"
@@ -14812,7 +14899,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-aggregation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-booking-check"
@@ -14824,7 +14912,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-booking-check-engine"
@@ -14836,7 +14925,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-boundaries"
@@ -14860,7 +14950,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-boundaries"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-boundary-check-engine"
@@ -14872,7 +14963,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-boundaries"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-bucketing"
@@ -14884,7 +14976,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-aggregation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-capacity-check"
@@ -14896,7 +14989,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-capacity-check-engine"
@@ -14908,7 +15002,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-catalog"
@@ -14931,7 +15026,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-classification"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-change-log"
@@ -14955,7 +15051,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-change-log"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-classification"
@@ -14990,7 +15087,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-mining"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-compare"
@@ -15014,7 +15112,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-compare"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-completeness"
@@ -15050,7 +15149,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-erasure"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-destruction"
@@ -15062,7 +15162,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-erasure"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-development"
@@ -15098,7 +15199,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-diff"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-directory"
@@ -15170,7 +15272,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-mining"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-format"
@@ -15194,7 +15297,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-format"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-formatting-check-engine"
@@ -15206,7 +15310,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-format"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-governance"
@@ -15229,7 +15334,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-governance"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-grouping"
@@ -15241,7 +15347,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-aggregation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-migration"
@@ -15265,7 +15372,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-migration"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-mining"
@@ -15289,7 +15397,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-mining"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-mirroring"
@@ -15301,7 +15410,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-replication"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-ml"
@@ -15324,7 +15434,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-ml"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-model"
@@ -15386,7 +15497,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-sharing"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-processing"
@@ -15409,7 +15521,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-processing"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-protection"
@@ -15432,7 +15545,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-protection"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-protocol"
@@ -15467,7 +15581,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-privacy-engine"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-purging"
@@ -15479,7 +15594,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-erasure"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-quality-engine"
@@ -15503,7 +15619,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-quality-engine"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-quality-metrics"
@@ -15515,7 +15632,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-quality-engine"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-quality-monitoring"
@@ -15540,7 +15658,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-quality-engine"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-quality-reports"
@@ -15552,7 +15671,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-quality-engine"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-quota-check"
@@ -15564,7 +15684,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-quota-check-engine"
@@ -15576,7 +15697,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-recommendation-engine"
@@ -15588,7 +15710,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-mining"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-reconciliation"
@@ -15637,7 +15760,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-redo"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-redundancy"
@@ -15649,7 +15773,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-replication"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-registry"
@@ -15696,7 +15821,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-rendering-check-engine"
@@ -15708,7 +15834,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-replication"
@@ -15732,7 +15859,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-protection"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-segregation"
@@ -15744,7 +15872,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-erasure"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-service"
@@ -15798,7 +15927,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-replication"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-sharing"
@@ -15833,7 +15963,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-sla-check-engine"
@@ -15845,7 +15976,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-slo-check"
@@ -15857,7 +15989,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-slo-check-engine"
@@ -15869,7 +16002,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-specification"
@@ -15893,7 +16027,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-specification"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-validation"
@@ -15916,7 +16051,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-validation-check-engine"
@@ -15928,7 +16064,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-validation"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-validity"
@@ -15962,7 +16099,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-verification"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-verification-check-engine"
@@ -15974,7 +16112,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-verification"
+archived = true
 
 [[component]]
 name = "SigmaOS-data-versioning"
@@ -15998,7 +16137,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-data-versioning"
+archived = true
 
 [[component]]
 name = "SigmaOS-dbscripts"
@@ -16038,6 +16178,7 @@ depends_on = []
 status = "archived"
 consolidated_into = "SigmaOS-container-runtime"
 archived = true
+
 [[component]]
 name = "SigmaOS-documentation"
 description = "Documentation hub: user guide, developer docs, API reference, troubleshooting"
@@ -16218,6 +16359,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-ambition-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-analysis-learning-simulation-theme-directory"
 description = "Emacs 3D analysis learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16231,6 +16373,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-analysis-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-antarctic-learning-simulation-theme-directory"
 description = "Emacs 3D antarctic learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16244,6 +16387,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-antarctic-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-anticyclone-learning-simulation-theme-directory"
 description = "Emacs 3D anticyclone learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16257,6 +16401,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-anticyclone-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-architectural-simulation-theme-directory"
 description = "Emacs 3D architectural simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16270,6 +16415,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-architectural-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-architecture-theme-directory"
 description = "Emacs 3D architecture theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16283,6 +16429,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-architecture-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-archive-learning-simulation-theme-directory"
 description = "Emacs 3D archive learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16296,6 +16443,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-archive-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-arctic-learning-simulation-theme-directory"
 description = "Emacs 3D arctic learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16309,6 +16457,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-arctic-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-arena-learning-simulation-theme-directory"
 description = "Emacs 3D arena learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16322,6 +16471,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-arena-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-aspiration-theme-directory"
 description = "Emacs 3D aspiration theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16335,6 +16485,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-aspiration-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-confidence-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16348,6 +16499,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-confidence-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-consciousness-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16361,6 +16513,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-consciousness-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-construction-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16374,6 +16527,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-construction-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-contemplation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16387,6 +16541,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-contemplation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-county-park-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16400,6 +16555,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-county-park-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-courage-theme-directory"
 description = "Emacs 3D courage theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16413,6 +16569,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-courage-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-creativity-theme-directory"
 description = "Emacs 3D creativity theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16426,6 +16583,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-creativity-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-crowd-simulation-theme-directory"
 description = "Emacs 3D crowd simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16439,6 +16597,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-crowd-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-culling-theme-directory"
 description = "Emacs 3D culling theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16452,6 +16611,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-culling-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-culture-learning-simulation-theme-directory"
 description = "Emacs 3D culture learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16465,6 +16625,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-culture-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-custom-learning-simulation-theme-directory"
 description = "Emacs 3D custom learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16478,6 +16639,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-custom-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-cyclone-learning-simulation-theme-directory"
 description = "Emacs 3D cyclone learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16491,6 +16653,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-cyclone-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-deep-learning-simulation-theme-directory"
 description = "Emacs 3D deep learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16504,6 +16667,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-deep-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-demographics-learning-simulation-theme-directory"
 description = "Emacs 3D demographics learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16517,6 +16681,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-demographics-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-depth-buffer-theme-directory"
 description = "Emacs 3D depth buffer theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16530,6 +16695,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-depth-buffer-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-desert-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16543,6 +16709,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-desert-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-dew-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16556,6 +16723,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-dew-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-discovery-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16569,6 +16737,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-discovery-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-display-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16582,6 +16751,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-display-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-distributed-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16595,6 +16765,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-distributed-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-engineering-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16608,6 +16779,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-engineering-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-environment-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16621,6 +16793,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-environment-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-equatorial-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16634,6 +16807,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-equatorial-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-estimation-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16647,6 +16821,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-estimation-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-evaluation-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16660,6 +16835,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-evaluation-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-event-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16673,6 +16849,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-event-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-examination-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16686,6 +16863,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-examination-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-execution-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16699,6 +16877,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-execution-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-exhibit-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16712,6 +16891,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-exhibit-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-exhibition-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -16725,6 +16905,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-exhibition-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-frustum-theme-directory"
 description = "Emacs 3D frustum theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16738,6 +16919,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-frustum-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-fur-simulation-theme-directory"
 description = "Emacs 3D fur simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16751,6 +16933,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-fur-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-fynbos-learning-simulation-theme-directory"
 description = "Emacs 3D fynbos learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16764,6 +16947,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-fynbos-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-gallery-learning-simulation-theme-directory"
 description = "Emacs 3D gallery learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16777,6 +16961,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-gallery-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-garden-learning-simulation-theme-directory"
 description = "Emacs 3D garden learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16790,6 +16975,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-garden-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-garrigue-learning-simulation-theme-directory"
 description = "Emacs 3D garrigue learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16803,6 +16989,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-garrigue-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-geometry-shader-theme-directory"
 description = "Emacs 3D geometry shader theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16816,6 +17003,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-geometry-shader-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-goal-theme-directory"
 description = "Emacs 3D goal theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16829,6 +17017,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-goal-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-governance-theme-directory"
 description = "Emacs 3D governance theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16842,6 +17031,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-governance-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-grass-simulation-theme-directory"
 description = "Emacs 3D grass simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16855,6 +17045,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-grass-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-innovation-theme-directory"
 description = "Emacs 3D innovation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16868,6 +17059,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-innovation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-inspection-learning-simulation-theme-directory"
 description = "Emacs 3D inspection learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16881,6 +17073,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-inspection-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-inspection-theme-directory"
 description = "Emacs 3D inspection theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16894,6 +17087,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-inspection-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-inspiration-theme-directory"
 description = "Emacs 3D inspiration theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16907,6 +17101,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-inspiration-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-instancing-theme-directory"
 description = "Emacs 3D instancing theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16920,6 +17115,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-instancing-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-intent-theme-directory"
 description = "Emacs 3D intent theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16933,6 +17129,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-intent-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-introspection-theme-directory"
 description = "Emacs 3D introspection theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16946,6 +17143,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-introspection-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-invention-theme-directory"
 description = "Emacs 3D invention theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16959,6 +17157,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-invention-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-investigation-learning-simulation-theme-directory"
 description = "Emacs 3D investigation learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16972,6 +17171,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-investigation-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-journey-theme-directory"
 description = "Emacs 3D journey theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16985,6 +17185,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-journey-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-neural-network-simulation-theme-directory"
 description = "Emacs 3D neural network simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -16998,6 +17199,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-neural-network-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-northeast-learning-simulation-theme-directory"
 description = "Emacs 3D northeast learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -17011,6 +17213,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-northeast-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-northerly-learning-simulation-theme-directory"
 description = "Emacs 3D northerly learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -17024,6 +17227,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-northerly-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-northwest-learning-simulation-theme-directory"
 description = "Emacs 3D northwest learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -17037,6 +17241,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-northwest-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-objective-theme-directory"
 description = "Emacs 3D objective theme directory — asset-registry scaffold; theme content implementation pending"
@@ -17050,6 +17255,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-objective-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-occasion-learning-simulation-theme-directory"
 description = "Emacs 3D occasion learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -17063,6 +17269,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-occasion-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-ocean-simulation-theme-directory"
 description = "Emacs 3D ocean simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -17076,6 +17283,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-ocean-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-opera-house-learning-simulation-theme-directory"
 description = "Emacs 3D opera house learning simulation theme directory — asset-registry scaffold; theme content implementation pending"
@@ -17089,6 +17297,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-opera-house-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-operations-theme-directory"
 description = "Emacs 3D operations theme directory — asset-registry scaffold; theme content implementation pending"
@@ -17102,6 +17311,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-operations-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-stadium-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17115,6 +17325,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-stadium-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-state-park-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17128,6 +17339,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-state-park-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-stencil-buffer-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17141,6 +17353,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-stencil-buffer-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-steppe-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17154,6 +17367,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-steppe-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-strategy-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17167,6 +17381,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-strategy-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-strength-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17180,6 +17395,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-strength-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-study-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17193,6 +17409,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-study-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-subantarctic-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17206,6 +17423,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-subantarctic-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-subarctic-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17219,6 +17437,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-subarctic-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-subtropical-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17232,6 +17451,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-subtropical-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-survey-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17245,6 +17465,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-survey-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-swamp-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17258,6 +17479,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-swamp-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-taiga-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17271,6 +17493,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-taiga-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-target-buffer-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17284,6 +17507,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-target-buffer-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-target-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17297,6 +17521,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-target-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-temperate-learning-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17310,6 +17535,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-temperate-learning-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-terrain-simulation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17323,6 +17549,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-terrain-simulation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-tess-control-shader-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17336,6 +17563,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-tess-control-shader-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-tess-evaluation-shader-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17349,6 +17577,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-tess-evaluation-shader-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-3d-tessellation-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17362,6 +17591,7 @@ depends_on = []
 provides = ["sigmaos-emacs-3d-tessellation-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-config-directory"
 description = "Emacs configuration CLI"
@@ -17399,6 +17629,7 @@ depends_on = []
 provides = ["sigmaos-emacs-toolkit-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-transform-origin-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17412,6 +17643,7 @@ depends_on = []
 provides = ["sigmaos-emacs-transform-origin-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-transform-style-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17425,6 +17657,7 @@ depends_on = []
 provides = ["sigmaos-emacs-transform-style-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-transform-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17438,6 +17671,7 @@ depends_on = []
 provides = ["sigmaos-emacs-transform-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-transition-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17451,6 +17685,7 @@ depends_on = []
 provides = ["sigmaos-emacs-transition-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-translating-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17464,6 +17699,7 @@ depends_on = []
 provides = ["sigmaos-emacs-translating-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-tutorial-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17477,6 +17713,7 @@ depends_on = []
 provides = ["sigmaos-emacs-tutorial-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-typescript"
 description = "Emacs theme-directory scaffold consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
@@ -17491,6 +17728,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-typography-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17504,6 +17742,7 @@ depends_on = []
 provides = ["sigmaos-emacs-typography-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-ui-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17517,6 +17756,7 @@ depends_on = []
 provides = ["sigmaos-emacs-ui-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-window-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17530,6 +17770,7 @@ depends_on = []
 provides = ["sigmaos-emacs-window-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-wrapping-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17543,6 +17784,7 @@ depends_on = []
 provides = ["sigmaos-emacs-wrapping-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-yasnippet"
 description = "Emacs theme-directory scaffold consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)."
@@ -17557,6 +17799,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emacs-zooming-theme-directory"
 description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
@@ -17570,6 +17813,7 @@ depends_on = []
 provides = ["sigmaos-emacs-zooming-theme-directory"]
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-emergency-shell"
 description = "Emergency shell environment manager model"
@@ -17747,6 +17991,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-genoffice-html"
 description = "GenOffice HTML authoring library"
@@ -17759,6 +18004,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-genoffice-markdown"
 description = "GenOffice Markdown editor library"
@@ -17771,6 +18017,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-genoffice-pdf"
 description = "GenOffice PDF editor library"
@@ -17783,6 +18030,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-genoffice-sheet"
 description = "GenOffice spreadsheet library"
@@ -17795,6 +18043,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-genoffice-slides"
 description = "GenOffice presentation slides library"
@@ -17807,6 +18056,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-genoffice-tests"
 description = "Genoffice-tests — Office component for SigmaOS."
@@ -17948,6 +18198,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-meta"
 archived = true
+
 [[component]]
 name = "SigmaOS-hydrogen"
 description = "Hydrogen — Multimedia component for SigmaOS, inspired by Debian hydrogen. Declared scope; repository pending publication."
@@ -18429,6 +18680,7 @@ depends_on = []
 provides = ["cachy-bore-scheduler-tuning", "cachy-sysctl-profiles"]
 consolidated_into = "SigmaOS-kernel"
 archived = true
+
 [[component]]
 name = "SigmaOS-linux-debian"
 description = "Debian packaging, deb-control(5), dpkg compatibility, and APT release-pinning bridge for SigmaOS"
@@ -18453,6 +18705,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-linux-endeavouros"
 description = "Linux distribution persona for SigmaOS"
@@ -18465,6 +18718,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-linux-fedora"
 description = "Linux distribution persona for SigmaOS"
@@ -18477,6 +18731,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-linux-gentoo"
 provides = ["sigmaos-linux-gentoo"]
@@ -18501,6 +18756,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-linux-linux-from-scratch"
 description = "Linux-linux-from-scratch — Linux component for SigmaOS, inspired by Linux From Scratch. Declared scope; repository pending publication."
@@ -18538,6 +18794,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-linux-qubes"
 description = "Linux distribution persona for SigmaOS"
@@ -18550,6 +18807,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-linux-reactos"
 description = "Linux distribution persona for SigmaOS"
@@ -18562,6 +18820,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-linux-redoxos"
 description = "Linux distribution persona for SigmaOS"
@@ -18574,6 +18833,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-linux-slackware"
 description = "Linux distribution persona for SigmaOS"
@@ -18586,6 +18846,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-linux-suse"
 description = "Linux distribution persona for SigmaOS"
@@ -18598,6 +18859,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-linux-ubuntu"
 provides = ["sigmaos-linux-ubuntu"]
@@ -19006,6 +19268,7 @@ depends_on = []
 provides = ["openoffice-calc-engine", "formula-evaluator"]
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-openoffice-draw"
 description = "Scaffold stub \u2014 consolidated into SigmaOS-office"
@@ -19019,6 +19282,7 @@ depends_on = []
 provides = ["openoffice-draw-canvas", "shape-primitives"]
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-openoffice-impress"
 description = "Openoffice-impress — Office component for SigmaOS, inspired by OpenOffice Impress."
@@ -19045,6 +19309,7 @@ depends_on = []
 provides = ["openoffice-math-parser", "mathml-formatter"]
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-openoffice-writer"
 description = "Openoffice-writer — Office component for SigmaOS, inspired by OpenOffice Writer."
@@ -19275,6 +19540,7 @@ depends_on = []
 status = "archived"
 consolidated_into = "SigmaOS-container-runtime"
 archived = true
+
 [[component]]
 name = "SigmaOS-policy"
 description = "Polkit-compatible capability and privilege policy management"
@@ -19516,6 +19782,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-release-promotion"
 archived = true
+
 [[component]]
 name = "SigmaOS-releng"
 description = "Rust implementation of `archlinux/releng` release-engineering tooling"
@@ -20224,6 +20491,7 @@ depends_on = []
 status = "archived"
 consolidated_into = "SigmaOS-virtualization"
 archived = true
+
 [[component]]
 name = "SigmaOS-vit"
 description = "Vit — Components component for SigmaOS, inspired by None. Declared scope; repository pending publication."
@@ -20542,6 +20810,7 @@ note = "Consolidated into SigmaOS-inittab (local implementation; runlevel state 
 status = "archived"
 consolidated_into = "SigmaOS-inittab"
 archived = true
+
 [[component]]
 name = "SigmaOS-job-control"
 description = "POSIX job-control table: foreground/background/stopped jobs, terminal fg pgid, SIGTSTP/SIGTTIN/SIGTTOU/SIGCONT routing decisions"
@@ -20596,6 +20865,7 @@ depends_on = []
 note = "Consolidated into published component SigmaOS-vnstat (network traffic accounting); do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-vnstat"
+
 [[component]]
 name = "SigmaOS-network-configuration"
 description = "Interface IP config model: CIDR, gateways, render/parse for SigmaOS"
@@ -20610,6 +20880,7 @@ note = "Consolidated into SigmaOS-network-config (published; interface IP config
 status = "archived"
 consolidated_into = "SigmaOS-network-config"
 archived = true
+
 [[component]]
 name = "SigmaOS-network-setup"
 description = "Network bring-up orchestrator: ordered iproute2 step plans for link/addr/gateway/MTU/DNS with rollback"
@@ -20637,6 +20908,7 @@ note = "Consolidated into SigmaOS-kernel-module (local implementation; kmod data
 status = "archived"
 consolidated_into = "SigmaOS-kernel-module"
 archived = true
+
 [[component]]
 name = "SigmaOS-aur-helper"
 description = "AUR helper for SigmaOS package management with yay/parcli equivalent functionality"
@@ -20675,6 +20947,7 @@ note = "Consolidated into SigmaOS-theme-pack (published; Wallust-style dynamic t
 status = "archived"
 consolidated_into = "SigmaOS-theme-pack"
 archived = true
+
 [[component]]
 name = "SigmaOS-quickshell"
 provides = ["sigmaos-quickshell"]
@@ -20715,6 +20988,7 @@ note = "Consolidated into SigmaOS-dpkg + SigmaOS-apt (both published; cover dpkg
 status = "archived"
 consolidated_into = "SigmaOS-dpkg"
 archived = true
+
 [[component]]
 name = "SigmaOS-portage"
 description = "Gentoo Portage package management compatibility layer with ebuild support, USE flags, and source-based compilation"
@@ -20805,6 +21079,7 @@ note = "Consolidated into SigmaOS-allocators (implemented locally; buddy+slab al
 status = "archived"
 consolidated_into = "SigmaOS-allocators"
 archived = true
+
 [[component]]
 name = "SigmaOS-memory-shrinker"
 description = "Memory shrinking and cache management with page cache control and reclaim strategies"
@@ -20903,6 +21178,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-init-openrc"
 archived = true
+
 [[component]]
 name = "SigmaOS-runit"
 description = "runit init system compatibility layer with service management, runlevels, dependency resolution, and service supervision"
@@ -20926,6 +21202,7 @@ note = "Consolidated into SigmaOS-s6-supervision (published). Do not implement s
 status = "archived"
 consolidated_into = "SigmaOS-s6-supervision"
 archived = true
+
 [[component]]
 name = "SigmaOS-gnome-desktop"
 description = "GNOME desktop environment compatibility layer (session, shell, windows, applications, settings, notifications, workspaces, panels, docks)"
@@ -21113,6 +21390,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-kernel-minix"
 archived = true
+
 [[component]]
 name = "SigmaOS-reactos-kernel"
 description = "ReactOS kernel compatibility layer for SigmaOS with kernel abstractions and system calls (consolidated into SigmaOS-kernel-reactos)"
@@ -21126,6 +21404,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-kernel-reactos"
 archived = true
+
 [[component]]
 name = "SigmaOS-redox-kernel"
 description = "RedoxOS kernel compatibility layer for SigmaOS with kernel abstractions and system calls"
@@ -21161,6 +21440,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-kernel-xnu"
 archived = true
+
 [[component]]
 name = "SigmaOS-zircon-kernel"
 description = "Zircon kernel compatibility layer for SigmaOS with kernel abstractions and system calls"
@@ -21485,6 +21765,7 @@ category = "AI Framework"
 inspirations = "Debian build-essential"
 consolidated_into = "SigmaOS-dev-tools"
 archived = true
+
 [[component]]
 name = "SigmaOS-notepad-plus-plus"
 description = "Notepad++ text editor compatibility layer for SigmaOS"
@@ -21508,6 +21789,7 @@ category = "AI Tool"
 inspirations = "None"
 consolidated_into = "SigmaOS-command-processor"
 archived = true
+
 [[component]]
 name = "SigmaOS-crew-ai"
 description = "CrewAI AI framework compatibility layer for SigmaOS"
@@ -21765,6 +22047,7 @@ category = "Data Tools"
 inspirations = "Debian Airbyte"
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-dbt"
 note = "Consolidated into SigmaOS-data-wrangling (scaffold stub; repo archived, reversible)."
@@ -21790,6 +22073,7 @@ category = "Data Tools"
 inspirations = "Debian Tableau"
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-powerbi"
 description = "Power BI Desktop launcher."
@@ -21822,6 +22106,7 @@ category = "Data Tools"
 inspirations = "KNIME"
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-jupyter"
 provides = ["sigmaos-jupyter"]
@@ -21857,6 +22142,7 @@ category = "Data Tools"
 inspirations = "SAS"
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-ms-access"
 note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
@@ -21869,6 +22155,7 @@ category = "Data Tools"
 inspirations = "LibreOffice Base"
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-ms-excel"
 note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
@@ -21881,6 +22168,7 @@ category = "Data Tools"
 inspirations = "LibreOffice Calc"
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-intellij-idea"
 description = "IntelliJ IDEA IDE compatibility layer for SigmaOS"
@@ -22519,6 +22807,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-vpn-manager"
 archived = true
+
 [[component]]
 name = "SigmaOS-ssh-server"
 description = "Integration for OpenSSH server: package management, config deployment, and CLI helpers."
@@ -22888,6 +23177,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-linux-endeavouros"
 archived = true
+
 [[component]]
 name = "SigmaOS-kali"
 description = "Kali distribution compatibility layer for SigmaOS (consolidated into SigmaOS-linux-kali)"
@@ -22901,6 +23191,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-linux-kali"
 archived = true
+
 [[component]]
 name = "SigmaOS-parrot"
 description = "Parrot distribution compatibility layer for SigmaOS (consolidated into SigmaOS-linux-parrot)"
@@ -22914,6 +23205,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-linux-parrot"
 archived = true
+
 [[component]]
 name = "SigmaOS-slackware"
 description = "Slackware distribution compatibility layer for SigmaOS (consolidated into SigmaOS-linux-slackware)"
@@ -22927,6 +23219,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-linux-slackware"
 archived = true
+
 [[component]]
 name = "SigmaOS-suse"
 description = "SUSE distribution compatibility layer for SigmaOS (consolidated into SigmaOS-linux-suse)"
@@ -22940,6 +23233,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-linux-suse"
 archived = true
+
 [[component]]
 name = "SigmaOS-opensuse"
 description = "openSUSE distribution compatibility layer for SigmaOS"
@@ -22965,6 +23259,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-linux-elementaryos"
 archived = true
+
 [[component]]
 name = "SigmaOS-mint"
 description = "Mint distribution compatibility layer for SigmaOS"
@@ -23011,6 +23306,7 @@ category = "Platform"
 inspirations = "Debian Avalonia"
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-kodiular"
 description = "Kodiular platform compatibility layer for SigmaOS"
@@ -23035,6 +23331,7 @@ category = "Platform"
 inspirations = "Kivy"
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-bevy"
 description = "Bevy game engine runtime compatibility layer for SigmaOS"
@@ -23266,6 +23563,7 @@ depends_on = []
 note = "Consolidated into SigmaOS-allocators (implemented); buddy-allocator scope absorbed there. Do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-allocators"
+
 [[component]]
 name = "SigmaOS-iommu"
 description = "IOMMU: device DMA isolation domains"
@@ -23757,6 +24055,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-package-signing"
 archived = true
+
 [[component]]
 name = "SigmaOS-runuser"
 description = "runuser: run command as another user"
@@ -23886,6 +24185,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-elm-ui"
 note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
@@ -23899,6 +24199,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-foton"
 description = "foton platform GUI toolkit component"
@@ -24917,6 +25218,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-systemd-nspawn"
 archived = true
+
 [[component]]
 name = "SigmaOS-ocaml"
 description = "ocaml integration for SigmaOS (Debian ocaml inspired)"
@@ -27421,6 +27723,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-kernel"
 archived = true
+
 [[component]]
 name = "SigmaOS-kernel-reactos"
 description = "ReactOS NT-compatible kernel architecture integration for SigmaOS"
@@ -27433,6 +27736,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-kernel"
 archived = true
+
 [[component]]
 name = "SigmaOS-kernel-xnu"
 description = "Apple XNU Mach and BSD hybrid kernel architecture integration for SigmaOS"
@@ -27445,6 +27749,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-kernel"
 archived = true
+
 [[component]]
 name = "SigmaOS-krb5"
 description = "Kerberos integration for SigmaOS (Debian Kerberos inspired)"
@@ -27484,6 +27789,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-libreoffice-calc"
 note = "Consolidated into SigmaOS-office (template stub; repo archived, reversible)."
@@ -27497,6 +27803,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-libreoffice-draw"
 note = "Consolidated into SigmaOS-office (template stub; repo archived, reversible)."
@@ -27510,6 +27817,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-libreoffice-impress"
 note = "Consolidated into SigmaOS-office (template stub; repo archived, reversible)."
@@ -27523,6 +27831,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-libreoffice-math"
 note = "Consolidated into SigmaOS-office (template stub; repo archived, reversible)."
@@ -27536,6 +27845,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-libreoffice-writer"
 note = "Consolidated into SigmaOS-office (template stub; repo archived, reversible)."
@@ -27549,6 +27859,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-office"
 archived = true
+
 [[component]]
 name = "SigmaOS-libsecret"
 description = "libsecret integration for SigmaOS (Debian libsecret inspired)"
@@ -27613,6 +27924,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-mangohud"
 description = "Real-time performance overlay data source for SigmaOS"
@@ -27774,6 +28086,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-onlyoffice"
 archived = true
+
 [[component]]
 name = "SigmaOS-onlyoffice-forms"
 description = "OnlyOffice forms library"
@@ -27786,6 +28099,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-onlyoffice"
 archived = true
+
 [[component]]
 name = "SigmaOS-onlyoffice-pdf"
 description = "OnlyOffice PDF library"
@@ -27798,6 +28112,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-onlyoffice"
 archived = true
+
 [[component]]
 name = "SigmaOS-onlyoffice-presentation"
 description = "OnlyOffice presentation library"
@@ -27810,6 +28125,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-onlyoffice"
 archived = true
+
 [[component]]
 name = "SigmaOS-onlyoffice-spreadsheet"
 description = "OnlyOffice spreadsheet library"
@@ -27822,6 +28138,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-onlyoffice"
 archived = true
+
 [[component]]
 name = "SigmaOS-openjpeg"
 description = "Integration for OpenJPEG JPEG2000: package management, config deployment, and CLI helpers."
@@ -27935,6 +28252,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-sql"
 archived = true
+
 [[component]]
 name = "SigmaOS-rdbms-duckdb"
 description = "DuckDB in-process analytics RDBMS component - Rust implementation with AAA tests"
@@ -27959,6 +28277,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-sql"
 archived = true
+
 [[component]]
 name = "SigmaOS-rdbms-postgresql"
 description = "PostgreSQL RDBMS integration - connection, query, and schema management"
@@ -27971,6 +28290,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-sql"
 archived = true
+
 [[component]]
 name = "SigmaOS-rdbms-superset"
 description = "RDBMS — Apache Superset BI on relational data"
@@ -27983,6 +28303,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-sql"
 archived = true
+
 [[component]]
 name = "SigmaOS-swaylock-effects"
 description = "Lock-screen effect preset manager"
@@ -28775,6 +29096,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-kernel-version-selection"
 archived = true
+
 [[component]]
 name = "SigmaOS-recovery-boot"
 description = "Failed-boot diagnosis and recovery planning"
@@ -29829,6 +30151,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-remote-desktop"
 archived = true
+
 [[component]]
 name = "SigmaOS-desktop-search"
 description = " desktop search"
@@ -31052,6 +31375,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-desktop-portal"
 archived = true
+
 [[component]]
 name = "SigmaOS-xdg-desktop-portal-gtk"
 description = " xdg desktop portal gtk"
@@ -34164,6 +34488,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-rpm-ostree"
 archived = true
+
 [[component]]
 name = "SigmaOS-rpm-ostree"
 description = "Ostree deployment model + backend dispatch"
@@ -34664,6 +34989,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-launch"
 archived = true
+
 [[component]]
 name = "SigmaOS-localsend"
 description = "Local file-transfer protocol: discovery beacons, file announcements, chunked transfer planning, and integrity verification for SigmaOS"
@@ -38323,6 +38649,7 @@ depends_on = []
 status = "archived"
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-featherpad"
 description = "Integration for FeatherPad editor: package management, config deployment, and CLI helpers."
@@ -40224,6 +40551,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-gvfs"
 archived = true
+
 [[component]]
 name = "SigmaOS-gvfs-goa"
 description = "Gvfs-goa — Applications component for SigmaOS, inspired by gvfs GNOME Online Accounts. (consolidated into SigmaOS-gvfs)"
@@ -40238,6 +40566,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-gvfs"
 archived = true
+
 [[component]]
 name = "SigmaOS-gvfs-gphoto2"
 description = "Gvfs-gphoto2 — Applications component for SigmaOS, inspired by gvfs camera backend. (consolidated into SigmaOS-gvfs)"
@@ -40252,6 +40581,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-gvfs"
 archived = true
+
 [[component]]
 name = "SigmaOS-gvfs-mtp"
 description = "Gvfs-mtp — Applications component for SigmaOS, inspired by gvfs MTP backend. (consolidated into SigmaOS-gvfs)"
@@ -40266,6 +40596,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-gvfs"
 archived = true
+
 [[component]]
 name = "SigmaOS-gvfs-nfs"
 description = "Gvfs-nfs — Applications component for SigmaOS, inspired by gvfs NFS backend. (consolidated into SigmaOS-gvfs)"
@@ -40280,6 +40611,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-gvfs"
 archived = true
+
 [[component]]
 name = "SigmaOS-gvfs-smb"
 description = "Gvfs-smb — Applications component for SigmaOS, inspired by gvfs SMB backend. (consolidated into SigmaOS-gvfs)"
@@ -40294,6 +40626,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-gvfs"
 archived = true
+
 [[component]]
 name = "SigmaOS-idprime"
 description = "Integration for idPrime driver: package management, config deployment, and CLI helpers."
@@ -40359,6 +40692,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-launch"
 archived = true
+
 [[component]]
 name = "SigmaOS-kwallet-cli"
 description = "Integration for KWallet CLI: package management, config deployment, and CLI helpers."
@@ -40896,6 +41230,7 @@ note = "Consolidated into published component; do not implement separately."
 status = "archived"
 consolidated_into = "SigmaOS-clipboard"
 archived = true
+
 [[component]]
 name = "SigmaOS-cliphist-picker"
 description = "Integration for Cliphist picker: package management, config deployment, and CLI helpers."
@@ -41416,6 +41751,7 @@ depends_on = []
 status = "archived"
 consolidated_into = "SigmaOS-theme-gtk"
 archived = true
+
 [[component]]
 name = "SigmaOS-hack"
 description = "Integration for Hack font: package management, config deployment, and CLI helpers."
@@ -42046,6 +42382,7 @@ depends_on = []
 status = "archived"
 consolidated_into = "SigmaOS-volume-manager"
 archived = true
+
 [[component]]
 name = "SigmaOS-winter"
 description = "Integration for Winter theme: package management, config deployment, and CLI helpers."
@@ -42124,6 +42461,7 @@ depends_on = []
 status = "archived"
 consolidated_into = "SigmaOS-hyprland-config"
 archived = true
+
 [[component]]
 name = "SigmaOS-swayidle"
 description = "Integration for swayidle: package management, config deployment, and CLI helpers."
@@ -42164,6 +42502,7 @@ depends_on = []
 status = "archived"
 consolidated_into = "SigmaOS-update-system"
 archived = true
+
 [[component]]
 name = "SigmaOS-trizen"
 description = "Integration for trizen AUR helper: package management, config deployment, and CLI helpers."
@@ -42475,6 +42814,7 @@ depends_on = []
 status = "archived"
 consolidated_into = "SigmaOS-emacs-config-directory"
 archived = true
+
 [[component]]
 name = "SigmaOS-enum4linux"
 description = "Integration for enum4linux-ng: package management, config deployment, and CLI helpers."
@@ -44136,6 +44476,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-openvpn"
 description = "OpenVPN CLI — thin front-end over the `SigmaOS-openvpn` library"
@@ -44149,6 +44490,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-networkmanager-openvpn"
 archived = true
+
 [[component]]
 name = "SigmaOS-pinecone"
 description = "Integration for Pinecone: package management, config deployment, and CLI helpers."
@@ -46188,6 +46530,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-bokeh"
 provides = ["sigmaos-bokeh"]
@@ -46239,6 +46582,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-duckdb"
 provides = ["sigmaos-duckdb"]
@@ -46264,6 +46608,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-flink"
 description = "Apache Flink — stateful stream & batch processing engine"
@@ -46291,6 +46636,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-grafana"
 provides = ["sigmaos-grafana"]
@@ -46316,6 +46662,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-julia"
 provides = ["sigmaos-julia"]
@@ -46518,6 +46865,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-seaborn"
 provides = ["sigmaos-seaborn"]
@@ -46543,6 +46891,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-spark"
 description = "Integration for Apache Spark: package management, config deployment, and CLI helpers."
@@ -47564,6 +47913,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-cryptomator"
 provides = ["sigmaos-cryptomator"]
@@ -47905,6 +48255,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-free-file-sync"
 note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
@@ -47918,6 +48269,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-freedos"
 note = "Consolidated into SigmaOS-userland (template stub; repo archived, reversible)."
@@ -47931,6 +48283,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-fstrim"
 provides = ["discard", "sigmaos-fstrim", "trim"]
@@ -48205,6 +48558,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-init-openrc"
 description = "OpenRC init system component for SigmaOS. Provides /etc/init.d/ service scripts for SigmaOS services and sets the default runlevel to boot. The installer can select this init system via the TUI."
@@ -48302,6 +48656,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-keepass"
 provides = ["sigmaos-keepass"]
@@ -48498,6 +48853,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-lsinitcpio"
 description = "Initramfs (cpio newc) inspector: list contents, modes, sizes; extract files; verify integrity — companion to sigmaos-mkinitcpio"
@@ -48693,6 +49049,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-ms-powerbi"
 note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
@@ -48706,6 +49063,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-music-production-complete"
 description = "Music production suite manager."
@@ -48817,6 +49175,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-nodegui"
 note = "Consolidated into SigmaOS-desktop-app-platform (scaffold stub; repo archived, reversible)."
@@ -48868,6 +49227,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-dev-tools"
 archived = true
+
 [[component]]
 name = "SigmaOS-nwjs"
 note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
@@ -48881,6 +49241,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-office-suites-complete"
 description = "Office suites manager."
@@ -49401,6 +49762,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-reactos"
 note = "Consolidated into SigmaOS-userland (template stub; repo archived, reversible)."
@@ -49414,6 +49776,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-rebuild"
 provides = ["sigmaos-rebuild"]
@@ -49763,6 +50126,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-snapshot-manager"
 description = "BTRFS snapshot lifecycle management with Command, Factory, Singleton patterns"
@@ -49962,6 +50326,7 @@ depends_on = []
 provides = ["sigmaos-sysupdate"]
 consolidated_into = "SigmaOS-update"
 archived = true
+
 [[component]]
 name = "SigmaOS-task-automation"
 description = "Task automation — systemd .path units: run commands on file/dir change."
@@ -50277,6 +50642,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-desktop-app-platform"
 archived = true
+
 [[component]]
 name = "SigmaOS-wine"
 provides = ["sigmaos-wine"]
@@ -50398,6 +50764,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-antivirus"
 archived = true
+
 [[component]]
 name = "SigmaOS-base"
 provides = ["sigmaos-base"]
@@ -50506,6 +50873,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-craft-core"
 archived = true
+
 [[component]]
 name = "SigmaOS-fantasi"
 provides = ["sigmaos-fantasi"]
@@ -50604,6 +50972,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-install"
 archived = true
+
 [[component]]
 name = "SigmaOS-kernel-cluster"
 description = "Distributed node registry and cluster management for SigmaOS."
@@ -50793,6 +51162,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-mac"
 archived = true
+
 [[component]]
 name = "SigmaOS-mac-vm"
 provides = ["sigmaos-mac-vm"]
@@ -50914,6 +51284,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-plugin-marketplace"
 archived = true
+
 [[component]]
 name = "SigmaOS-plugin-marketplace-site"
 provides = ["sigmaos-plugin-marketplace-site"]
@@ -51048,6 +51419,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-vpn-manager"
 archived = true
+
 [[component]]
 name = "SigmaOS-talend"
 provides = ["sigmaos-talend"]
@@ -51157,6 +51529,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-themes"
 archived = true
+
 [[component]]
 name = "SigmaOS-themes-loops"
 provides = ["sigmaos-themes-loops"]
@@ -51229,6 +51602,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-vpn-manager"
 archived = true
+
 [[component]]
 name = "SigmaOS-write"
 description = "write(1)-compatible terminal message sender"
@@ -51643,6 +52017,7 @@ depends_on = []
 provides = []
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
 [[component]]
 name = "SigmaOS-bsd-desktop"
 description = "BSD system persona for SigmaOS"
@@ -51655,6 +52030,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-bsd-fury"
 description = "BSD Fury - Realtime scheduling and high-performance BSD variant"
@@ -51667,6 +52043,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-bsd-hardened"
 description = "BSD Hardened - Security-hardened BSD with ASLR and canary verification"
@@ -51679,6 +52056,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-bsd-karma"
 description = "BSD Karma - Community-driven BSD with package reputation scoring"
@@ -51691,6 +52069,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-bsd-liberty"
 description = "BSD Liberty - Freedom-focused BSD with libre software policy enforcement"
@@ -51703,6 +52082,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-bsd-midnight"
 description = "BSD Midnight - Desktop-oriented BSD with dark theme management"
@@ -51715,6 +52095,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-bsd-nomad"
 description = "BSD Nomad - Portable BSD for live USB environments"
@@ -51727,6 +52108,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-bsd-star"
 description = "BSD Star - Astronomy and science BSD with precision timer support"
@@ -51739,6 +52121,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-dos-basic"
 description = "DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem"
@@ -51751,6 +52134,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-dos-free"
 description = "FreeDOS compatibility and real-mode execution bridge for SigmaOS"
@@ -51763,6 +52147,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-dos-ms"
 description = "MS-DOS execution and interrupt vector bridge for SigmaOS"
@@ -51775,6 +52160,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-dos-reactos"
 description = "DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility"
@@ -51787,6 +52173,7 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-userland"
 archived = true
+
 [[component]]
 name = "SigmaOS-arch-install-scripts"
 inspirations = "Debian arch-install-scripts"
