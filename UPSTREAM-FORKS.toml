@@ -10250,27 +10250,27 @@ status = "pending"
 [[fork]]
 upstream = "canonical/ubuntu-autoinstall-ipxe"
 fork = "AaryanSinghChauhan09/ubuntu-autoinstall-ipxe"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/opensearch-rock"
 fork = "AaryanSinghChauhan09/opensearch-rock"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/timescaledb-charm"
 fork = "AaryanSinghChauhan09/timescaledb-charm"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/mattermost-k8s-operator"
 fork = "AaryanSinghChauhan09/mattermost-k8s-operator"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/kubeflow-multi-node-dgx"
 fork = "AaryanSinghChauhan09/kubeflow-multi-node-dgx"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/iotdevice-device-controller"
@@ -31830,27 +31830,27 @@ status = "pending"
 [[fork]]
 upstream = "deepin-community/tcp-wrappers"
 fork = "AaryanSinghChauhan09/tcp-wrappers"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/tdb"
 fork = "AaryanSinghChauhan09/tdb"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/teckit"
 fork = "AaryanSinghChauhan09/teckit"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/testpath"
 fork = "AaryanSinghChauhan09/testpath"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/tevent"
 fork = "AaryanSinghChauhan09/tevent"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/texi2html"
