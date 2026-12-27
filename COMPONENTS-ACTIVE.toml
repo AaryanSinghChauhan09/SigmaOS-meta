@@ -4214,3 +4214,114 @@ inspirations = ["native"]
 visibility = "public"
 depends_on = []
 provides = ["kernel"]
+
+[[component]]
+name = "SigmaOS-calamares"
+description = "SigmaOS graphical system installer framework (partitioning, LUKS, timezone/locale/user setup, unpackfs, bootloader)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-calamares.git"
+engine = "calamares"
+category = "Installer"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = ["SigmaOS-debian-installer", "SigmaOS-live-build"]
+provides = ["calamares", "graphical-installer", "unpackfs", "partition-manager"]
+[[component]]
+name = "SigmaOS-debian-installer"
+description = "SigmaOS preseed & unattended installation planner (d-i preseed validation, partitioning, LUKS/GRUB plan)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-installer.git"
+engine = "debian-installer"
+category = "Installer"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = ["SigmaOS-preseed", "SigmaOS-live-build"]
+provides = ["debian-installer", "d-i", "preseed", "unattended-install"]
+[[component]]
+name = "SigmaOS-devscripts"
+description = "SigmaOS package maintainer & QA automation toolkit (debuild, dch, uscan, debclean, wrap-and-sort, licensecheck)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-devscripts.git"
+engine = "devscripts"
+category = "Package Management"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = ["SigmaOS-dpkg-dev", "SigmaOS-packages"]
+provides = ["devscripts", "debuild", "dch", "uscan", "debclean", "wrap-and-sort"]
+[[component]]
+name = "SigmaOS-dpkg-dev"
+description = "SigmaOS Debian-compatible source/binary package build & control-metadata toolchain (dpkg-buildpackage, dpkg-source, dpkg-gencontrol, dpkg-genchanges)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-dev.git"
+engine = "dpkg-dev"
+category = "Package Management"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = ["SigmaOS-packages", "SigmaOS-apt-cache"]
+provides = ["dpkg-dev", "dpkg-buildpackage", "dpkg-source", "dpkg-gencontrol", "dpkg-genchanges"]
+[[component]]
+name = "SigmaOS-hidpi-daemon"
+description = "SigmaOS Wayland/X11 per-display fractional scaling & mixed-DPI policy daemon"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hidpi-daemon.git"
+engine = "hidpi-daemon"
+category = "Desktop & Display"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = ["SigmaOS-display-manager"]
+provides = ["hidpi-daemon", "fractional-scaling", "per-monitor-dpi"]
+[[component]]
+name = "SigmaOS-live-build"
+description = "SigmaOS Debian-compatible live ISO & squashfs build orchestrator (lb config, lb build, deb822 package lists)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-live-build.git"
+engine = "live-build"
+category = "Build & ISO"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = ["SigmaOS-debootstrap", "SigmaOS-dpkg-dev"]
+provides = ["live-build", "lb-config", "lb-build", "squashfs-live-iso"]
+[[component]]
+name = "SigmaOS-mx-tools"
+description = "SigmaOS live-USB, snapshot, GRUB boot-repair & repo/service utility suite"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mx-tools.git"
+engine = "mx-tools"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = ["SigmaOS-live-build", "SigmaOS-debian-installer"]
+provides = ["mx-tools", "mx-boot-repair", "mx-snapshot", "mx-live-usb-maker"]
+[[component]]
+name = "SigmaOS-nvidia-settings"
+description = "SigmaOS GPU driver configuration, PRIME offload & power/thermal profile manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nvidia-settings.git"
+engine = "nvidia-settings"
+category = "Hardware & Drivers"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = ["SigmaOS-system76-power", "SigmaOS-dkms"]
+provides = ["nvidia-settings", "gpu-config", "prime-profile"]
+[[component]]
+name = "SigmaOS-popsicle"
+description = "SigmaOS multi-drive parallel USB image flasher with SHA-256 verification"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-popsicle.git"
+engine = "popsicle"
+category = "Hardware & Drivers"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = ["SigmaOS-live-build"]
+provides = ["popsicle", "usb-flasher", "multi-drive-flash"]
+[[component]]
+name = "SigmaOS-repoman"
+description = "SigmaOS unified deb822 APT/PPA and Flatpak repository source manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repoman.git"
+engine = "repoman"
+category = "Package Management"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = ["SigmaOS-apt-cache", "SigmaOS-mintinstall"]
+provides = ["repoman", "deb822-sources", "flatpak-remotes"]
