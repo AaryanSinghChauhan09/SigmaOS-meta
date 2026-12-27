@@ -914,16 +914,16 @@ provides = ["webcam-recorder", "video-preview-engine", "camera-capture"]
 
 [[component]]
 name = "SigmaOS-simple-scan"
-description = "Scanner (SANE) frontend"
-note = "Consolidated into SigmaOS-printing"
+description = "SANE scanner frontend"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-simple-scan"
 engine = "scanner"
 category = "Drivers & Hardware"
-language = "shell"
+language = "rust"
 inspirations = "Debian simple-scan"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
+provides = ["sane-frontend", "scanner-discovery", "scan-orchestration"]
+note = "Implemented locally (repo creation rate-limited, publish pending): dll.conf/dll.d backend enumeration, 3-source device inventory, status/doctor/check, options, scan orchestration; live-verified on host /etc/sane.d; 11 tests green."
 
 [[component]]
 name = "SigmaOS-video-cut"
