@@ -13896,16 +13896,16 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-ark"
-description = "Ark — File Manager component for SigmaOS, inspired by Debian ark. Declared scope; repository pending publication."
+description = "Archive manager — list/extract/create/test for tar, tar.gz and zip with traversal-safe extraction."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ark"
 engine = "file_manager"
 category = "File Manager"
 language = "rust"
-inspirations = "Debian ark"
+inspirations = "KDE Ark, Debian File Roller, GNOME Engrampa"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Local implementation complete; GitHub repository pending publication (gh rate-limited)."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-arp"
