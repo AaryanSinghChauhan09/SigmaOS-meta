@@ -16299,7 +16299,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-dstat"
-description = "Dstat — System Utilities component for SigmaOS, inspired by dstat. Declared scope; repository pending publication."
+description = "Live system monitor — cpu/mem/swap/net/disk/load sampling with delta rates, CSV output"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dstat"
 engine = "system_monitor"
 category = "System Utilities"
@@ -16307,8 +16307,8 @@ language = "rust"
 inspirations = "dstat"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Implemented locally; GitHub publication pending (gh rate-limited)."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-dtach"
