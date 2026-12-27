@@ -1370,7 +1370,8 @@ language = "shell"
 inspirations = "Debian Neovim"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
+consolidated_into = "SigmaOS-lazyvim"
+archived = true
 
 [[component]]
 name = "SigmaOS-vim"
@@ -1383,7 +1384,8 @@ language = "shell"
 inspirations = "Debian vim"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
+consolidated_into = "SigmaOS-lazyvim"
+archived = true
 
 [[component]]
 name = "SigmaOS-zsh"
@@ -1865,9 +1867,9 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-captain"
-description = "Captain component for SigmaOS"
+description = "APT sources.list management CLI (Pop!_OS captain-style)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-captain"
-engine = "sources_manager"
+engine = "apt_sources"
 category = "Package Management"
 language = "unknown"
 inspirations = "None"
@@ -2016,7 +2018,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-cjs"
-description = "CJS component for SigmaOS"
+description = "CommonJS/JavaScript runtime component for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cjs"
 engine = "js_interpreter"
 category = "Developer Tools"
@@ -2099,7 +2101,7 @@ archived = true
 
 [[component]]
 name = "SigmaOS-drawing"
-description = "Drawing component for SigmaOS"
+description = "Drawing canvas component (Pinta-style) for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-drawing"
 engine = "draw"
 category = "Creative"
@@ -2123,10 +2125,10 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-etcher"
-description = "Etcher component for SigmaOS"
+description = "balenaEtcher-style bootable image/ISO writer for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-etcher"
-engine = "common_lib"
-category = "Developer Tools"
+engine = "image_writer"
+category = "Utilities"
 language = "unknown"
 inspirations = "Debian balenaEtcher"
 visibility = "public"
@@ -2501,9 +2503,9 @@ depends_on = ["SigmaOS-system"]
 
 [[component]]
 name = "SigmaOS-opal"
-description = "Opal component for SigmaOS"
+description = "Opal-style Ruby-to-JavaScript transpiler for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-opal"
-engine = "common_lib"
+engine = "transpiler"
 category = "Developer Tools"
 language = "unknown"
 inspirations = "None"
@@ -2528,10 +2530,10 @@ archived = true
 
 [[component]]
 name = "SigmaOS-pix"
-description = "Pix component for SigmaOS"
+description = "Linux Mint Pix-style image viewer for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pix"
-engine = "common_lib"
-category = "Developer Tools"
+engine = "image_viewer"
+category = "Graphics"
 language = "unknown"
 inspirations = "None"
 visibility = "public"
@@ -2541,7 +2543,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-pyRenamer"
-description = "PyRenamer component for SigmaOS"
+description = "pyRenamer-style bulk file rename tool for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pyRenamer"
 engine = "bulk_renamer"
 category = "Utilities"
@@ -2554,10 +2556,10 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-repolib"
-description = "Repolib component for SigmaOS"
+description = "Pop!_OS repolib-style APT sources.list handling library"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repolib"
-engine = "common_lib"
-category = "Developer Tools"
+engine = "apt_sources"
+category = "Package Management"
 language = "unknown"
 inspirations = "libalpm"
 visibility = "public"
@@ -2606,10 +2608,10 @@ archived = true
 
 [[component]]
 name = "SigmaOS-accerciser"
-description = "Accerciser accessibility component for SigmaOS"
+description = "GNOME Accerciser-style accessibility tree inspector"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-accerciser"
-engine = "common_lib"
-category = "Developer Tools"
+engine = "accessibility"
+category = "Accessibility"
 language = "unknown"
 inspirations = "Debian accerciser"
 visibility = "public"
