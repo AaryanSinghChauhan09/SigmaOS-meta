@@ -27861,7 +27861,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-jq"
-description = "jq integration for SigmaOS (Debian jq inspired)"
+description = "jq-compatible JSON processor subset — zero-dep parser, path queries, pipes"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-jq"
 engine = "component"
 category = "Components"
@@ -27869,8 +27869,9 @@ language = "rust"
 inspirations = "Debian jq"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+provides = ["sigmaos-jq", "json_query_subset"]
+status = "implemented"
+note = "Local implementation complete; GitHub repository pending publication (gh rate-limited)."
 
 [[component]]
 name = "SigmaOS-kbd"
