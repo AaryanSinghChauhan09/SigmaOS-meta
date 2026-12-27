@@ -724,7 +724,7 @@ inspirations = "Debian LibreOffice Calc"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["spreadsheet-engine", "csv-parser", "formula-evaluator"]
-note = "Implemented locally (repo creation rate-limited, publish pending): 17 tests green, clippy/fmt clean, CLI e2e verified."
+note = "Published to GitHub. 17 tests green, clippy/fmt clean, CLI e2e verified."
 
 [[component]]
 name = "SigmaOS-slide-presenter"
@@ -923,7 +923,7 @@ inspirations = "Debian simple-scan"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sane-frontend", "scanner-discovery", "scan-orchestration"]
-note = "Implemented locally (repo creation rate-limited, publish pending): dll.conf/dll.d backend enumeration, 3-source device inventory, status/doctor/check, options, scan orchestration; live-verified on host /etc/sane.d; 11 tests green."
+note = "Published to GitHub. dll.conf/dll.d backend enumeration, 3-source device inventory, status/doctor/check, options, scan orchestration; live-verified on host /etc/sane.d; 11 tests green."
 
 [[component]]
 name = "SigmaOS-video-cut"
@@ -993,7 +993,7 @@ inspirations = "Debian curl"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["file-upload", "share-links", "provider-abstraction"]
-note = "Implemented locally (repo creation rate-limited, publish pending): 4 providers, per-provider transport/response parsing, pre-flight validation, curl delegate; 12 tests green."
+note = "Published to GitHub. 4 providers, per-provider transport/response parsing, pre-flight validation, curl delegate; 12 tests green."
 
 [[component]]
 name = "SigmaOS-stick"
@@ -1420,7 +1420,7 @@ inspirations = "Debian foot / xdg-terminal-exec"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["terminal-launcher", "terminal-detection", "exec-style-mapping"]
-note = "Implemented locally (repo creation rate-limited, publish pending): 3-source detection, 15-entry preference order, per-emulator exec styles, detached launch; 9 tests green."
+note = "Published to GitHub. 3-source detection, 15-entry preference order, per-emulator exec styles, detached launch; 9 tests green."
 
 [[component]]
 name = "SigmaOS-terminal-text-effects"
@@ -2552,7 +2552,7 @@ inspirations = "Debian pyrenamer"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["bulk-renamer", "rename-journal"]
-note = "Implemented locally (repo creation rate-limited, publish pending): 11 tests green, clippy/fmt clean, CLI e2e verified."
+note = "Published to GitHub. 11 tests green, clippy/fmt clean, CLI e2e verified."
 
 [[component]]
 name = "SigmaOS-repolib"
@@ -13904,7 +13904,6 @@ language = "rust"
 inspirations = "KDE Ark, Debian File Roller, GNOME Engrampa"
 visibility = "public"
 depends_on = []
-note = "Local implementation complete; GitHub repository pending publication (gh rate-limited)."
 status = "implemented"
 
 [[component]]
