@@ -728,16 +728,16 @@ note = "Implemented locally (repo creation rate-limited, publish pending): 17 te
 
 [[component]]
 name = "SigmaOS-slide-presenter"
-description = "Markdown slide presenter"
-note = "Consolidated into SigmaOS-userland"
+description = "Markdown slide presenter (deck parser, ANSI renderer, interactive presenter, standalone HTML export)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-slide-presenter"
 engine = "slide"
 category = "Creative"
-language = "shell"
+language = "rust"
 inspirations = "Debian LibreOffice Impress"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
+provides = ["slide-presenter", "markdown-deck-parser", "html-export"]
+note = "Implemented locally (repo creation rate-limited, publish pending): 11 tests green, clippy/fmt clean, CLI e2e verified."
 
 [[component]]
 name = "SigmaOS-sticky-notes"
