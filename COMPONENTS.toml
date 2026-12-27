@@ -18637,7 +18637,7 @@ provides = ["sigmaos-llvm"]
 
 [[component]]
 name = "SigmaOS-lxc"
-description = "Lxc — Virtualization component for SigmaOS, inspired by Debian lxc. Declared scope; repository pending publication."
+description = "Unprivileged system container manager and rootfs lifecycle controller for SigmaOS, inspired by Debian lxc."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lxc"
 engine = "virtualization"
 category = "Virtualization"
