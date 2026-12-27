@@ -22580,15 +22580,15 @@ inspirations = "systemd"
 provides = ["app-manager:timer"]
 [[component]]
 name = "SigmaOS-stopwatch"
-description = "Stopwatch stopwatch compatibility layer for SigmaOS"
+description = "Stopwatch — start/stop/lap/reset with persisted state and JSON output"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stopwatch"
 engine = "app_integration"
-language = "unknown"
+language = "rust"
 visibility = "public"
 category = "Utilities"
 inspirations = "GNOME Clocks"
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+status = "implemented"
+note = "Local implementation complete; GitHub repository pending publication (gh rate-limited)."
 
 [[component]]
 name = "SigmaOS-pomodoro"
