@@ -715,16 +715,16 @@ archived = true
 
 [[component]]
 name = "SigmaOS-spreadsheet"
-description = "Spreadsheet — Creative component for SigmaOS, inspired by Debian LibreOffice Calc."
+description = "CSV spreadsheet engine with formulas (RFC4180 parser, A1 refs, ranges, aggregate/scalar functions, cycle detection)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-spreadsheet"
 engine = "spreadsheet"
 category = "Creative"
-language = "shell"
+language = "rust"
 inspirations = "Debian LibreOffice Calc"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+provides = ["spreadsheet-engine", "csv-parser", "formula-evaluator"]
+note = "Implemented locally (repo creation rate-limited, publish pending): 17 tests green, clippy/fmt clean, CLI e2e verified."
 
 [[component]]
 name = "SigmaOS-slide-presenter"
