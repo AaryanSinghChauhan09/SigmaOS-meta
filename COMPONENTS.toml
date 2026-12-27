@@ -14148,7 +14148,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-b2sum"
-description = "B2sum — System Utilities component for SigmaOS, inspired by Debian coreutils. Declared scope; repository pending publication."
+description = "BLAKE2b-512 checksum tool — pure-Rust b2sum(1) parity with --check verification"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-b2sum"
 engine = "system_tool"
 category = "System Utilities"
@@ -14156,8 +14156,8 @@ language = "rust"
 inspirations = "Debian coreutils"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Implemented locally; GitHub publication pending (gh rate-limited)."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-backintime"
