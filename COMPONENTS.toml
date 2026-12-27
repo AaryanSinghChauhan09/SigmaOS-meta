@@ -1249,7 +1249,8 @@ inspirations = "Debian GTK"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-themes"
+archived = true
 
 [[component]]
 name = "SigmaOS-wallpaper-engine"
@@ -1344,7 +1345,8 @@ language = "shell"
 inspirations = "Debian GitHub Actions"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
+consolidated_into = "SigmaOS-github-actions"
+archived = true
 
 [[component]]
 name = "SigmaOS-dev-tools"
@@ -1522,7 +1524,8 @@ language = "shell"
 inspirations = "Debian mesa"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
+consolidated_into = "SigmaOS-mesa"
+archived = true
 
 [[component]]
 name = "SigmaOS-xorg-server"
@@ -1884,7 +1887,8 @@ inspirations = "Debian celluloid"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-media-player"
+archived = true
 
 [[component]]
 name = "SigmaOS-cinnamon-bluetooth"
@@ -2141,7 +2145,8 @@ inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-forum-themes"
+archived = true
 
 [[component]]
 name = "SigmaOS-gdebi"
@@ -2314,7 +2319,8 @@ inspirations = "Debian mint-common"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-mint"
+archived = true
 
 [[component]]
 name = "SigmaOS-mintdesktop"
@@ -2327,7 +2333,8 @@ inspirations = "Debian mintdesktop"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-mint"
+archived = true
 
 [[component]]
 name = "SigmaOS-doc"
@@ -2477,7 +2484,8 @@ inspirations = "Debian OpenSSH"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-port-forward"
+archived = true
 
 [[component]]
 name = "SigmaOS-video"
@@ -2515,7 +2523,8 @@ inspirations = "Debian packagekit"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-package-manager"
+archived = true
 
 [[component]]
 name = "SigmaOS-pix"
@@ -2567,7 +2576,8 @@ inspirations = "Debian ripgrep"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-search"
+archived = true
 
 [[component]]
 name = "SigmaOS-signed"
@@ -2631,7 +2641,8 @@ language = "unknown"
 inspirations = "Debian nvidia-prime-applet"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
+consolidated_into = "SigmaOS-NVIDIA"
+archived = true
 
 [[component]]
 name = "SigmaOS-blueferry"
@@ -2644,7 +2655,8 @@ inspirations = "Debian blueman"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-bluetooth-tool"
+archived = true
 
 [[component]]
 name = "SigmaOS-bluez"
@@ -2657,7 +2669,8 @@ inspirations = "Debian bluez"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-bluetooth"
+archived = true
 
 [[component]]
 name = "SigmaOS-vide-cut"
@@ -3090,7 +3103,8 @@ inspirations = "Debian xcursor-themes"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-theme-cursor"
+archived = true
 
 [[component]]
 name = "SigmaOS-wallpaper-package"
@@ -3116,7 +3130,8 @@ inspirations = "Debian xscreensaver"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-screen-saver"
+archived = true
 
 [[component]]
 name = "SigmaOS-panel-manager"
@@ -3681,7 +3696,8 @@ inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-systemd-integration"
+archived = true
 
 [[component]]
 name = "SigmaOS-network-integration"
@@ -4222,7 +4238,8 @@ inspirations = "Debian xcursor-themes"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-theme-cursor"
+archived = true
 
 [[component]]
 name = "SigmaOS-wallpaper-themes"
@@ -6854,7 +6871,8 @@ inspirations = "Debian systemd"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-user-services"
+archived = true
 
 [[component]]
 name = "SigmaOS-core-service"
@@ -6867,7 +6885,8 @@ inspirations = "Debian systemd"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-core-services"
+archived = true
 
 [[component]]
 name = "SigmaOS-daemon-service"
@@ -6893,7 +6912,8 @@ inspirations = "Debian systemd"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-core-daemon"
+archived = true
 
 [[component]]
 name = "SigmaOS-init-service"
@@ -7022,7 +7042,8 @@ inspirations = "Debian systemd"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-system-daemon"
+archived = true
 
 [[component]]
 name = "SigmaOS-user-daemons"
@@ -7047,7 +7068,8 @@ inspirations = "Debian systemd"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-core-daemon"
+archived = true
 
 [[component]]
 name = "SigmaOS-system-feature"
@@ -7612,7 +7634,8 @@ language = "shell"
 inspirations = "Debian xscreensaver"
 visibility = "public"
 depends_on = ["SigmaOS-desktop", "SigmaOS-system"]
-status = "planned"
+consolidated_into = "SigmaOS-screen-saver"
+archived = true
 
 [[component]]
 name = "SigmaOS-pacman-contrib"
@@ -7637,7 +7660,8 @@ language = "shell"
 inspirations = "Arch Linux GRUB theme"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
+consolidated_into = "SigmaOS-grub-themes"
+archived = true
 
 [[component]]
 name = "SigmaOS-theme-settings"
@@ -7686,7 +7710,8 @@ inspirations = "Debian systemd"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-systemd-service"
+archived = true
 
 [[component]]
 name = "SigmaOS-drivers-detector"
@@ -8985,7 +9010,8 @@ language = "c"
 inspirations = "Debian antimicro"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
+consolidated_into = "SigmaOS-volume-control"
+archived = true
 
 [[component]]
 name = "SigmaOS-power-profiles"
@@ -9089,7 +9115,8 @@ language = "rust"
 inspirations = "Debian systemd-logind"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
+consolidated_into = "SigmaOS-diagnostics"
+archived = true
 
 [[component]]
 name = "SigmaOS-debugger"
@@ -9245,7 +9272,8 @@ inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-desktop-config"
+archived = true
 
 [[component]]
 name = "SigmaOS-system-configurator"
@@ -9816,7 +9844,8 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-active-directory"
+archived = true
 
 [[component]]
 name = "SigmaOS-activemq"
@@ -10170,7 +10199,8 @@ visibility = "public"
 canonical_branch = "main"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-browser-handoff"
+archived = true
 
 [[component]]
 name = "SigmaOS-bulk-renamer"
@@ -18103,7 +18133,8 @@ language = "rust"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-office-tests"
+archived = true
 
 [[component]]
 name = "SigmaOS-gimp"
@@ -23843,7 +23874,8 @@ inspirations = "Debian bash"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-shell-scripts"
+archived = true
 
 [[component]]
 name = "SigmaOS-sosreport"
@@ -30046,7 +30078,8 @@ inspirations = "systemd-boot"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-uefi-boot"
+archived = true
 
 [[component]]
 name = "SigmaOS-grub-config-manager"
@@ -34159,7 +34192,8 @@ inspirations = "Debian nginx"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-reverse-proxy"
+archived = true
 
 [[component]]
 name = "SigmaOS-haproxy"
@@ -35997,7 +36031,8 @@ language = "shell"
 inspirations = "Tokyo Night GTK theme"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-tokyo-night"
+archived = true
 
 [[component]]
 name = "SigmaOS-whitesur-gtk-theme"
@@ -37163,7 +37198,8 @@ language = "shell"
 inspirations = "Zotero reference manager"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-zotero"
+archived = true
 
 [[component]]
 name = "SigmaOS-nano-ide"
@@ -40217,7 +40253,8 @@ language = "shell"
 inspirations = "wlogout logout menu"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-logout"
+archived = true
 
 [[component]]
 name = "SigmaOS-wpa-gui"
@@ -40243,7 +40280,8 @@ language = "shell"
 inspirations = "wpa_gui GTK"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-wpa-gui"
+archived = true
 
 [[component]]
 name = "SigmaOS-wpaperd"
@@ -43161,7 +43199,8 @@ language = "shell"
 inspirations = "SigmaOS-gnome-boxes-vm"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-gnome-boxes"
+archived = true
 
 [[component]]
 name = "SigmaOS-gnome-connections-remote"
@@ -43174,7 +43213,8 @@ language = "shell"
 inspirations = "SigmaOS-gnome-connections-remote"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-gnome-connections"
+archived = true
 
 [[component]]
 name = "SigmaOS-gnome-network-displays"
@@ -45359,7 +45399,8 @@ language = "shell"
 inspirations = "XFCE4 desktop"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-xfce"
+archived = true
 
 [[component]]
 name = "SigmaOS-xfce4-appfinder"
@@ -45385,7 +45426,8 @@ language = "shell"
 inspirations = "XFCE Panel"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-xfce-panel"
+archived = true
 
 [[component]]
 name = "SigmaOS-xfce4-pulseaudio-plugin"
@@ -45630,7 +45672,8 @@ language = "shell"
 inspirations = "xscreensaver"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-screen-saver"
+archived = true
 
 [[component]]
 name = "SigmaOS-xset"
