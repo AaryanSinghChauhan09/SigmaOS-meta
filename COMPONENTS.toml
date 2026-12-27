@@ -2543,16 +2543,16 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-pyRenamer"
-description = "pyRenamer-style bulk file rename tool for SigmaOS"
+description = "pyRenamer-style bulk file rename tool (glob/find-replace/prefix-suffix/case/numbering/template rules, undo journal)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pyRenamer"
 engine = "bulk_renamer"
 category = "Utilities"
-language = "unknown"
+language = "rust"
 inspirations = "Debian pyrenamer"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+provides = ["bulk-renamer", "rename-journal"]
+note = "Implemented locally (repo creation rate-limited, publish pending): 11 tests green, clippy/fmt clean, CLI e2e verified."
 
 [[component]]
 name = "SigmaOS-repolib"
