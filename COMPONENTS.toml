@@ -1731,7 +1731,8 @@ inspirations = "Debian yelp"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-user-guide"
+archived = true
 
 [[component]]
 name = "SigmaOS-guide-translations"
@@ -1896,7 +1897,8 @@ language = "unknown"
 inspirations = "Debian Cinnamon"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-status = "planned"
+consolidated_into = "SigmaOS-cinnamon-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-cinnamon-control-center"
@@ -1949,7 +1951,8 @@ inspirations = "Debian cinnamon-session"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-cinnamon-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-cinnamon-spices-actions"
@@ -1962,7 +1965,8 @@ inspirations = "Debian Cinnamon"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-cinnamon-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-cinnamon-spices-applets"
@@ -1975,7 +1979,8 @@ inspirations = "Debian Cinnamon"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-cinnamon-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-cinnamon-spices-desklets"
@@ -1988,7 +1993,8 @@ inspirations = "Debian Cinnamon"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-cinnamon-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-cinnamon-spices-extensions"
@@ -2001,7 +2007,8 @@ inspirations = "Debian Cinnamon"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-cinnamon-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-cjs"
@@ -2027,7 +2034,8 @@ inspirations = "Debian yelp"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-guide-developer"
+archived = true
 
 [[component]]
 name = "SigmaOS-doc-installation-guide"
@@ -2040,7 +2048,8 @@ inspirations = "Debian yelp"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-user-guide"
+archived = true
 
 [[component]]
 name = "SigmaOS-doc-translation-guide"
@@ -2053,7 +2062,8 @@ inspirations = "Debian yelp"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-i18n"
+archived = true
 
 [[component]]
 name = "SigmaOS-doc-troubleshooting-guide"
@@ -2066,7 +2076,8 @@ inspirations = "Debian yelp"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-guide-troubleshooting"
+archived = true
 
 [[component]]
 name = "SigmaOS-doc-user-guide"
@@ -2079,7 +2090,8 @@ inspirations = "Debian yelp"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-user-guide"
+archived = true
 
 [[component]]
 name = "SigmaOS-drawing"
@@ -2275,7 +2287,8 @@ inspirations = "Debian MATE"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-mate-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-mintbackup"
@@ -2405,7 +2418,8 @@ inspirations = "Debian nemo"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-file-manager"
+archived = true
 
 [[component]]
 name = "SigmaOS-dots"
@@ -2577,7 +2591,8 @@ inspirations = "Debian MATE"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-mate-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-accerciser"
@@ -13499,7 +13514,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-bashrc"
@@ -13512,7 +13528,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-bitdefender"
@@ -13525,7 +13542,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-bitwarden"
@@ -13538,7 +13556,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-bootstrap"
@@ -13551,7 +13570,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-branding"
@@ -13564,7 +13584,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-build"
@@ -13577,7 +13598,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-bzr"
@@ -13590,7 +13612,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-cairo"
@@ -13603,7 +13626,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-cgit"
@@ -13616,7 +13640,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-checksec"
@@ -13629,7 +13654,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-ci"
@@ -13642,7 +13668,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-circleci"
@@ -13655,7 +13682,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-clamav"
@@ -13668,7 +13696,8 @@ inspirations = "Debian ClamAV"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-clang"
@@ -13681,7 +13710,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-codecs"
@@ -13694,7 +13724,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-compile"
@@ -13707,7 +13738,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-config"
@@ -13720,7 +13752,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-configs"
@@ -13733,7 +13766,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-cryptsetup"
@@ -13746,7 +13780,8 @@ inspirations = "Debian cryptsetup"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-repro"
@@ -13759,7 +13794,8 @@ inspirations = "archlinux/archlinux-repro"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archmanweb"
@@ -18440,7 +18476,8 @@ inspirations = "Jitsi Meet"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-jitsi-meet"
+archived = true
 
 [[component]]
 name = "SigmaOS-jitsi-meet"
@@ -25471,7 +25508,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-alsa"
@@ -25484,7 +25522,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-apparmor"
@@ -25497,7 +25536,8 @@ inspirations = "Debian apparmor"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-archiso"
@@ -25510,7 +25550,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-artwork"
@@ -25523,7 +25564,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-atril"
@@ -25536,7 +25578,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-audit"
@@ -25549,7 +25592,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-avast"
@@ -25562,7 +25606,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-build-scripts"
@@ -25575,7 +25620,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-cvs"
@@ -25588,7 +25634,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-darcs"
@@ -25601,7 +25648,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-denyhosts"
@@ -25614,7 +25662,8 @@ inspirations = "Debian denyhosts"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-docker"
@@ -25627,7 +25676,8 @@ inspirations = "Debian Docker"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-dotfiles"
@@ -25640,7 +25690,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-drone"
@@ -25653,7 +25704,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-ecryptfs"
@@ -25666,7 +25718,8 @@ inspirations = "Debian ecryptfs-utils"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-emacs"
@@ -25679,7 +25732,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-enpass"
@@ -25692,7 +25746,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-evince"
@@ -25705,7 +25760,8 @@ inspirations = "Debian Evince"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-evm"
@@ -25718,7 +25774,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-exiftool"
@@ -25731,7 +25788,8 @@ inspirations = "Debian libimage-exiftool-perl"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-fail2ban"
@@ -25744,7 +25802,8 @@ inspirations = "Debian Fail2ban"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-fossil"
@@ -25757,7 +25816,8 @@ inspirations = "Debian Fossil"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-freetype"
@@ -25770,7 +25830,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-freshclam"
@@ -25783,7 +25844,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-fscrypt"
@@ -25796,7 +25858,8 @@ inspirations = "Debian fscrypt"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-gcc"
@@ -25809,7 +25872,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-gd"
@@ -25822,7 +25886,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-ghostscript"
@@ -25835,7 +25900,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-git"
@@ -25848,7 +25914,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-gitea"
@@ -25861,7 +25928,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-github"
@@ -25874,7 +25942,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-github-actions"
@@ -25887,7 +25956,8 @@ inspirations = "Debian GitHub Actions"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-gitlab"
@@ -25900,7 +25970,8 @@ inspirations = "Debian GitLab"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-gitlab-runner"
@@ -25913,7 +25984,8 @@ inspirations = "Debian GitLab Runner"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-gitolite"
@@ -25926,7 +25998,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-gnupg"
@@ -25939,7 +26012,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-go"
@@ -25952,7 +26026,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-graphicsmagick"
@@ -25965,7 +26040,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-grsec"
@@ -25978,7 +26054,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-gst-rpi"
@@ -25991,7 +26068,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-gst-vaapi"
@@ -26004,7 +26082,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-gst-vdpau"
@@ -26017,7 +26096,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-gstreamer0.10"
@@ -26030,7 +26110,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-gstreamer1"
@@ -26043,7 +26124,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-hardening"
@@ -26056,7 +26138,8 @@ inspirations = "Debian debian-hardening"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-hardware"
@@ -26069,7 +26152,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-harfbuzz"
@@ -26082,7 +26166,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-haskell"
@@ -26095,7 +26180,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-hg"
@@ -26108,7 +26194,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-hsm-keyring"
@@ -26121,7 +26208,8 @@ inspirations = "Debian gnome-keyring"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-icons"
@@ -26134,7 +26222,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-ima"
@@ -26147,7 +26236,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-imagemagick"
@@ -26160,7 +26250,8 @@ inspirations = "Debian ImageMagick"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-initialize"
@@ -26173,7 +26264,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-initramfs"
@@ -26186,7 +26278,8 @@ inspirations = "Debian initramfs-tools"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-install"
@@ -26199,7 +26292,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-install-scripts"
@@ -26212,7 +26306,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-iptables"
@@ -26225,7 +26320,8 @@ inspirations = "Debian iptables"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-keyring"
@@ -26238,7 +26334,8 @@ inspirations = "archlinux/archlinux-keyring"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-kvm"
@@ -26251,7 +26348,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-landlock"
@@ -26264,7 +26362,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-lastpass"
@@ -26277,7 +26376,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-libav"
@@ -26290,7 +26390,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-link"
@@ -26303,7 +26404,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-llvm"
@@ -26316,7 +26418,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-lockdown"
@@ -26329,7 +26432,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-logos"
@@ -26342,7 +26446,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-luks"
@@ -26355,7 +26460,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-lxc"
@@ -26368,7 +26474,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-lxd"
@@ -26381,7 +26488,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-m-codecs"
@@ -26394,7 +26502,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-makepkg"
@@ -26407,7 +26516,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-mascot"
@@ -26420,7 +26530,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-mcafee"
@@ -26433,7 +26544,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-mcomix"
@@ -26446,7 +26558,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-mediainfo"
@@ -26459,7 +26572,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-mirrorlist"
@@ -26472,7 +26586,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-nftables"
@@ -26485,7 +26600,8 @@ inspirations = "Debian nftables"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-node"
@@ -26498,7 +26614,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-norton"
@@ -26511,7 +26628,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-nvimrc"
@@ -26524,7 +26642,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-okular"
@@ -26537,7 +26656,8 @@ inspirations = "Debian Okular"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-opencv"
@@ -26550,7 +26670,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-oss"
@@ -26563,7 +26684,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-pacman"
@@ -26576,7 +26698,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-pass"
@@ -26589,7 +26712,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-patch"
@@ -26602,7 +26726,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-pax"
@@ -26615,7 +26740,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-php"
@@ -26628,7 +26754,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-portsentry"
@@ -26641,7 +26768,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-profile"
@@ -26654,7 +26782,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-rkhunter"
@@ -26667,7 +26796,8 @@ inspirations = "Debian rkhunter"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-screen"
@@ -26680,7 +26810,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-selinux"
@@ -26693,7 +26824,8 @@ inspirations = "Debian selinux-basics"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-settings"
@@ -26706,7 +26838,8 @@ inspirations = "Debian gnome-control-center"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-snort"
@@ -26719,7 +26852,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-sophos"
@@ -26732,7 +26866,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-svn"
@@ -26745,7 +26880,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-themes-gnome"
@@ -26758,7 +26894,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-themes-kde"
@@ -26771,7 +26908,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-themes-lxde"
@@ -26784,7 +26922,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-themes-lxqt"
@@ -26797,7 +26936,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-themes-mate"
@@ -26810,7 +26950,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-themes-slim"
@@ -26823,7 +26964,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-themes-xfce"
@@ -26836,7 +26978,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-thumbnailer"
@@ -26849,7 +26992,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-tmux"
@@ -26862,7 +27006,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-tomoyo"
@@ -26875,7 +27020,8 @@ inspirations = "Debian tomoyo-tools"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-tpm"
@@ -26888,7 +27034,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-tpm2-abrmd"
@@ -26901,7 +27048,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-tpm2-pkcs11"
@@ -26914,7 +27062,8 @@ inspirations = "Debian OpenSC"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-tpm2-tools"
@@ -26927,7 +27076,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-tripwire"
@@ -26940,7 +27090,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-truecrypt"
@@ -26953,7 +27104,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-tweak-tool"
@@ -26966,7 +27118,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-vagrant"
@@ -26979,7 +27132,8 @@ inspirations = "Debian Vagrant"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-veracrypt"
@@ -26992,7 +27146,8 @@ inspirations = "Debian veracrypt"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-vimrc"
@@ -27005,7 +27160,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-vlc"
@@ -27018,7 +27174,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-wallpaper"
@@ -27031,7 +27188,8 @@ inspirations = "Debian nitrogen"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-workflows"
@@ -27044,7 +27202,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-yama"
@@ -27057,7 +27216,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-zathura"
@@ -27070,7 +27230,8 @@ inspirations = "Debian Zathura"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux-zshrc"
@@ -27083,7 +27244,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinux32-keyring"
@@ -27096,7 +27258,8 @@ inspirations = "Debian gnome-keyring"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-archlinuxarm-keyring"
@@ -27109,7 +27272,8 @@ inspirations = "Debian gnome-keyring"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-asp-rs"
@@ -31387,7 +31551,8 @@ inspirations = "Debian xdg-desktop-portal-gtk"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-desktop-portal"
+archived = true
 
 [[component]]
 name = "SigmaOS-xdg-desktop-portal-kde"
@@ -31400,7 +31565,8 @@ inspirations = "Debian xdg-desktop-portal-kde"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-desktop-portal"
+archived = true
 
 [[component]]
 name = "SigmaOS-wireplumber"
@@ -35451,7 +35617,8 @@ language = "shell"
 inspirations = "Cinnamon Settings"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-cinnamon-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-colloid-gtk-theme"
@@ -35672,7 +35839,8 @@ language = "shell"
 inspirations = "MATE Control Center"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-mate-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-materia-gtk-theme"
@@ -35685,7 +35853,8 @@ language = "shell"
 inspirations = "Materia GTK theme"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-theme-gtk"
+archived = true
 
 [[component]]
 name = "SigmaOS-nix-package-manager"
@@ -36074,7 +36243,8 @@ language = "shell"
 inspirations = "Jitsi via Element"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-jitsi-meet"
+archived = true
 
 [[component]]
 name = "SigmaOS-matrix-synapse"
@@ -37097,7 +37267,8 @@ language = "shell"
 inspirations = "PyCharm Ultimate"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-ide-manager"
+archived = true
 
 [[component]]
 name = "SigmaOS-qtcreator"
@@ -37535,7 +37706,8 @@ language = "shell"
 inspirations = "Cinnamon launcher"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-cinnamon-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-deepin-panel"
@@ -37715,7 +37887,8 @@ language = "shell"
 inspirations = "MATE menu"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-mate-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-mission-center"
@@ -40172,7 +40345,8 @@ inspirations = "Arch Linux"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+consolidated_into = "SigmaOS-linux-arch"
+archived = true
 
 [[component]]
 name = "SigmaOS-pcsx2"
@@ -40349,7 +40523,8 @@ language = "shell"
 inspirations = "Cinnamon polkit agent"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-cinnamon-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-coolkey"
@@ -40769,7 +40944,8 @@ language = "shell"
 inspirations = "MATE polkit agent"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-mate-desktop"
+archived = true
 
 [[component]]
 name = "SigmaOS-muscle"
@@ -42579,7 +42755,8 @@ language = "shell"
 inspirations = "XDG portal GNOME"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-desktop-portal"
+archived = true
 
 [[component]]
 name = "SigmaOS-xdg-desktop-portal-hyprland"
@@ -42592,7 +42769,8 @@ language = "shell"
 inspirations = "XDG portal Hyprland"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-desktop-portal"
+archived = true
 
 [[component]]
 name = "SigmaOS-xdg-desktop-portal-wlr"
@@ -42605,7 +42783,8 @@ language = "shell"
 inspirations = "XDG portal WLR"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-desktop-portal"
+archived = true
 
 [[component]]
 name = "SigmaOS-yay"
@@ -44012,7 +44191,8 @@ language = "shell"
 inspirations = "elementary Calculator"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-calc"
+archived = true
 
 [[component]]
 name = "SigmaOS-io-elementary-calendar"
@@ -44025,7 +44205,8 @@ language = "shell"
 inspirations = "elementary Calendar"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-userland"
+archived = true
 
 [[component]]
 name = "SigmaOS-io-elementary-camera"
@@ -44038,7 +44219,8 @@ language = "shell"
 inspirations = "elementary Camera"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-camera-application"
+archived = true
 
 [[component]]
 name = "SigmaOS-io-elementary-files"
@@ -44051,7 +44233,8 @@ language = "shell"
 inspirations = "elementary Files"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-file-manager"
+archived = true
 
 [[component]]
 name = "SigmaOS-io-elementary-music"
@@ -44064,7 +44247,8 @@ language = "shell"
 inspirations = "elementary Music"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-userland"
+archived = true
 
 [[component]]
 name = "SigmaOS-io-elementary-photos"
@@ -44077,7 +44261,8 @@ language = "shell"
 inspirations = "elementary Photos"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-photo-viewer"
+archived = true
 
 [[component]]
 name = "SigmaOS-io-elementary-tasks"
@@ -44090,7 +44275,8 @@ language = "shell"
 inspirations = "elementary Tasks"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-userland"
+archived = true
 
 [[component]]
 name = "SigmaOS-io-elementary-terminal"
@@ -44103,7 +44289,8 @@ language = "shell"
 inspirations = "elementary Terminal"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-terminal"
+archived = true
 
 [[component]]
 name = "SigmaOS-io-elementary-weather"
@@ -44116,7 +44303,8 @@ language = "shell"
 inspirations = "elementary Weather"
 visibility = "public"
 depends_on = []
-status = "planned"
+consolidated_into = "SigmaOS-userland"
+archived = true
 
 [[component]]
 name = "SigmaOS-jobs"
