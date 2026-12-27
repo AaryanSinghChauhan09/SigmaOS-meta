@@ -16351,16 +16351,17 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-duf"
-description = "Duf — System Utilities component for SigmaOS, inspired by Debian duf. Declared scope; repository pending publication."
+description = "df-style disk-free table — mount enumeration, statvfs space/inode accounting, human/byte/JSON output, usage bars"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-duf"
 engine = "disk_usage_tool"
 category = "System Utilities"
 language = "rust"
-inspirations = "Debian duf"
+inspirations = "duf, df"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+provides = ["disk-free-table", "filesystem-usage", "mount-enumeration", "inode-usage", "json-export"]
+note = "Implemented locally; GitHub publication pending (gh rate-limited)."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-duplicity"
