@@ -10966,6 +10966,7 @@ inspirations = "Debian alsa-utils"
 visibility = "public"
 depends_on = []
 note = "Declared component; repository not yet published to GitHub."
+status = "planned"
 
 [[component]]
 name = "SigmaOS-0ad"
