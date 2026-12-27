@@ -9070,7 +9070,7 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-transaction-manager"
-description = "Journaled transaction engine"
+description = "Journaled transaction engine — atomic multi-file ops with crash-safe rollback"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-transaction-manager"
 engine = "transaction_manager"
 category = "Utilities"
@@ -9078,8 +9078,8 @@ language = "rust"
 inspirations = "Debian apt"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Implemented locally; GitHub publication pending (gh rate-limited)."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-repository-browser"
