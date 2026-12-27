@@ -10120,12 +10120,12 @@ status = "forked"
 [[fork]]
 upstream = "canonical/grafana-rock"
 fork = "AaryanSinghChauhan09/grafana-rock"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/tempo-rock"
 fork = "AaryanSinghChauhan09/tempo-rock"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/loki-rock"
@@ -31700,17 +31700,17 @@ status = "forked"
 [[fork]]
 upstream = "deepin-community/sqlite3"
 fork = "AaryanSinghChauhan09/sqlite3"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/squashfs-tools"
 fork = "AaryanSinghChauhan09/squashfs-tools"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/sratom"
 fork = "AaryanSinghChauhan09/sratom"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/srt"
