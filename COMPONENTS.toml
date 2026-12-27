@@ -2316,8 +2316,8 @@ language = "unknown"
 inspirations = "Debian mintinstall"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Implemented locally; 5 tests green; Published on GitHub."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-mintnanny"
@@ -18644,8 +18644,8 @@ language = "rust"
 inspirations = "Debian lxc"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+note = "Implemented locally; 5 tests green; Published on GitHub."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-lxd"
