@@ -2129,12 +2129,12 @@ description = "balenaEtcher-style bootable image/ISO writer for SigmaOS"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-etcher"
 engine = "image_writer"
 category = "Utilities"
-language = "unknown"
-inspirations = "Debian balenaEtcher"
+language = "rust"
+inspirations = "balenaEtcher"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+provides = ["device-enumeration", "image-validation", "safe-write", "write-verify"]
+note = "Implemented locally (repo creation rate-limited, publish pending): sysfs whole-disk enumeration, image sniffing, mount-aware pre-flight verdicts, --yes-gated streaming write with --sync/--verify; 11 tests green."
 
 [[component]]
 name = "SigmaOS-forums-theme"
