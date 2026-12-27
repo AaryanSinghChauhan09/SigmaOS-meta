@@ -28430,15 +28430,17 @@ note = "Published; 19 tests green; e2e verified on intel_pstate host (boost stat
 status = "implemented"
 [[component]]
 name = "SigmaOS-qrencode"
-description = "QR code generator CLI"
+description = "QR Code (model 2) generator — versions 1-40, EC L/M/Q/H, Reed-Solomon, mask optimization, SVG/PBM/terminal output."
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-qrencode"
 engine = "component"
 category = "Components"
 language = "rust"
-inspirations = "Debian qrencode"
+inspirations = "Debian qrencode, Nayuki QR generator"
 visibility = "public"
 depends_on = []
-provides = ["qrencode", "sigmaos-qrencode"]
+provides = ["qrencode", "sigmaos-qrencode", "qr-generator"]
+note = "Local implementation complete; GitHub repository pending publication (gh rate-limited)."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-rdbms-apache"
