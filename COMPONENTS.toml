@@ -22546,15 +22546,15 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-weather"
-description = "Weather weather compatibility layer for SigmaOS"
+description = "Weather forecast client — Open-Meteo current/forecast/search via curl delegate"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-weather"
 engine = "app_integration"
-language = "unknown"
+language = "rust"
 visibility = "public"
 category = "Utilities"
 inspirations = "GNOME Weather"
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+status = "implemented"
+note = "Local implementation complete; GitHub repository pending publication (gh rate-limited)."
 
 [[component]]
 name = "SigmaOS-clock"
