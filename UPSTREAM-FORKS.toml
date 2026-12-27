@@ -10380,27 +10380,27 @@ status = "forked"
 [[fork]]
 upstream = "canonical/resource-dispatcher-image"
 fork = "AaryanSinghChauhan09/resource-dispatcher-image"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/resource-dispatcher"
 fork = "AaryanSinghChauhan09/resource-dispatcher"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/iot-field-gadget-snap"
 fork = "AaryanSinghChauhan09/iot-field-gadget-snap"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/iot-field-kernel-snap"
 fork = "AaryanSinghChauhan09/iot-field-kernel-snap"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/landscape-client-operator"
 fork = "AaryanSinghChauhan09/landscape-client-operator"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "canonical/temporal-ui-k8s-operator"
@@ -31955,27 +31955,27 @@ status = "pending"
 [[fork]]
 upstream = "deepin-community/unace"
 fork = "AaryanSinghChauhan09/unace"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/unalz"
 fork = "AaryanSinghChauhan09/unalz"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/unar"
 fork = "AaryanSinghChauhan09/unar"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/underscore"
 fork = "AaryanSinghChauhan09/underscore"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/underscore.string"
 fork = "AaryanSinghChauhan09/underscore.string"
-status = "pending"
+status = "forked"
 
 [[fork]]
 upstream = "deepin-community/unifont"
