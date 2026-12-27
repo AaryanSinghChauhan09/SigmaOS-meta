@@ -13904,6 +13904,7 @@ language = "rust"
 inspirations = "KDE Ark, Debian File Roller, GNOME Engrampa"
 visibility = "public"
 depends_on = []
+note = "Implemented and published to GitHub."
 status = "implemented"
 
 [[component]]
@@ -28439,7 +28440,7 @@ inspirations = "Debian qrencode, Nayuki QR generator"
 visibility = "public"
 depends_on = []
 provides = ["qrencode", "sigmaos-qrencode", "qr-generator"]
-note = "Local implementation complete; GitHub repository pending publication (gh rate-limited)."
+note = "Published to GitHub."
 status = "implemented"
 
 [[component]]
