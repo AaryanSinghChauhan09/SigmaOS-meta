@@ -27871,7 +27871,7 @@ visibility = "public"
 depends_on = []
 provides = ["sigmaos-jq", "json_query_subset"]
 status = "implemented"
-note = "Local implementation complete; GitHub repository pending publication (gh rate-limited)."
+note = "Implemented and published to GitHub."
 
 [[component]]
 name = "SigmaOS-kbd"
