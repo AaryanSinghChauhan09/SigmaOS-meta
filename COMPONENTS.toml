@@ -55240,6 +55240,20 @@ note = "Published to GitHub."
 status = "implemented"
 
 [[component]]
+name = "SigmaOS-fadvise"
+description = "fadvise(1)-compatible posix_fadvise wrapper: file/fd operand modes, ul_parse_size ranges for -l/-o, strtos32 fd, errno-valued advise return, permuting getopt_long + POSIXLY_CORRECT (util-linux fadvise port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fadvise"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "util-linux"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-fadvise", "fadvise", "posix-fadvise"]
+note = "Published to GitHub."
+status = "implemented"
+
+[[component]]
 name = "SigmaOS-rev"
 description = "util-linux rev \u2014 reverse lines characterwise"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rev"
