@@ -54947,7 +54947,7 @@ inspirations = "procps-ng"
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-free", "free"]
-note = "Implemented locally; publish pending (gh repo create rate-limited)."
+note = "Published to GitHub."
 status = "implemented"
 
 
@@ -54962,7 +54962,7 @@ inspirations = "openbsd"
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-ts", "ts", "timestamp-filter"]
-note = "Implemented locally; publish pending (gh repo create rate-limited)."
+note = "Published to GitHub."
 status = "implemented"
 
 
