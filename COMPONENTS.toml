@@ -55296,6 +55296,20 @@ note = "Published to GitHub."
 status = "implemented"
 
 [[component]]
+name = "SigmaOS-lsirq"
+description = "lsirq(8)-compatible kernel interrupt display: /proc/interrupts + /proc/softirqs parsing with fixed-stride CPU columns, strcoll/strverscmp sorting, ul_parse_size --threshold, cpulist_parse -C filtering, and table/JSON/pairs output via the same libsmartcols (dlopen FFI) the C tool links — byte-identical getopt_long replica with J/P exclusivity and /dev/full parity (util-linux lsirq port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lsirq"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "util-linux"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-lsirq", "lsirq", "interrupt-info"]
+note = "Published to GitHub."
+status = "implemented"
+
+[[component]]
 name = "SigmaOS-rev"
 description = "util-linux rev \u2014 reverse lines characterwise"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rev"
