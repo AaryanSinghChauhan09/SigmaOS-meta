@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4401 declarations**, **4401 distinct component names**, **0 names with repeated declarations**, and **4401 distinct repository URLs**.
+Registry snapshot: **4402 declarations**, **4402 distinct component names**, **0 names with repeated declarations**, and **4402 distinct repository URLs**.
 
 ## Accessibility
 
@@ -4227,6 +4227,7 @@ Registry snapshot: **4401 declarations**, **4401 distinct component names**, **0
 - [SigmaOS-uptime](Component-SigmaOS-uptime.md)
 - [SigmaOS-users](Component-SigmaOS-users.md)
 - [SigmaOS-utils](Component-SigmaOS-utils.md)
+- [SigmaOS-uuidgen](Component-SigmaOS-uuidgen.md)
 - [SigmaOS-vdir](Component-SigmaOS-vdir.md)
 - [SigmaOS-vmstat](Component-SigmaOS-vmstat.md)
 - [SigmaOS-wall](Component-SigmaOS-wall.md)
