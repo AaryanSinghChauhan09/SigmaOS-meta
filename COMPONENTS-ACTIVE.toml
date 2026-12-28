@@ -3495,6 +3495,19 @@ depends_on = []
 provides = ["whereis", "sigmaos-whereis"]
 note = "Published on GitHub; implementation complete locally."
 
+
+[[component]]
+name = "SigmaOS-rtcwake"
+description = "rtcwake(8)-compatible RTC alarm wake-from-suspend tool: suspend modes (off/no/on/disable/show + /sys/power/state states), --seconds/--time/--date wake times, RTC wakealarm ioctls, adjtime clock modes (util-linux rtcwake port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rtcwake.git"
+engine = "system"
+category = "System"
+language = "rust"
+inspirations = "whereis (debianutils)"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-rtcwake", "rtcwake", "rtc-wake"]
+note = "Published to GitHub."
 [[component]]
 name = "SigmaOS-dpkg-query"
 description = "dpkg-query(1)-compatible package database query tool: -l/-W/--showformat/-s/-S/-L against a dpkg admindir + .deb overlay packaging"
