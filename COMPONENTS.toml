@@ -55324,6 +55324,20 @@ note = "Published to GitHub."
 status = "implemented"
 
 [[component]]
+name = "SigmaOS-pivot_root"
+description = "pivot_root(8)-compatible root filesystem pivot: permuting getopt_long replica with bad-usage operand counting, pivot_root(2) syscall wrapper, and util-linux error/usage text parity (util-linux pivot_root port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pivot_root"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "util-linux"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-pivot-root", "pivot_root", "change-root-filesystem"]
+note = "Published to GitHub."
+status = "implemented"
+
+[[component]]
 name = "SigmaOS-rev"
 description = "util-linux rev \u2014 reverse lines characterwise"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rev"
