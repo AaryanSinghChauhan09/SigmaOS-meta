@@ -55282,6 +55282,20 @@ note = "Published to GitHub."
 status = "implemented"
 
 [[component]]
+name = "SigmaOS-fsfreeze"
+description = "fsfreeze(8)-compatible filesystem suspend/resume: FIFREEZE/FITHAW ioctls on read-only dir fd, open/fstat/S_ISDIR sequence, err_exclusive_options {f,u} group, permuting getopt_long + POSIXLY_CORRECT, libc-stdio + non-panicking stderr /dev/full parity (util-linux fsfreeze port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fsfreeze"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "util-linux"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-fsfreeze", "fsfreeze", "filesystem-freeze"]
+note = "Published to GitHub."
+status = "implemented"
+
+[[component]]
 name = "SigmaOS-rev"
 description = "util-linux rev \u2014 reverse lines characterwise"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rev"
