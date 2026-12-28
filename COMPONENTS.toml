@@ -55268,6 +55268,20 @@ note = "Published to GitHub."
 status = "implemented"
 
 [[component]]
+name = "SigmaOS-ctrlaltdel"
+description = "ctrlaltdel(8)-compatible Ctrl-Alt-Del function control: /proc/sys/kernel/ctrl-alt-del read via ul_path_read_u64 fscanf semantics, reboot(2) CAD magic, argv[1] post-permutation + POSIXLY_CORRECT getopt handling, libc-stdio write-error parity (util-linux ctrlaltdel port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ctrlaltdel"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "util-linux"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-ctrlaltdel", "ctrlaltdel", "cad"]
+note = "Published to GitHub."
+status = "implemented"
+
+[[component]]
 name = "SigmaOS-rev"
 description = "util-linux rev \u2014 reverse lines characterwise"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rev"
