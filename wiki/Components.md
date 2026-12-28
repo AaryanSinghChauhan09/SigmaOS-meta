@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4402 declarations**, **4402 distinct component names**, **0 names with repeated declarations**, and **4402 distinct repository URLs**.
+Registry snapshot: **4403 declarations**, **4403 distinct component names**, **0 names with repeated declarations**, and **4403 distinct repository URLs**.
 
 ## Accessibility
 
@@ -4151,6 +4151,7 @@ Registry snapshot: **4402 declarations**, **4402 distinct component names**, **0
 - [SigmaOS-ls](Component-SigmaOS-ls.md)
 - [SigmaOS-machinectl](Component-SigmaOS-machinectl.md)
 - [SigmaOS-maim](Component-SigmaOS-maim.md)
+- [SigmaOS-mcookie](Component-SigmaOS-mcookie.md)
 - [SigmaOS-md5sum](Component-SigmaOS-md5sum.md)
 - [SigmaOS-mesg](Component-SigmaOS-mesg.md)
 - [SigmaOS-mkdir](Component-SigmaOS-mkdir.md)
