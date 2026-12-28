@@ -55310,6 +55310,20 @@ note = "Published to GitHub."
 status = "implemented"
 
 [[component]]
+name = "SigmaOS-blkdiscard"
+description = "blkdiscard(8)-compatible block-device sector discard: BLKDISCARD/BLKZEROOUT/BLKSECDISCARD ioctl loop with sector-alignment checks, libblkid signature probing via dlopen FFI, ul_parse_size --length/--offset/--step parsing, permuting getopt_long replica, libc-stdio + /dev/full parity (util-linux blkdiscard port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-blkdiscard"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "util-linux"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-blkdiscard", "blkdiscard", "discard-block-device"]
+note = "Published to GitHub."
+status = "implemented"
+
+[[component]]
 name = "SigmaOS-rev"
 description = "util-linux rev \u2014 reverse lines characterwise"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rev"
