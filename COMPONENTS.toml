@@ -55366,6 +55366,20 @@ note = "Published to GitHub."
 status = "implemented"
 
 [[component]]
+name = "SigmaOS-whereis"
+description = "whereis(1)-compatible binary/source/manual locator: fixed+PATH bin dirs, man-section matching, /usr/src expansion, -b/-m/-s/-B/-M/-S/-f/-l/-g/-u (util-linux whereis port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-whereis"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "util-linux"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-whereis", "whereis", "locate-command"]
+note = "Published to GitHub."
+status = "implemented"
+
+[[component]]
 name = "SigmaOS-rev"
 description = "util-linux rev \u2014 reverse lines characterwise"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rev"
