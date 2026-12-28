@@ -8724,7 +8724,7 @@ visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["sigmaos-path-monitor", "path_monitor"]
 status = "implemented"
-note = "Local implementation complete; GitHub repository pending publication (gh rate-limited)."
+note = "Implemented and published to GitHub."
 
 [[component]]
 name = "SigmaOS-wifi-manager"
@@ -9079,7 +9079,7 @@ language = "rust"
 inspirations = "Debian apt"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Implemented locally; GitHub publication pending (gh rate-limited)."
+note = "Implemented and published to GitHub."
 status = "implemented"
 
 [[component]]
@@ -9145,7 +9145,7 @@ inspirations = "procps/top"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = ["proc-sampling", "cpu-percent", "process-table", "rss-report"]
-note = "Implemented locally (repo creation rate-limited, publish pending): /proc jiffies-delta CPU% sampler, comm-safe stat parser, VmRSS, cpuN counting, top/--json/--pid CLI; 10 tests green; live-verified 385 processes."
+note = "Implemented and published to GitHub."
 
 [[component]]
 name = "SigmaOS-package-verify"
@@ -9325,7 +9325,7 @@ language = "rust"
 inspirations = "Debian polkit"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-note = "Implemented locally; GitHub publication pending (gh rate-limited)."
+note = "Implemented and published to GitHub."
 status = "implemented"
 
 [[component]]
@@ -14157,7 +14157,7 @@ language = "rust"
 inspirations = "Debian coreutils"
 visibility = "public"
 depends_on = []
-note = "Implemented locally; GitHub publication pending (gh rate-limited)."
+note = "Implemented and published to GitHub."
 status = "implemented"
 
 [[component]]
@@ -16309,7 +16309,7 @@ language = "rust"
 inspirations = "dstat"
 visibility = "public"
 depends_on = []
-note = "Implemented locally; GitHub publication pending (gh rate-limited)."
+note = "Implemented and published to GitHub."
 status = "implemented"
 
 [[component]]
@@ -16388,7 +16388,7 @@ language = "rust"
 inspirations = "dust"
 visibility = "public"
 depends_on = []
-note = "Implemented locally; GitHub publication pending (gh rate-limited)."
+note = "Implemented and published to GitHub."
 status = "implemented"
 
 [[component]]
@@ -22556,7 +22556,7 @@ visibility = "public"
 category = "Utilities"
 inspirations = "GNOME Weather"
 status = "implemented"
-note = "Local implementation complete; GitHub repository pending publication (gh rate-limited)."
+note = "Implemented and published to GitHub."
 
 [[component]]
 name = "SigmaOS-clock"
@@ -22602,7 +22602,7 @@ visibility = "public"
 category = "Utilities"
 inspirations = "GNOME Pomodoro"
 status = "implemented"
-note = "Local implementation complete; GitHub repository pending publication (gh rate-limited)."
+note = "Implemented and published to GitHub."
 
 [[component]]
 name = "SigmaOS-disk-manager"
@@ -27536,7 +27536,7 @@ inspirations = "dmidecode"
 visibility = "public"
 depends_on = []
 provides = ["smbios-decoder", "hardware-inventory", "dmi-info"]
-note = "Implemented locally; GitHub publication pending (gh rate-limited)."
+note = "Implemented and published to GitHub."
 status = "implemented"
 
 [[component]]
