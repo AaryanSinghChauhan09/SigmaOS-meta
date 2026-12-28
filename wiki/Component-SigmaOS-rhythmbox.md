@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-rhythmbox` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-rhythmbox](https://github.com/AaryanSinghChauhan09/SigmaOS-rhythmbox)
 
 ## Registered metadata
 

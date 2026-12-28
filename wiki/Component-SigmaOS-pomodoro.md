@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-pomodoro` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-pomodoro](https://github.com/AaryanSinghChauhan09/SigmaOS-pomodoro)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pomodoro pomodoro compatibility layer for SigmaOS |
+| `description` | Pomodoro focus timer — work/break cycles, stats, JSON output |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pomodoro |
 | `engine` | app_integration |
 | `category` | Utilities |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 

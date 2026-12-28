@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-renice` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-renice](https://github.com/AaryanSinghChauhan09/SigmaOS-renice)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Renice — System Utilities component for SigmaOS, inspired by Debian util-linux. Declared scope; repository pending publication. |
+| `description` | Process scheduling-priority adjustment: setpriority/getpriority engine for process, process-group, and user targets (renice(1) counterpart to nice) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-renice |
 | `engine` | process_tool |
 | `category` | System Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 

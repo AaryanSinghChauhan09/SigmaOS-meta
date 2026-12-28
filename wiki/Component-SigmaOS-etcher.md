@@ -5,19 +5,18 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-etcher` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-etcher](https://github.com/AaryanSinghChauhan09/SigmaOS-etcher)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Etcher component for SigmaOS |
+| `description` | balenaEtcher-style bootable image/ISO writer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-etcher |
-| `engine` | common_lib |
-| `category` | Developer Tools |
-| `language` | unknown |
+| `engine` | image_writer |
+| `category` | Utilities |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian balenaEtcher
+- balenaEtcher
 
 ## Change and integration guidance
 

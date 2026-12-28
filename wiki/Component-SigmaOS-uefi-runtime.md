@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-uefi-runtime` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-uefi-runtime](https://github.com/AaryanSinghChauhan09/SigmaOS-uefi-runtime)
 
 ## Registered metadata
 

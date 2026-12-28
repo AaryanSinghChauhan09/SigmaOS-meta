@@ -3,10 +3,11 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0 names with repeated declarations**, and **4375 distinct repository URLs**.
+Registry snapshot: **4401 declarations**, **4401 distinct component names**, **0 names with repeated declarations**, and **4401 distinct repository URLs**.
 
 ## Accessibility
 
+- [SigmaOS-accerciser](Component-SigmaOS-accerciser.md)
 - [SigmaOS-accessibility-manager](Component-SigmaOS-accessibility-manager.md)
 - [SigmaOS-accessibility-platform](Component-SigmaOS-accessibility-platform.md)
 - [SigmaOS-accessibility-tool](Component-SigmaOS-accessibility-tool.md)
@@ -1118,6 +1119,10 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-bsd-star](Component-SigmaOS-bsd-star.md)
 - [SigmaOS-hardenedbsd](Component-SigmaOS-hardenedbsd.md)
 
+## Build & ISO
+
+- [SigmaOS-live-build](Component-SigmaOS-live-build.md)
+
 ## Cloud
 
 - [SigmaOS-aks](Component-SigmaOS-aks.md)
@@ -1831,6 +1836,10 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-xdg-desktop-portal-gtk](Component-SigmaOS-xdg-desktop-portal-gtk.md)
 - [SigmaOS-xdg-desktop-portal-kde](Component-SigmaOS-xdg-desktop-portal-kde.md)
 
+## Desktop & Display
+
+- [SigmaOS-hidpi-daemon](Component-SigmaOS-hidpi-daemon.md)
+
 ## Desktop Applications
 
 - [SigmaOS-accessibility-applications](Component-SigmaOS-accessibility-applications.md)
@@ -1974,7 +1983,6 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-ac](Component-SigmaOS-ac.md)
 - [SigmaOS-accelerate](Component-SigmaOS-accelerate.md)
 - [SigmaOS-acceleration](Component-SigmaOS-acceleration.md)
-- [SigmaOS-accerciser](Component-SigmaOS-accerciser.md)
 - [SigmaOS-access-log](Component-SigmaOS-access-log.md)
 - [SigmaOS-accessory](Component-SigmaOS-accessory.md)
 - [SigmaOS-accomplishment](Component-SigmaOS-accomplishment.md)
@@ -2077,7 +2085,6 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-enchanting](Component-SigmaOS-enchanting.md)
 - [SigmaOS-encryption-tool](Component-SigmaOS-encryption-tool.md)
 - [SigmaOS-etc-configs](Component-SigmaOS-etc-configs.md)
-- [SigmaOS-etcher](Component-SigmaOS-etcher.md)
 - [SigmaOS-event](Component-SigmaOS-event.md)
 - [SigmaOS-export-tool](Component-SigmaOS-export-tool.md)
 - [SigmaOS-extended-distro](Component-SigmaOS-extended-distro.md)
@@ -2196,7 +2203,6 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-performance-tools](Component-SigmaOS-performance-tools.md)
 - [SigmaOS-peripheral](Component-SigmaOS-peripheral.md)
 - [SigmaOS-pharmacy](Component-SigmaOS-pharmacy.md)
-- [SigmaOS-pix](Component-SigmaOS-pix.md)
 - [SigmaOS-platformer](Component-SigmaOS-platformer.md)
 - [SigmaOS-process](Component-SigmaOS-process.md)
 - [SigmaOS-processor](Component-SigmaOS-processor.md)
@@ -2208,7 +2214,6 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-rebuilderd](Component-SigmaOS-rebuilderd.md)
 - [SigmaOS-removal-service](Component-SigmaOS-removal-service.md)
 - [SigmaOS-repair](Component-SigmaOS-repair.md)
-- [SigmaOS-repolib](Component-SigmaOS-repolib.md)
 - [SigmaOS-research](Component-SigmaOS-research.md)
 - [SigmaOS-resort](Component-SigmaOS-resort.md)
 - [SigmaOS-restore](Component-SigmaOS-restore.md)
@@ -2614,6 +2619,7 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-openoffice-draw](Component-SigmaOS-openoffice-draw.md)
 - [SigmaOS-panfrost](Component-SigmaOS-panfrost.md)
 - [SigmaOS-partimage](Component-SigmaOS-partimage.md)
+- [SigmaOS-pix](Component-SigmaOS-pix.md)
 - [SigmaOS-software-rendering](Component-SigmaOS-software-rendering.md)
 - [SigmaOS-spir-v](Component-SigmaOS-spir-v.md)
 - [SigmaOS-vulkan-compute](Component-SigmaOS-vulkan-compute.md)
@@ -2667,6 +2673,11 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-thermal-zones](Component-SigmaOS-thermal-zones.md)
 - [SigmaOS-touchpad-gesture-management](Component-SigmaOS-touchpad-gesture-management.md)
 - [SigmaOS-touchscreen-support](Component-SigmaOS-touchscreen-support.md)
+
+## Hardware & Drivers
+
+- [SigmaOS-nvidia-settings](Component-SigmaOS-nvidia-settings.md)
+- [SigmaOS-popsicle](Component-SigmaOS-popsicle.md)
 
 ## i18n
 
@@ -2735,7 +2746,9 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 ## Installer
 
 - [SigmaOS-bootloader-installation](Component-SigmaOS-bootloader-installation.md)
+- [SigmaOS-calamares](Component-SigmaOS-calamares.md)
 - [SigmaOS-configuration-migration](Component-SigmaOS-configuration-migration.md)
+- [SigmaOS-debian-installer](Component-SigmaOS-debian-installer.md)
 - [SigmaOS-driver-installation](Component-SigmaOS-driver-installation.md)
 - [SigmaOS-firmware-installation](Component-SigmaOS-firmware-installation.md)
 - [SigmaOS-hostname-configuration](Component-SigmaOS-hostname-configuration.md)
@@ -3313,10 +3326,12 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-deb-to-pkg](Component-SigmaOS-deb-to-pkg.md)
 - [SigmaOS-debtap](Component-SigmaOS-debtap.md)
 - [SigmaOS-dep3changelog](Component-SigmaOS-dep3changelog.md)
+- [SigmaOS-devscripts](Component-SigmaOS-devscripts.md)
 - [SigmaOS-dnf](Component-SigmaOS-dnf.md)
 - [SigmaOS-downgrade](Component-SigmaOS-downgrade.md)
 - [SigmaOS-dpkg](Component-SigmaOS-dpkg.md)
 - [SigmaOS-dpkg-compat](Component-SigmaOS-dpkg-compat.md)
+- [SigmaOS-dpkg-dev](Component-SigmaOS-dpkg-dev.md)
 - [SigmaOS-dselect](Component-SigmaOS-dselect.md)
 - [SigmaOS-emerge](Component-SigmaOS-emerge.md)
 - [SigmaOS-expac](Component-SigmaOS-expac.md)
@@ -3376,6 +3391,8 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-pyalpm](Component-SigmaOS-pyalpm.md)
 - [SigmaOS-pytest-pacman](Component-SigmaOS-pytest-pacman.md)
 - [SigmaOS-reflector](Component-SigmaOS-reflector.md)
+- [SigmaOS-repolib](Component-SigmaOS-repolib.md)
+- [SigmaOS-repoman](Component-SigmaOS-repoman.md)
 - [SigmaOS-sbuild](Component-SigmaOS-sbuild.md)
 - [SigmaOS-screensaver-package](Component-SigmaOS-screensaver-package.md)
 - [SigmaOS-snapshot-manager](Component-SigmaOS-snapshot-manager.md)
@@ -3623,6 +3640,7 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-bash](Component-SigmaOS-bash.md)
 - [SigmaOS-bash-shell](Component-SigmaOS-bash-shell.md)
 - [SigmaOS-busybox](Component-SigmaOS-busybox.md)
+- [SigmaOS-cal](Component-SigmaOS-cal.md)
 - [SigmaOS-console](Component-SigmaOS-console.md)
 - [SigmaOS-emergency-shell](Component-SigmaOS-emergency-shell.md)
 - [SigmaOS-env-vars](Component-SigmaOS-env-vars.md)
@@ -4082,7 +4100,9 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-chfn](Component-SigmaOS-chfn.md)
 - [SigmaOS-chgrp](Component-SigmaOS-chgrp.md)
 - [SigmaOS-chmod](Component-SigmaOS-chmod.md)
+- [SigmaOS-choom](Component-SigmaOS-choom.md)
 - [SigmaOS-chown](Component-SigmaOS-chown.md)
+- [SigmaOS-chrt](Component-SigmaOS-chrt.md)
 - [SigmaOS-chsh](Component-SigmaOS-chsh.md)
 - [SigmaOS-cksum](Component-SigmaOS-cksum.md)
 - [SigmaOS-comm](Component-SigmaOS-comm.md)
@@ -4107,18 +4127,22 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-environment-configuration-manager](Component-SigmaOS-environment-configuration-manager.md)
 - [SigmaOS-expr](Component-SigmaOS-expr.md)
 - [SigmaOS-factor](Component-SigmaOS-factor.md)
+- [SigmaOS-fallocate](Component-SigmaOS-fallocate.md)
 - [SigmaOS-false](Component-SigmaOS-false.md)
 - [SigmaOS-fetchmail](Component-SigmaOS-fetchmail.md)
 - [SigmaOS-fold](Component-SigmaOS-fold.md)
+- [SigmaOS-free](Component-SigmaOS-free.md)
 - [SigmaOS-gnu-diff-utilities](Component-SigmaOS-gnu-diff-utilities.md)
 - [SigmaOS-gnu-find-utilities](Component-SigmaOS-gnu-find-utilities.md)
 - [SigmaOS-gnu-xz](Component-SigmaOS-gnu-xz.md)
 - [SigmaOS-groups](Component-SigmaOS-groups.md)
 - [SigmaOS-head](Component-SigmaOS-head.md)
 - [SigmaOS-hostid](Component-SigmaOS-hostid.md)
+- [SigmaOS-hostname](Component-SigmaOS-hostname.md)
 - [SigmaOS-hub](Component-SigmaOS-hub.md)
 - [SigmaOS-hyprshot](Component-SigmaOS-hyprshot.md)
 - [SigmaOS-id](Component-SigmaOS-id.md)
+- [SigmaOS-ionice](Component-SigmaOS-ionice.md)
 - [SigmaOS-join](Component-SigmaOS-join.md)
 - [SigmaOS-kill](Component-SigmaOS-kill.md)
 - [SigmaOS-ksysguard](Component-SigmaOS-ksysguard.md)
@@ -4135,6 +4159,7 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-mktemp](Component-SigmaOS-mktemp.md)
 - [SigmaOS-moreutils](Component-SigmaOS-moreutils.md)
 - [SigmaOS-mv](Component-SigmaOS-mv.md)
+- [SigmaOS-mx-tools](Component-SigmaOS-mx-tools.md)
 - [SigmaOS-neoasknot](Component-SigmaOS-neoasknot.md)
 - [SigmaOS-newgrp](Component-SigmaOS-newgrp.md)
 - [SigmaOS-nice](Component-SigmaOS-nice.md)
@@ -4148,6 +4173,7 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-pr](Component-SigmaOS-pr.md)
 - [SigmaOS-printenv](Component-SigmaOS-printenv.md)
 - [SigmaOS-printf](Component-SigmaOS-printf.md)
+- [SigmaOS-prlimit](Component-SigmaOS-prlimit.md)
 - [SigmaOS-procps-ng](Component-SigmaOS-procps-ng.md)
 - [SigmaOS-psmisc](Component-SigmaOS-psmisc.md)
 - [SigmaOS-psutil](Component-SigmaOS-psutil.md)
@@ -4164,6 +4190,9 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-runcon](Component-SigmaOS-runcon.md)
 - [SigmaOS-runuser](Component-SigmaOS-runuser.md)
 - [SigmaOS-seq](Component-SigmaOS-seq.md)
+- [SigmaOS-setarch](Component-SigmaOS-setarch.md)
+- [SigmaOS-setsid](Component-SigmaOS-setsid.md)
+- [SigmaOS-sha256sum](Component-SigmaOS-sha256sum.md)
 - [SigmaOS-shell-autocompletion-framework](Component-SigmaOS-shell-autocompletion-framework.md)
 - [SigmaOS-shred](Component-SigmaOS-shred.md)
 - [SigmaOS-shuf](Component-SigmaOS-shuf.md)
@@ -4178,6 +4207,7 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-sync](Component-SigmaOS-sync.md)
 - [SigmaOS-system-configuration-editor](Component-SigmaOS-system-configuration-editor.md)
 - [SigmaOS-tail](Component-SigmaOS-tail.md)
+- [SigmaOS-taskset](Component-SigmaOS-taskset.md)
 - [SigmaOS-tee](Component-SigmaOS-tee.md)
 - [SigmaOS-test](Component-SigmaOS-test.md)
 - [SigmaOS-timeout](Component-SigmaOS-timeout.md)
@@ -4186,22 +4216,26 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-tr](Component-SigmaOS-tr.md)
 - [SigmaOS-true](Component-SigmaOS-true.md)
 - [SigmaOS-truncate](Component-SigmaOS-truncate.md)
+- [SigmaOS-ts](Component-SigmaOS-ts.md)
 - [SigmaOS-tsort](Component-SigmaOS-tsort.md)
 - [SigmaOS-tty](Component-SigmaOS-tty.md)
 - [SigmaOS-umask](Component-SigmaOS-umask.md)
 - [SigmaOS-uname](Component-SigmaOS-uname.md)
 - [SigmaOS-uniq](Component-SigmaOS-uniq.md)
 - [SigmaOS-unlink](Component-SigmaOS-unlink.md)
+- [SigmaOS-unshare](Component-SigmaOS-unshare.md)
 - [SigmaOS-uptime](Component-SigmaOS-uptime.md)
 - [SigmaOS-users](Component-SigmaOS-users.md)
 - [SigmaOS-utils](Component-SigmaOS-utils.md)
 - [SigmaOS-vdir](Component-SigmaOS-vdir.md)
 - [SigmaOS-vmstat](Component-SigmaOS-vmstat.md)
 - [SigmaOS-wall](Component-SigmaOS-wall.md)
+- [SigmaOS-watch](Component-SigmaOS-watch.md)
 - [SigmaOS-wc](Component-SigmaOS-wc.md)
 - [SigmaOS-who](Component-SigmaOS-who.md)
 - [SigmaOS-whoami](Component-SigmaOS-whoami.md)
 - [SigmaOS-write](Component-SigmaOS-write.md)
+- [SigmaOS-xargs](Component-SigmaOS-xargs.md)
 - [SigmaOS-yes](Component-SigmaOS-yes.md)
 
 ## Terminal
@@ -4468,6 +4502,7 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-dots-configuration](Component-SigmaOS-dots-configuration.md)
 - [SigmaOS-efi-manager](Component-SigmaOS-efi-manager.md)
 - [SigmaOS-endnote](Component-SigmaOS-endnote.md)
+- [SigmaOS-etcher](Component-SigmaOS-etcher.md)
 - [SigmaOS-event-handler](Component-SigmaOS-event-handler.md)
 - [SigmaOS-executor](Component-SigmaOS-executor.md)
 - [SigmaOS-extra-plugins](Component-SigmaOS-extra-plugins.md)

@@ -5,15 +5,15 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-captain` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-captain](https://github.com/AaryanSinghChauhan09/SigmaOS-captain)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Captain component for SigmaOS |
+| `description` | APT sources.list management CLI (Pop!_OS captain-style) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-captain |
-| `engine` | sources_manager |
+| `engine` | apt_sources |
 | `category` | Package Management |
 | `language` | unknown |
 | `visibility` | public |

@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Lxc — Virtualization component for SigmaOS, inspired by Debian lxc. Declared scope; repository pending publication. |
+| `description` | Unprivileged system container manager and rootfs lifecycle controller for SigmaOS, inspired by Debian lxc. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lxc |
 | `engine` | virtualization |
 | `category` | Virtualization |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 

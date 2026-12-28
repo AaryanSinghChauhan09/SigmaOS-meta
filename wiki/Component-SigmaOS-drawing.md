@@ -5,19 +5,18 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-drawing` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-drawing](https://github.com/AaryanSinghChauhan09/SigmaOS-drawing)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Drawing component for SigmaOS |
+| `description` | Pinta-style vector drawing canvas (layers, shapes, SVG export) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-drawing |
 | `engine` | draw |
 | `category` | Creative |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Inkscape
+- Pinta / Debian Inkscape
 
 ## Change and integration guidance
 

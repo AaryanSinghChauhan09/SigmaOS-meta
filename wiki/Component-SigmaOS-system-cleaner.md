@@ -5,19 +5,18 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-system-cleaner` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-system-cleaner](https://github.com/AaryanSinghChauhan09/SigmaOS-system-cleaner)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System cleaner for SigmaOS |
+| `description` | Generic junk/cache scanner — multi-ecosystem caches, trash, aged temp; safety-classed, confirmed deletion |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-cleaner |
 | `engine` | cleaner |
 | `category` | Utilities |
-| `language` | shell |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian bleachbit
+- bleachbit
 
 ## Change and integration guidance
 

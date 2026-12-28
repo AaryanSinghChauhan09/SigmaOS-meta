@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-acceleration` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-acceleration](https://github.com/AaryanSinghChauhan09/SigmaOS-acceleration)
 
 ## Registered metadata
 

@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-permission-manager` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-permission-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-permission-manager)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | File permission policy engine |
+| `description` | File permission policy engine — polkit-inspired allow/deny rules over path globs |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-permission-manager |
 | `engine` | permission_manager |
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 

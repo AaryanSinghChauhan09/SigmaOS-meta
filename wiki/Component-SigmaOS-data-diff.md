@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-data-diff` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-data-diff](https://github.com/AaryanSinghChauhan09/SigmaOS-data-diff)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Data-diff — Data Engineering component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Line-based text diff: patience-diff engine with LIS anchors, LCS fallback, unified/JSON hunk output |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-diff |
 | `engine` | data_engineering |
 | `category` | Data Engineering |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- GNU diffutils
 
 ## Change and integration guidance
 

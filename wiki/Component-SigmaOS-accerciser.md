@@ -5,16 +5,16 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-accerciser` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-accerciser](https://github.com/AaryanSinghChauhan09/SigmaOS-accerciser)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Accerciser accessibility component for SigmaOS |
+| `description` | GNOME Accerciser-style accessibility tree inspector |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-accerciser |
-| `engine` | common_lib |
-| `category` | Developer Tools |
+| `engine` | accessibility |
+| `category` | Accessibility |
 | `language` | unknown |
 | `visibility` | public |
 | `status` | planned |

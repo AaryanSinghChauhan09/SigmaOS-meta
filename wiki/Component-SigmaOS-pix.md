@@ -5,16 +5,16 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-pix` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-pix](https://github.com/AaryanSinghChauhan09/SigmaOS-pix)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pix component for SigmaOS |
+| `description` | Linux Mint Pix-style image viewer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pix |
-| `engine` | common_lib |
-| `category` | Developer Tools |
+| `engine` | image_viewer |
+| `category` | Graphics |
 | `language` | unknown |
 | `visibility` | public |
 | `status` | planned |

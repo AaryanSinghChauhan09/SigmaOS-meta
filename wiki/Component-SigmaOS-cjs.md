@@ -5,13 +5,13 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-cjs` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-cjs](https://github.com/AaryanSinghChauhan09/SigmaOS-cjs)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | CJS component for SigmaOS |
+| `description` | CommonJS/JavaScript runtime component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cjs |
 | `engine` | js_interpreter |
 | `category` | Developer Tools |

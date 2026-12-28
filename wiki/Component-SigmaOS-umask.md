@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-umask` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-umask](https://github.com/AaryanSinghChauhan09/SigmaOS-umask)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | umask: file mode creation mask policy |
+| `description` | File-creation mask engine: octal/symbolic umask parsing and rendering, effective-mode computation, umask(2) wrappers |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-umask |
 | `engine` | cli |
 | `category` | System Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian coreutils
+- POSIX umask
 
 ## Change and integration guidance
 

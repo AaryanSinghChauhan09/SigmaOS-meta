@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-cups-pk-helper` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-cups-pk-helper](https://github.com/AaryanSinghChauhan09/SigmaOS-cups-pk-helper)
 
 ## Registered metadata
 

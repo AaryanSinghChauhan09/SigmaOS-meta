@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-path-monitor` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-path-monitor](https://github.com/AaryanSinghChauhan09/SigmaOS-path-monitor)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Filesystem path monitor |
+| `description` | Filesystem path monitor — polling-based change detection with JSON output |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-path-monitor |
 | `engine` | path_monitor |
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian arandr
+- inotifywait, fswatch
 
 ## Change and integration guidance
 

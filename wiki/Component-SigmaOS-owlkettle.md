@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-owlkettle` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-owlkettle](https://github.com/AaryanSinghChauhan09/SigmaOS-owlkettle)
 
 ## Registered metadata
 

@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-weather` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-weather](https://github.com/AaryanSinghChauhan09/SigmaOS-weather)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Weather weather compatibility layer for SigmaOS |
+| `description` | Weather forecast client — Open-Meteo current/forecast/search via curl delegate |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-weather |
 | `engine` | app_integration |
 | `category` | Utilities |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 

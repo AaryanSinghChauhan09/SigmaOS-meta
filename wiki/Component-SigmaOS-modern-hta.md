@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-modern-hta` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-modern-hta](https://github.com/AaryanSinghChauhan09/SigmaOS-modern-hta)
 
 ## Registered metadata
 

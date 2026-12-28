@@ -5,19 +5,18 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-pyRenamer` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-pyRenamer](https://github.com/AaryanSinghChauhan09/SigmaOS-pyRenamer)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | PyRenamer component for SigmaOS |
+| `description` | pyRenamer-style bulk file rename tool (glob/find-replace/prefix-suffix/case/numbering/template rules, undo journal) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pyRenamer |
 | `engine` | bulk_renamer |
 | `category` | Utilities |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 

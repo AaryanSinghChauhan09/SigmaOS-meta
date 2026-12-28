@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-hyprlauncher` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-hyprlauncher](https://github.com/AaryanSinghChauhan09/SigmaOS-hyprlauncher)
 
 ## Registered metadata
 

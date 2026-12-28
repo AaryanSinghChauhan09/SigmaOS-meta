@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-jq` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-jq](https://github.com/AaryanSinghChauhan09/SigmaOS-jq)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | jq integration for SigmaOS (Debian jq inspired) |
+| `description` | jq-compatible JSON processor subset — zero-dep parser, path queries, pipes |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-jq |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 

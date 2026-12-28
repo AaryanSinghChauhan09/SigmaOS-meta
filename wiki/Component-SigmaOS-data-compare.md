@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-data-compare` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-data-compare](https://github.com/AaryanSinghChauhan09/SigmaOS-data-compare)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Data-compare — Data Engineering component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Structured data comparison: RFC4180 CSV keyed/positional row diff, recursive JSON path-addressed diff, JSON report output |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-compare |
 | `engine` | data_engineering |
 | `category` | Data Engineering |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- daff/json-diff
 
 ## Change and integration guidance
 

@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-portablectl` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-portablectl](https://github.com/AaryanSinghChauhan09/SigmaOS-portablectl)
 
 ## Registered metadata
 

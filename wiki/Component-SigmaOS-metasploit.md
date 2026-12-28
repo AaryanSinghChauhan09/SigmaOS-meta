@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-metasploit` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-metasploit](https://github.com/AaryanSinghChauhan09/SigmaOS-metasploit)
 
 ## Registered metadata
 

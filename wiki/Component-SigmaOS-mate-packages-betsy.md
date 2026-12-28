@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-mate-packages-betsy` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-mate-packages-betsy](https://github.com/AaryanSinghChauhan09/SigmaOS-mate-packages-betsy)
 
 ## Registered metadata
 
@@ -17,7 +17,6 @@ The linked component repository owns implementation details; this page records i
 | `category` | Package Management |
 | `language` | unknown |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 

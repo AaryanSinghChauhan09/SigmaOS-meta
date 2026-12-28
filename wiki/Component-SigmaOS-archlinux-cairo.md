@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cairo` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cairo](https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cairo)
 
 ## Registered metadata
 
@@ -17,7 +17,6 @@ The linked component repository owns implementation details; this page records i
 | `category` | System Libraries |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 

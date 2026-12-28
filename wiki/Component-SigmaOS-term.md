@@ -5,19 +5,18 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-term` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-term](https://github.com/AaryanSinghChauhan09/SigmaOS-term)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Terminal launcher wrapper (foot/ghostty/kitty) |
+| `description` | Terminal emulator detection and launch wrapper |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-term |
 | `engine` | term |
 | `category` | Developer Tools |
-| `language` | shell |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian foot
+- Debian foot / xdg-terminal-exec
 
 ## Change and integration guidance
 

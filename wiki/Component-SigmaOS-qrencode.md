@@ -11,12 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | QR code generator CLI |
+| `description` | QR Code (model 2) generator — versions 1-40, EC L/M/Q/H, Reed-Solomon, mask optimization, SVG/PBM/terminal output. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-qrencode |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -24,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian qrencode
+- Debian qrencode, Nayuki QR generator
 
 ## Change and integration guidance
 

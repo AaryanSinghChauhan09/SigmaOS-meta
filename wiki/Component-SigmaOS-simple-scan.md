@@ -5,19 +5,18 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-simple-scan` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-simple-scan](https://github.com/AaryanSinghChauhan09/SigmaOS-simple-scan)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scanner (SANE) frontend |
+| `description` | SANE scanner frontend |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-simple-scan |
 | `engine` | scanner |
 | `category` | Drivers & Hardware |
-| `language` | shell |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 

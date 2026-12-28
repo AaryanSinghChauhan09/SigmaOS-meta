@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-notepad-plus-plus` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-notepad-plus-plus](https://github.com/AaryanSinghChauhan09/SigmaOS-notepad-plus-plus)
 
 ## Registered metadata
 

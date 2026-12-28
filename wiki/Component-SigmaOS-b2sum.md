@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-b2sum` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-b2sum](https://github.com/AaryanSinghChauhan09/SigmaOS-b2sum)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | B2sum — System Utilities component for SigmaOS, inspired by Debian coreutils. Declared scope; repository pending publication. |
+| `description` | BLAKE2b-512 checksum tool — pure-Rust b2sum(1) parity with --check verification |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-b2sum |
 | `engine` | system_tool |
 | `category` | System Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 

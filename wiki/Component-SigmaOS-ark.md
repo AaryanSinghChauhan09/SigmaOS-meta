@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-ark` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-ark](https://github.com/AaryanSinghChauhan09/SigmaOS-ark)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Ark — File Manager component for SigmaOS, inspired by Debian ark. Declared scope; repository pending publication. |
+| `description` | Archive manager — list/extract/create/test for tar, tar.gz and zip with traversal-safe extraction. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ark |
 | `engine` | file_manager |
 | `category` | File Manager |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian ark
+- KDE Ark, Debian File Roller, GNOME Engrampa
 
 ## Change and integration guidance
 

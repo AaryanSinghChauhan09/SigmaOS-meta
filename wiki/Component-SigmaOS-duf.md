@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-duf` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-duf](https://github.com/AaryanSinghChauhan09/SigmaOS-duf)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Duf — System Utilities component for SigmaOS, inspired by Debian duf. Declared scope; repository pending publication. |
+| `description` | df-style disk-free table — mount enumeration, statvfs space/inode accounting, human/byte/JSON output, usage bars |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-duf |
 | `engine` | disk_usage_tool |
 | `category` | System Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian duf
+- duf, df
 
 ## Change and integration guidance
 

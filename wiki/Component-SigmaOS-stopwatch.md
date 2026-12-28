@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-stopwatch` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-stopwatch](https://github.com/AaryanSinghChauhan09/SigmaOS-stopwatch)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Stopwatch stopwatch compatibility layer for SigmaOS |
+| `description` | Stopwatch — start/stop/lap/reset with persisted state and JSON output |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-stopwatch |
 | `engine` | app_integration |
 | `category` | Utilities |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 

@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-starship` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-starship](https://github.com/AaryanSinghChauhan09/SigmaOS-starship)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Starship — Shell component for SigmaOS, inspired by Debian starship. Declared scope; repository pending publication. |
+| `description` | Configurable shell-prompt renderer: module system, starship-compatible format strings, git branch/status, ANSI styling |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-starship |
 | `engine` | shell_prompt |
 | `category` | Shell |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian starship
+- starship
 
 ## Change and integration guidance
 

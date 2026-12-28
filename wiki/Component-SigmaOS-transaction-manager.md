@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-transaction-manager` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-transaction-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-transaction-manager)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Journaled transaction engine |
+| `description` | Journaled transaction engine — atomic multi-file ops with crash-safe rollback |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-transaction-manager |
 | `engine` | transaction_manager |
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 

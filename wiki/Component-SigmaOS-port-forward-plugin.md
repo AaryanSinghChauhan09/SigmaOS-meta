@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-port-forward-plugin` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-port-forward-plugin](https://github.com/AaryanSinghChauhan09/SigmaOS-port-forward-plugin)
 
 ## Registered metadata
 
@@ -17,7 +17,6 @@ The linked component repository owns implementation details; this page records i
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 

@@ -5,16 +5,16 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-repolib` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-repolib](https://github.com/AaryanSinghChauhan09/SigmaOS-repolib)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Repolib component for SigmaOS |
+| `description` | Pop!_OS repolib-style APT sources.list handling library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-repolib |
-| `engine` | common_lib |
-| `category` | Developer Tools |
+| `engine` | apt_sources |
+| `category` | Package Management |
 | `language` | unknown |
 | `visibility` | public |
 | `status` | planned |

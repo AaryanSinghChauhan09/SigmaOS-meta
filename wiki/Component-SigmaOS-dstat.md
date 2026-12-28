@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-dstat` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dstat](https://github.com/AaryanSinghChauhan09/SigmaOS-dstat)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dstat — System Utilities component for SigmaOS, inspired by dstat. Declared scope; repository pending publication. |
+| `description` | Live system monitor — cpu/mem/swap/net/disk/load sampling with delta rates, CSV output |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dstat |
 | `engine` | system_monitor |
 | `category` | System Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 

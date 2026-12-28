@@ -5,19 +5,18 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-spreadsheet` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-spreadsheet](https://github.com/AaryanSinghChauhan09/SigmaOS-spreadsheet)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Spreadsheet — Creative component for SigmaOS, inspired by Debian LibreOffice Calc. |
+| `description` | CSV spreadsheet engine with formulas (RFC4180 parser, A1 refs, ranges, aggregate/scalar functions, cycle detection) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-spreadsheet |
 | `engine` | spreadsheet |
 | `category` | Creative |
-| `language` | shell |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 

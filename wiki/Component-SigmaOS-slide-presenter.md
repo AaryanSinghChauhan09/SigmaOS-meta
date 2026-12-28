@@ -5,19 +5,18 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-slide-presenter` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-slide-presenter](https://github.com/AaryanSinghChauhan09/SigmaOS-slide-presenter)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Markdown slide presenter |
+| `description` | Markdown slide presenter (deck parser, ANSI renderer, interactive presenter, standalone HTML export) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-slide-presenter |
 | `engine` | slide |
 | `category` | Creative |
-| `language` | shell |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 

@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-nitrogen` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-nitrogen](https://github.com/AaryanSinghChauhan09/SigmaOS-nitrogen)
 
 ## Registered metadata
 

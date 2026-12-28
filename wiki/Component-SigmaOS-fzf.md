@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-fzf` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-fzf](https://github.com/AaryanSinghChauhan09/SigmaOS-fzf)
 
 ## Registered metadata
 
@@ -15,9 +15,8 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fzf |
 | `engine` | search_tool |
 | `category` | Developer Tools |
-| `language` | go |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian fzf
+- junegunn/fzf
 
 ## Change and integration guidance
 

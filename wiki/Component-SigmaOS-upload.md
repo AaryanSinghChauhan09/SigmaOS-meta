@@ -5,19 +5,18 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-upload` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-upload](https://github.com/AaryanSinghChauhan09/SigmaOS-upload)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | File upload / share service client |
+| `description` | File upload / share service client (catbox/transfer.sh/0x0.st/file.io) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-upload |
 | `engine` | upload |
 | `category` | Network |
-| `language` | shell |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 

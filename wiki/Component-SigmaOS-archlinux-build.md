@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-build` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-build](https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-build)
 
 ## Registered metadata
 
@@ -17,7 +17,6 @@ The linked component repository owns implementation details; this page records i
 | `category` | DevOps |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 

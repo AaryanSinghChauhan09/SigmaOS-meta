@@ -5,19 +5,18 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-profiler` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-profiler](https://github.com/AaryanSinghChauhan09/SigmaOS-profiler)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Process sampling profiler (/proc) |
+| `description` | Process sampling profiler (/proc) — CPU% jiffies deltas, RSS, process table |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-profiler |
 | `engine` | profiler |
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
 
 ## Dependencies
 
@@ -25,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian perf
+- procps/top
 
 ## Change and integration guidance
 

@@ -5,15 +5,15 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-opal` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-opal](https://github.com/AaryanSinghChauhan09/SigmaOS-opal)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Opal component for SigmaOS |
+| `description` | Opal-style Ruby-to-JavaScript transpiler for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-opal |
-| `engine` | common_lib |
+| `engine` | transpiler |
 | `category` | Developer Tools |
 | `language` | unknown |
 | `visibility` | public |
