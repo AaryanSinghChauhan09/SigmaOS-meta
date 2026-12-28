@@ -15248,16 +15248,17 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-data-diff"
-description = "Data-diff — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
+description = "Line-based text diff: patience-diff engine with LIS anchors, LCS fallback, unified/JSON hunk output"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-diff"
 engine = "data_engineering"
 category = "Data Engineering"
 language = "rust"
+inspirations = "GNU diffutils"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+provides = ["data-diff", "sigmaos-data-diff", "unified-diff"]
+note = "Implemented and published to GitHub."
+status = "implemented"
 [[component]]
 name = "SigmaOS-data-diff-engine"
 description = "Data-diff-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
