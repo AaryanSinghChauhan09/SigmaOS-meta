@@ -55352,6 +55352,20 @@ note = "Published to GitHub."
 status = "implemented"
 
 [[component]]
+name = "SigmaOS-uuidparse"
+description = "uuidparse(1)-compatible UUID field decoder: variant/type/timestamp extraction via libuuid uuid_time64 FFI, libsmartcols table/JSON/raw output, column selection, stdin tokenizer, permuting getopt_long replica (util-linux uuidparse port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uuidparse"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "util-linux"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-uuidparse", "uuidparse", "uuid-info"]
+note = "Published to GitHub."
+status = "implemented"
+
+[[component]]
 name = "SigmaOS-rev"
 description = "util-linux rev \u2014 reverse lines characterwise"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rev"
