@@ -55324,6 +55324,20 @@ note = "Published to GitHub."
 status = "implemented"
 
 [[component]]
+name = "SigmaOS-blkpr"
+description = "blkpr(8)-compatible persistent-reservation ioctl tool: IOC_PR_* commands on block devices, command/type/flag tables, strtosize key parsing, permuting getopt_long replica with errno=EINVAL preset semantics (util-linux blkpr port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-blkpr"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "util-linux"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-blkpr", "blkpr", "scsi-persistent-reservations"]
+note = "Published to GitHub."
+status = "implemented"
+
+[[component]]
 name = "SigmaOS-pivot_root"
 description = "pivot_root(8)-compatible root filesystem pivot: permuting getopt_long replica with bad-usage operand counting, pivot_root(2) syscall wrapper, and util-linux error/usage text parity (util-linux pivot_root port)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pivot_root"
