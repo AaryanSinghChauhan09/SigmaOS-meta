@@ -15161,16 +15161,17 @@ archived = true
 
 [[component]]
 name = "SigmaOS-data-compare"
-description = "Data-compare — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
+description = "Structured data comparison: RFC4180 CSV keyed/positional row diff, recursive JSON path-addressed diff, JSON report output"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-compare"
 engine = "data_engineering"
 category = "Data Engineering"
 language = "rust"
+inspirations = "daff/json-diff"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
-
+provides = ["data-compare", "sigmaos-data-compare", "csv-diff", "json-diff"]
+note = "Implemented locally; GitHub publication pending (repo-create rate limit)."
+status = "implemented"
 [[component]]
 name = "SigmaOS-data-compare-engine"
 description = "Data-compare-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication."
