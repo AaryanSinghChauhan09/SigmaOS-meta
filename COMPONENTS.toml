@@ -56501,7 +56501,7 @@ note = "Published on GitHub."
 status = "implemented"
 [[component]]
 name = "SigmaOS-devscripts"
-description = "SigmaOS package maintainer & QA automation toolkit (debuild, dch, uscan, debclean, wrap-and-sort, licensecheck, dpkg-depcheck)"
+description = "SigmaOS package maintainer & QA automation toolkit (debuild, dch, uscan, debclean, wrap-and-sort, licensecheck, dpkg-depcheck, dpkg-genbuilddeps)"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-devscripts"
 engine = "devscripts"
 category = "Package Management"
@@ -56509,7 +56509,7 @@ language = "rust"
 inspirations = "devscripts (Debian)"
 visibility = "public"
 depends_on = ["SigmaOS-dpkg-dev", "SigmaOS-packages"]
-provides = ["devscripts", "debuild", "dch", "uscan", "debclean", "wrap-and-sort", "dpkg-depcheck"]
+provides = ["devscripts", "debuild", "dch", "uscan", "debclean", "wrap-and-sort", "dpkg-depcheck", "dpkg-genbuilddeps"]
 note = "Published on GitHub."
 status = "implemented"
 [[component]]
