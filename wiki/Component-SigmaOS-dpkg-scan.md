@@ -17,6 +17,13 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; .deb pack test green. |
+
+## Provides
+
+- `dpkg-scanbinaries`
+- `dpkg-scanpackages`
+- `sigmaos-dpkg-scan`
 
 ## Dependencies
 

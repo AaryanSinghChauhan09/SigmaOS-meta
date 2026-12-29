@@ -18,6 +18,15 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Published on GitHub. |
+
+## Provides
+
+- `dpkg-dev`
+- `dpkg-buildpackage`
+- `dpkg-source`
+- `dpkg-gencontrol`
+- `dpkg-genchanges`
 
 ## Dependencies
 

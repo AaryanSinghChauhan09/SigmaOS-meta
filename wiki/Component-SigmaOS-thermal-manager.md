@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | unknown |
 | `visibility` | public |
 
+## Provides
+
+- `fan-control`
+- `fan-curves`
+- `sigmaos-thermal-manager`
+- `thermal-zones`
+
 ## Dependencies
 
 - None declared.

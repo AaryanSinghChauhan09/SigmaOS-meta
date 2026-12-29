@@ -18,6 +18,17 @@ The linked component repository owns implementation details; this page records i
 | `language` | unknown |
 | `visibility` | public |
 
+## Provides
+
+- `braille`
+- `high-contrast`
+- `keyboard-nav`
+- `magnifier`
+- `screen-reader`
+- `sigmaos-accessibility-manager`
+- `tts`
+- `voice-control`
+
 ## Dependencies
 
 - None declared.

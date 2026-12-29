@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Published to GitHub. |
+
+## Provides
+
+- `sigmaos-free`
+- `free`
 
 ## Dependencies
 

@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | metadata |
 | `visibility` | public |
 
+## Provides
+
+- `brand_assets`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

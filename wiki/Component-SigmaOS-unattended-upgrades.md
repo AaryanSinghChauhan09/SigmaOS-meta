@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Published to GitHub. 35 tests green; dry-run e2e verified against real apt-get/apt-cache. |
+
+## Provides
+
+- `unattended-upgrades`
+- `security-updates`
+- `auto-upgrade`
 
 ## Dependencies
 

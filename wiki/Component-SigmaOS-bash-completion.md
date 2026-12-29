@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `bash-completion`
+- `sigmaos-bash-completion`
+
 ## Dependencies
 
 - None declared.

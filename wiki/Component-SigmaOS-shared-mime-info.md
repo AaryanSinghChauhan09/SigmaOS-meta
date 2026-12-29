@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub. |
+
+## Provides
+
+- `update-mime-database`
+- `sigmaos-shared-mime-info`
 
 ## Dependencies
 

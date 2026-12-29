@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `terminal-emulator`
+- `ansi-parser`
+- `grid-model`
+
 ## Dependencies
 
 - None declared.

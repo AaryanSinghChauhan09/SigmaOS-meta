@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System Utilities |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 15 AAA integration tests green; byte-identical vs shadow chsh 4.13 across option/error/PAM paths. |
+
+## Provides
+
+- `chsh`
+- `sigmaos-chsh`
 
 ## Dependencies
 

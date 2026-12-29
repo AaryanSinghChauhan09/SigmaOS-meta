@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `tools-hermes`
+- `sigmaos-tools-hermes`
+
 ## Dependencies
 
 - None declared.

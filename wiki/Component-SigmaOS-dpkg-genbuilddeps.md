@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Local implementation complete; 5 AAA integration tests green; 13/13 differential cases byte-identical vs devscripts dpkg-genbuilddeps; Published to GitHub. |
+
+## Provides
+
+- `dpkg-genbuilddeps`
+- `sigmaos-dpkg-genbuilddeps`
 
 ## Dependencies
 

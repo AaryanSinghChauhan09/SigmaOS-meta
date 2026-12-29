@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Kernel |
 | `language` | markdown |
 | `visibility` | public |
+| `note` | Published on GitHub; implemented: apt package plan, initramfs-tools modules, kernel cmdline (ro default), 6 tests green. |
+
+## Provides
+
+- `kernel`
 
 ## Dependencies
 

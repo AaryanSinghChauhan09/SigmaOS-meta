@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `tools-sas`
+- `sigmaos-tools-sas`
+
 ## Dependencies
 
 - None declared.

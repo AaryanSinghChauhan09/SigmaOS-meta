@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 30 tests green; e2e info/find/replace/comment/lines verified; Published on GitHub. |
+
+## Provides
+
+- `sigmaos-text-editor`
 
 ## Dependencies
 

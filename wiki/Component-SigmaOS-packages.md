@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 20 tests green; e2e sync/install/remove/list/backends verified; GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `sigmaos-packages`
 
 ## Dependencies
 

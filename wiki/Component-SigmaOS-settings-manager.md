@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `group-management`
+- `schema-validation`
+- `settings-registry`
+- `sigmaos-settings-manager`
+
 ## Dependencies
 
 - None declared.

@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | archived |
+| `note` | Consolidated into SigmaOS-allocators (implemented locally; buddy+slab allocators cover kernel memory allocation). Do not implement separately. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

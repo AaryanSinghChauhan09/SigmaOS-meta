@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `package-management`
+- `alpm-interface`
+- `package-database`
+
 ## Dependencies
 
 - None declared.

@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 9 AAA integration tests green; differential-verified vs devscripts 2.23.7ubuntu0.2 (20+ cases byte-identical). |
+
+## Provides
+
+- `mergechanges`
+- `sigmaos-mergechanges`
 
 ## Dependencies
 

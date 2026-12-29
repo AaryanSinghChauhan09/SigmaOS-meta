@@ -18,6 +18,14 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `package-backend-api`
+- `system-backend-selection`
+- `pacman-backend`
+- `apt-backend`
+- `package-transactions`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

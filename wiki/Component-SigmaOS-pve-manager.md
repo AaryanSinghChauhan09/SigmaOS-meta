@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 8 tests green; CLI e2e verified; Published on GitHub. |
+
+## Provides
+
+- `sigmaos-pve-manager`
 
 ## Dependencies
 

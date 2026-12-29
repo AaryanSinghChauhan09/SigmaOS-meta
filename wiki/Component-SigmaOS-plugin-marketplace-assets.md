@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Utilities |
 | `language` | markdown |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-plugin-marketplace (empty scaffold stub archived 2026-12-08) |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

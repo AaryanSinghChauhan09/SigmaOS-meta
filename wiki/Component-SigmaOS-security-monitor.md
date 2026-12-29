@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Security |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-auditd |
+
+## Provides
+
+- `sigmaos-security-monitor`
 
 ## Dependencies
 

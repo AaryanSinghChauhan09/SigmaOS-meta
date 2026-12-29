@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | System Utilities |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub 2026-12-12. |
+
+## Provides
+
+- `env`
 
 ## Dependencies
 

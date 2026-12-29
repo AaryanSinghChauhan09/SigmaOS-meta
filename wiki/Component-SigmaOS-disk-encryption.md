@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `dm-crypt`
+- `keyfile-management`
+- `luks-encryption`
+- `sigmaos-disk-encryption`
+
 ## Dependencies
 
 - None declared.

@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `embedded-olap`
+- `analytical-query`
+
 ## Dependencies
 
 - None declared.

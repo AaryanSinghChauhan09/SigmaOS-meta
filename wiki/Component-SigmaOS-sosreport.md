@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | Diagnostics |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub. |
+
+## Provides
+
+- `sosreport`
+- `sigmaos-sosreport`
 
 ## Dependencies
 

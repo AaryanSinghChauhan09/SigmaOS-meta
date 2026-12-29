@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `SigmaOS-application-apis-2`
+- `sigmaos-application-apis-2`
+
 ## Dependencies
 
 - None declared.

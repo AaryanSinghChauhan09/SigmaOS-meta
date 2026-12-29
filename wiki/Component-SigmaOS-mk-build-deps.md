@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `mk-build-deps`
+- `sigmaos-mk-build-deps`
+
 ## Dependencies
 
 - None declared.

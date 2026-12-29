@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Applications |
 | `language` | shell |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-data-wrangling |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

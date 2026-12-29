@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-office (template stub; repo archived, reversible). |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

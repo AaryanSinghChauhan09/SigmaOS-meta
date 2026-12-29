@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `networking`
+- `sigmaos-networking`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

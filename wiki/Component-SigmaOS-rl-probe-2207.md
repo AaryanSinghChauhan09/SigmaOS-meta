@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | source |
 | `visibility` | public |
 
+## Provides
+
+- `resource_probe`
+
 ## Dependencies
 
 - None declared.

@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `hermes-agent-runtime`
+- `tool-call-dispatcher`
+
 ## Dependencies
 
 - None declared.

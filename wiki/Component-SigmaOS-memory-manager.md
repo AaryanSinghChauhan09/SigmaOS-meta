@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `frame-allocator`
+- `memory-regions`
+- `mem-stats`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

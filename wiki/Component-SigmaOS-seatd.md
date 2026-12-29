@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 14 tests green; e2e seat/device/session/activate/reap verified; Published on GitHub. |
+
+## Provides
+
+- `sigmaos-seatd`
 
 ## Dependencies
 

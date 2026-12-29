@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `ntp-client`
+- `sigmaos-timesync`
+- `time-sync`
+
 ## Dependencies
 
 - None declared.

@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Device Drivers |
 | `language` | python |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-player (alias chain resolved; repo archived). |
+
+## Provides
+
+- `sigmaos-indicator-sound2`
 
 ## Dependencies
 

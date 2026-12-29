@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; partial checkout (src only, no Cargo manifest yet). |
+
+## Provides
+
+- `dbus`
+- `sigmaos-dbus`
 
 ## Dependencies
 

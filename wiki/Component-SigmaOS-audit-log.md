@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `sigma-audit`
+- `sigmaos-audit-log`
+
 ## Dependencies
 
 - None declared.

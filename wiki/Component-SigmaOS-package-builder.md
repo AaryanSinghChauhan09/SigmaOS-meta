@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `build-envs`
+- `package-formats`
+- `package-recipes`
+- `sigmaos-package-builder`
+
 ## Dependencies
 
 - None declared.

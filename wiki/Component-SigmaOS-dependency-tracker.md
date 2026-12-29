@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | c |
 | `visibility` | public |
 | `status` | planned |
+| `note` | Declared component; repository not yet published to GitHub. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

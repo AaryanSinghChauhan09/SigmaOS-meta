@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `pkg-tree-scan`
+- `svn-git-sync-plan`
+- `pkgbuild-parse`
+
 ## Dependencies
 
 - None declared.

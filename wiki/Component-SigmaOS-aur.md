@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 
+## Provides
+
+- `pkgbuild-model`
+- `aur-helper-plan`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

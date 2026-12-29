@@ -17,6 +17,14 @@ The linked component repository owns implementation details; this page records i
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Implemented and published to GitHub. |
+
+## Provides
+
+- `device-enumeration`
+- `image-validation`
+- `safe-write`
+- `write-verify`
 
 ## Dependencies
 

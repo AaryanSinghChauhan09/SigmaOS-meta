@@ -18,6 +18,15 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Published; 19 tests green; e2e verified on intel_pstate host (boost status, governor list, trigger mapping). |
+
+## Provides
+
+- `power-profiles`
+- `power-profile-cli`
+- `cpu-boost-control`
+- `cpufreq-governors`
+- `power-triggers`
 
 ## Dependencies
 

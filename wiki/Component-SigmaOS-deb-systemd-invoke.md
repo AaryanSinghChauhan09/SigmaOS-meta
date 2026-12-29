@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; .deb pack test green. |
+
+## Provides
+
+- `deb-systemd-invoke`
+- `sigmaos-deb-systemd-invoke`
 
 ## Dependencies
 

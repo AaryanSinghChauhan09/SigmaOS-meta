@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Drivers & Hardware |
 | `language` | unknown |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-bluetooth-manager |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

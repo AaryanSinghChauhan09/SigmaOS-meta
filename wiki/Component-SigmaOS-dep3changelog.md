@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | Package Management |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 9 AAA integration tests green; 34/34 differential cases byte-identical vs devscripts dep3changelog. |
+
+## Provides
+
+- `dep3changelog`
+- `sigmaos-dep3changelog`
 
 ## Dependencies
 

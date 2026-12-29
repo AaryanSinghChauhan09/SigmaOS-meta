@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | archived |
+| `note` | Consolidated into SigmaOS-inittab (local implementation; runlevel state machine + transition planning covered by inittab plan()). Do not implement separately. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

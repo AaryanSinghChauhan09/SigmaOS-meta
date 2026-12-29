@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `latency-stats`
+- `throughput-calc`
+- `result-report`
+
 ## Dependencies
 
 - None declared.

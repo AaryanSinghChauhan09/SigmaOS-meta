@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Storage |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible). |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

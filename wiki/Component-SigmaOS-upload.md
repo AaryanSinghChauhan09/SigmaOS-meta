@@ -17,6 +17,13 @@ The linked component repository owns implementation details; this page records i
 | `category` | Network |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub. 4 providers, per-provider transport/response parsing, pre-flight validation, curl delegate; 12 tests green. |
+
+## Provides
+
+- `file-upload`
+- `share-links`
+- `provider-abstraction`
 
 ## Dependencies
 

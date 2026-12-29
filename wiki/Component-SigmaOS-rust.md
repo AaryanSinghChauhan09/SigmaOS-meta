@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `rust-toolchain-manifest`
+- `toolchain-resolution`
+
 ## Dependencies
 
 - None declared.

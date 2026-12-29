@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 8 unit + 9 AAA CLI tests green, clippy/fmt clean. + .deb pack test. |
+
+## Provides
+
+- `dpkg-query`
+- `sigmaos-dpkg-query`
 
 ## Dependencies
 

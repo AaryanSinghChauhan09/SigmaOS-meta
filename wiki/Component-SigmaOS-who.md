@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System Utilities |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 12 AAA integration tests green; byte-identical vs GNU who 9.4 across option surface. |
+
+## Provides
+
+- `who`
+- `sigmaos-who`
 
 ## Dependencies
 

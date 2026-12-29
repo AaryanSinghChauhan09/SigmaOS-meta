@@ -19,6 +19,10 @@ The linked component repository owns implementation details; this page records i
 | `visibility` | public |
 | `status` | archived |
 
+## Provides
+
+- `sigmaos-pkg`
+
 ## Dependencies
 
 - None declared.

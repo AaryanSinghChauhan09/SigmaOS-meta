@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-doctor |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

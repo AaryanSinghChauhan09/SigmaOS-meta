@@ -18,6 +18,14 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust+qml |
 | `visibility` | public |
 
+## Provides
+
+- `desktop-shell-process`
+- `wayland-panel`
+- `app-launcher-widget`
+- `notification-center`
+- `qml-shell`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

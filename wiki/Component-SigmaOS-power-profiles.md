@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | archived |
+| `note` | Consolidated into SigmaOS-power-profiles-daemon (published; now covers profiles + boost + governors + triggers). Do not implement separately. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

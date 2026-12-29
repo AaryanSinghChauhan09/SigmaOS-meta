@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | archived |
+| `note` | Consolidated into SigmaOS-network-config (published; interface IP config model). Do not implement separately. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

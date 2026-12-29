@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 | `status` | planned |
+| `note` | Consolidated into SigmaOS-bluetooth |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

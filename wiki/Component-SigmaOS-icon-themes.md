@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Desktop/UI |
 | `language` | shell |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-theme-manager |
+
+## Provides
+
+- `sigmaos-icon-themes`
 
 ## Dependencies
 

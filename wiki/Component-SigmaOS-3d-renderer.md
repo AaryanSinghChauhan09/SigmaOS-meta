@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `SigmaOS-3d-renderer`
+- `sigmaos-3d-renderer`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

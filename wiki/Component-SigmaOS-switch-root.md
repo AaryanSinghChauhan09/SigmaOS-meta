@@ -20,6 +20,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | unspecified<br>implemented |
+| `note` | Published to GitHub. |
+
+## Provides
+
+- `sigmaos-switch_root`
+- `switch_root`
+- `switch-root`
 
 ## Dependencies
 

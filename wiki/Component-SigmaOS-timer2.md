@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | System Services |
 | `language` | bash |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-timer (GitHub repo renamed; timer2.git redirects to SigmaOS-timer). |
+
+## Provides
+
+- `app-manager:timer`
 
 ## Dependencies
 

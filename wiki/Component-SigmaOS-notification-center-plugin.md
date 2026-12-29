@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 
+## Provides
+
+- `notification-center-plugin`
+- `history-drawer`
+- `dnd-toggle`
+
 ## Dependencies
 
 - [SigmaOS-desktop](Component-SigmaOS-desktop.md)

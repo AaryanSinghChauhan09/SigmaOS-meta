@@ -17,6 +17,13 @@ The linked component repository owns implementation details; this page records i
 | `category` | Applications |
 | `language` | shell |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-launch |
+
+## Provides
+
+- `notifications`
+- `notification-daemon`
+- `urgency-levels`
 
 ## Dependencies
 

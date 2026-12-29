@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | Package Management |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 7 AAA integration tests green; differential suite byte-identical vs devscripts whodepends (stubbed apt-cache). |
+
+## Provides
+
+- `whodepends`
+- `sigmaos-whodepends`
 
 ## Dependencies
 

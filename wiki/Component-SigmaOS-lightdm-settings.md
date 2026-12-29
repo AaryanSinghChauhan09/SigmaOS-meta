@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `SigmaOS-lightdm-settings`
+- `sigmaos-lightdm-settings`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

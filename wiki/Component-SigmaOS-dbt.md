@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Data Tools |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-data-wrangling (scaffold stub; repo archived, reversible). |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

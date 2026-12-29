@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Documentation |
 | `language` | markdown |
 | `visibility` | public |
+| `note` | Wiki documentation repository; local checkout synced. |
+
+## Provides
+
+- `wiki-documentation`
 
 ## Dependencies
 

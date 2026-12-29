@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Kernel |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Implemented: RHEL kernel profile (dnf+dracut+grub2, kernel-rt flavor); published on GitHub |
+
+## Provides
+
+- `kernel`
 
 ## Dependencies
 

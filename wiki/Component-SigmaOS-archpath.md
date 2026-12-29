@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | Package Management |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 6 AAA integration tests green; 11/11 differential cases byte-identical vs devscripts archpath. |
+
+## Provides
+
+- `archpath`
+- `sigmaos-archpath`
 
 ## Dependencies
 

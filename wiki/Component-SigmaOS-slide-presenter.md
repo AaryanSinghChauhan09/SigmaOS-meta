@@ -17,6 +17,13 @@ The linked component repository owns implementation details; this page records i
 | `category` | Creative |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Implemented locally (repo creation rate-limited, publish pending): 11 tests green, clippy/fmt clean, CLI e2e verified. |
+
+## Provides
+
+- `slide-presenter`
+- `markdown-deck-parser`
+- `html-export`
 
 ## Dependencies
 

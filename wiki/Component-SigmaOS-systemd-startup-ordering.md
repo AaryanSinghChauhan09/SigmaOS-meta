@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-systemd-startup-ordering`
+
 ## Dependencies
 
 - None declared.

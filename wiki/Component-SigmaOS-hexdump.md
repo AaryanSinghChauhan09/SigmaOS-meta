@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Local implementation complete; 6 AAA integration tests green, output byte-identical vs util-linux hexdump 2.39.3 across presets, -e/-f formats, -n/-s/-v; Published to GitHub; |
+
+## Provides
+
+- `hexdump`
+- `sigmaos-hexdump`
 
 ## Dependencies
 

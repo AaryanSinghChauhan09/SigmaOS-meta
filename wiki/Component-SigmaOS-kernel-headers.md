@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | unknown |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 16 tests green; CLI e2e verified (parse/render/index/find/show/demo on futex.h fixture); GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `uapi-parser`
+- `symbol-index`
+- `header-renderer`
 
 ## Dependencies
 

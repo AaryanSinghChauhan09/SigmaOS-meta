@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 
+## Provides
+
+- `SigmaOS-artwork`
+- `sigmaos-artwork`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

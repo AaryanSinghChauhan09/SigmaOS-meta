@@ -18,6 +18,14 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `email-accounts`
+- `email-filters`
+- `imap-smtp`
+- `sigmaos-mail-manager`
+- `signatures`
+
 ## Dependencies
 
 - None declared.

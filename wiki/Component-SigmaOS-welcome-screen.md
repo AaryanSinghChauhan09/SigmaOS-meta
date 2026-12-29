@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 
+## Provides
+
+- `welcome-screen`
+- `first-run-wizard`
+- `desktop-tour`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

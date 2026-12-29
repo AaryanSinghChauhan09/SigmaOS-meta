@@ -18,6 +18,14 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `app-proxy`
+- `http-proxy`
+- `https-proxy`
+- `sigmaos-proxy-manager`
+- `socks-proxy`
+
 ## Dependencies
 
 - None declared.

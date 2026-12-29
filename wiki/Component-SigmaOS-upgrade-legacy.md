@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 
+## Provides
+
+- None declared.
+
 ## Dependencies
 
 - [SigmaOS-packages](Component-SigmaOS-packages.md)

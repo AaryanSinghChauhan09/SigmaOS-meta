@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 | `status` | archived |
+| `note` | Consolidated into SigmaOS-ISO (published; owns the live ISO + session bootstrap). Do not implement separately. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

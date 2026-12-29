@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | in-progress |
+| `note` | Working Rust formatter library and CLI; 12 automated tests cover wrapping, paragraphs, spacing, crown/tagged indentation, prefixes, split mode, repeated calls, long words, and CLI validation. |
+
+## Provides
+
+- `sigmaos-fmt`
+- `text-paragraph-formatting`
 
 ## Dependencies
 

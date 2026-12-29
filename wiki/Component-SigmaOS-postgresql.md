@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `postgresql_connection_config`
+- `postgresql_dsn_builder`
+
 ## Dependencies
 
 - None declared.

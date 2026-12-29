@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | unknown |
 | `visibility` | public |
 | `status` | archived |
+| `note` | Consolidated into SigmaOS-dpkg (published; covers this scope). Do not implement separately. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

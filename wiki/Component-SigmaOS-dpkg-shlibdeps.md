@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | stable |
+| `note` | 6 unit tests + 6 AAA CLI integration tests; clippy -D warnings clean; fmt clean. + .deb pack test. |
+
+## Provides
+
+- `dpkg-shlibdeps`
+- `sigmaos-dpkg-shlibdeps`
 
 ## Dependencies
 

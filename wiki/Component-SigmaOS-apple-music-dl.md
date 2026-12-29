@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-apple-music-dl`
+
 ## Dependencies
 
 - None declared.

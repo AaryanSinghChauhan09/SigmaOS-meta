@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `offline-office-web`
+- `asset-bundler`
+- `pwa-office-suite`
+
 ## Dependencies
 
 - None declared.

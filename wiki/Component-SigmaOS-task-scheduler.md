@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Published on GitHub; implemented locally with tests green. |
+
+## Provides
+
+- `sigmaos-task-scheduler`
 
 ## Dependencies
 

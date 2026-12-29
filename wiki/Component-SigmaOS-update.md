@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 
+## Provides
+
+- `update-agent`
+- `staged-rollout`
+- `rollback-daemon`
+
 ## Dependencies
 
 - [SigmaOS-common](Component-SigmaOS-common.md)

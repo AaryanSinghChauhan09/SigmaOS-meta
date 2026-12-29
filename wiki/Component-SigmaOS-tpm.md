@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | markdown |
 | `visibility` | public |
 
+## Provides
+
+- `tpm_security`
+- `hardware_security`
+
 ## Dependencies
 
 - None declared.

@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `hostname`
+- `sigmaos-hostnamectl`
+- `system-identity`
+
 ## Dependencies
 
 - None declared.

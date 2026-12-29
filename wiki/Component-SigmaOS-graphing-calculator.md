@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 12 tests green; CLI e2e verified (eval/plot/sparkline/SVG); GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `sigmaos-graphing-calculator`
 
 ## Dependencies
 

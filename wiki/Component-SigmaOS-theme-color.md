@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 
+## Provides
+
+- `palette-engine`
+- `accent-color-harmonizer`
+
 ## Dependencies
 
 - None declared.

@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `security-substrate`
+- `cve-auditor`
+- `vulnerability-scanner`
+- `mac-policy-engine`
+
 ## Dependencies
 
 - [SigmaOS-kernel](Component-SigmaOS-kernel.md)

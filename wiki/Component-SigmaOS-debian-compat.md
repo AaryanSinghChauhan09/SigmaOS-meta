@@ -17,6 +17,13 @@ The linked component repository owns implementation details; this page records i
 | `category` | Compatibility |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; .deb pack test green. |
+
+## Provides
+
+- `debian-app-compat`
+- `lsb-compat`
+- `multiarch-paths`
 
 ## Dependencies
 

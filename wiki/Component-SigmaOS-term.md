@@ -17,6 +17,13 @@ The linked component repository owns implementation details; this page records i
 | `category` | Developer Tools |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub. 3-source detection, 15-entry preference order, per-emulator exec styles, detached launch; 9 tests green. |
+
+## Provides
+
+- `terminal-launcher`
+- `terminal-detection`
+- `exec-style-mapping`
 
 ## Dependencies
 

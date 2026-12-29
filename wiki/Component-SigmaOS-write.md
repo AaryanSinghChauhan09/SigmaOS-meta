@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System Utilities |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 13 AAA integration tests green; byte-identical vs util-linux write 2.39.3 across option/error surface incl. pty paths. |
+
+## Provides
+
+- `write`
+- `sigmaos-write`
 
 ## Dependencies
 

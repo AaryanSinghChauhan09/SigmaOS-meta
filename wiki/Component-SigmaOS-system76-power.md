@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Published on GitHub. |
+
+## Provides
+
+- `power-profiles`
+- `gpu-mode-switching`
+- `platform-profile`
 
 ## Dependencies
 

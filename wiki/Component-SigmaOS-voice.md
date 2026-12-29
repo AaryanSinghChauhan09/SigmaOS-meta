@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | bash |
 | `visibility` | public |
 
+## Provides
+
+- `text_to_speech`
+- `speech_output`
+
 ## Dependencies
 
 - None declared.

@@ -17,6 +17,13 @@ The linked component repository owns implementation details; this page records i
 | `category` | Applications |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-app-store2 (suite 14; repo archived). |
+
+## Provides
+
+- `app-center-client`
+- `privacy-permission-badge`
+- `sandboxed-store`
 
 ## Dependencies
 

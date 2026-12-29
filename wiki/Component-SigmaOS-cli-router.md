@@ -18,6 +18,14 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 19 tests green; CLI e2e verified (demo ok=true, mixed flag forms); GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `cli-router`
+- `command-registry`
+- `argv-resolver`
+- `cli-help`
 
 ## Dependencies
 

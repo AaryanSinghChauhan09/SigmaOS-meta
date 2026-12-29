@@ -17,6 +17,13 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 10 AAA tests green; fixture-ESP verified end-to-end. |
+
+## Provides
+
+- `esp-kernel-sync`
+- `boot-entries`
+- `kernelstub`
 
 ## Dependencies
 

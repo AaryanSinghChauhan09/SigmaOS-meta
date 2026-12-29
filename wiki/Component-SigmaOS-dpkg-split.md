@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 9 unit + 8 AAA integration tests green, differential-tested vs dpkg-split 1.22.6 (byte-identical part files, stdout/stderr/rc across option surface). + .deb pack test. |
+
+## Provides
+
+- `dpkg-split`
+- `sigmaos-dpkg-split`
 
 ## Dependencies
 

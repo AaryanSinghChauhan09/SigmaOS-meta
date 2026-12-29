@@ -18,6 +18,15 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Published to GitHub. |
+
+## Provides
+
+- `disk-free-table`
+- `filesystem-usage`
+- `mount-enumeration`
+- `inode-usage`
+- `json-export`
 
 ## Dependencies
 

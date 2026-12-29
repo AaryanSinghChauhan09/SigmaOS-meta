@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `system-profiling`
+- `hardware-info`
+- `system-metrics`
+
 ## Dependencies
 
 - None declared.

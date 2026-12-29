@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | planned |
+| `note` | Covered by SigmaOS-player (mpv-backed video player); no separate repo required. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

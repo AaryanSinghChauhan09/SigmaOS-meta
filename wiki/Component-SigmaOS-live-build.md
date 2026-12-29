@@ -18,6 +18,14 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Published on GitHub. |
+
+## Provides
+
+- `live-build`
+- `lb-config`
+- `lb-build`
+- `squashfs-live-iso`
 
 ## Dependencies
 

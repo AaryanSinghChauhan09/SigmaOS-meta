@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `chroot-build`
+- `db-update`
+- `commit-pkg`
+
 ## Dependencies
 
 - [SigmaOS-pacman-contrib](Component-SigmaOS-pacman-contrib.md)

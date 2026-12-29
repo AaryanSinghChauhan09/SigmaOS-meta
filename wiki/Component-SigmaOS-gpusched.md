@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-gpusched`
+
 ## Dependencies
 
 - [SigmaOS-drm-impl](Component-SigmaOS-drm-impl.md)

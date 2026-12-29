@@ -18,6 +18,14 @@ The linked component repository owns implementation details; this page records i
 | `language` | unknown |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 24 tests green; CLI e2e verified (dep/plan/unload/alias, exit codes); GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `modules-dep-parser`
+- `module-load-planner`
+- `modalias-resolver`
+- `kmod-data`
 
 ## Dependencies
 

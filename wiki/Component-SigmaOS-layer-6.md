@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `layer-6`
+- `sigmaos-layer-6`
+
 ## Dependencies
 
 - None declared.

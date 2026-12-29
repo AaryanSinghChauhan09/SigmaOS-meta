@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-animation-tool`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

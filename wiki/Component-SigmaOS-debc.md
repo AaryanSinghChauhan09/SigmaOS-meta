@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 8 AAA integration tests green; differential-verified vs devscripts debc. + .deb pack test. |
+
+## Provides
+
+- `debc`
+- `sigmaos-debc`
 
 ## Dependencies
 

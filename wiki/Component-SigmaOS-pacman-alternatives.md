@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 16 tests green; CLI e2e verified (install/remove/auto/manual/show/list, slave links, JSON persistence); GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `alternatives-db`
+- `link-group`
+- `priority-selection`
 
 ## Dependencies
 

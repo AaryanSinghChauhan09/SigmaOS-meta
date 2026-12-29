@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | archived |
+| `note` | Consolidated into SigmaOS-dpkg + SigmaOS-apt (both published; cover dpkg/apt/repo management). Do not implement separately. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

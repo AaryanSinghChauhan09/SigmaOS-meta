@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | archived |
+| `note` | Consolidated into SigmaOS-metrics-collection (published; metrics collection backend-dispatch) + SigmaOS-prometheus. Do not implement separately. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

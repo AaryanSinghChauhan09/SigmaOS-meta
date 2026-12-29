@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | markdown |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-themes-loops`
+
 ## Dependencies
 
 - None declared.

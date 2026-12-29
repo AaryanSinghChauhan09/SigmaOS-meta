@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | i18n |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published on GitHub; implementation complete locally. |
+
+## Provides
+
+- `msgfmt`
+- `sigmaos-msgfmt`
 
 ## Dependencies
 

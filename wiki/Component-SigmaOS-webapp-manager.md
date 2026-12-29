@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 
+## Provides
+
+- `webapp-manager`
+- `pwa-launcher`
+- `site-isolation-profile`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

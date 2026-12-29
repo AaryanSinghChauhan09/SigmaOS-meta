@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `ui-tokens`
+- `components`
+- `spacing-scale`
+
 ## Dependencies
 
 - [SigmaOS-userland](Component-SigmaOS-userland.md)

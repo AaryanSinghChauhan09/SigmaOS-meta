@@ -20,6 +20,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | unspecified<br>implemented |
+| `note` | Published to GitHub 2026-12-11; 8 tests green, output verified vs debianutils whereis.<br>Published to GitHub. |
+
+## Provides
+
+- `whereis`
+- `sigmaos-whereis`
+- `locate-command`
 
 ## Dependencies
 

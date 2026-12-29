@@ -18,6 +18,15 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `runtime-config`
+- `component-error`
+- `crypto-entropy`
+- `klib`
+- `service-lifecycle`
+- `orchestrator`
+
 ## Dependencies
 
 - None declared.

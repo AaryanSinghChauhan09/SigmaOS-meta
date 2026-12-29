@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | archived |
+| `note` | Consolidated into SigmaOS-container-runtime + SigmaOS-container (published; OCI runtime + docker/podman wrapper). Do not implement separately. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

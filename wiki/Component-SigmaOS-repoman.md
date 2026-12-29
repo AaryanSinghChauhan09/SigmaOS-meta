@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Published on GitHub. |
+
+## Provides
+
+- `repoman`
+- `deb822-sources`
+- `flatpak-remotes`
 
 ## Dependencies
 

@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 19 tests green; CLI e2e verified (demo plans, parse/plan/default); GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `inittab-parser`
+- `runlevel-planner`
+- `init-actions`
 
 ## Dependencies
 

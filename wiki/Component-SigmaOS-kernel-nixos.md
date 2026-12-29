@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Kernel |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Implemented: NixOS kernel config fragment generator (kernelPackages/kernelModules/kernelParams); published on GitHub |
+
+## Provides
+
+- `kernel`
 
 ## Dependencies
 

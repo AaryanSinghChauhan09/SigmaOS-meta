@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `build-history`
+- `build-profiles`
+- `parallel-jobs`
+- `sigmaos-build-manager`
+
 ## Dependencies
 
 - None declared.

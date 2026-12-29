@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `screen-reader`
+- `magnification-daemon`
+- `assistive-input`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

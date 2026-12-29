@@ -18,6 +18,14 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Published on GitHub; implementation complete locally. |
+
+## Provides
+
+- `cloud-init`
+- `cloud-config`
+- `nocloud`
+- `first-boot-provisioning`
 
 ## Dependencies
 

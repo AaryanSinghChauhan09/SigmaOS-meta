@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 5 tests green; e2e verified on live registry (4375 components, 10 pending publish, 0 drift); GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `sigmaos-state-of-components`
 
 ## Dependencies
 

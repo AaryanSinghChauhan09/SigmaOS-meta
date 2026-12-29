@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 8 tests green; CLI e2e verified (demo dispatch sequence with ENOSYS, names --filter); GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `sigmaos-syscall-dispatcher`
 
 ## Dependencies
 

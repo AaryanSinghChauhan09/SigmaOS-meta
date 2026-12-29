@@ -18,6 +18,14 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Published on GitHub. |
+
+## Provides
+
+- `mx-tools`
+- `mx-boot-repair`
+- `mx-snapshot`
+- `mx-live-usb-maker`
 
 ## Dependencies
 

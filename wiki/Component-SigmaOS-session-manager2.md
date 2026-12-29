@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | User Management |
 | `language` | python |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-session-manager (alias; repo archived). |
+
+## Provides
+
+- `sigmaos-session-manager2`
 
 ## Dependencies
 

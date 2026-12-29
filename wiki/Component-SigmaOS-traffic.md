@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | archived |
+| `note` | Consolidated into published component SigmaOS-vnstat (network traffic accounting); do not implement separately. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

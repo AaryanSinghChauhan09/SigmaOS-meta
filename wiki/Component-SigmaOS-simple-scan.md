@@ -17,6 +17,13 @@ The linked component repository owns implementation details; this page records i
 | `category` | Drivers & Hardware |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub. dll.conf/dll.d backend enumeration, 3-source device inventory, status/doctor/check, options, scan orchestration; live-verified on host /etc/sane.d; 11 tests green. |
+
+## Provides
+
+- `sane-frontend`
+- `scanner-discovery`
+- `scan-orchestration`
 
 ## Dependencies
 

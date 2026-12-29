@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `window-management-library`
+- `tiling-layout-engine`
+- `window-decorations`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

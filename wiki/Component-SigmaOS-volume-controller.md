@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Utilities |
 | `language` | c |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-sound |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

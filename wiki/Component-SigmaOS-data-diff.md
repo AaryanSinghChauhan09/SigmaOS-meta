@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented and published to GitHub. |
+
+## Provides
+
+- `data-diff`
+- `sigmaos-data-diff`
+- `unified-diff`
 
 ## Dependencies
 

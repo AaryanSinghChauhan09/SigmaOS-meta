@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `target-spec-generator`
+- `linker-script-library`
+- `cross-compiler-config`
+
 ## Dependencies
 
 - None declared.

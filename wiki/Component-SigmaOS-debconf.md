@@ -17,6 +17,20 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; .deb pack test green. |
+
+## Provides
+
+- `sigmaos-debconf-communicate`
+- `debconf`
+- `debconf-get-selections`
+- `debconf-set-selections`
+- `debconf-copydb`
+- `debconf-show`
+- `debconf-escape`
+- `debconf-apt-progress`
+- `dpkg-preconfigure`
+- `dpkg-reconfigure`
 
 ## Dependencies
 

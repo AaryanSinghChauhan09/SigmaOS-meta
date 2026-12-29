@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Developer Tools |
 | `language` | shell |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-app-indicator (scaffold stub; repo archived). |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

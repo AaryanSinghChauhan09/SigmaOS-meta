@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | Package Management |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; .deb pack test green. |
+
+## Provides
+
+- `apt-file`
+- `sigmaos-apt-file`
 
 ## Dependencies
 

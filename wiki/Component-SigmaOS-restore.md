@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | unknown |
 | `visibility` | public |
 | `status` | archived |
+| `note` | Consolidated into SigmaOS-timeshift (published; owns system snapshot + restore). Do not implement separately. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

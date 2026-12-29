@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | private |
 
+## Provides
+
+- `pinky`
+- `sigmaos-pinky`
+
 ## Dependencies
 
 - None declared.

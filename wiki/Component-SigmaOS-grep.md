@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-egrep`
+- `sigmaos-fgrep`
+- `sigmaos-grep`
+- `sigmaos-rgrep`
+
 ## Dependencies
 
 - None declared.

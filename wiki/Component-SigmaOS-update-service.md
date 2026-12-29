@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | unknown |
 | `visibility` | public |
 | `status` | planned |
+| `note` | Consolidated into SigmaOS-update |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

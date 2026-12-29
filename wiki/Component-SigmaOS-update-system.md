@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `update_manager`
+- `release_channel`
+- `json_status`
+- `atomic_state`
+
 ## Dependencies
 
 - None declared.

@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `app-catalog`
+- `application-title-search`
+- `flatpak-listing-filter`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

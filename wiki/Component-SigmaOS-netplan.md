@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | Network |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Repo created and implementation pushed 2026-12-12 (netplan-compatible YAML parser + networkd/NetworkManager renderers + try rollback). |
+
+## Provides
+
+- `netplan`
+- `sigmaos-netplan`
 
 ## Dependencies
 

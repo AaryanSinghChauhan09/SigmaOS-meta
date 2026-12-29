@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub 2026-12-11; real Rust implementation (previously mis-declared as integration stub consolidated into SigmaOS-launch). |
+
+## Provides
+
+- `fwupd`
+- `sigmaos-fwupd`
 
 ## Dependencies
 

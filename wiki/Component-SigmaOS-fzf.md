@@ -17,6 +17,14 @@ The linked component repository owns implementation details; this page records i
 | `category` | Developer Tools |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Implemented and published to GitHub. |
+
+## Provides
+
+- `fuzzy-match`
+- `stdin-filter`
+- `field-selection`
+- `smart-case`
 
 ## Dependencies
 

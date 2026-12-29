@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Science |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Declared component; repository not yet published to GitHub. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

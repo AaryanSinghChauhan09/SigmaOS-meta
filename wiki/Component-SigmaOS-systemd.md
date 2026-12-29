@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 
+## Provides
+
+- `unit-manager`
+- `unit-file-enablement`
+- `simple-service-lifecycle`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

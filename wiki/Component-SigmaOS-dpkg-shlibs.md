@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | in-progress |
+| `note` | SigmaOS Rust library and CLI for ELF metadata, library paths, and symbol catalogs; check, Clippy, formatting, and 3 integration tests pass. + .deb pack test. |
+
+## Provides
+
+- `sigmaos-dpkg-shlibs`
+- `elf-format-inspection`
+- `symbol-file-processing`
 
 ## Dependencies
 

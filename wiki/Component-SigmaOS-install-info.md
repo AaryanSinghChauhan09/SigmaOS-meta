@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 9 tests green, byte-identical vs install-info 7.1. |
+
+## Provides
+
+- `install-info`
+- `sigmaos-install-info`
 
 ## Dependencies
 

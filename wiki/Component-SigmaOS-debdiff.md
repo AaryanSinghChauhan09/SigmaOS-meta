@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 7 AAA integration tests green; 27+ binary/.changes/.dsc native/non-native/quilt differential cases byte-identical vs devscripts 2.23.7ubuntu0.2; gates clean. + .deb pack test. |
+
+## Provides
+
+- `debdiff`
+- `sigmaos-debdiff`
 
 ## Dependencies
 

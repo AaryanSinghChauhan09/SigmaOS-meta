@@ -17,6 +17,13 @@ The linked component repository owns implementation details; this page records i
 | `category` | Creative |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub. 17 tests green, clippy/fmt clean, CLI e2e verified. |
+
+## Provides
+
+- `spreadsheet-engine`
+- `csv-parser`
+- `formula-evaluator`
 
 ## Dependencies
 

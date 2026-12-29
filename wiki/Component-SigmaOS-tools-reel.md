@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `timeline-model`
+- `zoom-keyframes`
+- `ffmpeg-render-plan`
+
 ## Dependencies
 
 - None declared.

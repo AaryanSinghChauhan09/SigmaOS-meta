@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `SigmaOS-regional-format-management`
+- `sigmaos-regional-format-management`
+
 ## Dependencies
 
 - None declared.

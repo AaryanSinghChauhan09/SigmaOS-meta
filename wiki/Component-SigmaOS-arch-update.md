@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | bash |
 | `visibility` | public |
+| `note` | Renamed from arch-update 2026-12-11; default branch normalized to main. |
+
+## Provides
+
+- `sigmaos-arch-update`
+- `system_service`
 
 ## Dependencies
 

@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | in-progress |
+| `note` | apt-get acquisition plus dpkg unpack/configure inside the target chroot (debootstrap in_target model) with merge-usr, rollback guard, and cross-arch QEMU staging; 16 unit + 4 CLI tests green; live trixie essential bootstrap verified in a disposable container producing a dpkg-clean 76-package rootfs. |
+
+## Provides
+
+- `mmdebstrap`
+- `debian-chroot-bootstrap`
 
 ## Dependencies
 

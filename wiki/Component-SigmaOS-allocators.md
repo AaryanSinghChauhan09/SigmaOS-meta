@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 16 tests green; CLI e2e verified (buddy full-merge after fragmentation, slab write/read-back/all-free); GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `buddy-allocator`
+- `slab-allocator`
+- `memory-primitives`
 
 ## Dependencies
 

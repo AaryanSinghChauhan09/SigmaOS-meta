@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 33 tests green; verified against real man pages (ls.1.gz text+HTML); Published on GitHub. |
+
+## Provides
+
+- `sigmaos-mandoc`
 
 ## Dependencies
 

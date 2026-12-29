@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Hardware |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-lm-sensors |
+
+## Provides
+
+- `sigmaos-ambient-light-sensors`
 
 ## Dependencies
 

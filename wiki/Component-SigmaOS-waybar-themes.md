@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | css |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 17 tests green; CLI e2e verified (demo all themes, css/config/vars render); GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `waybar-themes`
+- `waybar-css-renderer`
+- `waybar-config`
 
 ## Dependencies
 

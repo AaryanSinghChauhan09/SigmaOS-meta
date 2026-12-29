@@ -17,6 +17,15 @@ The linked component repository owns implementation details; this page records i
 | `category` | Kernel |
 | `language` | markdown |
 | `visibility` | public |
+| `note` | Published on GitHub; implemented: apt package plan, initramfs-tools modules, kernel cmdline (ro default + lockdown=integrity), install plan, cmdline validator; 7 tests green. |
+
+## Provides
+
+- `kernel`
+- `debian-kernel-profile`
+- `initramfs-plan`
+- `kernel-cmdline`
+- `cmdline-validator`
 
 ## Dependencies
 

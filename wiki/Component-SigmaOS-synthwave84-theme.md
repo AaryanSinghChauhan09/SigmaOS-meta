@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | toml |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-synthwave84-theme`
+
 ## Dependencies
 
 - None declared.

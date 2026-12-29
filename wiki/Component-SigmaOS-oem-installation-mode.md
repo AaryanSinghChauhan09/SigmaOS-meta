@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `SigmaOS-oem-installation-mode`
+- `sigmaos-oem-installation-mode`
+
 ## Dependencies
 
 - None declared.

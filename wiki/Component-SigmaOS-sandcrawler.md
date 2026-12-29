@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `pkgbuild-lint`
+- `pkgbuild-parser`
+- `packaging-rules`
+
 ## Dependencies
 
 - None declared.

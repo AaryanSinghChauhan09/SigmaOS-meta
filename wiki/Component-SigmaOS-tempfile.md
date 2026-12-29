@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 9 tests green, verified vs tempfile 5.17. |
+
+## Provides
+
+- `tempfile`
+- `sigmaos-tempfile`
 
 ## Dependencies
 

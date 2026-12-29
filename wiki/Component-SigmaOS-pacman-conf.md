@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `pacman-config`
+- `repository-management`
+- `siglevel`
+- `sigmaos-pacman-conf`
+
 ## Dependencies
 
 - None declared.

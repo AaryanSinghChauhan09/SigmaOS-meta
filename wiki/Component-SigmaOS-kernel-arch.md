@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | unknown |
 | `visibility` | public |
 | `status` | archived |
+| `note` | Renamed to SigmaOS-kernel-vanilla (rebrand; GitHub repo SigmaOS-kernel-arch redirects to SigmaOS-kernel-vanilla). Local checkout renamed to SigmaOS-kernel-vanilla/. |
+
+## Provides
+
+- `arch-kernel-profile`
+- `mkinitcpio-plan`
+- `kernel-cmdline`
 
 ## Dependencies
 

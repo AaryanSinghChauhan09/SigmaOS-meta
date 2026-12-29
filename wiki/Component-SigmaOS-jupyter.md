@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | unknown |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-jupyter`
+
 ## Dependencies
 
 - None declared.

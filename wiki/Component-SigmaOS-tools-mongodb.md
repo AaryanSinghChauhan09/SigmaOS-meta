@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub. |
+
+## Provides
+
+- `sigmaos-tools-mongodb`
 
 ## Dependencies
 

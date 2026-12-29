@@ -17,6 +17,14 @@ The linked component repository owns implementation details; this page records i
 | `category` | Creative |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Implemented and published to GitHub. |
+
+## Provides
+
+- `drawing-canvas`
+- `vector-objects`
+- `svg-export`
+- `sdwg-format`
 
 ## Dependencies
 

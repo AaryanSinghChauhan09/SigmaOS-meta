@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `tools-python-ds`
+- `sigmaos-tools-python-ds`
+
 ## Dependencies
 
 - None declared.

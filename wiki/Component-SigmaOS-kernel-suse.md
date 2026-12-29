@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Kernel |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Implemented: SUSE kernel profile (zypper+dracut+grub2, kernel flavors); published on GitHub |
+
+## Provides
+
+- `kernel`
 
 ## Dependencies
 

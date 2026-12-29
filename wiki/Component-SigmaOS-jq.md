@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented and published to GitHub. |
+
+## Provides
+
+- `sigmaos-jq`
+- `json_query_subset`
 
 ## Dependencies
 

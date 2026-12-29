@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub. 11 tests green, clippy/fmt clean, CLI e2e verified. |
+
+## Provides
+
+- `bulk-renamer`
+- `rename-journal`
 
 ## Dependencies
 

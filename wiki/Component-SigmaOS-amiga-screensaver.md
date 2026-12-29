@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | json |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-amiga-screensaver`
+
 ## Dependencies
 
 - None declared.

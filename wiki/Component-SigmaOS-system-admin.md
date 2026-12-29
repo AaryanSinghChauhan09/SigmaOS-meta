@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 
+## Provides
+
+- `user-manager`
+- `group-manager`
+- `cron-timer-engine`
+
 ## Dependencies
 
 - [SigmaOS-common](Component-SigmaOS-common.md)

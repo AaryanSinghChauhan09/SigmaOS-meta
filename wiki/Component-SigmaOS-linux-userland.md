@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-linux-userland`
+- `sigmaos-shell`
+
 ## Dependencies
 
 - None declared.

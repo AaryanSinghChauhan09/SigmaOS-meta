@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | GUI Frameworks |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-gtk4 (scaffold stub; repo archived, reversible). |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

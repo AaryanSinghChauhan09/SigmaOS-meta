@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | Version Control |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 7 AAA integration tests green; differential suite byte-identical vs devscripts svnpath.pl (stubbed svn/svk). |
+
+## Provides
+
+- `svnpath`
+- `sigmaos-svnpath`
 
 ## Dependencies
 

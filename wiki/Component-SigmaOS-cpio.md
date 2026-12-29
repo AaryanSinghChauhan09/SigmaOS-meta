@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; full GNU cpio 2.15 port, differential-verified. |
+
+## Provides
+
+- `cpio`
+- `sigmaos-cpio`
 
 ## Dependencies
 

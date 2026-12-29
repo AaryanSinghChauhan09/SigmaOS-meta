@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `hugo-content-model`
+- `frontmatter-parse`
+- `site-config`
+
 ## Dependencies
 
 - None declared.

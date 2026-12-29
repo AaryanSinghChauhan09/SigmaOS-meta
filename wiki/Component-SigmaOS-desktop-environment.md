@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | Rust, Zig, Nim |
 | `visibility` | public |
 
+## Provides
+
+- None declared.
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Platform |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-desktop-app-platform (scaffold stub; repo archived, reversible). |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

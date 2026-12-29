@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Documentation |
 | `language` | markdown |
 | `visibility` | public |
+| `note` | Published to GitHub; fleet wiki staging area per AGENTS.md docs policy. |
+
+## Provides
+
+- `documentation`
 
 ## Dependencies
 

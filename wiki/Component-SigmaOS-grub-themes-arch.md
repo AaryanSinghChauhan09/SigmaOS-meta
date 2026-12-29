@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | System Services |
 | `language` | shell |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-theme-manager |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

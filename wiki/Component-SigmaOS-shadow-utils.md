@@ -18,6 +18,33 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-nologin`
+- `sigmaos-expiry`
+- `sigmaos-faillog`
+- `sigmaos-lastlog`
+- `nologin`
+- `expiry`
+- `faillog`
+- `lastlog`
+- `sigmaos-chage`
+- `chage`
+- `pwck`
+- `grpck`
+- `pwconv`
+- `pwunconv`
+- `grpconv`
+- `grpunconv`
+- `id`
+- `groups`
+- `groupadd`
+- `groupdel`
+- `groupmod`
+- `userdel`
+- `useradd`
+- `gpasswd`
+
 ## Dependencies
 
 - None declared.

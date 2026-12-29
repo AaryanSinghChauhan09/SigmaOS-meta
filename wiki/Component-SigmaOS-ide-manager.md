@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `file-associations`
+- `ide-management`
+- `project-templates`
+- `sigmaos-ide-manager`
+
 ## Dependencies
 
 - None declared.

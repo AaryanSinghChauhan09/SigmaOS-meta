@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 18 tests green; e2e load/status/next/shuffle/repeat verified; GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `sigmaos-media-player`
 
 ## Dependencies
 

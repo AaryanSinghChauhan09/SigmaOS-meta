@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 7 tests green. + .deb pack test. |
+
+## Provides
+
+- `debclean`
+- `sigmaos-debclean`
 
 ## Dependencies
 

@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 15 AAA CLI tests green, differential-tested vs dpkg-deb 1.22.6 (byte-identical read ops, identical build semantics and diagnostics). + .deb pack test. |
+
+## Provides
+
+- `dpkg-deb`
+- `sigmaos-dpkg-deb`
 
 ## Dependencies
 

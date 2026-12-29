@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 8 AAA integration tests green; 34/34 differential cases byte-identical vs devscripts what-patch. |
+
+## Provides
+
+- `what-patch`
+- `sigmaos-what-patch`
 
 ## Dependencies
 

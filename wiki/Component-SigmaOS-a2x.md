@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | Documentation |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Published to GitHub; 6 tests green. |
+
+## Provides
+
+- `a2x`
+- `sigmaos-a2x`
 
 ## Dependencies
 

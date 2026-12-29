@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 12 tests green; CLI e2e verified (add/pick/health/conn/list --json, exact 5:1:1 smooth-WRR); GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `sigmaos-load-balancer`
 
 ## Dependencies
 

@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | dos |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Working classic-BASIC interpreter (lexer/parser/evaluator) + sigmaos-basic CLI; 23 tests. |
+
+## Provides
+
+- `basic-interpreter`
+- `sigmaos-basic`
 
 ## Dependencies
 

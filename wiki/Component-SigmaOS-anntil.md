@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Components |
 | `language` | markdown |
 | `visibility` | public |
+| `note` | Consolidated into SigmaOS-antivirus (empty scaffold stub archived 2026-12-08) |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

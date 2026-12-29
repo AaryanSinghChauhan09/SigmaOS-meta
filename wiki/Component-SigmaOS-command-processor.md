@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | c |
 | `visibility` | public |
 
+## Provides
+
+- `SigmaOS-command-processor`
+- `sigmaos-command-processor`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `key-lifecycle`
+- `key-metadata`
+- `sigmaos-key-manager`
+
 ## Dependencies
 
 - None declared.

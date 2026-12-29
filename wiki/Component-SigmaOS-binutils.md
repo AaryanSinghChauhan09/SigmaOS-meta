@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 7 tests green; GNU ar interop verified both directions; GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `sigmaos-binutils`
 
 ## Dependencies
 

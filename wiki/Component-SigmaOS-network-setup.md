@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 17 tests green; CLI e2e verified (plan→file→rollback roundtrip); GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `network-bringup-planner`
+- `network-rollback`
+- `iproute2-renderer`
 
 ## Dependencies
 

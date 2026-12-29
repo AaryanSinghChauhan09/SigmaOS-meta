@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `syslog-rfc3164`
+- `dmesg-ring-buffer`
+- `sigmaos-logging`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

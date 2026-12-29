@@ -18,6 +18,11 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 5 tests green; Published on GitHub. |
+
+## Provides
+
+- None declared.
 
 ## Dependencies
 

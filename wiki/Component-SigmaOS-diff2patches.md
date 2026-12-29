@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Local implementation complete; 5 AAA integration tests green; 12/12 differential cases byte-identical vs devscripts diff2patches; Published to GitHub. |
+
+## Provides
+
+- `diff2patches`
+- `sigmaos-diff2patches`
 
 ## Dependencies
 

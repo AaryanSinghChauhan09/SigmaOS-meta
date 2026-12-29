@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `abs`
+- `pkgs`
+- `build`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

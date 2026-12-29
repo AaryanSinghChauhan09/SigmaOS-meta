@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Local implementation complete; 7 AAA integration tests green; 34/34 differential cases byte-identical vs devscripts suspicious-source; Published to GitHub. |
+
+## Provides
+
+- `suspicious-source`
+- `sigmaos-suspicious-source`
 
 ## Dependencies
 

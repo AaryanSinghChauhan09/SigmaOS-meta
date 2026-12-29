@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `desktop-environment`
+- `web-desktop`
+- `window-manager`
+
 ## Dependencies
 
 - [SigmaOS-desktop-environment](Component-SigmaOS-desktop-environment.md)

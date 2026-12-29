@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-vpn-manager`
+- `vpn-connections`
+- `vpn-profiles`
+
 ## Dependencies
 
 - None declared.

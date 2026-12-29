@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `icons`
+- `gtk3-themes`
+- `desktop-themes`
+- `design-tokens`
+
 ## Dependencies
 
 - None declared.

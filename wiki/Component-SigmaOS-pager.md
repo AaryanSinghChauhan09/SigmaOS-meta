@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | qml |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-pager`
+
 ## Dependencies
 
 - None declared.

@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | bash |
 | `visibility` | public |
 
+## Provides
+
+- `gui_toolkit_info`
+
 ## Dependencies
 
 - None declared.

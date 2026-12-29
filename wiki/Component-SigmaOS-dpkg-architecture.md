@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Table-backed architecture library and CLI; 6 integration tests cover variable output, tuple/multiarch mapping, and positive/negative architecture filters. + .deb pack test. |
+
+## Provides
+
+- `dpkg-architecture`
+- `sigmaos-dpkg-architecture`
 
 ## Dependencies
 

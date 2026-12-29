@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | shell |
 | `visibility` | public |
 
+## Provides
+
+- `qemu_img_helper`
+
 ## Dependencies
 
 - None declared.

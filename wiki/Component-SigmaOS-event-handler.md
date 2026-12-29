@@ -18,6 +18,10 @@ The linked component repository owns implementation details; this page records i
 | `language` | c |
 | `visibility` | public |
 
+## Provides
+
+- `sigmaos-event-handler`
+
 ## Dependencies
 
 - [SigmaOS-system](Component-SigmaOS-system.md)

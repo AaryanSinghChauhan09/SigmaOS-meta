@@ -17,6 +17,11 @@ The linked component repository owns implementation details; this page records i
 | `category` | Kernel |
 | `language` | rust |
 | `visibility` | public |
+| `note` | Implemented: kernel profile tool; published on GitHub |
+
+## Provides
+
+- `kernel`
 
 ## Dependencies
 

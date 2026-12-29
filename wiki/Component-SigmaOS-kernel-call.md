@@ -18,6 +18,13 @@ The linked component repository owns implementation details; this page records i
 | `language` | unknown |
 | `visibility` | public |
 | `status` | implemented |
+| `note` | Implemented locally; 16 tests green; CLI e2e verified (demo filters, JSONL replay, strace-style render); GitHub repo creation pending (rate limit). |
+
+## Provides
+
+- `syscall-tracer`
+- `trace-filter`
+- `strace-renderer`
 
 ## Dependencies
 

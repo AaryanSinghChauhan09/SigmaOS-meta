@@ -17,6 +17,12 @@ The linked component repository owns implementation details; this page records i
 | `category` | System |
 | `language` | bash |
 | `visibility` | public |
+| `note` | Local scaffold committed; publish path maintainer-gated on reprepro + release signing key. |
+
+## Provides
+
+- `sigmaos-deb-repo`
+- `sigmaos-pkgs-deb`
 
 ## Dependencies
 

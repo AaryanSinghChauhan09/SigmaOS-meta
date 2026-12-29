@@ -18,6 +18,12 @@ The linked component repository owns implementation details; this page records i
 | `language` | rust |
 | `visibility` | public |
 
+## Provides
+
+- `build-job-model`
+- `job-queue`
+- `build-scheduler`
+
 ## Dependencies
 
 - None declared.
