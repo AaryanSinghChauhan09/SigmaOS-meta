@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-timeshift](https://github.com/AaryanSinghChauhan09/SigmaOS-timeshift)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-timeshift` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

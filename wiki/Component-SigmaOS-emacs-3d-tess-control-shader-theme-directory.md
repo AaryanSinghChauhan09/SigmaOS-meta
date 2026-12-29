@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-tess-control-shader-theme-directory](https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-tess-control-shader-theme-directory)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-tess-control-shader-theme-directory` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

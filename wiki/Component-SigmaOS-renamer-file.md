@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-renamer-file](https://github.com/AaryanSinghChauhan09/SigmaOS-renamer-file)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-renamer-file` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

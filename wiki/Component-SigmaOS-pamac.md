@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-pamac](https://github.com/AaryanSinghChauhan09/SigmaOS-pamac)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-pamac` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

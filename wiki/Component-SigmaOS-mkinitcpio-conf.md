@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf](https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

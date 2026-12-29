@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-web-developer-tools](https://github.com/AaryanSinghChauhan09/SigmaOS-web-developer-tools)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-web-developer-tools` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-app-platform](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-app-platform)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-app-platform` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

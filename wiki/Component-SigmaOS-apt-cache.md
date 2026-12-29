@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | apt-cache package index: PackageRecord store with search/show queries. |
+| `description` | Faithful port of all 17 apt-cache subcommands: pkgcache.bin decoder, apt Configuration/tagfile/preferences parsers, ?/~ pattern DSL with depcache matchers, glibc-faithful ERE, volatile .deb/.changes records, and byte-identical gencaches output. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cache |
 | `engine` | package_manager |
 | `category` | Package Management |
