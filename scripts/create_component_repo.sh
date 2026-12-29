@@ -163,7 +163,6 @@ EOF
 # Rust
 /target
 **/*.rs.bk
-Cargo.lock
 
 # IDE
 .vscode/
@@ -290,48 +289,10 @@ impl Component for DefaultComponent {
 }
 EOF
 
-    # Create .github/workflows/test.yml
+    # Create .github/workflows/component-ci.yml from the canonical template
     mkdir -p .github/workflows
-    cat > .github/workflows/test.yml << EOF
-name: CI/CD
-
-on:
-  push:
-    branches: [ main, master, develop ]
-  pull_request:
-    branches: [ main, master, develop ]
-
-env:
-  CARGO_TERM_COLOR: always
-
-jobs:
-  check:
-    name: Cargo Check
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      - uses: actions-rs/toolchain@63eb9591781c46a70274cb3ebdf190fce92702e8 # v1
-        with:
-          profile: minimal
-          toolchain: stable
-          override: true
-      - name: Run cargo check
-        run: cargo check
-
-  fmt:
-    name: Code Formatting
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      - uses: actions-rs/toolchain@63eb9591781c46a70274cb3ebdf190fce92702e8 # v1
-        with:
-          profile: minimal
-          toolchain: stable
-          override: true
-          components: rustfmt
-      - name: Run cargo fmt --check
-        run: cargo fmt --check
-EOF
+    cp "$SCRIPT_DIR/../templates/component/.github/workflows/component-ci.yml" \
+        .github/workflows/component-ci.yml
 
     print_success "Repository structure initialized"
 }
