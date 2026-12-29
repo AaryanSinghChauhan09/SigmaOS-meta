@@ -180,6 +180,76 @@ EOF
     # Create LICENSE
     cp "$LICENSE_TEMPLATE" LICENSE
 
+    # Component contract files (fleet convention: every SigmaOS-* repo
+    # carries these; see templates/component/)
+    local pkg_name bin_name
+    pkg_name="$(echo "$component_name" | tr '[:upper:]' '[:lower:]' | tr '-' '_')"
+    bin_name="$(echo "$pkg_name" | tr '_' '-')"
+
+    sed -e "s/__COMPONENT_NAME__/$component_name/g" \
+        -e "s/__COMPONENT_TIER__/2/g" \
+        -e "s/__COMPONENT_DESC__/SigmaOS component: $component_name/" \
+        -e "s/__COMPONENT_PROVIDES__/\"$bin_name\"/" \
+        -e "s/__COMPONENT_DEPENDS__/[]/" \
+        "$SCRIPT_DIR/../templates/component/COMPONENT.toml" > COMPONENT.toml
+
+    cat > AGENTS.md << EOF
+# AGENTS.md — $component_name
+
+## Build & Test
+
+\`\`\`sh
+cargo build
+cargo test
+cargo clippy --all-targets -- -D warnings
+cargo fmt --check
+\`\`\`
+
+## Rules
+
+- \`#![forbid(unsafe_code)]\` where applicable.
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only; no upstream project references.
+- Single \`main\` branch; tests follow AAA pattern.
+- Component manifest: \`COMPONENT.toml\`. Interconnect: \`tools-sigmaos.sh\`.
+- NO DEMO & NO STUB — real working code only.
+EOF
+
+    cat > STATUS.md << EOF
+# STATUS — $component_name
+
+SigmaOS component: $component_name
+
+## Verification
+
+- \`cargo test\`, \`cargo clippy --all-targets -- -D warnings\`, and
+  \`cargo fmt --check\` run in CI.
+- See the latest workflow run for current results.
+
+## See Also
+
+- \`COMPONENT.toml\` — component contract
+- \`AGENTS.md\` — agent rules
+- \`tools-sigmaos.sh\` — build/test/run/check entry point
+EOF
+
+    cat > tools-sigmaos.sh << EOF
+#!/usr/bin/env bash
+# SigmaOS component interconnect — $component_name
+set -euo pipefail
+DIR="\$(cd "\$(dirname "\${BASH_SOURCE[0]}")" && pwd)"
+BIN="\$DIR/target/release/$bin_name"
+
+case "\${1:-}" in
+  build)  cargo build --release --manifest-path "\$DIR/Cargo.toml" ;;
+  test)   cargo test --manifest-path "\$DIR/Cargo.toml" ;;
+  run)    shift; exec "\$BIN" "\$@" ;;
+  check)  cargo clippy --manifest-path "\$DIR/Cargo.toml" -- -D warnings ;;
+  *) echo "usage: \$0 {build|test|run|check} [args]" >&2; exit 2 ;;
+esac
+EOF
+    chmod +x tools-sigmaos.sh
+
     # Create src/lib.rs
     cat > src/lib.rs << EOF
 //! $component_name
