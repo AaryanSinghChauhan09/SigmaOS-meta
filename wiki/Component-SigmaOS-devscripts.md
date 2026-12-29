@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS package maintainer & QA automation toolkit (debuild, dch, uscan, debclean, wrap-and-sort, licensecheck) |
+| `description` | SigmaOS package maintainer & QA automation toolkit (debuild, dch, uscan, debclean, wrap-and-sort, licensecheck, dpkg-depcheck, dpkg-genbuilddeps) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-devscripts |
 | `engine` | devscripts |
 | `category` | Package Management |

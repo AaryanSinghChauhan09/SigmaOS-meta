@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-openrc-scripts](https://github.com/AaryanSinghChauhan09/SigmaOS-openrc-scripts)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-openrc-scripts` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

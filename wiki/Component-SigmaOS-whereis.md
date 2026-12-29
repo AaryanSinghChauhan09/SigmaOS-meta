@@ -7,16 +7,19 @@ The linked component repository owns implementation details; this page records i
 
 - [https://github.com/AaryanSinghChauhan09/SigmaOS-whereis](https://github.com/AaryanSinghChauhan09/SigmaOS-whereis)
 
+> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
+
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | whereis(1)-compatible binary/source/man locator: fixed+PATH bin dirs, man-section matching, /usr/src expansion, -b/-m/-s/-B/-M/-S/-f/-l/-g/-u |
+| `description` | whereis(1)-compatible binary/source/man locator: fixed+PATH bin dirs, man-section matching, /usr/src expansion, -b/-m/-s/-B/-M/-S/-f/-l/-g/-u<br>whereis(1)-compatible binary/source/manual locator: fixed+PATH bin dirs, man-section matching, /usr/src expansion, -b/-m/-s/-B/-M/-S/-f/-l/-g/-u (util-linux whereis port) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-whereis |
-| `engine` | system |
-| `category` | System |
+| `engine` | system<br>system_tool |
+| `category` | System<br>System Utilities |
 | `language` | rust |
 | `visibility` | public |
+| `status` | unspecified<br>implemented |
 
 ## Dependencies
 
@@ -25,6 +28,7 @@ The linked component repository owns implementation details; this page records i
 ## Inspirations
 
 - whereis (debianutils)
+- util-linux
 
 ## Change and integration guidance
 

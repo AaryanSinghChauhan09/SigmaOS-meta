@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | TRIM/discard management for SSDs |
+| `description` | fstrim(8)-compatible filesystem discard tool: FITRIM ioctl on mounted filesystems, -a/--all mountinfo scan, -A/--fstab, -I/--listed-in, -i listed-in+fstab, -t type filter, -l/-o/-m byte ranges, -n dry-run, -v verbose, --quiet-unsupported, mountinfo/fstab parsers + blkid/udev spec resolution + sysfs discard detection (util-linux fstrim port) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fstrim |
-| `engine` | storage |
-| `category` | Storage |
+| `engine` | system |
+| `category` | System |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- util-linux fstrim
+- util-linux
 
 ## Change and integration guidance
 

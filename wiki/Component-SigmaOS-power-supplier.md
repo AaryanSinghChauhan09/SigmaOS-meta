@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-power-supplier](https://github.com/AaryanSinghChauhan09/SigmaOS-power-supplier)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-power-supplier` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-spices-actions](https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-spices-actions)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-spices-actions` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

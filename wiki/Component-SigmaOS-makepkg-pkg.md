@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg-pkg](https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg-pkg)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg-pkg` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

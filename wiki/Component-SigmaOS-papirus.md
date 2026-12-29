@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-papirus](https://github.com/AaryanSinghChauhan09/SigmaOS-papirus)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-papirus` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

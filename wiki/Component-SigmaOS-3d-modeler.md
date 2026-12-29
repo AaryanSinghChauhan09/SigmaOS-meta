@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-3d-modeler](https://github.com/AaryanSinghChauhan09/SigmaOS-3d-modeler)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-3d-modeler` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

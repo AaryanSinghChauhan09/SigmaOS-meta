@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-xdg-user-dirs](https://github.com/AaryanSinghChauhan09/SigmaOS-xdg-user-dirs)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-xdg-user-dirs` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 

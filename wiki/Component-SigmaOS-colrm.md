@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | util-linux colrm text filter |
+| `description` | colrm(1)-compatible column filter: wide-char (fgetwc/wcwidth) stdin filtering with faithful tab/backspace column accounting, ul_strtou64 arg parsing, permuting getopt_long + POSIXLY_CORRECT (util-linux colrm port) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-colrm |
 | `engine` | system |
 | `category` | System |
