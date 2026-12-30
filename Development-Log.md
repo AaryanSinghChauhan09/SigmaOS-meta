@@ -1,3 +1,30 @@
+## 2026-12-30 — SigmaOS-touch faithful parity port published
+
+- Rewrote `SigmaOS-touch` (~3,300 LOC across `src/lib.rs` + `src/main.rs`)
+  as a faithful port of GNU coreutils 9.7 `touch.c`, replacing the
+  earlier simplified implementation. `src/main.rs` is
+  `#![forbid(unsafe_code)]`; all libc FFI is confined to `src/lib.rs`.
+- Replicated: permuting `getopt_long` replica with GNU-exact
+  diagnostics (ambiguous/unrecognized/missing-arg), `-a`/`-m` and
+  `--time` argmatch aliases (atime/access/use, mtime/modify), `-t`
+  via a posixtime.c port (`PDS_LEADING_YEAR|PDS_CENTURY|PDS_SECONDS`,
+  leap-second +1s rule, `invalid date format` quoting), `-d`/`--date`
+  via a parse-datetime.y grammar subset (dates, times, meridians,
+  named/numeric zones, ordinals, `first`/`next`/`last`, relative
+  items incl. fortnights and signed decimals, ISO-8601 forms, `TZ=`
+  prefix), `-r` reference-file times with stat/lstat per `-h`, the
+  obsolete `MMDDhhmm[YY]` operand gated on
+  `posix2_version() < 200112` (+POSIXLY_CORRECT warning), the
+  `-d`/`-r`/`-t` mutual-exclusion diagnostic, and the
+  `-d now`/`amtime_now` re-parse quirk.
+- **Differential-verified vs GNU touch 9.7**: 156/156 CLI cases
+  byte-identical (stdout+stderr+exit) and 174/174 timestamp cases
+  identical within run-to-run clock skew for relative specs.
+  `--version` intentionally omits the Ubuntu "Packaged by" patch
+  line — SigmaOS ships unpatched upstream 9.7.
+- Pushed as `a05e2f4`. Next in the coreutils queue: `cp`+`mv`,
+  `sort`, `date`.
+
 
 ## 2026-12-15 — SigmaOS-dpkg-scanpackages faithful parity port published
 
