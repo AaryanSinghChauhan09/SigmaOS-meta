@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-drift-detection` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-drift-detection](https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-drift-detection)
 
 ## Registered metadata
 

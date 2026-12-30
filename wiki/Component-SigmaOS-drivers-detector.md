@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-drivers-detector` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-drivers-detector](https://github.com/AaryanSinghChauhan09/SigmaOS-drivers-detector)
 
 ## Registered metadata
 

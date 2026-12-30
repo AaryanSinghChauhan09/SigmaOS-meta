@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-api-gateway` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-api-gateway](https://github.com/AaryanSinghChauhan09/SigmaOS-api-gateway)
 
 ## Registered metadata
 

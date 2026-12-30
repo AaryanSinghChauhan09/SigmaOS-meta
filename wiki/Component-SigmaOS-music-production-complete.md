@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-music-production-complete` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-music-production-complete](https://github.com/AaryanSinghChauhan09/SigmaOS-music-production-complete)
 
 ## Registered metadata
 

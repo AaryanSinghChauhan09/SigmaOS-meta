@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-debian-installer` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-debian-installer](https://github.com/AaryanSinghChauhan09/SigmaOS-debian-installer)
 
 ## Registered metadata
 

@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-community-contribution-system` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-community-contribution-system](https://github.com/AaryanSinghChauhan09/SigmaOS-community-contribution-system)
 
 ## Registered metadata
 

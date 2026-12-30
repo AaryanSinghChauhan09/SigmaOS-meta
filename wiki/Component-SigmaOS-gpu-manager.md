@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-gpu-manager` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-gpu-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-gpu-manager)
 
 ## Registered metadata
 

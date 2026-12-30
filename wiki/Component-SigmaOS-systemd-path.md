@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-path` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-path](https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-path)
 
 ## Registered metadata
 

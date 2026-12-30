@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-kernel-configuration` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-kernel-configuration](https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-kernel-configuration)
 
 ## Registered metadata
 

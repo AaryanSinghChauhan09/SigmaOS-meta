@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-tools-skyvia` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-tools-skyvia](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-skyvia)
 
 ## Registered metadata
 

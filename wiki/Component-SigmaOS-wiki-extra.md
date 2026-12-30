@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-extra` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-extra](https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-extra)
 
 ## Registered metadata
 

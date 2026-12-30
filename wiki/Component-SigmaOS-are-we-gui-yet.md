@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-are-we-gui-yet` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-are-we-gui-yet](https://github.com/AaryanSinghChauhan09/SigmaOS-are-we-gui-yet)
 
 ## Registered metadata
 
