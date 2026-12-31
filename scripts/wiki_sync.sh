@@ -39,8 +39,14 @@ for r in $REPOS; do
   fi
   git checkout -q -B master 2>/dev/null || git checkout -q -B main 2>/dev/null
 
-  # Mirror the staging dir verbatim.
+  # Mirror the staging dir verbatim, then rebase repo-relative links:
+  # `](../README.md)` is correct inside the component repo but 404s in the
+  # flat wiki repo — point it at the component repo's blob view instead.
   cp "$FLEET/$r"/wiki/*.md . 2>/dev/null
+  for f in *.md; do
+    [ -f "$f" ] || continue
+    sed -i "s|](\.\./|](https://github.com/$OWNER/$r/blob/main/|g" "$f"
+  done
 
   # Fallback Home.md when the staging dir lacks one.
   if [ ! -f Home.md ]; then
