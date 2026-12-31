@@ -7,10 +7,11 @@ Sovereign, modular operating system — two base tracks:
 - **Debian-derived** — Debian trixie base via live-build, d-i preseed
   installer, signed `trixie-sigmaos` apt overlay (`apt`/`dpkg` authority).
 
-SigmaOS adds a curated desktop, installer, recovery utilities, and signed
-overlay repositories on both tracks. Everything is GPL-3.0-or-later and
-ships as `sigmaos-*` packages only — no upstream package names are
-shadowed.
+SigmaOS adds a curated desktop, installer, recovery utilities, and overlay
+repositories on both tracks. Registry membership is an inventory claim; it
+does not establish that a component is implemented, published, or included in
+an ISO. Binary overlay packages use `sigmaos-*` names so they do not collide
+with packages from the base distribution.
 
 ## Try it
 
@@ -46,27 +47,28 @@ apt overlay — see "Debian edition readiness" below for its current state.
 | [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) | Archiso + Debian live-build profiles, installer payload/preseed, QEMU e2e, rolling releases |
 | [SigmaOS-repo](https://github.com/AaryanSinghChauhan09/SigmaOS-repo) | Signed `repo.sigmaos` pacman overlay (Arch track) |
 | [SigmaOS-pkgs-deb](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb) | `trixie-sigmaos` reprepro overlay, metapackages, signed `InRelease` |
-| `SigmaOS-*` components | ~1900 modular components registered in `COMPONENTS.toml` |
+| `SigmaOS-*` components | 4,428 distinct component names in this registry; publication and implementation status are tracked separately |
 
-## Debian edition readiness (release gates)
+## Debian track evidence and open work
 
-Ordered like a Debian/Mint release checklist — each gate must be green
-before the Debian track is "ready to use":
-
-1. **Installer e2e green** — `SigmaOS-ISO` `debian-installer-e2e` QEMU job
-   (unattended d-i install → filesystem verify → installed-system boot).
-2. **Overlay repo live** — `SigmaOS-pkgs-deb` publishes `trixie-sigmaos` +
-   `-security` with GPG-signed `InRelease`, served over HTTPS and
-   referenced by `SIGMAOS_DEB_REPO_URL`.
-3. **GPG custody** — release/signing keys held by maintainers; reproducible
-   double-build SHA-256 match verified.
-4. **Component `.deb` parity** — every `scripts/build-deb.sh` repo passes
-   lintian clean (changelog, conffiles, stripped binaries, copyright
-   `License-Reference`). Fleet sweep done 2026-12.
-5. **Upgrade path** — snapshot pinning documented; `sigmaos-changelog`
-   feeds `debian/changelog` for dpkg tooling.
-6. **Docs truthful** — each packaged component's `STATUS.md` carries a
-   "Debian-track readiness" section listing its open gates.
+- **Installer:** `SigmaOS-ISO` QEMU run
+  [`52775096006`](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/actions/runs/52775096006)
+  passed unattended install, installed-system boot, first-boot package smoke,
+  and `apt dist-upgrade` on BIOS and UEFI (2026-12-30).
+- **Signed overlay:** `SigmaOS-pkgs-deb` run
+  [`52115057146`](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/actions/runs/52115057146)
+  verified a signed `InRelease` and `signed-by` apt consumption (2026-12-27).
+  That recorded run predates the current 98-entry package-builder inventory;
+  it does not prove the expanded set has since been published to the signed
+  archive. See the [package overlay guide](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Home.md).
+- **Expanded package checks:** the overlay repository lists 98 component
+  builders and defines lintian, payload-smoke, full-set apt co-install, and
+  weekly snapshot-install gates. See its
+  [regression matrix](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Regression-matrix.md)
+  for each gate and its limits.
+- **Still open:** physical-hardware install/update/recovery validation,
+  platform coverage beyond the verified QEMU targets, and the signed publish
+  of the expanded package set. A registry entry alone is not release evidence.
 
 Component roles: `SigmaOS-ISO` (live-build, d-i preseed, e2e) ·
 `SigmaOS-pkgs-deb` (reprepro overlay + metapackages) ·
