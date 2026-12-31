@@ -2,10 +2,12 @@
 # wiki_push.sh — push a Home wiki page to every SigmaOS-* component repo.
 #
 # GitHub materialises <repo>.wiki.git lazily; repos whose wiki was never
-# opened in the web UI return "Repository not found" on push. This script
+# created return "Repository not found" on push. This script
 # enables the wiki, flips private repos public when needed, clones the wiki
 # repo (skipping unmaterialised ones with a clear note), writes Home.md from
 # COMPONENT.toml metadata + src modules, and pushes to master.
+# Unmaterialised wikis can be created headlessly via the /wiki/_new form
+# POST with a Firefox user_session cookie — see the sigmaos-github-sync skill.
 #
 # Usage: scripts/wiki_push.sh [repo ...]   (default: all siblings)
 set -u
