@@ -39,23 +39,81 @@ for r in $REPOS; do
   fi
   git checkout -q -B master 2>/dev/null || git checkout -q -B main 2>/dev/null
 
-  desc=$(grep -A3 "name = \"$r\"" "$ROOT/COMPONENTS.toml" | grep 'description' | head -1 | sed 's/.*description = "//; s/"$//')
-  [ -z "$desc" ] && desc="$r — SigmaOS component"
-  mods=$(ls "$FLEET/$r/src/"*.rs 2>/dev/null | xargs -n1 basename 2>/dev/null | sed 's/\.rs$//' | grep -vx 'lib\|main' | tr '\n' ' ')
-  cat > Home.md <<MD
-# $r
+  python3 - "$FLEET/$r" "$r" > Home.md <<'PY'
+import sys, tomllib
+from pathlib import Path
 
-$desc
+repo_dir, name = Path(sys.argv[1]), sys.argv[2]
+try:
+    meta = tomllib.loads((repo_dir / "COMPONENT.toml").read_text())
+except Exception:
+    meta = {}
+comp = meta.get("component", {})
+contract = meta.get("contract", {})
+maturity = meta.get("maturity", {})
 
-## Modules
+desc = comp.get("description") or f"{name} — SigmaOS component"
+lines = [f"# {name}", "", desc, ""]
 
-$mods
+badges = []
+if maturity.get("status"):
+    badges.append(f"**Status:** {maturity['status']}")
+if comp.get("stability"):
+    badges.append(f"stability `{comp['stability']}`")
+if comp.get("language"):
+    badges.append(f"{comp['language']}")
+if comp.get("license"):
+    badges.append(f"{comp['license']}")
+if badges:
+    lines += [" · ".join(badges), ""]
 
-## Contract
+provides = contract.get("provides") or []
+depends = contract.get("depends_on") or []
+if provides or depends or maturity:
+    lines += ["## Contract", ""]
+    if provides:
+        lines.append("- **Provides:** " + ", ".join(f"`{p}`" for p in provides))
+    if depends:
+        lines.append("- **Depends on:** " + ", ".join(f"`{d}`" for d in depends))
+    else:
+        lines.append("- **Depends on:** none declared")
+    if maturity.get("test_evidence"):
+        lines.append(f"- **Test evidence:** `{maturity['test_evidence']}`")
+    if maturity.get("next_milestone"):
+        lines.append(f"- **Next milestone:** {maturity['next_milestone']}")
+    lines.append("")
 
-See \`COMPONENT.toml\` in the repository root for \`provides\`/\`depends_on\`.
-Tests: \`cargo test\`.
-MD
+src = repo_dir / "src"
+mods = sorted(
+    p.stem for p in src.glob("*.rs")
+    if p.stem not in ("lib", "main")
+) if src.is_dir() else []
+if mods:
+    lines += ["## Modules", ""]
+    lines += [f"- `{m}`" for m in mods]
+    lines.append("")
+
+if (repo_dir / "Cargo.toml").is_file():
+    lines += [
+        "## Development",
+        "",
+        "- Build: `cargo build --release`",
+        "- Test: `cargo test` · lint: `cargo clippy -- -D warnings` · fmt: `cargo fmt`",
+        "- Interconnect: `tools-sigmaos.sh`",
+        "- Registry metadata: `COMPONENT.toml` (`provides`/`depends_on`/maturity)",
+        "",
+    ]
+else:
+    lines += [
+        "## Development",
+        "",
+        "- See `README.md` and `AGENTS.md` for build/test instructions.",
+        "- Interconnect: `tools-sigmaos.sh`",
+        "- Registry metadata: `COMPONENT.toml` (`provides`/`depends_on`/maturity)",
+        "",
+    ]
+print("\n".join(lines), end="")
+PY
   git add -A >/dev/null 2>&1
   git -c user.name="$OWNER" -c user.email="aaryansinghchauhan090305@gmail.com" \
       commit -qm "Wiki: Home" >/dev/null 2>&1
