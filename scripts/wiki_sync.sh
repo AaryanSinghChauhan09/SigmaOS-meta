@@ -22,7 +22,7 @@ TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
 if [ "$#" -gt 0 ]; then REPOS="$*"; else
-  REPOS=$(cd "$FLEET" && ls -d SigmaOS-*/ | sed 's#/#')
+  REPOS=$(cd "$FLEET" && ls -d SigmaOS-*/ | sed 's:/$::')
 fi
 
 ok=0; skip=0; fail=0
