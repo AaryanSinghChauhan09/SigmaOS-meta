@@ -5,7 +5,7 @@ Sovereign, modular operating system — two base tracks:
 - **Arch-derived** — stock Arch kernel/userspace, `pacman`/`libalpm`
   package authority, Hyprland live ISO.
 - **Debian-derived** — Debian trixie base via live-build, d-i preseed
-  installer, signed `trixie-sigmaos` apt overlay (`apt`/`dpkg` authority).
+  installer, and `trixie-sigmaos` apt overlay (`apt`/`dpkg` authority).
 
 SigmaOS adds a curated desktop, installer, recovery utilities, and overlay
 repositories on both tracks. Registry membership is an inventory claim; it
@@ -35,8 +35,11 @@ sha256sum -c sigmaos-debian-amd64.hybrid.iso.sha256
 # credential-free d-i preseed (guided LVM, trixie mirror, xfce-desktop)
 ```
 
-Once installed, SigmaOS packages come from the signed `trixie-sigmaos`
-apt overlay — see "Debian edition readiness" below for its current state.
+Once installed, SigmaOS packages come from the live `trixie-sigmaos` apt
+overlay. A 2026-12-31 status update reports `InRelease` and `Release.gpg`
+served from Pages, but does not link a signing run or signature check for the
+expanded package set. See "Debian track evidence and open work" for the
+recorded evidence.
 
 ## Repository map
 
@@ -46,7 +49,7 @@ apt overlay — see "Debian edition readiness" below for its current state.
 | [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) | Control plane: `COMPONENTS.toml` registry source of truth, `make verify` |
 | [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) | Archiso + Debian live-build profiles, installer payload/preseed, QEMU e2e, rolling releases |
 | [SigmaOS-repo](https://github.com/AaryanSinghChauhan09/SigmaOS-repo) | Signed `repo.sigmaos` pacman overlay (Arch track) |
-| [SigmaOS-pkgs-deb](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb) | `trixie-sigmaos` reprepro overlay, metapackages, signed `InRelease` |
+| [SigmaOS-pkgs-deb](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb) | `trixie-sigmaos` reprepro overlay, metapackages, archive publication |
 | `SigmaOS-*` components | 4,428 distinct component names in this registry; publication and implementation status are tracked separately |
 
 ## Debian track evidence and open work
@@ -55,20 +58,23 @@ apt overlay — see "Debian edition readiness" below for its current state.
   [`52775096006`](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/actions/runs/52775096006)
   passed unattended install, installed-system boot, first-boot package smoke,
   and `apt dist-upgrade` on BIOS and UEFI (2026-12-30).
-- **Signed overlay:** `SigmaOS-pkgs-deb` run
+- **Last signed overlay:** `SigmaOS-pkgs-deb` run
   [`52115057146`](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/actions/runs/52115057146)
   verified a signed `InRelease` and `signed-by` apt consumption (2026-12-27).
-  That recorded run predates the current 98-entry package-builder inventory;
-  it does not prove the expanded set has since been published to the signed
-  archive. See the [package overlay guide](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Home.md).
+  That recorded run predates the expanded set. Publish run `52801989403`
+  deployed 55 packages across 53 component repos and passed the workflow's
+  all-package apt install before deployment. A later status update reports
+  signing artifacts served from Pages, but provides no run or signature check
+  for this expanded set. See the [package overlay guide](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Home.md).
 - **Expanded package checks:** the overlay repository lists 98 component
   builders and defines lintian, payload-smoke, full-set apt co-install, and
   weekly snapshot-install gates. See its
   [regression matrix](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Regression-matrix.md)
   for each gate and its limits.
 - **Still open:** physical-hardware install/update/recovery validation,
-  platform coverage beyond the verified QEMU targets, and the signed publish
-  of the expanded package set. A registry entry alone is not release evidence.
+  platform coverage beyond the verified QEMU targets, a linked signature
+  check for the expanded package set, and a pinned-snapshot co-install check
+  of all 55 packages. A registry entry alone is not release evidence.
 
 Component roles: `SigmaOS-ISO` (live-build, d-i preseed, e2e) ·
 `SigmaOS-pkgs-deb` (reprepro overlay + metapackages) ·
