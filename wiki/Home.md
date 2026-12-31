@@ -58,12 +58,14 @@ signature (see "Debian track evidence and open work").
   and `apt dist-upgrade` on BIOS and UEFI (2026-12-30).
 - **Signed overlay (expanded set verified):** `SigmaOS-pkgs-deb` publish
   run [`53015641196`](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/actions/runs/53015641196)
-  (2026-12-31) deployed the expanded archive — 101 binary packages across
-  amd64+arm64 — to `trixie-sigmaos` on Pages. The served `InRelease` and
-  `Release.gpg` were verified locally with `gpg --verify` against the
+  (2026-12-31) deployed 101 binary package outputs to `trixie-sigmaos` on
+  Pages; the archive declares amd64/arm64. Only five `Architecture: all`
+  packages have arm64 entries; compiled payload packages are amd64-only, so
+  `sigmaos-base` cannot install on arm64. The served `InRelease` and
+  `Release.gpg` verified locally with `gpg --verify` against the
   `sigmaos-archive-keyring` deb shipped inside the same archive (signing
   key fingerprint `5D84 C58B A312 2A43 7E37 D03A 88FE 92B1 F887 1302`),
-  and the workflow's all-package apt install passed before deployment.
+  and the all-package apt install passed before deployment.
   Earlier signed publishes: `52115057146` (2026-12-27, `signed-by` apt
   consumption verified) and `52801989403` (55 packages, 2026-12-30).
   See the [package overlay guide](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Home.md).
@@ -72,9 +74,10 @@ signature (see "Debian track evidence and open work").
   weekly snapshot-install gates. See its
   [regression matrix](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Regression-matrix.md)
   for each gate and its limits.
-- **Still open:** physical-hardware install/update/recovery validation,
-  platform coverage beyond the verified QEMU targets, and a
-  pinned-snapshot co-install check of the full published set. A registry
+- **Still open:** arm64 compiled-package coverage, physical-hardware
+  install/update/recovery validation, platform coverage beyond the verified
+  QEMU targets, and a pinned-snapshot co-install check of the full published
+  set. A registry
   entry alone is not release evidence.
 
 Component roles: `SigmaOS-ISO` (live-build, d-i preseed, e2e) ·
