@@ -36,10 +36,8 @@ sha256sum -c sigmaos-debian-amd64.hybrid.iso.sha256
 ```
 
 Once installed, SigmaOS packages come from the live `trixie-sigmaos` apt
-overlay. A 2026-12-31 status update reports `InRelease` and `Release.gpg`
-served from Pages, but does not link a signing run or signature check for the
-expanded package set. See "Debian track evidence and open work" for the
-recorded evidence.
+overlay — the expanded 101-package archive is published with a verified
+signature (see "Debian track evidence and open work").
 
 ## Repository map
 
@@ -58,23 +56,26 @@ recorded evidence.
   [`52775096006`](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/actions/runs/52775096006)
   passed unattended install, installed-system boot, first-boot package smoke,
   and `apt dist-upgrade` on BIOS and UEFI (2026-12-30).
-- **Last signed overlay:** `SigmaOS-pkgs-deb` run
-  [`52115057146`](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/actions/runs/52115057146)
-  verified a signed `InRelease` and `signed-by` apt consumption (2026-12-27).
-  That recorded run predates the expanded set. Publish run `52801989403`
-  deployed 55 packages across 53 component repos and passed the workflow's
-  all-package apt install before deployment. A later status update reports
-  signing artifacts served from Pages, but provides no run or signature check
-  for this expanded set. See the [package overlay guide](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Home.md).
+- **Signed overlay (expanded set verified):** `SigmaOS-pkgs-deb` publish
+  run [`53015641196`](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/actions/runs/53015641196)
+  (2026-12-31) deployed the expanded archive — 101 binary packages across
+  amd64+arm64 — to `trixie-sigmaos` on Pages. The served `InRelease` and
+  `Release.gpg` were verified locally with `gpg --verify` against the
+  `sigmaos-archive-keyring` deb shipped inside the same archive (signing
+  key fingerprint `5D84 C58B A312 2A43 7E37 D03A 88FE 92B1 F887 1302`),
+  and the workflow's all-package apt install passed before deployment.
+  Earlier signed publishes: `52115057146` (2026-12-27, `signed-by` apt
+  consumption verified) and `52801989403` (55 packages, 2026-12-30).
+  See the [package overlay guide](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Home.md).
 - **Expanded package checks:** the overlay repository lists 98 component
   builders and defines lintian, payload-smoke, full-set apt co-install, and
   weekly snapshot-install gates. See its
   [regression matrix](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Regression-matrix.md)
   for each gate and its limits.
 - **Still open:** physical-hardware install/update/recovery validation,
-  platform coverage beyond the verified QEMU targets, a linked signature
-  check for the expanded package set, and a pinned-snapshot co-install check
-  of all 55 packages. A registry entry alone is not release evidence.
+  platform coverage beyond the verified QEMU targets, and a
+  pinned-snapshot co-install check of the full published set. A registry
+  entry alone is not release evidence.
 
 Component roles: `SigmaOS-ISO` (live-build, d-i preseed, e2e) ·
 `SigmaOS-pkgs-deb` (reprepro overlay + metapackages) ·
