@@ -57593,3 +57593,245 @@ inspirations = "Debian"
 visibility = "public"
 depends_on = []
 provides = ["mkinitcpio-hooks", "initramfs-planner", "iso-boot-hooks"]
+
+# ── Wave 24: coreutils/kernel/lib family (recovered 2027-01-01) ──
+
+[[component]]
+name = "SigmaOS-join"
+description = "join(1)-compatible relational file join"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-join"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["join"]
+
+[[component]]
+name = "SigmaOS-ln"
+description = "ln(1)-compatible filesystem operation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ln"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["ln"]
+
+[[component]]
+name = "SigmaOS-link"
+description = "link(1)-compatible filesystem operation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-link"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["link"]
+
+[[component]]
+name = "SigmaOS-ldap-client"
+description = "LDAP client — directory bind/search against OpenLDAP/Active Directory for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ldap-client"
+engine = "identity"
+category = "Security"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-ldap-client"]
+
+[[component]]
+name = "SigmaOS-kerberos"
+description = "Kerberos authentication — tickets, principals, and keytab handling for SigmaOS services"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kerberos"
+engine = "identity"
+category = "Security"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kerberos"]
+
+[[component]]
+name = "SigmaOS-key-manager"
+description = "Encryption key lifecycle management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-key-manager"
+engine = "identity"
+category = "Security"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-key-manager", "key-lifecycle", "key-metadata"]
+
+[[component]]
+name = "SigmaOS-keyring-manager"
+description = "Secure credential storage with hardware-backed keyring support"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-keyring-manager"
+engine = "identity"
+category = "Security"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["credential-storage", "keyring", "secrets-management"]
+
+[[component]]
+name = "SigmaOS-libinput"
+description = "Libinput-style abstraction over evdev for keyboards, mice, touchpads, touchscreens, and tablets"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libinput"
+engine = "libraries"
+category = "Libraries"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["libinput", "sigmaos-libinput"]
+
+[[component]]
+name = "SigmaOS-libusb"
+description = "Execution plan CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libusb"
+engine = "libraries"
+category = "Libraries"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-libusb"]
+
+[[component]]
+name = "SigmaOS-locale-generation"
+description = "Real locale.gen management."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-locale-generation"
+engine = "internationalization"
+category = "i18n"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-locale-generation"]
+
+[[component]]
+name = "SigmaOS-locale-manager"
+description = "Locale manager for SigmaOS."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-locale-manager"
+engine = "internationalization"
+category = "i18n"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-locale-manager"]
+
+[[component]]
+name = "SigmaOS-keyboard-layout-management"
+description = "Real keyboard layout backend."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-keyboard-layout-management"
+engine = "identity"
+category = "Security"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-keyboard-layout-management"]
+
+[[component]]
+name = "SigmaOS-kernel-install"
+description = "Kernel+initramfs installer: /boot layout, versioned images, retention policy, bootloader entry generation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-install"
+engine = "kernel"
+category = "Platform"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["kernel", "initramfs", "boot"]
+
+[[component]]
+name = "SigmaOS-kernel-cmdline"
+description = "kernel command line parsing and editing"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-cmdline"
+engine = "kernel"
+category = "Platform"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-cmdline"]
+
+[[component]]
+name = "SigmaOS-kernel-diagnostics"
+description = "kernel ring-buffer analysis"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-diagnostics"
+engine = "kernel"
+category = "Platform"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-diagnostics"]
+
+[[component]]
+name = "SigmaOS-kernel-image"
+description = "Installed kernel image inventory and boot-pairing audit"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-image"
+engine = "kernel"
+category = "Platform"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-image"]
+
+[[component]]
+name = "SigmaOS-kernel-panic"
+description = "panic/oops record detection"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-panic"
+engine = "kernel"
+category = "Platform"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-panic"]
+
+[[component]]
+name = "SigmaOS-log-aggregation"
+description = "Journal log aggregation and analysis."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-log-aggregation"
+engine = "observability"
+category = "Observability"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-log-aggregation"]
+
+[[component]]
+name = "SigmaOS-libva"
+description = "Models VA displays, surfaces, codecs, profiles, image formats, and hardware-accelerated video processing"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libva"
+engine = "libraries"
+category = "Libraries"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["libva", "sigmaos-libva"]
+
+[[component]]
+name = "SigmaOS-kernel-memory-accounting"
+description = "real kernel memory accounting"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-memory-accounting"
+engine = "kernel"
+category = "Platform"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-memory-accounting"]
