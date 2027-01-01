@@ -24,9 +24,14 @@ for r in "${REPOS[@]}"; do
     if ! git clone -q --depth 1 "https://github.com/$OWNER/$r.wiki.git" "$clone" 2>/dev/null; then
         skip=$((skip+1)); continue
     fi
-    [ -f "$clone/_Sidebar.md" ] && { skip=$((skip+1)); continue; }
+    # Always regenerate: mirrored staging pages may have appeared since the
+    # last pass. Commit only when the sidebar content actually changed.
     if ! python3 "$HERE/gen_remote_sidebar.py" "$clone" "$r"; then
         empty=$((empty+1)); continue
+    fi
+    if git -C "$clone" ls-files --error-unmatch _Sidebar.md >/dev/null 2>&1 \
+        && git -C "$clone" diff --quiet -- _Sidebar.md; then
+        skip=$((skip+1)); continue
     fi
     git -C "$clone" add _Sidebar.md
     git -C "$clone" -c user.name="SigmaOS" -c user.email="sigmaos@noreply.github.com" \
