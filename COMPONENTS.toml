@@ -56515,3 +56515,221 @@ depends_on = ["SigmaOS-apt-cache", "SigmaOS-mintinstall"]
 provides = ["repoman", "deb822-sources", "flatpak-remotes"]
 note = "Published on GitHub."
 status = "implemented"
+
+# ── Wave 19: system/service/desktop family (recovered 2027-01-01) ──
+
+[[component]]
+name = "SigmaOS-system-optimizer"
+description = "sysctl tuning advisor for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-optimizer"
+engine = "system_monitoring"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-system-optimizer"]
+
+[[component]]
+name = "SigmaOS-sysupdate"
+description = "System update manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sysupdate"
+engine = "system_monitoring"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-sysupdate"]
+
+[[component]]
+name = "SigmaOS-system-monitor2"
+description = "System Monitor system monitor compatibility layer for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-monitor2"
+engine = "system_monitoring"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-system-monitor2"]
+
+[[component]]
+name = "SigmaOS-system-service"
+description = "Systemd unit-file catalog"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-service"
+engine = "system_services"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-system-service"]
+
+[[component]]
+name = "SigmaOS-system-services"
+description = "SysV init script catalog and status"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-services"
+engine = "system_services"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-system-services"]
+
+[[component]]
+name = "SigmaOS-system-locale"
+description = "Locale & language selector"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-locale"
+engine = "internationalization"
+category = "i18n"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-common", "SigmaOS-system"]
+provides = []
+
+[[component]]
+name = "SigmaOS-system-scripts"
+description = "Script inventory and hygiene audit"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-scripts"
+engine = "system_tools"
+category = "System Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-system-scripts"]
+
+[[component]]
+name = "SigmaOS-system-plugins"
+description = "Plugin manifest discovery and registry resolution"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-plugins"
+engine = "system_tools"
+category = "System Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-system-plugins"]
+
+[[component]]
+name = "SigmaOS-system-profile"
+description = "Declarative whole-system profile composing all component configs"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-profile"
+engine = "system_monitoring"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-config-system", "SigmaOS-update-system"]
+provides = ["system_profile", "component_resolver"]
+
+[[component]]
+name = "SigmaOS-task-manager"
+description = "Desktop task/process manager model"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-task-manager"
+engine = "desktop_app"
+category = "Desktop"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-task-manager"]
+
+[[component]]
+name = "SigmaOS-timer"
+description = "SigmaOS integration for GNOME Timer: package management, config deployment, and CLI helpers."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-timer"
+engine = "desktop_app"
+category = "Desktop"
+language = "shell"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["app-manager:timer"]
+
+[[component]]
+name = "SigmaOS-thermal-manager"
+description = "Thermal management and fan control"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-thermal-manager"
+engine = "system_monitoring"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-thermal-manager", "thermal-zones", "fan-control", "fan-curves"]
+
+[[component]]
+name = "SigmaOS-thermal-zones"
+description = "real thermal zone monitoring via sysfs"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-thermal-zones"
+engine = "system_monitoring"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-thermal-zones"]
+
+[[component]]
+name = "SigmaOS-update-manager"
+description = "System update orchestration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-update-manager"
+engine = "system_monitoring"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["update-orchestration", "auto-update", "rollback"]
+
+[[component]]
+name = "SigmaOS-terminal-emulator"
+description = "VT/ANSI terminal parser, cell grid model, and terminal emulator engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-emulator"
+engine = "desktop_app"
+category = "Desktop"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["terminal-emulator", "ansi-parser", "grid-model"]
+
+[[component]]
+name = "SigmaOS-system-service-2"
+description = "service lifecycle operations"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-2"
+engine = "system_services"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-system-service-2"]
+
+[[component]]
+name = "SigmaOS-system-service-3"
+description = "service journal/log access"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-3"
+engine = "system_services"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-system-service-3"]
+
+[[component]]
+name = "SigmaOS-system-service-4"
+description = "Systemd unit file inspection and verification"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-4"
+engine = "system_services"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-system-service-4"]
