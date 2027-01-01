@@ -5656,3 +5656,171 @@ inspirations = ["setxkbmap (xkb)"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-xkeyboard-config"]
+
+[[component]]
+name = "SigmaOS-df"
+description = "df(1)-compatible filesystem disk-space reporter (GNU coreutils 9.4 port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-df.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["GNU coreutils df"]
+visibility = "public"
+depends_on = []
+provides = ["df", "sigmaos-df"]
+
+[[component]]
+name = "SigmaOS-du"
+description = "du(1)-compatible disk usage reporter (GNU coreutils 9.4 port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-du.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["GNU coreutils du"]
+visibility = "public"
+depends_on = []
+provides = ["du", "sigmaos-du"]
+
+[[component]]
+name = "SigmaOS-lsirq"
+description = "lsirq(8)-compatible kernel interrupt information display (util-linux port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lsirq.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["util-linux lsirq"]
+visibility = "public"
+depends_on = []
+provides = ["lsirq", "sigmaos-lsirq"]
+
+[[component]]
+name = "SigmaOS-fsfreeze"
+description = "fsfreeze(8)-compatible suspend/resume filesystem access (util-linux port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fsfreeze.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["util-linux fsfreeze"]
+visibility = "public"
+depends_on = []
+provides = ["fsfreeze", "sigmaos-fsfreeze"]
+
+[[component]]
+name = "SigmaOS-apt-cache"
+description = "apt-cache package index query tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cache.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-cache"]
+visibility = "public"
+depends_on = []
+provides = ["apt-cache", "sigmaos-apt-cache"]
+
+[[component]]
+name = "SigmaOS-dpkg"
+description = "dpkg-compatible Debian package manager core for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["dpkg"]
+visibility = "public"
+depends_on = []
+provides = ["dpkg", "sigmaos-dpkg"]
+
+[[component]]
+name = "SigmaOS-apt-cacher-ng"
+description = "apt package download cache proxy"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher-ng.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-cacher-ng"]
+visibility = "public"
+depends_on = []
+provides = ["apt-cacher-ng", "sigmaos-apt-cacher-ng"]
+
+[[component]]
+name = "SigmaOS-logrotate"
+description = "log rotation policy and execution tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logrotate.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["logrotate"]
+visibility = "public"
+depends_on = []
+provides = ["logrotate", "sigmaos-logrotate"]
+
+[[component]]
+name = "SigmaOS-udev"
+description = "device event processor, udev rules engine, and persistent device naming"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-udev.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["udev"]
+visibility = "public"
+depends_on = []
+provides = ["udev", "sigmaos-udev"]
+
+[[component]]
+name = "SigmaOS-udevd"
+description = "device event daemon and rule engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-udevd.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["udevd"]
+visibility = "public"
+depends_on = ["SigmaOS-udev"]
+provides = ["udevd", "sigmaos-udevd"]
+
+[[component]]
+name = "SigmaOS-initramfs-tools"
+description = "initramfs generation and management tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs-tools.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["initramfs-tools"]
+visibility = "public"
+depends_on = []
+provides = ["initramfs-tools", "sigmaos-initramfs-tools"]
+
+[[component]]
+name = "SigmaOS-netplan"
+description = "declarative network configuration tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-netplan.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["netplan"]
+visibility = "public"
+depends_on = []
+provides = ["netplan", "sigmaos-netplan"]
+
+[[component]]
+name = "SigmaOS-polkit"
+description = "polkit action and defaults authorization model"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-polkit.git"
+engine = "rust"
+category = "Security"
+language = "rust"
+inspirations = ["polkit"]
+visibility = "public"
+depends_on = []
+provides = ["polkit", "sigmaos-polkit"]
+
+[[component]]
+name = "SigmaOS-preseed"
+description = "debian preseed/answer-file model and parser"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-preseed.git"
+engine = "rust"
+category = "Installer"
+language = "rust"
+inspirations = ["preseed"]
+visibility = "public"
+depends_on = []
+provides = ["preseed", "sigmaos-preseed"]
