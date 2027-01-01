@@ -6688,3 +6688,363 @@ inspirations = ["aptdaemon"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-aptdaemon"]
+
+[[component]]
+name = "SigmaOS-kernel-suse"
+description = "openSUSE/SUSE kernel meta-component: zypper package plan, dracut modules, kernel cmdline"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-suse.git"
+engine = "rust"
+category = "Kernel"
+language = "rust"
+inspirations = ["kernel-suse"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-suse"]
+
+[[component]]
+name = "SigmaOS-kernel-rocky"
+description = "Rocky kernel meta-component: dnf package plan, dracut modules, kernel cmdline"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-rocky.git"
+engine = "rust"
+category = "Kernel"
+language = "rust"
+inspirations = ["kernel-rocky"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-rocky"]
+
+[[component]]
+name = "SigmaOS-kernel-rhel"
+description = "RHEL kernel meta-component: dnf package plan, dracut modules, kernel cmdline"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-rhel.git"
+engine = "rust"
+category = "Kernel"
+language = "rust"
+inspirations = ["kernel-rhel"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-rhel"]
+
+[[component]]
+name = "SigmaOS-kernel-nixos"
+description = "NixOS kernel meta-component: NixOS config fragment generation, kernel package sets, kernel params"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-nixos.git"
+engine = "rust"
+category = "Kernel"
+language = "rust"
+inspirations = ["kernel-nixos"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-nixos"]
+
+[[component]]
+name = "SigmaOS-kernel-zorin"
+description = "Zorin kernel meta-component: apt package plan, initramfs modules, kernel cmdline"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-zorin.git"
+engine = "rust"
+category = "Kernel"
+language = "rust"
+inspirations = ["kernel-zorin"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-zorin"]
+
+[[component]]
+name = "SigmaOS-kernel-ubuntu"
+description = "Ubuntu kernel meta-component: apt package plan, initramfs-tools modules, kernel cmdline"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-ubuntu.git"
+engine = "rust"
+category = "Kernel"
+language = "rust"
+inspirations = ["kernel-ubuntu"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-ubuntu"]
+
+[[component]]
+name = "SigmaOS-kernel-mint"
+description = "Linux Mint kernel meta-component: apt package plan, initramfs-tools modules, kernel cmdline"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-mint.git"
+engine = "rust"
+category = "Kernel"
+language = "rust"
+inspirations = ["kernel-mint"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-mint"]
+
+[[component]]
+name = "SigmaOS-kernel-gentoo"
+description = "Gentoo kernel meta-component: emerge package plan, genkernel modules, kernel cmdline"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-gentoo.git"
+engine = "rust"
+category = "Kernel"
+language = "rust"
+inspirations = ["kernel-gentoo"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-gentoo"]
+
+[[component]]
+name = "SigmaOS-kernel-generic"
+description = "Generic Linux kernel .config/Kconfig fragment tool: parse, merge, render, diff"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-generic.git"
+engine = "rust"
+category = "Kernel"
+language = "rust"
+inspirations = ["kernel-generic"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-generic"]
+
+[[component]]
+name = "SigmaOS-kernel-fedora"
+description = "Fedora kernel meta-component: dnf package plan, dracut modules, kernel cmdline"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-fedora.git"
+engine = "rust"
+category = "Kernel"
+language = "rust"
+inspirations = ["kernel-fedora"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-fedora"]
+
+[[component]]
+name = "SigmaOS-kernel-debian"
+description = "Debian Trixie kernel meta-component: apt package plan, initramfs-tools modules, kernel cmdline + boot-param validator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-debian.git"
+engine = "rust"
+category = "Kernel"
+language = "rust"
+inspirations = ["kernel-debian"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernel-debian"]
+
+[[component]]
+name = "SigmaOS-checkmate"
+description = "3D chess game for SigmaOS — C++/Qt Quick 3D, local two-player and built-in opponent, four sculpted sets"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-checkmate.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["checkmate"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-checkmate"]
+
+[[component]]
+name = "SigmaOS-power-profiles-daemon"
+description = "Power profile CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-power-profiles-daemon.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["power-profiles-daemon"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-power-profiles-daemon"]
+
+[[component]]
+name = "SigmaOS-mangohud"
+description = "Real-time performance overlay data source for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mangohud.git"
+engine = "rust"
+category = "Gaming"
+language = "rust"
+inspirations = ["mangohud"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-mangohud"]
+
+[[component]]
+name = "SigmaOS-genoffice"
+description = "Office-document suite meta-component — docs, HTML, Markdown, PDF, sheets, slides"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice.git"
+engine = "rust"
+category = "Office"
+language = "rust"
+inspirations = ["genoffice"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-genoffice"]
+
+[[component]]
+name = "SigmaOS-subiquity"
+description = "Curtin storage config parser — storage.config rows, curtin commands"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-subiquity.git"
+engine = "rust"
+category = "Installer"
+language = "rust"
+inspirations = ["subiquity"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-subiquity"]
+
+[[component]]
+name = "SigmaOS-session-manager2"
+description = "Session save/restore"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-session-manager2.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["session-manager2"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-session-manager2"]
+
+[[component]]
+name = "SigmaOS-nixos-configuration"
+description = "NixOS configuration model + backend dispatch."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nixos-configuration.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["nixos-configuration"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-nixos-configuration"]
+
+[[component]]
+name = "SigmaOS-mint"
+description = "Mint distribution compatibility layer for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["mint"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-mint"]
+
+[[component]]
+name = "SigmaOS-media-player"
+description = "Playlist/queue engine — M3U/PLS parsing, repeat modes, deterministic seeded shuffle, persistent state"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-media-player.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["media-player"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-media-player"]
+
+[[component]]
+name = "SigmaOS-live-usb-builder"
+description = "Live USB image creation and device flashing tool for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-live-usb-builder.git"
+engine = "rust"
+category = "Installer"
+language = "rust"
+inspirations = ["live-usb-builder"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-live-usb-builder"]
+
+[[component]]
+name = "SigmaOS-live-media"
+description = "Live-media session manager — wallpaper/theme state load, validate, apply, TOML serialization"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-live-media.git"
+engine = "rust"
+category = "Installer"
+language = "rust"
+inspirations = ["live-media"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-live-media"]
+
+[[component]]
+name = "SigmaOS-live-installer"
+description = "System installer and Debian-style declarative preseed planner"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-live-installer.git"
+engine = "rust"
+category = "Installer"
+language = "rust"
+inspirations = ["live-installer"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-live-installer"]
+
+[[component]]
+name = "SigmaOS-live-environment"
+description = "Live environment — archiso/live-boot environment detection"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-live-environment.git"
+engine = "rust"
+category = "Installer"
+language = "rust"
+inspirations = ["live-environment"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-live-environment"]
+
+[[component]]
+name = "SigmaOS-linux-mint"
+description = "Linux Mint — reference integration and compatibility layer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-mint.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["linux-mint"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-linux-mint"]
+
+[[component]]
+name = "SigmaOS-image-viewer"
+description = "Image metadata engine — decoder-free format detection + header dimensions (PNG/JPEG/GIF/WebP/BMP/SVG/TIFF/AVIF)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-image-viewer.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["image-viewer"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-image-viewer"]
+
+[[component]]
+name = "SigmaOS-flatpak-sandbox-management"
+description = "Sandbox inventory & audit."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-sandbox-management.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["flatpak-sandbox-management"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-flatpak-sandbox-management"]
+
+[[component]]
+name = "SigmaOS-flatpak-portals"
+description = "Xdg-desktop-portal inventory."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-portals.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["flatpak-portals"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-flatpak-portals"]
+
+[[component]]
+name = "SigmaOS-flatpak-builder"
+description = "Flatpak manifest parser & validator."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-builder.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["flatpak-builder"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-flatpak-builder"]
+
+[[component]]
+name = "SigmaOS-file-manager-system"
+description = "File manager (nemo-style, tabs, extensions)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-file-manager-system.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["file-manager-system"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-file-manager-system"]
