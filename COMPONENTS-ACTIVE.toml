@@ -7480,3 +7480,447 @@ inspirations = ["dbus"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-dbus"]
+
+[[component]]
+name = "SigmaOS-vdir"
+description = "vdir(1)-compatible directory listing (ls -l -b variant)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vdir.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["vdir"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-vdir"]
+
+[[component]]
+name = "SigmaOS-yes"
+description = "yes(1)-compatible repeated-line output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-yes.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["yes"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-yes"]
+
+[[component]]
+name = "SigmaOS-true"
+description = "true(1)-compatible no-op command"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-true.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["true"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-true"]
+
+[[component]]
+name = "SigmaOS-uptime"
+description = "SigmaOS system uptime monitoring tool with human-readable and JSON output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uptime.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["uptime"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-uptime"]
+
+[[component]]
+name = "SigmaOS-apt-cdrom"
+description = "APT CD-ROM source manager: probe .disk/info discs, emit sources.list lines, list suites (apt-cdrom-inspired)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cdrom.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-cdrom"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt-cdrom"]
+
+[[component]]
+name = "SigmaOS-apt-transport-tor"
+description = "Tor/onion APT transport: .onion host detection, v3 onion validation, tor://+https:// URI parse, proxy-required descripto"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-transport-tor.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-transport-tor"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt-transport-tor"]
+
+[[component]]
+name = "SigmaOS-apt-show-source"
+description = "Debian Sources-index parser: source stanzas, Files checksums, Binaries list, source_of_binary lookup."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-show-source.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-show-source"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt-show-source"]
+
+[[component]]
+name = "SigmaOS-user-quota"
+description = "Userspace per-user disk-usage accounting with configurable soft/hard limits (warnquota-style reporting)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-quota.git"
+engine = "rust"
+category = "Accounts"
+language = "rust"
+inspirations = ["user-quota"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-user-quota"]
+
+[[component]]
+name = "SigmaOS-user-expiration"
+description = "user expiration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-expiration.git"
+engine = "rust"
+category = "Accounts"
+language = "rust"
+inspirations = ["user-expiration"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-user-expiration"]
+
+[[component]]
+name = "SigmaOS-user-resource-limits"
+description = "user resource limits"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-resource-limits.git"
+engine = "rust"
+category = "Accounts"
+language = "rust"
+inspirations = ["user-resource-limits"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-user-resource-limits"]
+
+[[component]]
+name = "SigmaOS-user-daemon"
+description = "per-user systemd unit management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-daemon.git"
+engine = "rust"
+category = "Accounts"
+language = "rust"
+inspirations = ["user-daemon"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-user-daemon"]
+
+[[component]]
+name = "SigmaOS-user-daemons"
+description = "fleet-wide per-user daemon inventory"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-daemons.git"
+engine = "rust"
+category = "Accounts"
+language = "rust"
+inspirations = ["user-daemons"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-user-daemons"]
+
+[[component]]
+name = "SigmaOS-user-configs"
+description = "per-user configuration tree inventory"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-user-configs.git"
+engine = "rust"
+category = "Accounts"
+language = "rust"
+inspirations = ["user-configs"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-user-configs"]
+
+[[component]]
+name = "SigmaOS-update"
+description = "Update notifier & apply (apt backend)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-update.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["update"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-update"]
+
+[[component]]
+name = "SigmaOS-update-notifier"
+description = "Pending-updates CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-update-notifier.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["update-notifier"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-update-notifier"]
+
+[[component]]
+name = "SigmaOS-timezone-manager"
+description = "System timezone management — validates zone names against zoneinfo db, applies Debian /etc/localtime + /etc/timezone lay"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-timezone-manager.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["timezone-manager"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-timezone-manager"]
+
+[[component]]
+name = "SigmaOS-keyring"
+description = "Credential store CLI for SigmaOS over the freedesktop Secret Service — store/get/list/delete with secret-tool-style attr"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-keyring.git"
+engine = "rust"
+category = "Security"
+language = "rust"
+inspirations = ["keyring"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-keyring"]
+
+[[component]]
+name = "SigmaOS-clipboard"
+description = "Clipboard manager for SigmaOS — get/set/history/watch over the system clipboard with persistent capped history"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["clipboard"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-clipboard"]
+
+[[component]]
+name = "SigmaOS-default-application-manager"
+description = "MIME default-app registry."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-default-application-manager.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["default-application-manager"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-default-application-manager"]
+
+[[component]]
+name = "SigmaOS-automated-installation"
+description = "Automated installation — unattended-install answer-file model plus preflight checks"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-automated-installation.git"
+engine = "rust"
+category = "Installer"
+language = "rust"
+inspirations = ["automated-installation"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-automated-installation"]
+
+[[component]]
+name = "SigmaOS-bootloader-theme"
+description = "bootloader theme manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bootloader-theme.git"
+engine = "rust"
+category = "Boot"
+language = "rust"
+inspirations = ["bootloader-theme"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-bootloader-theme"]
+
+[[component]]
+name = "SigmaOS-bootloader-installation"
+description = "Bootloader detection and install."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bootloader-installation.git"
+engine = "rust"
+category = "Boot"
+language = "rust"
+inspirations = ["bootloader-installation"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-bootloader-installation"]
+
+[[component]]
+name = "SigmaOS-declarative-operating-system-configuration"
+description = "Desired-state engine."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-declarative-operating-system-configuration.git"
+engine = "rust"
+category = "Installer"
+language = "rust"
+inspirations = ["declarative-operating-system-configuration"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-declarative-operating-system-configuration"]
+
+[[component]]
+name = "SigmaOS-wireguard"
+description = "SigmaOS WireGuard CLI — thin front-end over the `SigmaOS-wireguard` library"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wireguard.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["wireguard"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-wireguard"]
+
+[[component]]
+name = "SigmaOS-vpn-pia"
+description = "VPN manager (PIA-style profiles)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vpn-pia.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["vpn-pia"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-vpn-pia"]
+
+[[component]]
+name = "SigmaOS-bluetooth"
+description = "Bluetooth control CLI for SigmaOS over org.bluez D-Bus — devices/info/power/pairable/discoverable/scan/pair/connect/disc"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["bluetooth"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-bluetooth"]
+
+[[component]]
+name = "SigmaOS-wifi"
+description = "Wi-Fi device discovery, firmware lifecycle, interface control, and link events"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wifi.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["wifi"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-wifi"]
+
+[[component]]
+name = "SigmaOS-xfsprogs"
+description = "Allowlisted xfsprogs tool wrapper for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xfsprogs.git"
+engine = "rust"
+category = "Storage"
+language = "rust"
+inspirations = ["xfsprogs"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-xfsprogs"]
+
+[[component]]
+name = "SigmaOS-zfs"
+description = "ZFS dataset and snapshot manager — SigmaOS-native wrapper around zfs/zpool for datasets, snapshots, and rollback."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zfs.git"
+engine = "rust"
+category = "Storage"
+language = "rust"
+inspirations = ["zfs"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-zfs"]
+
+[[component]]
+name = "SigmaOS-zfs-progs"
+description = "Low-level ZFS wrapper — allowlisted zfs/zpool passthrough with dataset-name validation and convenience summaries."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zfs-progs.git"
+engine = "rust"
+category = "Storage"
+language = "rust"
+inspirations = ["zfs-progs"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-zfs-progs"]
+
+[[component]]
+name = "SigmaOS-virt-install"
+description = "virt-install multicall CLI - backend dispatch over system tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-virt-install.git"
+engine = "rust"
+category = "Virtualization"
+language = "rust"
+inspirations = ["virt-install"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-virt-install"]
+
+[[component]]
+name = "SigmaOS-vhost"
+description = "vhost multicall CLI - backend dispatch over system tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vhost.git"
+engine = "rust"
+category = "Virtualization"
+language = "rust"
+inspirations = ["vhost"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-vhost"]
+
+[[component]]
+name = "SigmaOS-volume-manager"
+description = "volume-manager backend-dispatch wrapper - disk/volume CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-volume-manager.git"
+engine = "rust"
+category = "Storage"
+language = "rust"
+inspirations = ["volume-manager"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-volume-manager"]
+
+[[component]]
+name = "SigmaOS-wallpaper"
+description = "Wallpaper manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wallpaper.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["wallpaper"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-wallpaper"]
+
+[[component]]
+name = "SigmaOS-welcome-screen"
+description = "First-run welcome screen"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-welcome-screen.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["welcome-screen"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-welcome-screen"]
+
+[[component]]
+name = "SigmaOS-xdotool"
+description = "CLI wrapper around xdotool for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xdotool.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["xdotool"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-xdotool"]
+
+[[component]]
+name = "SigmaOS-viewer"
+description = "image viewer core"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-viewer.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["viewer"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-viewer"]
