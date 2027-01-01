@@ -4552,3 +4552,1107 @@ inspirations = ["shadow chfn(1) (Debian passwd package)"]
 visibility = "public"
 depends_on = []
 provides = ["chfn", "sigmaos-chfn"]
+
+[[component]]
+name = "SigmaOS-about"
+description = "System information / about-dialog backend — os-release, kernel, CPU, memory, uptime; text + JSON"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-about.git"
+engine = "about"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-about"]
+
+[[component]]
+name = "SigmaOS-anything-as-a-service"
+description = "Lifecycle state machine (idle -> running -> stopped) with fail-fast transitions"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-anything-as-a-service.git"
+engine = "anything-as-a-service"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-anything-as-a-service"]
+
+[[component]]
+name = "SigmaOS-apm-agent"
+description = "Lifecycle state machine (idle -> running -> stopped) with fail-fast transitions"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apm-agent.git"
+engine = "apm-agent"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apm-agent"]
+
+[[component]]
+name = "SigmaOS-archive"
+description = "Archive engine — tar/tar.gz/zip create/list/extract with zip-slip-safe extraction"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-archive.git"
+engine = "archive"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-archive"]
+
+[[component]]
+name = "SigmaOS-ark"
+description = "Archive extractor — tar/zip listing and extraction"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ark.git"
+engine = "ark"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["ark-engine", "ark-cli"]
+
+[[component]]
+name = "SigmaOS-b2sum"
+description = "BLAKE2b file integrity checksums — coreutils b2sum-compatible `<hash>  <file>` output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-b2sum.git"
+engine = "b2sum"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["GNU coreutils (Debian coreutils)"]
+visibility = "public"
+depends_on = []
+provides = ["b2b-checksum", "blake2b", "checksum-verify"]
+
+[[component]]
+name = "SigmaOS-blkdiscard"
+description = "Discard block device sectors via BLKDISCARD/BLKZEROOUT/BLKSECDISCARD ioctls with sector-alignment checks and libblkid signature probing (uti"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-blkdiscard.git"
+engine = "blkdiscard"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["blkdiscard"]
+
+[[component]]
+name = "sigmaos-blkpr"
+description = "blkpr(8)-compatible persistent-reservation ioctl tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-blkpr.git"
+engine = "blkpr"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-blkpr", "blkpr", "scsi-persistent-reservations"]
+
+[[component]]
+name = "SigmaOS-brand-logo"
+description = "Brand logo & identity assets"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-brand-logo.git"
+engine = "brand-logo"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-brand-logo"]
+
+[[component]]
+name = "SigmaOS-cal"
+description = "Calendar printer: month/year grids, julian numbering, Monday-first weeks; BusyBox cal byte-compatible"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cal.git"
+engine = "cal"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-cal", "cal"]
+
+[[component]]
+name = "choom"
+description = "Display and adjust OOM-killer score: /proc oom_score/oom_score_adj read+write, -p/-n, exec mode with 126/127 errno mapping (util-linux choom"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-choom.git"
+engine = "choom"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["choom", "sigmaos-choom", "oom-score"]
+
+[[component]]
+name = "SigmaOS-control-center"
+description = "Central control centre (modules discover settings)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-control-center.git"
+engine = "control-center"
+category = "Desktop"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-control-center"]
+
+[[component]]
+name = "sigmaos-coresched"
+description = "coresched — manage core scheduling cookies (util-linux port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-coresched.git"
+engine = "coresched"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["coresched", "core-scheduling"]
+
+[[component]]
+name = "SigmaOS-ctrlaltdel"
+description = "Set the function of the Ctrl-Alt-Del combination (util-linux ctrlaltdel port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ctrlaltdel.git"
+engine = "ctrlaltdel"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["ctrlaltdel"]
+
+[[component]]
+name = "SigmaOS-data-compare"
+description = "SigmaOS data-compare component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-compare.git"
+engine = "data-compare"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-data-diff"
+description = "SigmaOS data-diff component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-data-diff.git"
+engine = "data-diff"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-disk"
+description = "Disk/block-device inspection — lsblk device tree, findmnt mounts, smartctl SMART health"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-disk.git"
+engine = "disk"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-disk"]
+
+[[component]]
+name = "SigmaOS-dmi"
+description = "SMBIOS/DMI hardware info — raw table parser (types 0-4) + sysfs fallback, dmidecode-style"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dmi.git"
+engine = "dmi"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-dmi", "smbios-decoder", "hardware-inventory"]
+
+[[component]]
+name = "SigmaOS-drawing"
+description = "Drawing canvas component (Pinta-style) for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-drawing.git"
+engine = "drawing"
+category = "Desktop"
+language = "rust"
+inspirations = ["Pinta"]
+visibility = "public"
+depends_on = []
+provides = ["drawing-canvas", "vector-objects", "svg-export", "sdwg-format"]
+
+[[component]]
+name = "SigmaOS-dstat"
+description = "System resource statistics reporter — live CPU/memory/disk/network counters (dstat-inspired)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dstat.git"
+engine = "dstat"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["system-stats", "proc-sampling", "rate-counters", "csv-export"]
+
+[[component]]
+name = "SigmaOS-duf"
+description = "df-style disk-free table: mount enumeration, statvfs space/inode accounting, human/JSON output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-duf.git"
+engine = "duf"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-duf", "disk-free-table", "filesystem-usage"]
+
+[[component]]
+name = "SigmaOS-dust"
+description = "Disk usage analyzer — reclaimable-space treemap report answering where did my disk go"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dust.git"
+engine = "dust"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["disk-usage", "du-tree", "size-aggregation", "json-export"]
+
+[[component]]
+name = "SigmaOS-etcher"
+description = "balenaEtcher-style bootable image/ISO writer for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-etcher.git"
+engine = "etcher"
+category = "System Utilities"
+language = "rust"
+inspirations = ["balenaEtcher"]
+visibility = "public"
+depends_on = []
+provides = ["device-enumeration", "image-validation", "safe-write", "write-verify", "block-device-info"]
+
+[[component]]
+name = "SigmaOS-eza"
+description = "modern ls — grid/long/oneline, sorting, classify, colors, human sizes, recursive+tree views"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-eza.git"
+engine = "eza"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-eza", "directory-lister", "modern-ls"]
+
+[[component]]
+name = "SigmaOS-fadvise"
+description = "fadvise(1)-compatible posix_fadvise wrapper: file/fd operand modes, ul_parse_size ranges, strtos32 fd, errno-valued advise return (util-linu"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fadvise.git"
+engine = "fadvise"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["fadvise", "sigmaos-fadvise"]
+
+[[component]]
+name = "fallocate"
+description = "Preallocate or deallocate file space: fallocate(2)/posix_fallocate modes, punch/zero/insert/collapse ranges, dig-holes SEEK_DATA scan, ul_pa"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fallocate.git"
+engine = "fallocate"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["fallocate", "sigmaos-fallocate", "file-prealloc"]
+
+[[component]]
+name = "SigmaOS-files"
+description = "File manager backend — listing/sort/search, freedesktop Trash, GTK bookmarks, file ops"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-files.git"
+engine = "files"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-files"]
+
+[[component]]
+name = "SigmaOS-firmware"
+description = "firmware interfaces and detection"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-firmware.git"
+engine = "firmware"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-firmware"]
+
+[[component]]
+name = "free"
+description = "Memory usage reporter: /proc/meminfo parsing, procps-ng-compatible unit scaling and output layout"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-free.git"
+engine = "free"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["procps-ng (Debian procps)"]
+visibility = "public"
+depends_on = []
+provides = ["free", "sigmaos-free", "memory-usage-reporter"]
+
+[[component]]
+name = "SigmaOS-fzf"
+description = "FZF fuzzy finder — fuzzy match scoring, stdin filter, ranked output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fzf.git"
+engine = "fzf"
+category = "File Systems"
+language = "rust"
+inspirations = ["fzf (junegunn/fzf)"]
+visibility = "public"
+depends_on = []
+provides = ["fuzzy-match", "stdin-filter", "field-selection", "smart-case"]
+
+[[component]]
+name = "SigmaOS-guide-developer"
+description = "Developer guide"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-guide-developer.git"
+engine = "guide-developer"
+category = "Desktop"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-guide-developer"]
+
+[[component]]
+name = "hostname"
+description = "System hostname tool: get/set nodename and NIS domain, FQDN/alias/IP display, progname dispatch for domainname-family aliases"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hostname.git"
+engine = "hostname"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["hostname", "sigmaos-hostname", "hostname-tool"]
+
+[[component]]
+name = "SigmaOS-hwdb"
+description = "Udev hardware database CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hwdb.git"
+engine = "hwdb"
+category = "System Utilities"
+language = "rust"
+inspirations = ["udev/systemd-hwdb"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-hwdb"]
+
+[[component]]
+name = "SigmaOS-hype"
+description = "Markdown-based presentation app for SigmaOS — visual editor, PDF and PowerPoint export"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hype.git"
+engine = "hype"
+category = "Desktop"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-hype"]
+
+[[component]]
+name = "SigmaOS-hyprland-config"
+description = "Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, window rules, and theme integration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hyprland-config.git"
+engine = "hyprland-config"
+category = "Desktop"
+language = "rust"
+inspirations = ["Hyprland"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-hyprland-config"]
+
+[[component]]
+name = "SigmaOS-init"
+description = "Init-system detector and unified service-command adapter for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-init.git"
+engine = "init"
+category = "System Utilities"
+language = "rust"
+inspirations = ["apt/dpkg"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-init"]
+
+[[component]]
+name = "SigmaOS-isosize"
+description = "Show the length of an ISO-9660 filesystem image (util-linux isosize port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-isosize.git"
+engine = "isosize"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["isosize"]
+
+[[component]]
+name = "SigmaOS-jq"
+description = "jq-compatible JSON processor subset — zero-dep parser, path queries, pipes"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-jq.git"
+engine = "jq"
+category = "System Utilities"
+language = "rust"
+inspirations = ["jq (stedolan/jq)"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-jq", "json_query_subset"]
+
+[[component]]
+name = "SigmaOS-layer-4"
+description = "OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-layer-4.git"
+engine = "layer-4"
+category = "Network"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["layer-4", "sigmaos-layer-4"]
+
+[[component]]
+name = "SigmaOS-linux-userland"
+description = "CLI command surface, keybindings, theme orchestration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-userland.git"
+engine = "linux-userland"
+category = "Desktop"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-linux-userland", "sigmaos-shell"]
+
+[[component]]
+name = "SigmaOS-llvm"
+description = "systemd-style rule file parser - match+action tokens, fail-fast validation, deterministic render"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-llvm.git"
+engine = "llvm"
+category = "File Systems"
+language = "rust"
+inspirations = ["systemd"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-llvm"]
+
+[[component]]
+name = "SigmaOS-log"
+description = "Structured system logging daemon for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-log.git"
+engine = "log"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-log", "journalctl"]
+
+[[component]]
+name = "sigmaos-mcookie"
+description = "mcookie — generate magic cookies for xauth (util-linux port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mcookie.git"
+engine = "mcookie"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["mcookie"]
+
+[[component]]
+name = "SigmaOS-md5sum"
+description = "Compute MD5 message digest"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-md5sum.git"
+engine = "md5sum"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["md5sum"]
+
+[[component]]
+name = "SigmaOS-mirror"
+description = "Mirror speed tester and automatic selector for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mirror.git"
+engine = "mirror"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-mirror"]
+
+[[component]]
+name = "sigmaos-mountpoint"
+description = "mountpoint — check whether a directory or file is a mountpoint (util-linux port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mountpoint.git"
+engine = "mountpoint"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["mountpoint-check"]
+
+[[component]]
+name = "sigmaos-namei"
+description = "namei — follow a pathname until a terminal point is found (util-linux port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-namei.git"
+engine = "namei"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["namei", "path-resolution-trace"]
+
+[[component]]
+name = "SigmaOS-noctalia"
+description = "SigmaOS/Hyprland-style desktop config tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-noctalia.git"
+engine = "noctalia"
+category = "Desktop"
+language = "rust"
+inspirations = ["Hyprland"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-noctalia"]
+
+[[component]]
+name = "SigmaOS-notify"
+description = "Desktop notifications — daemon, client spool, dunst-style rules engine, append-only history"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-notify.git"
+engine = "notify"
+category = "Desktop"
+language = "rust"
+inspirations = ["dunst"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-notify"]
+
+[[component]]
+name = "SigmaOS-openssh"
+description = "SSH server and client for SigmaOS — secure remote access and file transfer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openssh.git"
+engine = "openssh"
+category = "File Systems"
+language = "rust"
+inspirations = ["OpenSSH"]
+visibility = "public"
+depends_on = []
+provides = ["ssh", "sshd", "scp", "sftp", "sigmaos-openssh"]
+
+[[component]]
+name = "SigmaOS-package-manager"
+description = "Package backend API with pacman and Debian-compatible APT adapters and a transaction engine."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager.git"
+engine = "package-manager"
+category = "System Utilities"
+language = "rust"
+inspirations = ["pacman", "apt/dpkg"]
+visibility = "public"
+depends_on = []
+provides = ["package-backend-api", "system-backend-selection", "pacman-backend", "apt-backend", "package-transactions"]
+
+[[component]]
+name = "SigmaOS-pager"
+description = "Notification daemon for SigmaOS — grouped notifications, inline actions, screen-share snooze"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pager.git"
+engine = "pager"
+category = "Network"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-pager"]
+
+[[component]]
+name = "SigmaOS-path-monitor"
+description = "Filesystem path monitor — polling-based change detection with JSON output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-path-monitor.git"
+engine = "path-monitor"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-path-monitor", "path_monitor"]
+
+[[component]]
+name = "SigmaOS-permission-manager"
+description = "Permission policy engine — allow/deny rules from policy file with exit-code contract"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-permission-manager.git"
+engine = "permission-manager"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["permission-policy", "rule-engine", "path-glob", "allow-deny"]
+
+[[component]]
+name = "SigmaOS-pivot_root"
+description = "Change the root filesystem via pivot_root(2) with faithful getopt_long diagnostics (util-linux pivot_root port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pivot_root.git"
+engine = "pivot-root"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["pivot_root"]
+
+[[component]]
+name = "SigmaOS-plain"
+description = "Plaintext notes vault for SigmaOS — tags, wiki-links, backlinks, and search"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plain.git"
+engine = "plain"
+category = "Desktop"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-plain"]
+
+[[component]]
+name = "SigmaOS-pomodoro"
+description = "Pomodoro focus timer — work/break cycles, stats, JSON output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pomodoro.git"
+engine = "pomodoro"
+category = "Desktop"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-pomodoro", "pomodoro_timer"]
+
+[[component]]
+name = "SigmaOS-power"
+description = "Power management — sysfs battery/AC monitoring, CPU power profiles (power-saver/balanced/performance), logind sleep actions"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-power.git"
+engine = "power"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-power"]
+
+[[component]]
+name = "SigmaOS-pr"
+description = "pr(1)-compatible page formatter for printing"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pr.git"
+engine = "pr"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["pr"]
+
+[[component]]
+name = "SigmaOS-profiler"
+description = "Process sampling profiler — /proc stat sampling, per-process CPU%, top report"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-profiler.git"
+engine = "profiler"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["proc-sampling", "cpu-percent", "process-table", "rss-report"]
+
+[[component]]
+name = "SigmaOS-pyRenamer"
+description = "pyRenamer-style bulk file rename tool for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pyRenamer.git"
+engine = "pyrenamer"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["bulk-renamer", "rename-journal", "sigmaos-pyrenamer"]
+
+[[component]]
+name = "SigmaOS-qrencode"
+description = "QR code generator — UTF-8 block-art and ANSI output for text payloads"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-qrencode.git"
+engine = "qrencode"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["qrencode", "sigmaos-qrencode", "qr-generator"]
+
+[[component]]
+name = "SigmaOS-renice"
+description = "Process priority adjustment — renice by pid/name/user with permission checks"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-renice.git"
+engine = "renice"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "setarch"
+description = "Change reported architecture and set personality flags: personality(2) domains, --list/--show decode, -R/-B/-I/-S/-T/-F/-Z/-L/-X/-3/--uname-"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-setarch.git"
+engine = "setarch"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["setarch", "sigmaos-setarch", "personality-flags"]
+
+[[component]]
+name = "setsid"
+description = "Run a program in a new session: setsid(2) with EPERM fork fallback, -f/-w/-c controlling-terminal and status-propagation semantics (util-lin"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-setsid.git"
+engine = "setsid"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["setsid", "sigmaos-setsid", "session-spawn"]
+
+[[component]]
+name = "SigmaOS-sha256sum"
+description = "SHA-256 checksum tool: streaming hash, --check verify mode, --tag BSD format; GNU sha256sum byte-compatible"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sha256sum.git"
+engine = "sha256sum"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-sha256sum", "sha256sum"]
+
+[[component]]
+name = "SigmaOS-simple-scan"
+description = "SANE scanner frontend"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-simple-scan.git"
+engine = "simple-scan"
+category = "System Utilities"
+language = "rust"
+inspirations = ["SANE (scanner access)"]
+visibility = "public"
+depends_on = []
+provides = ["sane-frontend", "scanner-discovery", "scan-orchestration"]
+
+[[component]]
+name = "SigmaOS-sleep"
+description = "sleep(1)-compatible pause-for-interval tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sleep.git"
+engine = "sleep"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sleep"]
+
+[[component]]
+name = "SigmaOS-spreadsheet"
+description = "CSV spreadsheet engine with formulas"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-spreadsheet.git"
+engine = "spreadsheet"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["spreadsheet-engine", "csv-parser", "formula-evaluator", "sigmaos-spreadsheet"]
+
+[[component]]
+name = "SigmaOS-starship"
+description = "Configurable shell-prompt renderer: module system, starship-compatible format strings, git branch/status, ANSI styling"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-starship.git"
+engine = "starship"
+category = "File Systems"
+language = "rust"
+inspirations = ["starship (starship/starship)"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-starship", "shell-prompt-renderer"]
+
+[[component]]
+name = "SigmaOS-stat"
+description = "stat(1)-compatible file status reporter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stat.git"
+engine = "stat"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["stat"]
+
+[[component]]
+name = "SigmaOS-stopwatch"
+description = "Stopwatch — start/stop/lap/reset with persisted state and JSON output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stopwatch.git"
+engine = "stopwatch"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-stopwatch", "stopwatch"]
+
+[[component]]
+name = "sigmaos-swaplabel"
+description = "swaplabel(8)-compatible swap area label/UUID display and modification"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-swaplabel.git"
+engine = "swaplabel"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-swaplabel", "swaplabel", "swap-label"]
+
+[[component]]
+name = "SigmaOS-tail"
+description = "tail(1)-compatible file tail printer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tail.git"
+engine = "tail"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["tail"]
+
+[[component]]
+name = "SigmaOS-term"
+description = "Terminal launcher wrapper (foot/ghostty/kitty)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-term.git"
+engine = "term"
+category = "Desktop"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["terminal-launcher", "terminal-detection", "exec-style-mapping"]
+
+[[component]]
+name = "SigmaOS-text-editor"
+description = "Text editing engine — line buffer, cursor, undo/redo, literal search/replace, language-aware comments, atomic I/O"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-text-editor.git"
+engine = "text-editor"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-text-editor"]
+
+[[component]]
+name = "SigmaOS-theme-set"
+description = "Native theme-set CLI and .theme palette engine for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-set.git"
+engine = "theme-set"
+category = "Desktop"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["theme-set", "palette-engine"]
+
+[[component]]
+name = "SigmaOS-transaction-manager"
+description = "Journaled transaction engine — atomic multi-file ops with rollback journal"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-transaction-manager.git"
+engine = "transaction-manager"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["journaled-tx", "atomic-ops", "crash-recovery", "undo-log"]
+
+[[component]]
+name = "ts"
+description = "Timestamp input filter: strftime prefix per stdin line, -i/-s incremental modes, -m monotonic clock, %.S/%.s/%.T subsecond specs"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ts.git"
+engine = "ts"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["ts", "sigmaos-ts", "timestamp-filter"]
+
+[[component]]
+name = "sigmaos-uclampset"
+description = "uclampset — show or change CPU utilization clamping attributes (util-linux port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uclampset.git"
+engine = "uclampset"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["uclampset", "utilization-clamping"]
+
+[[component]]
+name = "SigmaOS-umask"
+description = "SigmaOS umask component"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-umask.git"
+engine = "umask"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["component"]
+
+[[component]]
+name = "SigmaOS-uname"
+description = "uname(1)-compatible system information printer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uname.git"
+engine = "uname"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["uname"]
+
+[[component]]
+name = "unshare"
+description = "Run a program with unshared namespaces: user/mount/uts/ipc/net/pid/cgroup/time CLONE_NEW* flags, uid/gid maps (single ids, ranges, subuid/su"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unshare.git"
+engine = "unshare"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["unshare", "sigmaos-unshare", "namespace-isolation"]
+
+[[component]]
+name = "SigmaOS-update-system"
+description = "SigmaOS rolling release update system — channel/pocket-based update manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-update-system.git"
+engine = "update-system"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["update_manager", "release_channel", "json_status", "atomic_state"]
+
+[[component]]
+name = "SigmaOS-upload"
+description = "File upload / share service client"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-upload.git"
+engine = "upload"
+category = "File Systems"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["file-upload", "share-links", "provider-abstraction"]
+
+[[component]]
+name = "SigmaOS-upower"
+description = "Power management daemon for SigmaOS — battery, power source, and device power monitoring"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-upower.git"
+engine = "upower"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["upower", "sigmaos-upower"]
+
+[[component]]
+name = "sigmaos-uuidgen"
+description = "uuidgen — create a new UUID (util-linux port)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uuidgen.git"
+engine = "uuidgen"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["util-linux (Debian util-linux)"]
+visibility = "public"
+depends_on = []
+provides = ["uuidgen"]
+
+[[component]]
+name = "sigmaos-uuidparse"
+description = "uuidparse(1)-compatible UUID field decoder with table/JSON/raw output"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uuidparse.git"
+engine = "uuidparse"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-uuidparse", "uuidparse", "uuid-info"]
+
+[[component]]
+name = "watch"
+description = "Periodically execute a command and display its output: interval scheduling, alternate-screen redraw, change/error/equexit exits, diff highli"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-watch.git"
+engine = "watch"
+category = "Core Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["watch", "sigmaos-watch", "command-monitor"]
+
+[[component]]
+name = "SigmaOS-weather"
+description = "Weather forecast client — Open-Meteo current/forecast/search via curl delegate"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-weather.git"
+engine = "weather"
+category = "Desktop"
+language = "rust"
+inspirations = ["Open-Meteo"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-weather", "weather_client"]
+
+[[component]]
+name = "xargs"
+description = "Build and execute command lines from standard input: quote-aware lexer, NUL/custom delimiters, batching (-n/-L/-s), per-line replacement, pa"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xargs.git"
+engine = "xargs"
+category = "System Utilities"
+language = "rust"
+inspirations = ["native"]
+visibility = "public"
+depends_on = []
+provides = ["xargs", "sigmaos-xargs", "command-batch-runner"]
+
+[[component]]
+name = "SigmaOS-xkeyboard-config"
+description = "X11 keyboard layout control via setxkbmap"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xkeyboard-config.git"
+engine = "xkeyboard-config"
+category = "System Utilities"
+language = "rust"
+inspirations = ["setxkbmap (xkb)"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-xkeyboard-config"]
