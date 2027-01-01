@@ -9052,3 +9052,77 @@ inspirations = ["tkx"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-tkx"]
+
+# ── Wave 18: systemd ctl + journald/service family (recovered 2027-01-01) ──
+
+[[component]]
+name = "SigmaOS-service"
+description = "systemd service record model"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-service"
+engine = "common_lib"
+category = "Developer Tools"
+language = "rust"
+inspirations = "Debian systemd"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-service"]
+
+[[component]]
+name = "SigmaOS-services"
+description = "Network, audio, Bluetooth, power, authentication, storage, and backup services"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-services"
+engine = "system_services"
+category = "System Services"
+language = "rust"
+inspirations = "Debian Deja Dup"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["system_services"]
+
+[[component]]
+name = "SigmaOS-journald"
+description = "Journalctl output parsers (short/iso/json/verbose), syslog priority mapping, journalctl backend dispatch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-journald"
+engine = "observability"
+category = "Observability"
+language = "rust"
+inspirations = "Debian systemd"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-journald"]
+
+[[component]]
+name = "SigmaOS-bootctl"
+description = "Bootloader control and management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bootctl"
+engine = "boot"
+category = "Boot"
+language = "rust"
+inspirations = "Debian GRUB"
+visibility = "public"
+depends_on = []
+provides = ["boot_management", "system_boot"]
+
+[[component]]
+name = "SigmaOS-hostnamectl"
+provides = ["hostname", "sigmaos-hostnamectl", "system-identity"]
+description = "System hostname and identity management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hostnamectl"
+engine = "sysadmin"
+category = "System Services"
+language = "rust"
+inspirations = "Debian systemd"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-localectl"
+provides = ["localectl", "sigmaos-localectl"]
+description = "Locale and keyboard configuration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-localectl"
+engine = "internationalization"
+category = "i18n"
+language = "rust"
+inspirations = "Debian systemd"
+visibility = "public"
+depends_on = []
