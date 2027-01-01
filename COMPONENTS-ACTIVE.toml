@@ -9600,3 +9600,221 @@ inspirations = "Debian"
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-screenshot"]
+
+# ── Wave 21: coreutils/process/devtools family (recovered 2027-01-01) ──
+
+[[component]]
+name = "SigmaOS-rm"
+description = "rm(1)-compatible file remover"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rm"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["rm"]
+
+[[component]]
+name = "SigmaOS-realpath"
+description = "realpath(1)-compatible canonical path resolver"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-realpath"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["realpath"]
+
+[[component]]
+name = "SigmaOS-readlink"
+description = "readlink(1)-compatible symlink target printer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-readlink"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["readlink"]
+
+[[component]]
+name = "SigmaOS-printenv"
+description = "printenv(1)-compatible system information tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printenv"
+engine = "printing"
+category = "Desktop"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["printenv"]
+
+[[component]]
+name = "SigmaOS-process"
+description = "Persistent process-table and lifecycle model used by SigmaOS tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-process"
+engine = "process_management"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["process-table", "process-lifecycle-model", "zombie-reaping"]
+
+[[component]]
+name = "SigmaOS-rmdir"
+description = "rmdir(1)-compatible directory operation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rmdir"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["rmdir"]
+
+[[component]]
+name = "SigmaOS-privilege-manager"
+description = "SigmaOS privilege manager for sudo/doas-like privilege escalation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-privilege-manager"
+engine = "process_management"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-privilege-manager"]
+
+[[component]]
+name = "SigmaOS-process-manager"
+description = "Process lifecycle supervision with restart policies"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-process-manager"
+engine = "process_management"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = []
+
+[[component]]
+name = "SigmaOS-printer-queue-management"
+description = "CUPS print-queue administration."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-printer-queue-management"
+engine = "printing"
+category = "Desktop"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-printer-queue-management"]
+
+[[component]]
+name = "SigmaOS-rsnapshot"
+description = "rsnapshot-style rotating backup manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rsnapshot"
+engine = "devtools"
+category = "Developer Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-rsnapshot"]
+
+[[component]]
+name = "SigmaOS-repository"
+description = "Package repository management with sync operations and package queries"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repository"
+engine = "devtools"
+category = "Developer Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["repository-management", "package-repos", "sync-operations"]
+
+[[component]]
+name = "SigmaOS-repro-status"
+description = "Package data from mirror.sigmaos.org, mirroring `archweb.rs` upstream"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repro-status"
+engine = "devtools"
+category = "Developer Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["repro-status-cli", "rebuilderd-client", "pacman-syncdb"]
+
+[[component]]
+name = "SigmaOS-release-engineering"
+description = "Component release tooling."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-release-engineering"
+engine = "devtools"
+category = "Developer Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-release-engineering"]
+
+[[component]]
+name = "SigmaOS-runtime"
+description = "SigmaOS runtime services and component lifecycle model"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-runtime"
+engine = "devtools"
+category = "Developer Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-runtime"]
+
+[[component]]
+name = "SigmaOS-reflector"
+description = "Mirror reflector service for SigmaOS with latency-based mirror ranking"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-reflector"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-pacman"]
+provides = ["mirror_management", "network_optimization"]
+
+[[component]]
+name = "SigmaOS-query"
+description = "Package metadata query engine with name, description, and dependency search"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-query"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["package-query", "metadata-search"]
+
+[[component]]
+name = "SigmaOS-renamer-file"
+description = "Single & batch file renamer (pyRenamer-style)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-renamer-file"
+engine = "devtools"
+category = "Developer Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = []
+
+[[component]]
+name = "SigmaOS-renamer-bulk"
+description = "Bulk regex renamer with live preview"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-renamer-bulk"
+engine = "devtools"
+category = "Developer Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = []
