@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# DEPRECATED: superseded by wiki_sync.sh (per-repo wiki push),
+# subwiki_sync.sh (central SigmaOS.wiki mirror), wiki_push.sh (Home.md),
+# and wiki_materialize.py (wiki repo bootstrap). Kept for reference only.
 # migrate-wiki.sh — Helper script for GitHub Wiki migration
 #
 # This script automates the GitHub Wiki migration process using git.

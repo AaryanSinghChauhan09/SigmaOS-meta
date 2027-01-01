@@ -76,10 +76,12 @@ signature (see "Debian track evidence and open work").
   weekly snapshot-install gates. See its
   [regression matrix](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Regression-matrix.md)
   for each gate and its limits.
-- **Still open:** physical-hardware install/update/recovery validation,
-  platform coverage beyond the verified QEMU targets, and a
-  pinned-snapshot co-install check of the full published set. A registry
-  entry alone is not release evidence.
+- **Still open:** arm64 installer and first-boot coverage, physical-hardware
+  install/update/recovery validation, platform coverage beyond the verified
+  QEMU targets, and offline signing-key custody audit. The pinned-snapshot
+  co-install of all 101 published packages passed on snapshot
+  `20261220T000000Z` (2026-12-31). A registry entry alone is not release
+  evidence.
 
 Component roles: `SigmaOS-ISO` (live-build, d-i preseed, e2e) ·
 `SigmaOS-pkgs-deb` (reprepro overlay + metapackages) ·

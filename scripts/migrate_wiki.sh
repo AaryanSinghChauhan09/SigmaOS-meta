@@ -1,4 +1,7 @@
 #!/bin/bash
+# DEPRECATED: superseded by wiki_sync.sh (per-repo wiki push),
+# subwiki_sync.sh (central SigmaOS.wiki mirror), wiki_push.sh (Home.md),
+# and wiki_materialize.py (wiki repo bootstrap). Kept for reference only.
 set -e
 
 echo "Ensuring Wiki clone is healthy..."

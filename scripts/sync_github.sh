@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# DEPRECATED: superseded by wiki_sync.sh (per-repo wiki push),
+# subwiki_sync.sh (central SigmaOS.wiki mirror), wiki_push.sh (Home.md),
+# and wiki_materialize.py (wiki repo bootstrap). Kept for reference only.
 # =============================================================================
 # SigmaOS GitHub Sync Script
 # Syncs SigmaOS repo and wiki to GitHub, ensuring clean, atomic pushes
