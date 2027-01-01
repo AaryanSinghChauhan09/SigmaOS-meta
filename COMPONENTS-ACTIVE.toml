@@ -7048,3 +7048,435 @@ inspirations = ["file-manager-system"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-file-manager-system"]
+
+[[component]]
+name = "SigmaOS-stty"
+description = "stty(1)-compatible terminal line-settings tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stty.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["stty"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-stty"]
+
+[[component]]
+name = "SigmaOS-wc"
+description = "wc(1)-compatible text counting/output tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wc.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["wc"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-wc"]
+
+[[component]]
+name = "SigmaOS-tr"
+description = "tr(1)-compatible character translation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tr.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["tr"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tr"]
+
+[[component]]
+name = "SigmaOS-dircolors"
+description = "dircolors(1)-compatible LS_COLORS database generator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dircolors.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["dircolors"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-dircolors"]
+
+[[component]]
+name = "SigmaOS-timeout"
+description = "timeout(1)-compatible utility"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-timeout.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["timeout"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-timeout"]
+
+[[component]]
+name = "SigmaOS-uniq"
+description = "uniq(1)-compatible line comparison tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-uniq.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["uniq"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-uniq"]
+
+[[component]]
+name = "SigmaOS-kill"
+description = "kill(1)-compatible process signal sender"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kill.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["kill"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kill"]
+
+[[component]]
+name = "SigmaOS-truncate"
+description = "truncate(1)-compatible utility"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-truncate.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["truncate"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-truncate"]
+
+[[component]]
+name = "SigmaOS-env"
+description = "env(1)-compatible environment runner"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-env.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["env"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-env"]
+
+[[component]]
+name = "SigmaOS-tsort"
+description = "tsort(1)-compatible topological sorter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tsort.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["tsort"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tsort"]
+
+[[component]]
+name = "SigmaOS-wall"
+description = "wall(1)-compatible message broadcast to all users"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wall.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["wall"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-wall"]
+
+[[component]]
+name = "SigmaOS-tty"
+description = "tty(1)-compatible system information tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tty.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["tty"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tty"]
+
+[[component]]
+name = "SigmaOS-whoami"
+description = "whoami(1)-compatible user/group identity tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-whoami.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["whoami"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-whoami"]
+
+[[component]]
+name = "SigmaOS-unlink"
+description = "unlink(1)-compatible filesystem operation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-unlink.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["unlink"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-unlink"]
+
+[[component]]
+name = "SigmaOS-top"
+description = "top process viewer: live process table snapshots"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-top.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["top"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-top"]
+
+[[component]]
+name = "SigmaOS-apt"
+description = "Package-management API for APT operations, package metadata, local package inspection, and classic plus deb822 source co"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt"]
+
+[[component]]
+name = "SigmaOS-apt-mark"
+description = "set/clear auto/manual/hold marks and query mark state"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-mark.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-mark"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt-mark"]
+
+[[component]]
+name = "SigmaOS-apt-extracttemplates"
+description = "apt-extracttemplates(1)-compatible .deb template/config extractor for debconf; faithful port of the APT 2.8.4 tool."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-extracttemplates.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-extracttemplates"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt-extracttemplates"]
+
+[[component]]
+name = "SigmaOS-apt-utils"
+description = "apt preferences/pinning parser: Package/Pin/Pin-Priority stanzas, glob matching, best-rule selection."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-utils.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-utils"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt-utils"]
+
+[[component]]
+name = "SigmaOS-apt-key"
+description = "GPG keyring fingerprint manager: add/remove/list keys, trust levels (apt-key-inspired)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-key.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-key"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt-key"]
+
+[[component]]
+name = "SigmaOS-apt-mint"
+description = "APT security-pocket and policy integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-mint.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-mint"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt-mint"]
+
+[[component]]
+name = "SigmaOS-apt-ftparchive"
+description = "Debian Packages/Release index generator: sorted deb822 stanzas + Release checksums (apt-ftparchive-inspired)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-ftparchive.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-ftparchive"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt-ftparchive"]
+
+[[component]]
+name = "SigmaOS-apt-file"
+description = "Debian Contents-index parser + file-to-package search (apt-file-inspired): owners(), search(), files_of()."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-file.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-file"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt-file"]
+
+[[component]]
+name = "SigmaOS-apt-listchanges"
+description = "Debian changelog/news entry parser: header, metadata, urgency levels, bulleted changes (apt-listchanges-inspired)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-listchanges.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-listchanges"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt-listchanges"]
+
+[[component]]
+name = "SigmaOS-apt-listbugs"
+description = "debian-bugs/apt-listbugs parser: severity-tagged bug entries, tags, at_least/has_serious filters."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-listbugs.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-listbugs"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt-listbugs"]
+
+[[component]]
+name = "SigmaOS-apt-transport-https"
+description = "HTTPS APT transport method: https:// URI parser (host/port/path/userinfo, IPv6) + method descriptor."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-apt-transport-https.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["apt-transport-https"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-apt-transport-https"]
+
+[[component]]
+name = "SigmaOS-aptitude"
+description = "aptitude-style package marking CLI with persistent mark database"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aptitude.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["aptitude"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-aptitude"]
+
+[[component]]
+name = "SigmaOS-deb-to-pkg"
+description = "Converts .deb binary packages into Arch-compatible PKGBUILD + pacman packages, enabling Debian applications to run on Si"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-deb-to-pkg.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["deb-to-pkg"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-deb-to-pkg"]
+
+[[component]]
+name = "SigmaOS-chrony"
+description = "NTP client library — SNTP implementation (RFC 4330): UDP/123 queries, clock-offset computation, chrony.conf-style source"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-chrony.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["chrony"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-chrony"]
+
+[[component]]
+name = "SigmaOS-cups-filters"
+description = "real CUPS filter-chain engine data + runner"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cups-filters.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["cups-filters"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-cups-filters"]
+
+[[component]]
+name = "SigmaOS-dhcp-relay"
+description = "DHCP relay management via dnsmasq"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dhcp-relay.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["dhcp-relay"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-dhcp-relay"]
+
+[[component]]
+name = "SigmaOS-wpa-supplicant"
+description = "SigmaOS Wi-Fi supplicant integration — WPA/WPA2/WPA3 client management (Networking)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wpa-supplicant.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["wpa-supplicant"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-wpa-supplicant"]
+
+[[component]]
+name = "SigmaOS-dns-over-tls"
+description = "real DNS-over-TLS management via systemd-resolved"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dns-over-tls.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["dns-over-tls"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-dns-over-tls"]
+
+[[component]]
+name = "SigmaOS-dnssec-validation"
+description = "Real DNSSEC validation via `dig`/`delv`."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dnssec-validation.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["dnssec-validation"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-dnssec-validation"]
+
+[[component]]
+name = "SigmaOS-dracut"
+description = "dracut multicall CLI - backend dispatch over system tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dracut.git"
+engine = "rust"
+category = "Boot"
+language = "rust"
+inspirations = ["dracut"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-dracut"]
+
+[[component]]
+name = "SigmaOS-dbus"
+description = "D-Bus-compatible message bus: method-call/signal routing, name ownership, activation, match rules"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-dbus.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["dbus"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-dbus"]
