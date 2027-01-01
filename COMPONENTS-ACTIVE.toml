@@ -6268,3 +6268,423 @@ inspirations = ["initramfs"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-initramfs"]
+
+[[component]]
+name = "SigmaOS-system-cleaner"
+description = "System cleaner — junk/cache scanner with size reporting and safe deletion"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-cleaner.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["system-cleaner"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-system-cleaner"]
+
+[[component]]
+name = "SigmaOS-security-hardening"
+description = "SigmaOS security hardening, vulnerability auditing, and CIS/STIG compliance"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["security-hardening"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-security-hardening"]
+
+[[component]]
+name = "SigmaOS-recovery-system"
+description = "SigmaOS system recovery and rollback system"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-recovery-system.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["recovery-system"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-recovery-system"]
+
+[[component]]
+name = "SigmaOS-config-system"
+description = "Declarative configuration system"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-config-system.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["config-system"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-config-system"]
+
+[[component]]
+name = "SigmaOS-remmina-plugins"
+description = "Plugin registry: name-keyed plugins behind a trait object, fail-fast duplicate/missing"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-remmina-plugins.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["remmina-plugins"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-remmina-plugins"]
+
+[[component]]
+name = "SigmaOS-openpgpkey"
+description = "OpenPGP key manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-openpgpkey.git"
+engine = "rust"
+category = "Security"
+language = "rust"
+inspirations = ["openpgpkey"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-openpgpkey"]
+
+[[component]]
+name = "SigmaOS-webapp-manager"
+description = "Turn websites into desktop webapps"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-webapp-manager.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["webapp-manager"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-webapp-manager"]
+
+[[component]]
+name = "SigmaOS-startup-manager"
+description = "XDG autostart inventory and audit"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-startup-manager.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["startup-manager"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-startup-manager"]
+
+[[component]]
+name = "SigmaOS-software-manager"
+description = "GUI/CLI software store (search, install, remove)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-software-manager.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["software-manager"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-software-manager"]
+
+[[component]]
+name = "SigmaOS-screen-shot"
+description = "Screenshot tool (area, window, full)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screen-shot.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["screen-shot"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-screen-shot"]
+
+[[component]]
+name = "SigmaOS-screen-recorder"
+description = "Screencast recorder"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screen-recorder.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["screen-recorder"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-screen-recorder"]
+
+[[component]]
+name = "SigmaOS-mintnanny"
+description = "mintnanny backend-dispatch wrapper - Mint nanny rules engine CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mintnanny.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["mintnanny"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-mintnanny"]
+
+[[component]]
+name = "SigmaOS-mintlocale"
+description = "Locale entry parser and generator (mintlocale locale.list model)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mintlocale.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["mintlocale"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-mintlocale"]
+
+[[component]]
+name = "SigmaOS-mint-encryption-tool"
+description = "LUKS management CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-encryption-tool.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["mint-encryption-tool"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-mint-encryption-tool"]
+
+[[component]]
+name = "SigmaOS-mint-editor"
+description = "Multicall CLI over system backend(s)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-editor.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["mint-editor"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-mint-editor"]
+
+[[component]]
+name = "SigmaOS-mint-drivers"
+description = "Hardware driver matcher & install planner CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drivers.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["mint-drivers"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-mint-drivers"]
+
+[[component]]
+name = "SigmaOS-mint-drawing"
+description = "Multicall CLI over system backend(s)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drawing.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["mint-drawing"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-mint-drawing"]
+
+[[component]]
+name = "SigmaOS-linux-debian"
+description = "Debian packaging, deb-control(5), dpkg compatibility, and APT release-pinning bridge for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-linux-debian.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["linux-debian"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-linux-debian"]
+
+[[component]]
+name = "SigmaOS-lightdm-settings"
+description = "LightDM configuration audit"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lightdm-settings.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["lightdm-settings"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-lightdm-settings"]
+
+[[component]]
+name = "SigmaOS-display-manager"
+description = "Wayland/X11 greeter and seat management for user login"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-display-manager.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["display-manager"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-display-manager"]
+
+[[component]]
+name = "SigmaOS-desktop-environment"
+description = "Polyglot desktop environment, compositor, shell, panels, menus, and window-management glue"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["desktop-environment"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-desktop-environment"]
+
+[[component]]
+name = "SigmaOS-daemon-apt"
+description = "Privileged apt D-Bus daemon"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-daemon-apt.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["daemon-apt"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-daemon-apt"]
+
+[[component]]
+name = "SigmaOS-cinnamon-themes"
+description = "Cinnamon theme asset registry - name-to-path resolution for theme assets"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-themes.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["cinnamon-themes"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-cinnamon-themes"]
+
+[[component]]
+name = "SigmaOS-cinnamon-settings-daemon"
+description = "Cinnamon settings-daemon supervisor - service records, pid tracking, start/stop"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-settings-daemon.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["cinnamon-settings-daemon"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-cinnamon-settings-daemon"]
+
+[[component]]
+name = "SigmaOS-cinnamon-screensaver"
+description = "Cinnamon screensaver/lock component port"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-screensaver.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["cinnamon-screensaver"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-cinnamon-screensaver"]
+
+[[component]]
+name = "SigmaOS-cinnamon-menus"
+description = "XDG desktop menu file parser and registry - submenu walk, launchable entries"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-menus.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["cinnamon-menus"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-cinnamon-menus"]
+
+[[component]]
+name = "SigmaOS-cinnamon-desktop"
+description = "Provides desktop environment functionality following SOLID principles"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-desktop.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["cinnamon-desktop"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-cinnamon-desktop"]
+
+[[component]]
+name = "SigmaOS-cinnamon-control-center"
+description = "Cinnamon control-center settings modules port"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-control-center.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["cinnamon-control-center"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-cinnamon-control-center"]
+
+[[component]]
+name = "SigmaOS-cinnamon"
+description = "Asset registry CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["cinnamon"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-cinnamon"]
+
+[[component]]
+name = "SigmaOS-bluetooth-manager"
+description = "Bluetooth adapter control via bluetoothctl"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth-manager.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["bluetooth-manager"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-bluetooth-manager"]
+
+[[component]]
+name = "SigmaOS-bluetoothd"
+description = "Bluetooth device manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bluetoothd.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["bluetoothd"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-bluetoothd"]
+
+[[component]]
+name = "SigmaOS-blueman"
+description = "Bluetooth manager for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-blueman.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["blueman"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-blueman"]
+
+[[component]]
+name = "SigmaOS-audio-manager"
+description = "PipeWire/PulseAudio control via pactl"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audio-manager.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["audio-manager"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-audio-manager"]
+
+[[component]]
+name = "SigmaOS-aptkit"
+description = "apt transaction engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aptkit.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["aptkit"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-aptkit"]
+
+[[component]]
+name = "SigmaOS-aptdaemon"
+description = "APT package-management backend"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aptdaemon.git"
+engine = "rust"
+category = "Package Management"
+language = "rust"
+inspirations = ["aptdaemon"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-aptdaemon"]
