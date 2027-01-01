@@ -7924,3 +7924,447 @@ inspirations = ["viewer"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-viewer"]
+
+[[component]]
+name = "SigmaOS-virsh"
+description = "virsh multicall CLI - backend dispatch over system tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-virsh.git"
+engine = "rust"
+category = "Virtualization"
+language = "rust"
+inspirations = ["virsh"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-virsh"]
+
+[[component]]
+name = "SigmaOS-vpn-manager"
+description = "VPN profile and connection management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vpn-manager.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["vpn-manager"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-vpn-manager"]
+
+[[component]]
+name = "SigmaOS-window-manager"
+description = "Wayland-compatible tiling and floating window management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["window-manager"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-window-manager"]
+
+[[component]]
+name = "SigmaOS-vhost-user"
+description = "vhost-user multicall CLI - backend dispatch over system tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vhost-user.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["vhost-user"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-vhost-user"]
+
+[[component]]
+name = "SigmaOS-video-cut"
+description = "Lossless-ish video trimmer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-video-cut.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["video-cut"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-video-cut"]
+
+[[component]]
+name = "SigmaOS-video-codec-libraries"
+description = "Video codec libraries — backend-dispatch library for SigmaOS codec components"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-video-codec-libraries.git"
+engine = "rust"
+category = "Graphics"
+language = "rust"
+inspirations = ["video-codec-libraries"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-video-codec-libraries"]
+
+[[component]]
+name = "SigmaOS-vulkan-loader"
+description = "Vulkan loader: ICD and layer dispatch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vulkan-loader.git"
+engine = "rust"
+category = "Graphics"
+language = "rust"
+inspirations = ["vulkan-loader"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-vulkan-loader"]
+
+[[component]]
+name = "SigmaOS-zfs-snapshots"
+description = "ZFS-style dataset snapshots with scheduled policies and retention."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zfs-snapshots.git"
+engine = "rust"
+category = "Storage"
+language = "rust"
+inspirations = ["zfs-snapshots"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-zfs-snapshots"]
+
+[[component]]
+name = "SigmaOS-zfs-integration"
+description = "ZFS dataset and snapshot manager — add/remove datasets, snapshot targets, per-pool views, retention validation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zfs-integration.git"
+engine = "rust"
+category = "Storage"
+language = "rust"
+inspirations = ["zfs-integration"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-zfs-integration"]
+
+[[component]]
+name = "SigmaOS-timesync"
+description = "Time synchronization service (NTP-style)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-timesync.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["timesync"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-timesync"]
+
+[[component]]
+name = "SigmaOS-upgrade-legacy"
+description = "Legacy upgrade path for older releases"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade-legacy.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["upgrade-legacy"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-upgrade-legacy"]
+
+[[component]]
+name = "SigmaOS-wallpaper-engine"
+description = "Wallpaper set / slideshow / randomiser"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wallpaper-engine.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["wallpaper-engine"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-wallpaper-engine"]
+
+[[component]]
+name = "SigmaOS-wayland-portal"
+description = "Sandboxed desktop portal for file chooser, notifications, and screen capture"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wayland-portal.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["wayland-portal"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-wayland-portal"]
+
+[[component]]
+name = "SigmaOS-xorg-server"
+description = "Xorg server LTS build & config"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xorg-server.git"
+engine = "rust"
+category = "Display"
+language = "rust"
+inspirations = ["xorg-server"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-xorg-server"]
+
+[[component]]
+name = "SigmaOS-wine"
+description = "Wine compatibility wrapper management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wine.git"
+engine = "rust"
+category = "Compatibility"
+language = "rust"
+inspirations = ["wine"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-wine"]
+
+[[component]]
+name = "SigmaOS-writer"
+description = "Front-end over the `SigmaOS_writer` integration library"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-writer.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["writer"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-writer"]
+
+[[component]]
+name = "SigmaOS-base"
+description = "Front-end over the `SigmaOS_base` integration library"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-base.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["base"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-base"]
+
+[[component]]
+name = "SigmaOS-xapp"
+description = "XApp shared library (GTK widgets & helpers)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xapp.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["xapp"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-xapp"]
+
+[[component]]
+name = "SigmaOS-xapp-python"
+description = "Python bindings for XApp"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xapp-python.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["xapp-python"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-xapp-python"]
+
+[[component]]
+name = "SigmaOS-xapp-thumbnailers"
+description = "Thumbnailers for XApp file managers"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xapp-thumbnailers.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["xapp-thumbnailers"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-xapp-thumbnailers"]
+
+[[component]]
+name = "SigmaOS-xreader"
+description = "Document / eBook & comic reader"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xreader.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["xreader"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-xreader"]
+
+[[component]]
+name = "SigmaOS-zen-browser"
+description = "Zen Browser workspace, theme, and profile integration in Rust"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zen-browser.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["zen-browser"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-zen-browser"]
+
+[[component]]
+name = "SigmaOS-waterfox"
+description = "Waterfox hardened profile manager in Rust"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-waterfox.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["waterfox"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-waterfox"]
+
+[[component]]
+name = "SigmaOS-wiki-hub"
+description = "Fleet wiki aggregator — page index build, search, browse by category, table of contents"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-hub.git"
+engine = "rust"
+category = "Documentation"
+language = "rust"
+inspirations = ["wiki-hub"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-wiki-hub"]
+
+[[component]]
+name = "SigmaOS-wiki-client"
+description = "SigmaOS wiki-client - SigmaOS wiki documentation management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-client.git"
+engine = "rust"
+category = "Documentation"
+language = "rust"
+inspirations = ["wiki-client"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-wiki-client"]
+
+[[component]]
+name = "SigmaOS-wiki-integration"
+description = "Wiki integration for SigmaOS inspired by Arch Linux"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-integration.git"
+engine = "rust"
+category = "Documentation"
+language = "rust"
+inspirations = ["wiki-integration"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-wiki-integration"]
+
+[[component]]
+name = "SigmaOS-tmp-configs"
+description = "Systemd-tmpfiles.d rule model and /tmp aging,"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tmp-configs.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["tmp-configs"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tmp-configs"]
+
+[[component]]
+name = "SigmaOS-ui-tokens"
+description = "ui-tokens port — UI component + design token model"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ui-tokens.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["ui-tokens"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-ui-tokens"]
+
+[[component]]
+name = "SigmaOS-warp"
+description = "Warp terminal profile config manager in Rust"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-warp.git"
+engine = "rust"
+category = "Terminal"
+language = "rust"
+inspirations = ["warp"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-warp"]
+
+[[component]]
+name = "SigmaOS-coreutils"
+description = "Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-<applet> binaries on PATH"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-coreutils.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["coreutils"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-coreutils"]
+
+[[component]]
+name = "SigmaOS-tkinter"
+description = "Primary interpreter/launcher present"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tkinter.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tkinter"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tkinter"]
+
+[[component]]
+name = "SigmaOS-travel"
+description = "timezone/world-clock utilities for travel planning"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-travel.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["travel"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-travel"]
+
+[[component]]
+name = "SigmaOS-toqa"
+description = "toqa multicall CLI - backend dispatch over system tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-toqa.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["toqa"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-toqa"]
+
+[[component]]
+name = "SigmaOS-email"
+description = "Local mail reader for SigmaOS — maildir + mbox list/read/count with MIME text/plain extraction (QP + base64)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-email.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["email"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-email"]
+
+[[component]]
+name = "SigmaOS-audio"
+description = "Audio control for SigmaOS — pactl/wpctl-style CLI over PipeWire/PulseAudio: sink/source listing, volume, mute, default-d"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-audio.git"
+engine = "rust"
+category = "Audio"
+language = "rust"
+inspirations = ["audio"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-audio"]
+
+[[component]]
+name = "SigmaOS-alsa-subsystem"
+description = "ALSA sound subsystem: PCM and control devices"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-alsa-subsystem.git"
+engine = "rust"
+category = "Audio"
+language = "rust"
+inspirations = ["alsa-subsystem"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-alsa-subsystem"]
+
+[[component]]
+name = "SigmaOS-vdpau"
+description = "VDPAU driver registry, wrapper config, backend dispatch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vdpau.git"
+engine = "rust"
+category = "Graphics"
+language = "rust"
+inspirations = ["vdpau"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-vdpau"]
