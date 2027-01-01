@@ -67,7 +67,12 @@ signature (see "Debian track evidence and open work").
   `Release.gpg` verified locally with `gpg --verify` against the
   `sigmaos-archive-keyring` deb shipped inside the same archive (signing
   key fingerprint `5D84 C58B A312 2A43 7E37 D03A 88FE 92B1 F887 1302`),
-  and the all-package apt install passed before deployment.
+  and the all-package apt install passed before deployment. This confirms
+  signature validity under that keyring; because the keyring package came
+  from the same archive, this check alone does not independently establish
+  trust in the signing key. Verify the fingerprint through a separately
+  authenticated channel; offline primary-key custody remains a separate
+  audit item.
   Earlier signed publishes: `52115057146` (2026-12-27, `signed-by` apt
   consumption verified) and `52801989403` (55 packages, 2026-12-30).
   See the [package overlay guide](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Home.md).
