@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-meta
 - **Description:** Central sovereign operating system umbrella repository linking all ecosystem components
-- **Implementation:** 403 source file(s), ~103406 LOC + 170 shell script(s), ~21061 LOC
+- **Implementation:** 403 source file(s), ~103406 LOC + 175 shell script(s), ~21525 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 12
-- **Last commit:** registry: update SigmaOS-mmdebstrap note after live bootstrap verification (2026-12-24)
+- **Last commit:** scripts: add remote_home_fill.py — replace stub wiki Home.md with COMPONENT.toml metadata for remote-only repos (2027-01-01)
 - **Working tree:** clean
 
 ## Connection status
