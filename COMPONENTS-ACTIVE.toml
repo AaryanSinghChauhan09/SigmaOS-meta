@@ -5824,3 +5824,447 @@ inspirations = ["preseed"]
 visibility = "public"
 depends_on = []
 provides = ["preseed", "sigmaos-preseed"]
+
+[[component]]
+name = "SigmaOS-systemd-watchdog"
+description = "systemd watchdog"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-watchdog.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-watchdog"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-watchdog"]
+
+[[component]]
+name = "SigmaOS-systemd-transient"
+description = "systemd transient"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-transient.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-transient"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-transient"]
+
+[[component]]
+name = "SigmaOS-systemd-tmpfiles"
+description = "systemd tmpfiles"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-tmpfiles.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-tmpfiles"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-tmpfiles"]
+
+[[component]]
+name = "SigmaOS-systemd-timers"
+description = "systemd .timer unit parsing + scheduling"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-timers.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-timers"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-timers"]
+
+[[component]]
+name = "SigmaOS-systemd-targets"
+description = "systemd targets"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-targets.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-targets"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-targets"]
+
+[[component]]
+name = "SigmaOS-systemd-sysusers"
+description = "systemd sysusers"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-sysusers.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-sysusers"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-sysusers"]
+
+[[component]]
+name = "SigmaOS-systemd-sysctl"
+description = "sysctl.conf / sysctl.d management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-sysctl.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-sysctl"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-sysctl"]
+
+[[component]]
+name = "SigmaOS-systemd-startup-ordering"
+description = "systemd startup ordering"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-startup-ordering.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-startup-ordering"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-startup-ordering"]
+
+[[component]]
+name = "SigmaOS-systemd-sockets"
+description = "systemd sockets"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-sockets.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-sockets"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-sockets"]
+
+[[component]]
+name = "SigmaOS-systemd-resource-control"
+description = "systemd resource control"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-resource-control.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-resource-control"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-resource-control"]
+
+[[component]]
+name = "SigmaOS-systemd-repart"
+description = "`.repart` definition parsing, GPT image writing,"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-repart.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-repart"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-repart"]
+
+[[component]]
+name = "SigmaOS-systemd-path"
+description = "systemd .path unit management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-path.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-path"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-path"]
+
+[[component]]
+name = "SigmaOS-systemd-oomd"
+description = "userspace OOM daemon pressure model"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-oomd.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-oomd"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-oomd"]
+
+[[component]]
+name = "SigmaOS-systemd-nspawn"
+description = "systemd-nspawn container configuration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-nspawn.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-nspawn"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-nspawn"]
+
+[[component]]
+name = "SigmaOS-systemd-notifications"
+description = "systemd notifications"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-notifications.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-notifications"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-notifications"]
+
+[[component]]
+name = "SigmaOS-systemd-mount"
+description = "mount unit management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-mount.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-mount"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-mount"]
+
+[[component]]
+name = "SigmaOS-systemd-machined"
+description = "systemd machined"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-machined.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-machined"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-machined"]
+
+[[component]]
+name = "SigmaOS-systemd-importd"
+description = "SigmaOS disk image import component — format detection, tar inspection, and import planning"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-importd.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-importd"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-importd"]
+
+[[component]]
+name = "SigmaOS-systemd-homed"
+description = "systemd-homed configuration + user records"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-homed.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-homed"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-homed"]
+
+[[component]]
+name = "SigmaOS-systemd-generator"
+description = "systemd generator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-generator.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-generator"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-generator"]
+
+[[component]]
+name = "SigmaOS-systemd-firstboot"
+description = "systemd firstboot"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-firstboot.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-firstboot"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-firstboot"]
+
+[[component]]
+name = "SigmaOS-systemd-dependency-graph"
+description = "systemd dependency graph"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-dependency-graph.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-dependency-graph"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-dependency-graph"]
+
+[[component]]
+name = "SigmaOS-systemd-cryptsetup"
+description = "systemd cryptsetup"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-cryptsetup.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-cryptsetup"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-cryptsetup"]
+
+[[component]]
+name = "SigmaOS-systemd-coredump"
+description = "systemd coredump"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-coredump.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-coredump"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-coredump"]
+
+[[component]]
+name = "SigmaOS-systemd-boot"
+description = "systemd-boot loader configuration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-boot.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-boot"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-boot"]
+
+[[component]]
+name = "SigmaOS-systemd-automount"
+description = "systemd automount"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-automount.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["systemd-automount"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-systemd-automount"]
+
+[[component]]
+name = "SigmaOS-init-systemd"
+description = "Systemd init system component for SigmaOS. Provides systemd unit files for SigmaOS services and sets the default target "
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-init-systemd.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["init-systemd"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-init-systemd"]
+
+[[component]]
+name = "SigmaOS-init-runit"
+description = "runit init system component for SigmaOS. Provides service scripts for SigmaOS services."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-init-runit.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["init-runit"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-init-runit"]
+
+[[component]]
+name = "SigmaOS-init-openrc"
+description = "OpenRC init system component for SigmaOS. Provides /etc/init.d/ service scripts for SigmaOS services and sets the defaul"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-init-openrc.git"
+engine = "rust"
+category = "System"
+language = "rust"
+inspirations = ["init-openrc"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-init-openrc"]
+
+[[component]]
+name = "SigmaOS-grub"
+description = "GRUB bootloader configuration manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grub.git"
+engine = "rust"
+category = "Boot"
+language = "rust"
+inspirations = ["grub"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-grub"]
+
+[[component]]
+name = "SigmaOS-kernelstub"
+description = "SigmaOS component: SigmaOS-kernelstub"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernelstub.git"
+engine = "rust"
+category = "Boot"
+language = "rust"
+inspirations = ["kernelstub"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kernelstub"]
+
+[[component]]
+name = "SigmaOS-udev-rules"
+description = "CLI over udev/sysctl-style rule files"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-udev-rules.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["udev-rules"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-udev-rules"]
+
+[[component]]
+name = "SigmaOS-libudev0-shim"
+description = "libudev.so.0 compatibility shim for SigmaOS with symbol mapping"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-libudev0-shim.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["libudev0-shim"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-libudev0-shim"]
+
+[[component]]
+name = "SigmaOS-debtap"
+description = "Dependency analysis and visualization. Analyze package dependencies, find circular dependencies, identify orphans, and e"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debtap.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["debtap"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-debtap"]
+
+[[component]]
+name = "SigmaOS-debian-compat"
+description = "Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim genera"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["debian-compat"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-debian-compat"]
+
+[[component]]
+name = "SigmaOS-debian-app-runner"
+description = "Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-debian-app-runner.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["debian-app-runner"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-debian-app-runner"]
+
+[[component]]
+name = "SigmaOS-initramfs"
+description = "Initramfs builder with cpio/pack image generation plus a hook planner"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs.git"
+engine = "rust"
+category = "Boot"
+language = "rust"
+inspirations = ["initramfs"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-initramfs"]
