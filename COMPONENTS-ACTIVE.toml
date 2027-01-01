@@ -9370,3 +9370,233 @@ inspirations = "Debian"
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-system-service-4"]
+
+# ── Wave 20: coreutils/system/service family (recovered 2027-01-01) ──
+
+[[component]]
+name = "SigmaOS-seq"
+description = "seq(1)-compatible checksum/sequence tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-seq"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["seq"]
+
+[[component]]
+name = "SigmaOS-sum"
+description = "sum(1)/cksum-compatible file checksum"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sum"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sum"]
+
+[[component]]
+name = "SigmaOS-signoff"
+description = "Local pacman database reader"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-signoff"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["signoff-cli", "signoff-archweb-session", "pacman-localdb"]
+
+[[component]]
+name = "SigmaOS-system-logger"
+description = "System logger for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-system-logger"
+engine = "system_tools"
+category = "System Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-system-logger"]
+
+[[component]]
+name = "SigmaOS-swap-manager"
+description = "SigmaOS swap manager for swap device and swappiness management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-swap-manager"
+engine = "system_tools"
+category = "System Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-swap-manager"]
+
+[[component]]
+name = "SigmaOS-storage-manager"
+description = "Storage device and filesystem management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-storage-manager"
+engine = "system_tools"
+category = "System Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["block-devices", "partitions", "mounts", "smart"]
+
+[[component]]
+name = "SigmaOS-sys"
+description = "Safe syscall handler table, capability checks, and errno boundary; runtime integration pending."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sys"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-sys"]
+
+[[component]]
+name = "SigmaOS-settings"
+description = "System settings management for display, network, sound, power, and appearance"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-settings"
+engine = "system_tools"
+category = "System Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-settings"]
+
+[[component]]
+name = "SigmaOS-sensor-manager"
+description = "Hardware sensor monitoring"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sensor-manager"
+engine = "system_tools"
+category = "System Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-sensor-manager", "sensors", "threshold-alerts"]
+
+[[component]]
+name = "SigmaOS-snapshot"
+description = "Btrfs system snapshot and rollback controller — create, list, restore, delete, diff, and clean snapshots with pacman hook integration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-snapshot"
+engine = "system_tools"
+category = "System Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-btrfs-subvols"]
+provides = ["system_snapshots"]
+
+[[component]]
+name = "SigmaOS-service-discovery"
+description = "Service discovery (mDNS/zeroconf) for SigmaOS."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-service-discovery"
+engine = "system_services"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-service-discovery"]
+
+[[component]]
+name = "SigmaOS-service-files"
+description = "systemd unit file management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-service-files"
+engine = "system_services"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-service-files"]
+
+[[component]]
+name = "SigmaOS-service-deployer"
+description = "Service deployment manager (units, rollback)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-service-deployer"
+engine = "system_services"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-service-deployer"]
+
+[[component]]
+name = "SigmaOS-service-resource-limits"
+description = "service resource limits"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-service-resource-limits"
+engine = "system_services"
+category = "System Services"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-service-resource-limits"]
+
+[[component]]
+name = "SigmaOS-security-scanner"
+description = "Security vulnerability scanning"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-security-scanner"
+engine = "security"
+category = "Security"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-security-scanner", "vulnerability-scan", "integrity-check"]
+
+[[component]]
+name = "SigmaOS-seccomp"
+description = "Seccomp syscall filter profile management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-seccomp"
+engine = "security"
+category = "Security"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-seccomp", "seccomp-profiles", "syscall-filters"]
+
+[[component]]
+name = "SigmaOS-ssh-server"
+description = "SigmaOS integration for OpenSSH server: package management, config deployment, and CLI helpers."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ssh-server"
+engine = "remote_access"
+category = "System Services"
+language = "shell"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["app-manager:ssh-server"]
+
+[[component]]
+name = "SigmaOS-sys-declare"
+description = "Declarative system configuration with diff-and-apply"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sys-declare"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigma-declare", "sigmaos-sys-declare"]
+
+[[component]]
+name = "SigmaOS-screenshot"
+description = "Applications component for SigmaOS, inspired by Debian flameshot."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screenshot"
+engine = "desktop_app"
+category = "Desktop"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-screenshot"]
