@@ -30,12 +30,13 @@ for r in "${REPOS[@]}"; do
         empty=$((empty+1)); continue
     fi
     if git -C "$clone" ls-files --error-unmatch _Sidebar.md >/dev/null 2>&1 \
-        && git -C "$clone" diff --quiet -- _Sidebar.md; then
+        && git -C "$clone" ls-files --error-unmatch _Footer.md >/dev/null 2>&1 \
+        && git -C "$clone" diff --quiet -- _Sidebar.md _Footer.md; then
         skip=$((skip+1)); continue
     fi
-    git -C "$clone" add _Sidebar.md
+    git -C "$clone" add _Sidebar.md _Footer.md
     git -C "$clone" -c user.name="SigmaOS" -c user.email="sigmaos@noreply.github.com" \
-        commit -qm "wiki: add _Sidebar.md navigation"
+        commit -qm "wiki: update _Sidebar.md and _Footer.md navigation"
     if git -C "$clone" push -q origin HEAD 2>/dev/null; then ok=$((ok+1)); else fail=$((fail+1)); echo "PUSH-FAIL $r"; fi
 done
 echo "remote_sidebar_push: $ok pushed, $skip skipped, $empty empty-wiki, $fail failed"

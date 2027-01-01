@@ -64,19 +64,38 @@ def sidebar_for(repo: str, wiki_dir: Path) -> str:
     return "\n".join(lines)
 
 
+def footer_for(repo: str) -> str:
+    base = f"https://github.com/AaryanSinghChauhan09/{repo}"
+    return (
+        f"**{repo}** · "
+        f"[Repository]({base}) · "
+        f"[Issues]({base}/issues) · "
+        "[SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)\n"
+    )
+
+
 def main() -> int:
     written = skipped = 0
     for repo_dir in sorted(FLEET.glob("SigmaOS-*/")):
         repo = repo_dir.name
+        if repo == "SigmaOS-ISO.out.bak":
+            continue
         wiki_dir = repo_dir / "wiki"
         if not wiki_dir.is_dir():
             continue
         out = wiki_dir / "_Sidebar.md"
-        if out.exists() and not FORCE:
+        footer = wiki_dir / "_Footer.md"
+        changed = False
+        if not out.exists() or FORCE:
+            out.write_text(sidebar_for(repo, wiki_dir))
+            changed = True
+        if not footer.exists() or FORCE:
+            footer.write_text(footer_for(repo))
+            changed = True
+        if changed:
+            written += 1
+        else:
             skipped += 1
-            continue
-        out.write_text(sidebar_for(repo, wiki_dir))
-        written += 1
     print(f"gen_sidebar: {written} written, {skipped} skipped (existing)")
     return 0
 

@@ -4,7 +4,6 @@
 - [Components](Components.md) — SigmaOS component index
 - [meta_Wiki](meta_Wiki.md) — SigmaOS-meta Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-meta Regression Matrix
-- [SIGMAOS-META_Wiki](SIGMAOS-META_Wiki.md) — SigmaOS-SigmaOS-meta Component Wiki
 
 ## Fleet
 

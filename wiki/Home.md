@@ -1,119 +1,89 @@
-# SigmaOS
+# SigmaOS-meta
 
-Sovereign, modular operating system — two base tracks:
+Central sovereign operating system umbrella repository linking all ecosystem components
 
-- **Arch-derived** — stock Arch kernel/userspace, `pacman`/`libalpm`
-  package authority, Hyprland live ISO.
-- **Debian-derived** — Debian trixie base via live-build, d-i preseed
-  installer, and `trixie-sigmaos` apt overlay (`apt`/`dpkg` authority).
+**Status:** Implemented · stability `stable` · rust · GPL-3.0-or-later
 
-SigmaOS adds a curated desktop, installer, recovery utilities, and overlay
-repositories on both tracks. Registry membership is an inventory claim; it
-does not establish that a component is implemented, published, or included in
-an ISO. Binary overlay packages use `sigmaos-*` names so they do not collide
-with packages from the base distribution.
+## Component Contract
 
-## Try it
+- **Provides:** `component_registry`, `fleet_hub`
+- **Depends on:** none declared
+- **Test evidence:** `Registry validation and hub health checks pass`
+- **Next milestone:** Component fleet completion and bootable image verification
 
-**Arch track (live ISO):**
+## Overview
 
-```sh
-git clone https://github.com/AaryanSinghChauhan09/SigmaOS-ISO.git
-cd SigmaOS-ISO
-scripts/build_archiso.sh --validate-only   # check the profile
-scripts/build_archiso.sh --docker           # build on any Linux host
-# or download the rolling ISO from SigmaOS-ISO releases
-```
+SigmaOS is a sovereign operating system distribution shipped on two base
+tracks: an **Arch-derived** track (stock Arch Linux kernel, userspace,
+repositories, and `pacman`/`libalpm` package authority) and a
+**Debian-derived** track (Debian trixie base via live-build, d-i preseed
+installer, and a signed `trixie-sigmaos` apt overlay). SigmaOS adds a
+curated desktop environment, installer, recovery utilities, and signed
+overlay repositories on both tracks.
 
-**Debian track (live + install):**
+## Product contract
 
-```sh
-# download sigmaos-debian-rolling release assets (ISO .part files + sha256)
-cat sigmaos-debian-amd64.hybrid.iso.*.part > sigmaos-debian-amd64.hybrid.iso
-sha256sum -c sigmaos-debian-amd64.hybrid.iso.sha256
-# boot in QEMU/firmware, or install unattended — the ISO ships a
-# credential-free d-i preseed (guided LVM, trixie mirror, xfce-desktop)
-```
-
-Once installed, SigmaOS packages come from the live `trixie-sigmaos` apt
-overlay — the expanded 101-package archive is published with a verified
-signature (see "Debian track evidence and open work").
+- **Base (Arch track):** official Arch Linux packages and repositories.
+- **Base (Debian track):** Debian trixie snapshot-pinned packages via
+  live-build; package authority is `apt`/`dpkg`.
+- **Package authority (Arch):** `pacman`/`libalpm` for host system packages.
+- **Package authority (Debian):** `apt`/`dpkg` for host system packages.
+- **SigmaOS packages (Arch):** only `sigmaos-*` additions published through
+  the signed `repo.sigmaos` pacman overlay; Arch package names are not
+  shadowed.
+- **SigmaOS packages (Debian):** `sigmaos-*` `.deb`s published through the
+  signed `trixie-sigmaos` reprepro overlay (`SigmaOS-pkgs-deb`).
+- **Bootable image:** produced by [`SigmaOS-ISO`](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO).
+- **Experimental tracks:** `sigpkg` and the custom microkernel are research
+  components and are not the host package authority or the shipped kernel.
 
 ## Repository map
 
 | Repository | Responsibility |
 |---|---|
-| [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) | Fleet connector: component registry, templates, hub |
-| [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) | Control plane: `COMPONENTS.toml` registry source of truth, `make verify` |
-| [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) | Archiso + Debian live-build profiles, installer payload/preseed, QEMU e2e, rolling releases |
-| [SigmaOS-repo](https://github.com/AaryanSinghChauhan09/SigmaOS-repo) | Signed `repo.sigmaos` pacman overlay (Arch track) |
-| [SigmaOS-pkgs-deb](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb) | `trixie-sigmaos` reprepro overlay, metapackages, archive publication |
-| `SigmaOS-*` components | 4,428 distinct component names in this registry; publication and implementation status are tracked separately |
+| [`SigmaOS`](https://github.com/AaryanSinghChauhan09/SigmaOS) | Component registry, fleet coordination, templates, and project documentation index. |
+| [`SigmaOS-ISO`](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) | Archiso profile + Debian live-build profile (`SigmaOS-ISO/iso/debian-live/`), live ISO builds, installer payload + d-i preseed, QEMU/firmware boot tests, and rolling ISO releases. |
+| [`SigmaOS-repo`](https://github.com/AaryanSinghChauhan09/SigmaOS-repo) | Signed `repo.sigmaos` pacman overlay, PKGBUILDs, repository database, and release signing pipeline. |
+| [`SigmaOS-pkgs-deb`](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb) | Debian-edition overlay: reprepro `trixie-sigmaos`/`-security` suites, metapackages, GPG-signed `InRelease`. |
+| `SigmaOS-*` components | Modular Rust/shell components registered in `COMPONENTS.toml`. |
 
-## Debian track evidence and open work
+## Quick start
 
-- **Installer:** `SigmaOS-ISO` QEMU run
-  [`52775096006`](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/actions/runs/52775096006)
-  passed unattended install, installed-system boot, first-boot package smoke,
-  and `apt dist-upgrade` on BIOS and UEFI (2026-12-30).
-- **Signed overlay (expanded set verified):** `SigmaOS-pkgs-deb` publish
-  run [`53015641196`](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/actions/runs/53015641196)
-  (2026-12-31) deployed 101 binary package outputs to `trixie-sigmaos` on
-  Pages; follow-up run
-  [`53030437441`](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/actions/runs/53030437441)
-  cross-built every component for arm64, so the archive now serves the full
-  101-package set on both amd64 and arm64 (`sigmaos-base` install verified
-  on an arm64 trixie container). The served `InRelease` and
-  `Release.gpg` verified locally with `gpg --verify` against the
-  `sigmaos-archive-keyring` deb shipped inside the same archive (signing
-  key fingerprint `5D84 C58B A312 2A43 7E37 D03A 88FE 92B1 F887 1302`),
-  and the all-package apt install passed before deployment. This confirms
-  signature validity under that keyring; because the keyring package came
-  from the same archive, this check alone does not independently establish
-  trust in the signing key. Verify the fingerprint through a separately
-  authenticated channel; offline primary-key custody remains a separate
-  audit item.
-  Earlier signed publishes: `52115057146` (2026-12-27, `signed-by` apt
-  consumption verified) and `52801989403` (55 packages, 2026-12-30).
-  See the [package overlay guide](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Home.md).
-- **Expanded package checks:** the overlay repository lists 98 component
-  builders and defines lintian, payload-smoke, full-set apt co-install, and
-  weekly snapshot-install gates. See its
-  [regression matrix](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb/blob/main/wiki/Regression-matrix.md)
-  for each gate and its limits.
-- **Still open:** arm64 installer and first-boot coverage, physical-hardware
-  install/update/recovery validation, platform coverage beyond the verified
-  QEMU targets, and offline signing-key custody audit. The pinned-snapshot
-  co-install of all 101 published packages passed on snapshot
-  `20261220T000000Z` (2026-12-31). A registry entry alone is not release
-  evidence.
+Build or validate the live ISO from the ISO repository:
 
-Component roles: `SigmaOS-ISO` (live-build, d-i preseed, e2e) ·
-`SigmaOS-pkgs-deb` (reprepro overlay + metapackages) ·
-`SigmaOS-changelog` (`debian/changelog` emission) ·
-`SigmaOS-reprepro` (archive manager) · `SigmaOS-dpkg-*`/`SigmaOS-apt-*`
-(Debian tool parity, all `.deb`-packaged).
+```bash
+git clone https://github.com/AaryanSinghChauhan09/SigmaOS-ISO.git
+cd SigmaOS-ISO
+scripts/build_archiso.sh --validate-only
+scripts/build_archiso.sh --docker    # Docker on a Linux host
+# sudo scripts/build_archiso.sh --native   # on Arch Linux
+```
 
-## For AI agents
+Download the current rolling ISO from
+[`SigmaOS-ISO` releases](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases)
+(Arch track and Debian trixie track).
 
-- **Registry is truth:** `COMPONENTS.toml` in SigmaOS-meta declares every
-  component's contract (`provides`/`depends_on`/maturity). Update it in
-  place; never cross-copy registry files between repos.
-- **Per-repo rules:** each `SigmaOS-*` repo has `AGENTS.md` (build/test
-  gates, no-unsafe, GPL-3.0, SigmaOS identity) and a maintenance skill
-  under `.agents/skills/`.
-- **Status:** each repo's `STATUS.md` records working status and — for
-  packaged components — the "Debian-track readiness" gates still open.
-  Keep it truthful as gates flip.
-- **Verification:** `make verify` in SigmaOS-meta must stay green; Rust
-  components gate on `cargo fmt`/`clippy -D warnings`/`test`;
-  shell components on `bash -n` + their `tests/` suites.
-- **Conventions:** single `main` branch per repo, no stubs/demo code,
-  secrets via env/CI secrets only, docs staged here in `wiki/` for the
-  GitHub Wiki.
+For the Debian edition, the unattended install path is validated by the
+`debian-installer-e2e` QEMU job in `SigmaOS-ISO`; the apt overlay is built
+and tested in `SigmaOS-pkgs-deb`. See `STATUS.md` ("Debian-edition
+readiness") for the current release gate.
+
+Inspect or operate the component fleet from this repository:
+
+```bash
+git clone https://github.com/AaryanSinghChauhan09/SigmaOS.git
+cd SigmaOS
+./scripts/sigma_hub.sh list status
+make verify
+```
+
+## Support boundary
+
+*See `../README.md` for full documentation.*
 
 ## See Also
 
-- [SigmaOS-meta component wiki](meta_Wiki.md)
-- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS)
-- [SigmaOS-ISO releases](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases)
+- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-meta)
+- [README](../README.md) · [AGENTS](../AGENTS.md) · [COMPONENT.toml](../COMPONENT.toml)
+- [SigmaOS Fleet Registry](https://github.com/AaryanSinghChauhan09/SigmaOS)
+- [SigmaOS Documentation](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)

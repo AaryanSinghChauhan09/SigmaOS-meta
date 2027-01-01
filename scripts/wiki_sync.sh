@@ -128,6 +128,9 @@ PY
   fi
 
   git add -A >/dev/null 2>&1
+  if git diff --cached --quiet; then
+    skip=$((skip+1)); continue
+  fi
   git -c user.name="$OWNER" -c user.email="aaryansinghchauhan090305@gmail.com" \
       commit -qm "Wiki: sync from repo wiki/ staging dir" >/dev/null 2>&1
   if git push -q origin HEAD:master 2>/dev/null || git push -q origin HEAD:main 2>/dev/null; then

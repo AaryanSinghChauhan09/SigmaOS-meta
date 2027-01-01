@@ -27,12 +27,28 @@ FLEET_SECTION = """## Fleet
 H1_RE = re.compile(r"^#\s+(.+?)\s*$", re.M)
 
 
+def is_sigmaos_repo(repo: str) -> bool:
+    return repo == "SigmaOS" or repo.startswith(("SigmaOS-", "SigmaOps-", "SigmaOauth"))
+
+
 def description(path: Path) -> str:
     try:
         m = H1_RE.search(path.read_text(errors="replace")[:8192])
         return m.group(1).strip() if m else ""
     except OSError:
         return ""
+
+
+def footer_for(repo: str) -> str:
+    base = f"https://github.com/AaryanSinghChauhan09/{repo}"
+    parts = [
+        f"**{repo}**",
+        f"[Repository]({base})",
+        f"[Issues]({base}/issues)",
+    ]
+    if is_sigmaos_repo(repo):
+        parts.append("[SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)")
+    return " · ".join(parts) + "\n"
 
 
 def main() -> int:
@@ -50,8 +66,21 @@ def main() -> int:
         desc = description(p)
         suffix = f" — {desc}" if desc and desc != repo else ""
         lines.append(f"- [{p.stem}]({p.name}){suffix}")
-    lines += ["", FLEET_SECTION, ""]
+    if is_sigmaos_repo(repo):
+        lines += ["", FLEET_SECTION, ""]
+    else:
+        base = f"https://github.com/AaryanSinghChauhan09/{repo}"
+        lines += [
+            "",
+            "## Repository",
+            "",
+            f"- [Code]({base})",
+            f"- [Issues]({base}/issues)",
+            f"- [Releases]({base}/releases)",
+            "",
+        ]
     (clone / "_Sidebar.md").write_text("\n".join(lines))
+    (clone / "_Footer.md").write_text(footer_for(repo))
     return 0
 
 
