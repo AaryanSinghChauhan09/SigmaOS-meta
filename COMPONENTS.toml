@@ -57351,3 +57351,245 @@ inspirations = "Debian"
 visibility = "public"
 depends_on = ["SigmaOS-pacman"]
 provides = ["package_manager"]
+
+# ── Wave 23: coreutils/network/storage family (recovered 2027-01-01) ──
+
+[[component]]
+name = "SigmaOS-mknod"
+description = "mknod(1)-compatible filesystem operation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mknod"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["mknod"]
+
+[[component]]
+name = "SigmaOS-nohup"
+description = "nohup(1)-compatible immune-to-hangup command runner"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nohup"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["nohup"]
+
+[[component]]
+name = "SigmaOS-nice"
+description = "nice(1)-compatible command priority adjuster"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nice"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["nice"]
+
+[[component]]
+name = "SigmaOS-mkdir"
+description = "mkdir(1)-compatible directory operation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkdir"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["mkdir"]
+
+[[component]]
+name = "SigmaOS-mktemp"
+description = "mktemp(1)-compatible filesystem operation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mktemp"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["mktemp"]
+
+[[component]]
+name = "SigmaOS-mkfifo"
+description = "mkfifo(1)-compatible filesystem operation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkfifo"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["mkfifo"]
+
+[[component]]
+name = "SigmaOS-mesg"
+description = "mesg(1)-compatible terminal write-access control"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mesg"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["mesg", "sigmaos-mesg"]
+
+[[component]]
+name = "SigmaOS-logname"
+description = "logname(1)-compatible system information tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logname"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["logname"]
+
+[[component]]
+name = "SigmaOS-network-config"
+description = "SigmaOS network configuration for hosts, DNS, and network interfaces"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network-config"
+engine = "networking"
+category = "Networking"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = []
+
+[[component]]
+name = "SigmaOS-modem-manager"
+description = "Modem manager with AT profiles and SMS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-modem-manager"
+engine = "networking"
+category = "Networking"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-modem-manager"]
+
+[[component]]
+name = "SigmaOS-luks"
+description = "LUKS disk encryption helpers for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-luks"
+engine = "storage"
+category = "Storage"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["disk_encryption", "security"]
+
+[[component]]
+name = "SigmaOS-mkinitcpio"
+description = "Initramfs generation with hooks"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio"
+engine = "storage"
+category = "Storage"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-mkinitcpio", "initramfs-hooks", "compression", "presets"]
+
+[[component]]
+name = "SigmaOS-network-manager"
+description = "Declarative network interface and routing configuration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network-manager"
+engine = "networking"
+category = "Networking"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = []
+
+[[component]]
+name = "SigmaOS-notifications"
+description = "Unified notification daemon with urgency levels and action support"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-notifications"
+engine = "desktop_app"
+category = "Desktop"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["notifications", "notification-daemon", "urgency-levels"]
+
+[[component]]
+name = "SigmaOS-logging"
+description = "SigmaOS structured logging and observability framework"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logging"
+engine = "desktop_app"
+category = "Desktop"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["syslog-rfc3164", "dmesg-ring-buffer", "sigmaos-logging"]
+
+[[component]]
+name = "SigmaOS-network-performance-monitoring"
+description = "Real network metrics."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network-performance-monitoring"
+engine = "networking"
+category = "Networking"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-network-performance-monitoring"]
+
+[[component]]
+name = "SigmaOS-makechrootpkg"
+description = "Clean-chroot package builder: chroot spec, bind-mount plan, makepkg execution plan, cleanup — inspired by chroot build isolation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-makechrootpkg"
+engine = "storage"
+category = "Storage"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["chroot", "reproducible", "build"]
+
+[[component]]
+name = "SigmaOS-logical-volume-snapshotting"
+description = "LVM2 snapshot management."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-logical-volume-snapshotting"
+engine = "storage"
+category = "Storage"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-logical-volume-snapshotting"]
+
+[[component]]
+name = "SigmaOS-menus"
+description = "Application menu & menu database"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-menus"
+engine = "desktop_app"
+category = "Desktop"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-common", "SigmaOS-system"]
+provides = []
+
+[[component]]
+name = "SigmaOS-mkinitcpio-archiso"
+description = "mkinitcpio.conf parsing"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-archiso"
+engine = "storage"
+category = "Storage"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["mkinitcpio-hooks", "initramfs-planner", "iso-boot-hooks"]
