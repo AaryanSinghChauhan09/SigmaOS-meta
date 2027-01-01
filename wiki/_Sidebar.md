@@ -1,6 +1,6 @@
 ## SigmaOS-meta
 
-- [Home](Home.md) — SigmaOS
+- [Home](Home.md)
 - [Components](Components.md) — SigmaOS component index
 - [meta_Wiki](meta_Wiki.md) — SigmaOS-meta Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-meta Regression Matrix
