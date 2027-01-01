@@ -57181,3 +57181,173 @@ inspirations = "Debian"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
 provides = []
+
+# ── Wave 22: coreutils/pacman family (recovered 2027-01-01) ──
+
+[[component]]
+name = "SigmaOS-od"
+description = "od(1)-compatible file dump in octal and other formats"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-od"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["od"]
+
+[[component]]
+name = "SigmaOS-numfmt"
+description = "numfmt(1)-compatible number format converter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-numfmt"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["numfmt"]
+
+[[component]]
+name = "SigmaOS-paste"
+description = "paste(1)-compatible line comparison tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-paste"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["paste"]
+
+[[component]]
+name = "SigmaOS-pinky"
+description = "pinky(1)-compatible lightweight finger user information reporter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pinky"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["pinky", "sigmaos-pinky"]
+
+[[component]]
+name = "SigmaOS-nproc"
+description = "nproc(1)-compatible processing unit counter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nproc"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["nproc"]
+
+[[component]]
+name = "SigmaOS-pathchk"
+description = "pathchk(1)-compatible file name validity checker"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pathchk"
+engine = "cli_coreutils"
+category = "CLI Tools"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["pathchk"]
+
+[[component]]
+name = "SigmaOS-paccache"
+description = "Clean pacman package cache. Removes old package versions while keeping recent ones for rollback. Inspired by Arch Linux paccache."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-paccache"
+engine = "package_management"
+category = "Package Management"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-pacman"]
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-nsswitch"
+description = "/etc/nsswitch.conf management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nsswitch"
+engine = "system_etc"
+category = "System"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-nsswitch"]
+
+[[component]]
+name = "SigmaOS-pledge-caps"
+description = "Declarative capability-based privilege reduction"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pledge-caps"
+engine = "security"
+category = "Security"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigma-pledge", "sigmaos-pledge-caps"]
+
+[[component]]
+name = "SigmaOS-pf-firewall"
+description = "SigmaOS PF Firewall — declarative stateful packet filter and default-deny network policy engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pf-firewall"
+engine = "firewall"
+category = "Networking"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigma-pf", "sigmaos-pf-firewall"]
+
+[[component]]
+name = "SigmaOS-pkg-solver"
+description = "Backtracking dependency solver for SigmaOS with version selection, virtual provides, and conflict resolution"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-solver"
+engine = "package_management"
+category = "Package Management"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-pkg-core"]
+provides = ["dependency_solver", "package_resolver"]
+
+[[component]]
+name = "SigmaOS-pkg-core"
+description = "Package format core — name/version validation, dependency parsing, version-constraint matching"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-core"
+engine = "package_management"
+category = "Package Management"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-pacman"
+description = "Universal Pacman wrapper for SigmaOS. Delegates to the system's pacman while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Generates /etc/pacman.d/sigmaos.conf with core/extra mirrors if needed."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman"
+engine = "package_management"
+category = "Package Management"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-pacman-contrib"
+description = "pacman-contrib utilities for SigmaOS. Provides additional utilities that extend pacman's functionality. Inspired by Arch Linux pacman-contrib."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-contrib"
+engine = "package_management"
+category = "Package Management"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = ["SigmaOS-pacman"]
+provides = ["package_manager"]
