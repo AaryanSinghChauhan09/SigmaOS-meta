@@ -8368,3 +8368,687 @@ inspirations = ["vdpau"]
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-vdpau"]
+
+[[component]]
+name = "SigmaOS-craft"
+description = "Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persistence"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-craft.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["craft"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-craft"]
+
+[[component]]
+name = "SigmaOS-betteroffice"
+description = "Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["betteroffice"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-betteroffice"]
+
+[[component]]
+name = "SigmaOS-users"
+description = "users(1)-compatible user/group identity tool"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-users.git"
+engine = "rust"
+category = "Accounts"
+language = "rust"
+inspirations = ["users"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-users"]
+
+[[component]]
+name = "SigmaOS-network"
+description = "Network manager for SigmaOS — link state, connection profiles, and interface/address management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-network.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["network"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-network"]
+
+[[component]]
+name = "SigmaOS-calculator"
+description = "Safe arithmetic expression evaluator for SigmaOS — CLI one-shot + stdin REPL, 18 functions, 3 constants"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-calculator.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["calculator"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-calculator"]
+
+[[component]]
+name = "SigmaOS-zoxide"
+description = "Frecency-based directory jumper — tracks visited directories and ranks them for fast jumping, inspired by zoxide."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zoxide.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["zoxide"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-zoxide"]
+
+[[component]]
+name = "SigmaOS-yay"
+description = "Enhanced AUR helper for SigmaOS with yay/paru-style features"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-yay.git"
+engine = "rust"
+category = "System Utilities"
+language = "rust"
+inspirations = ["yay"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-yay"]
+
+[[component]]
+name = "SigmaOS-ydata-profiling"
+description = "ydata-profiling automated dataset profiling for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ydata-profiling.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["ydata-profiling"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-ydata-profiling"]
+
+[[component]]
+name = "SigmaOS-xtask"
+description = "Build runner and QEMU orchestrator for SigmaOS kernel and userspace"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xtask.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["xtask"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-xtask"]
+
+[[component]]
+name = "SigmaOS-workspace"
+description = "Cargo workspace consolidation for core components."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-workspace.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["workspace"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-workspace"]
+
+[[component]]
+name = "SigmaOS-window-management-library"
+description = "Compositor / window-manager library"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-window-management-library.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["window-management-library"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-window-management-library"]
+
+[[component]]
+name = "SigmaOS-winboat"
+description = "WinBoat Windows application container runtime for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-winboat.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["winboat"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-winboat"]
+
+[[component]]
+name = "SigmaOS-website"
+description = "SigmaOS website & docs site generator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-website.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["website"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-website"]
+
+[[component]]
+name = "SigmaOS-webcam-recorder"
+description = "Webcam photo / video recorder"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-webcam-recorder.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["webcam-recorder"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-webcam-recorder"]
+
+[[component]]
+name = "SigmaOS-web-proxy"
+description = "SigmaOS web proxy manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-web-proxy.git"
+engine = "rust"
+category = "Network"
+language = "rust"
+inspirations = ["web-proxy"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-web-proxy"]
+
+[[component]]
+name = "SigmaOS-virtual-desktop"
+description = "virtual desktop"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-virtual-desktop.git"
+engine = "rust"
+category = "Desktop"
+language = "rust"
+inspirations = ["virtual-desktop"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-virtual-desktop"]
+
+[[component]]
+name = "SigmaOS-ttfx"
+description = "Terminal text effects - pipe text through a single static binary and pick an effect"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ttfx.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["ttfx"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-ttfx"]
+
+[[component]]
+name = "SigmaOS-tools-write"
+description = "Writing and text editor (AaryanSinghChauhan09/omawrite parity)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-write.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-write"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-write"]
+
+[[component]]
+name = "SigmaOS-tools-ttfx"
+description = "Terminal text animation effects (AaryanSinghChauhan09/ttfx parity)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-ttfx.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-ttfx"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-ttfx"]
+
+[[component]]
+name = "SigmaOS-tools-tensorflow"
+description = "TensorFlow tensor shape and dtype model for SigmaOS ML pipeline bridge"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-tensorflow.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-tensorflow"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-tensorflow"]
+
+[[component]]
+name = "SigmaOS-tools-tableau"
+description = "Tableau workbook datasource and dashboard model for SigmaOS BI integration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-tableau.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-tableau"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-tableau"]
+
+[[component]]
+name = "SigmaOS-tools-sql-ds"
+description = "SQL data science query builder with aggregation and window function support"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-sql-ds.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-sql-ds"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-sql-ds"]
+
+[[component]]
+name = "SigmaOS-tools-speedtest"
+description = "Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-speedtest.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-speedtest"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-speedtest"]
+
+[[component]]
+name = "SigmaOS-tools-spark"
+description = "Apache Spark RDD transformation and action engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-spark.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-spark"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-spark"]
+
+[[component]]
+name = "SigmaOS-tools-snowflake"
+description = "Snowflake Virtual Warehouse Router & Credit Calculator for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-snowflake.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-snowflake"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-snowflake"]
+
+[[component]]
+name = "SigmaOS-tools-snap"
+description = "Wayland screenshot utility (AaryanSinghChauhan09/omasnap parity)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-snap.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-snap"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-snap"]
+
+[[component]]
+name = "SigmaOS-tools-skyvia"
+description = "Skyvia integration pipeline and mapping model for SigmaOS cloud ETL"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-skyvia.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-skyvia"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-skyvia"]
+
+[[component]]
+name = "SigmaOS-tools-signed"
+description = "Cryptographic PDF signing utility (AaryanSinghChauhan09/signed parity)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-signed.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-signed"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-signed"]
+
+[[component]]
+name = "SigmaOS-tools-sas"
+description = "SAS data step variable and format model for SigmaOS statistical bridge"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-sas.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-sas"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-sas"]
+
+[[component]]
+name = "SigmaOS-tools-reel"
+description = "Screen recording engine (AaryanSinghChauhan09/omareel parity)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-reel.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-reel"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-reel"]
+
+[[component]]
+name = "SigmaOS-tools-r-ds"
+description = "R data frame model and ggplot2 layer builder for SigmaOS statistics bridge"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-r-ds.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-r-ds"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-r-ds"]
+
+[[component]]
+name = "SigmaOS-tools-python-ds"
+description = "Python notebook cell model and kernel execution bridge for SigmaOS Jupyter-compat"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-python-ds.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-python-ds"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-python-ds"]
+
+[[component]]
+name = "SigmaOS-tools-plain"
+description = "Configuration file text editor"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-plain.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-plain"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-plain"]
+
+[[component]]
+name = "SigmaOS-tools-owe"
+description = "Hyprland live wallpaper engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-owe.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-owe"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-owe"]
+
+[[component]]
+name = "SigmaOS-tools-ms-powerbi"
+description = "Power BI dataset model and DAX measure registry for SigmaOS BI integration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-ms-powerbi.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-ms-powerbi"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-ms-powerbi"]
+
+[[component]]
+name = "SigmaOS-tools-monologue"
+description = "Webcam & Audio recording engine with timeline trimming"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-monologue.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-monologue"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-monologue"]
+
+[[component]]
+name = "SigmaOS-tools-mongodb"
+description = "MongoDB Document Store Engine for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-mongodb.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-mongodb"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-mongodb"]
+
+[[component]]
+name = "SigmaOS-tools-looker"
+description = "Looker LookML Dimension & Measure Resolver for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-looker.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-looker"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-looker"]
+
+[[component]]
+name = "SigmaOS-tools-knime"
+description = "KNIME-style workflow pipeline engine with normalization and filter nodes"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-knime.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-knime"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-knime"]
+
+[[component]]
+name = "SigmaOS-tools-hype"
+description = "Markdown presentation engine (AaryanSinghChauhan09/hype parity)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hype.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-hype"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-hype"]
+
+[[component]]
+name = "SigmaOS-tools-hermes"
+description = "Hermes Agent task execution model for SigmaOS agentic workflows"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hermes.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-hermes"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-hermes"]
+
+[[component]]
+name = "SigmaOS-tools-hadoop"
+description = "HDFS distributed block manager and replicator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hadoop.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-hadoop"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-hadoop"]
+
+[[component]]
+name = "SigmaOS-tools-gliff"
+description = "Hyprland remote desktop protocol and stream orchestrator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-gliff.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-gliff"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-gliff"]
+
+[[component]]
+name = "SigmaOS-tools-folio"
+description = "Fast native file manager (AaryanSinghChauhan09/folio parity)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-folio.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-folio"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-folio"]
+
+[[component]]
+name = "SigmaOS-tools-fivetran"
+description = "Connector schema validation and sync engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-fivetran.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-fivetran"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-fivetran"]
+
+[[component]]
+name = "SigmaOS-tools-find"
+description = "tools word-search component (lexical + cosine similarity)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-find.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-find"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-find"]
+
+[[component]]
+name = "SigmaOS-tools-dbt"
+description = "DAG compiler and model topological sorter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-dbt.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-dbt"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-dbt"]
+
+[[component]]
+name = "SigmaOS-tools-databricks"
+description = "Interactive notebook cell execution environment"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-databricks.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-databricks"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-databricks"]
+
+[[component]]
+name = "SigmaOS-tools-cut"
+description = "Video and audio trimming engine (AaryanSinghChauhan09/omacut parity)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-cut.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-cut"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-cut"]
+
+[[component]]
+name = "SigmaOS-tools-codex-cli"
+description = "Codex CLI command generation request/response model for SigmaOS terminal"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-codex-cli.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-codex-cli"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-codex-cli"]
+
+[[component]]
+name = "SigmaOS-tools-calc"
+description = "Desktop calculator engine (AaryanSinghChauhan09/omacalc parity)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-calc.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-calc"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-calc"]
+
+[[component]]
+name = "SigmaOS-tools-bigquery"
+description = "Columnar SQL query planner and cost estimator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-bigquery.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-bigquery"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-bigquery"]
+
+[[component]]
+name = "SigmaOS-tools-airbyte"
+description = "ELT data pipeline connector engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tools-airbyte.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tools-airbyte"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tools-airbyte"]
+
+[[component]]
+name = "SigmaOS-tool-call"
+description = "pluggable tool registry and dispatcher"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tool-call.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tool-call"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tool-call"]
+
+[[component]]
+name = "SigmaOS-tool-apis"
+description = "freedesktop D-Bus activation service registry"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tool-apis.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tool-apis"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tool-apis"]
+
+[[component]]
+name = "SigmaOS-tool"
+description = "PATH executable inventory and classification"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tool.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tool"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tool"]
+
+[[component]]
+name = "SigmaOS-tkx"
+description = "tkx multicall CLI - backend dispatch over system tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tkx.git"
+engine = "rust"
+category = "Development"
+language = "rust"
+inspirations = ["tkx"]
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-tkx"]
