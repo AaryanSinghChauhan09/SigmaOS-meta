@@ -9126,3 +9126,29 @@ language = "rust"
 inspirations = "Debian systemd"
 visibility = "public"
 depends_on = []
+
+# ── Wave 18b: rootfs-mount + nvme (recovered 2027-01-01) ──
+
+[[component]]
+name = "SigmaOS-nvme"
+description = "NVMe MMIO controller, queue pairs, DMA-safe submission, and completion"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nvme"
+engine = "nvme_driver"
+category = "Drivers & Hardware"
+language = "rust"
+inspirations = "Debian nvme-cli"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["nvme_driver"]
+
+[[component]]
+name = "SigmaOS-rootfs-mount"
+description = "rootfs-mount multicall CLI - backend dispatch over system tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rootfs-mount"
+engine = "boot"
+category = "Boot"
+language = "rust"
+inspirations = "dracut"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-rootfs-mount"]
