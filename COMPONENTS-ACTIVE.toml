@@ -21408,3 +21408,584 @@ inspirations = "Debian gdm3"
 visibility = "public"
 depends_on = []
 provides = ["os_installation"]
+
+[[component]]
+name = "SigmaOS-arch-update"
+description = "Update notifier and management. Check for and install system updates with desktop notifications. Inspired by Arch Linux arch-update."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update.git"
+engine = "system"
+category = "System"
+language = "bash"
+inspirations = "arch-update (Arch Linux)"
+visibility = "public"
+depends_on = ["SigmaOS-pacman", "SigmaOS-checkupdates"]
+provides = ["sigmaos-arch-update", "system_service"]
+note = "Renamed from arch-update 2026-12-11; default branch normalized to main."
+
+[[component]]
+name = "SigmaOS-aurutils"
+description = "AUR helper utilities for SigmaOS. Provides search, install, update, and remove operations for Arch User Repository packages. Inspired by Arch Linux aurutils."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-aurutils.git"
+engine = "package_manager"
+category = "Package Management"
+language = "bash"
+inspirations = "Debian catfish"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-battlenet"
+description = "Battle.net client launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-battlenet.git"
+engine = "app_integration"
+category = "Applications"
+language = "bash"
+inspirations = "Debian rofi"
+visibility = "public"
+depends_on = []
+provides = ["battlenet_launcher"]
+
+[[component]]
+name = "SigmaOS-checkupdates"
+description = "Check for available package updates without installing. Inspired by Arch Linux checkupdates from pacman-contrib."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-checkupdates.git"
+engine = "package_manager"
+category = "Package Management"
+language = "bash"
+inspirations = "pacman-contrib"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-darktable"
+description = "darktable photo workflow launcher."
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-darktable.git"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Debian darktable"
+visibility = "public"
+depends_on = []
+provides = ["darktable_launcher"]
+
+[[component]]
+name = "SigmaOS-downgrade"
+description = "Package downgrade tool for SigmaOS. Allows downgrading packages to previous versions using the package cache or remote archives. Inspired by Arch Linux downgrade."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-downgrade.git"
+engine = "package_manager"
+category = "Package Management"
+language = "bash"
+inspirations = "downgrade"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-elasticsearch"
+description = "Elasticsearch/OpenSearch service manager."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-elasticsearch.git"
+engine = "database"
+category = "Databases"
+language = "bash"
+inspirations = "Debian Elasticsearch"
+visibility = "public"
+depends_on = []
+provides = ["elasticsearch_service"]
+
+[[component]]
+name = "SigmaOS-excel"
+description = "Spreadsheet application launcher (libreoffice/localc/gnumeric)."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-excel.git"
+engine = "office"
+category = "Office"
+language = "bash"
+inspirations = "Debian LibreOffice"
+visibility = "public"
+depends_on = []
+provides = ["excel_launcher"]
+
+[[component]]
+name = "SigmaOS-expac"
+description = "Package query tool for SigmaOS. Extracts information from package databases using custom format strings. Inspired by Arch Linux expac."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-expac.git"
+engine = "package_manager"
+category = "Package Management"
+language = "bash"
+inspirations = "expac"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-grafana-loki"
+description = "Grafana Loki log aggregation service manager."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-grafana-loki.git"
+engine = "logging"
+category = "System Services"
+language = "bash"
+inspirations = "Debian Grafana"
+visibility = "public"
+depends_on = []
+provides = ["loki_service"]
+
+[[component]]
+name = "SigmaOS-gui-toolkit"
+description = "GUI toolkit detector — GTK/Qt/SDL/GLFW via pkg-config."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gui-toolkit.git"
+engine = "dev_tools"
+category = "Developer Tools"
+language = "bash"
+inspirations = "GTK"
+visibility = "public"
+depends_on = []
+provides = ["gui_toolkit_info"]
+
+[[component]]
+name = "SigmaOS-handbrake"
+description = "HandBrake video transcoder launcher."
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-handbrake.git"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Debian handbrake"
+visibility = "public"
+depends_on = []
+provides = ["handbrake_launcher"]
+
+[[component]]
+name = "SigmaOS-heroic"
+description = "Heroic Games Launcher launcher."
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-heroic.git"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Heroic Games Launcher"
+visibility = "public"
+depends_on = []
+provides = ["heroic_launcher"]
+
+[[component]]
+name = "SigmaOS-idea"
+description = "JetBrains IDE launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-idea.git"
+engine = "app_integration"
+category = "Applications"
+language = "bash"
+inspirations = "Debian rofi"
+visibility = "public"
+depends_on = []
+provides = ["idea_launcher"]
+
+[[component]]
+name = "SigmaOS-inkscape"
+description = "Inkscape vector editor launcher."
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-inkscape.git"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Debian inkscape"
+visibility = "public"
+depends_on = []
+provides = ["inkscape_launcher"]
+
+[[component]]
+name = "SigmaOS-java"
+description = "Java JDK helper \u2014 version/which/home/list."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-java.git"
+engine = "component"
+language = "rust"
+visibility = "public"
+category = "Runtime"
+inspirations = "Debian OpenJDK"
+provides = ["java_helper"]
+depends_on = []
+
+
+[[component]]
+name = "SigmaOS-kdenlive"
+description = "Kdenlive video editor launcher."
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kdenlive.git"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Debian kdenlive"
+visibility = "public"
+depends_on = []
+provides = ["kdenlive_launcher"]
+
+[[component]]
+name = "SigmaOS-kvm"
+description = "KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kvm.git"
+engine = "virtualization"
+category = "Virtualization"
+language = "bash"
+inspirations = "Debian rofi"
+visibility = "public"
+depends_on = []
+provides = ["kvm_helper"]
+
+[[component]]
+name = "SigmaOS-mongodb-compass"
+description = "MongoDB Compass GUI launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mongodb-compass.git"
+engine = "database_tool"
+category = "Data Engineering"
+language = "bash"
+inspirations = "Debian MongoDB"
+visibility = "public"
+depends_on = []
+provides = ["mongodb_compass_launcher"]
+
+[[component]]
+name = "SigmaOS-mysql"
+description = "MySQL/MariaDB service manager \u2014 systemd status/start/stop/logs with port checks."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-mysql.git"
+engine = "app_integration"
+language = "shell"
+visibility = "public"
+category = "Database"
+inspirations = "Debian MySQL"
+provides = ["mysql_service"]
+depends_on = []
+
+
+[[component]]
+name = "SigmaOS-namcap"
+description = "Package checker for SigmaOS. Analyzes built packages for common mistakes and policy violations. Inspired by Arch Linux namcap."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-namcap.git"
+engine = "package_infra"
+category = "Package Infrastructure"
+language = "bash"
+inspirations = "Debian namcap"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-neovim"
+description = "Neovim launcher with SigmaOS config-dir support."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-neovim.git"
+engine = "text_editor"
+category = "Text Editors"
+language = "bash"
+inspirations = "Debian neovim"
+visibility = "public"
+depends_on = []
+provides = ["neovim_launcher"]
+
+[[component]]
+name = "SigmaOS-nodejs"
+description = "Node.js runtime helper — version/which/run/list."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nodejs.git"
+engine = "language_runtime"
+category = "Runtime"
+language = "bash"
+inspirations = "Debian nodejs"
+visibility = "public"
+depends_on = []
+provides = ["nodejs_helper"]
+
+[[component]]
+name = "SigmaOS-pacdiff"
+description = "Compare pacnew/pacsave files with original configs. Interactive merge tool for package upgrade configuration files. Inspired by Arch Linux pacdiff."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacdiff.git"
+engine = "package_manager"
+category = "Package Management"
+language = "bash"
+inspirations = "Debian pacdiff"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-paclist"
+description = "List installed packages by repository. Filter by repo, foreign, explicit, dependencies, or orphans. Inspired by Arch Linux paclist."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-paclist.git"
+engine = "package_manager"
+category = "Package Management"
+language = "bash"
+inspirations = "Debian pacman-contrib"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-pacman-key"
+description = "GPG key management for pacman packages. Initialize keyring, manage keys, and verify package signatures. Inspired by Arch Linux pacman-key."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-key.git"
+engine = "keyring_manager"
+category = "Package Management"
+language = "bash"
+inspirations = "Debian gnome-keyring"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-pacsearch"
+description = "Enhanced package search with pretty output. Search by name, description, or files with colorized results. Inspired by Arch Linux pacsearch."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacsearch.git"
+engine = "messaging"
+category = "Messaging"
+language = "bash"
+inspirations = "Debian catfish"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-pkgfile"
+description = "File-to-package lookup for SigmaOS. Finds which package owns a file using local database or remote sync. Inspired by Arch Linux pkgfile."
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgfile.git"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "pkgfile package search"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-pkgstats"
+description = "Package statistics and reporting. Show package counts, sizes, repository distribution, orphans, and updates. Export statistics in various formats. Inspired by Arch Linux pkgstats."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgstats.git"
+engine = "package_manager"
+category = "Package Management"
+language = "bash"
+inspirations = "Debian pkgstats"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-powerbi"
+description = "Power BI Desktop launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-powerbi.git"
+engine = "app_integration"
+language = "shell"
+visibility = "public"
+category = "Data Tools"
+inspirations = "Debian Power BI"
+provides = ["powerbi_launcher"]
+depends_on = []
+
+
+[[component]]
+name = "SigmaOS-qemu"
+description = "QEMU disk image helper — create/info/convert/resize/check/list via qemu-img."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-qemu.git"
+engine = "app_integration"
+language = "shell"
+visibility = "public"
+category = "Virtualization"
+inspirations = "Debian QEMU"
+provides = ["qemu_img_helper"]
+depends_on = []
+
+
+[[component]]
+name = "SigmaOS-repo-add"
+description = "Add packages to a local pacman repository. Build repository database and manage local packages. Inspired by Arch Linux repo-add."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repo-add.git"
+engine = "vcs"
+category = "Version Control"
+language = "bash"
+inspirations = "apt"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-repo-delta"
+description = "Generate binary delta packages between repository package versions. Inspired by Arch Linux repo-delta."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repo-delta.git"
+engine = "vcs"
+category = "Version Control"
+language = "bash"
+inspirations = "apt"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-repo-remove"
+description = "Remove packages from a local pacman repository. Manage local repository database. Inspired by Arch Linux repo-remove."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repo-remove.git"
+engine = "vcs"
+category = "Version Control"
+language = "bash"
+inspirations = "apt"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-retroarch"
+description = "RetroArch libretro frontend launcher."
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-retroarch.git"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Debian retroarch"
+visibility = "public"
+depends_on = []
+provides = ["retroarch_launcher"]
+
+[[component]]
+name = "SigmaOS-secureboot"
+description = "Secure Boot enrolment and EFI binary signing for installed SigmaOS systems"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-secureboot.git"
+engine = "boot"
+category = "Boot"
+language = "bash"
+inspirations = "Debian shim-signed"
+visibility = "public"
+depends_on = []
+provides = ["secureboot_management"]
+
+[[component]]
+name = "SigmaOS-steam"
+description = "Steam client launcher with optional gamemode."
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-steam.git"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Debian steam"
+visibility = "public"
+depends_on = []
+provides = ["steam_launcher"]
+
+[[component]]
+name = "SigmaOS-superset"
+description = "Apache Superset BI service manager."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-superset.git"
+engine = "app_integration"
+language = "shell"
+visibility = "public"
+category = "Data Tools"
+inspirations = "Debian Apache Superset"
+provides = ["superset_service"]
+depends_on = []
+
+
+[[component]]
+name = "SigmaOS-tpm"
+description = "TPM (Trusted Platform Module) security tools for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tpm.git"
+engine = "security"
+category = "Security"
+language = "markdown"
+inspirations = "Debian tpm2-tools"
+visibility = "public"
+depends_on = []
+provides = ["tpm_security", "hardware_security"]
+
+[[component]]
+name = "SigmaOS-trial"
+description = "Trial-period tracker for components/features."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-trial.git"
+engine = "component"
+category = "Utilities"
+language = "bash"
+inspirations = "Debian tracker"
+visibility = "public"
+depends_on = []
+provides = ["trial_tracker"]
+
+[[component]]
+name = "SigmaOS-vmware"
+description = "VMware Workstation launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vmware.git"
+engine = "app_integration"
+language = "shell"
+visibility = "public"
+category = "Virtualization"
+inspirations = "VMware"
+provides = ["vmware_launcher"]
+depends_on = []
+
+
+[[component]]
+name = "SigmaOS-vscode"
+description = "VS Code-compatible editor launcher \u2014 picks code/codium/vscodium/code-oss."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vscode.git"
+engine = "app_integration"
+language = "shell"
+visibility = "public"
+category = "Application"
+inspirations = "Debian VS Code"
+provides = ["vscode_launcher"]
+depends_on = []
+
+
+[[component]]
+name = "SigmaOS-web-developer-tools"
+description = "Browser devtools suite launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-web-developer-tools.git"
+engine = "dev_tools"
+category = "Developer Tools"
+language = "bash"
+inspirations = "Debian rofi"
+visibility = "public"
+depends_on = []
+provides = ["webdev_launcher"]
+
+[[component]]
+name = "SigmaOS-xbps"
+description = "Void Linux xbps wrapper for SigmaOS. Delegates to the system's xbps‑install / xbps‑remove while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xbps.git"
+engine = "package_manager"
+category = "Package Management"
+language = "bash"
+inspirations = "Debian catfish"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-zen"
+description = "Zen Browser launcher."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zen.git"
+engine = "app_integration"
+category = "Browser"
+language = "bash"
+inspirations = "Debian rofi"
+visibility = "public"
+depends_on = []
+provides = ["zen_launcher"]
+
+[[component]]
+name = "SigmaOS-zypper"
+description = "openSUSE / SUSE zypper wrapper for SigmaOS. Delegates to the system's zypper while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Reads /etc/os-release to select the correct SUSE repository."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zypper.git"
+engine = "package_manager"
+category = "Package Management"
+language = "bash"
+inspirations = "Debian zypper"
+visibility = "public"
+depends_on = []
+provides = ["package_manager"]
+
+[[component]]
+name = "SigmaOS-vscode"
+description = "VS Code-compatible editor launcher \u2014 picks code/codium/vscodium/code-oss."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vscode.git"
+engine = "app_integration"
+language = "shell"
+visibility = "public"
+category = "Application"
+inspirations = "Debian VS Code"
+provides = ["vscode_launcher"]
+depends_on = []
+
