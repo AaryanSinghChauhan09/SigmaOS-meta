@@ -58534,3 +58534,63 @@ depends_on = []
 provides = ["sysklogd", "syslogd", "klogd", "sigmaos-sysklogd"]
 note = "Implemented locally with 5 offline tests; queued for GitHub repo creation (rate limit)."
 status = "implemented"
+
+[[component]]
+name = "SigmaOS-firewalld"
+description = "Dynamic zone-based firewall compiler over nftables for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-firewalld"
+engine = "firewalld"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-firewalld"]
+
+[[component]]
+name = "SigmaOS-hardware-detection"
+description = "Hardware detection — PCI/USB/ACPI/platform sysfs modalias scan, kernel module resolution from modules.alias, device class classification for"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-detection"
+engine = "hardware_detection"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-hardware-detection"]
+
+[[component]]
+name = "SigmaOS-init-s6"
+description = "s6 supervision service-directory generator and enable-state manager for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-init-s6"
+engine = "init_s6"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-init-s6"]
+
+[[component]]
+name = "SigmaOS-iproute2"
+description = "Network interface, routing, and socket inspection utility suite for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iproute2"
+engine = "iproute2"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-iproute2"]
+
+[[component]]
+name = "SigmaOS-zram-generator"
+description = "Declarative compressed swap-in-RAM device generator for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zram-generator"
+engine = "zram_generator"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-zram-generator"]

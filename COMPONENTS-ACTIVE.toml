@@ -21095,3 +21095,316 @@ inspirations = "Debian"
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-zsh"]
+
+[[component]]
+name = "SigmaOS-bison"
+description = "LALR/BNF grammar parser and table generator for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bison.git"
+engine = "bison"
+category = "Developer Tools"
+language = "rust"
+inspirations = "bison (GNU)"
+visibility = "public"
+depends_on = []
+provides = ["bison", "yacc", "sigmaos-bison"]
+note = "Implemented locally with 5 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-btrfs-progs"
+description = "Btrfs-progs — Filesystems component for SigmaOS, inspired by Debian btrfs-progs. Declared scope; repository pending publication."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs-progs.git"
+engine = "filesystem"
+category = "Filesystems"
+language = "rust"
+inspirations = "Debian btrfs-progs"
+visibility = "public"
+depends_on = []
+note = "Declared component; repository not yet published to GitHub."
+status = "planned"
+provides = ["sigmaos-btrfs-progs"]
+
+
+[[component]]
+name = "SigmaOS-e2fsprogs"
+description = "ext2/ext3/ext4 filesystem superblock inspector and mkfs/fsck planner for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-e2fsprogs.git"
+engine = "e2fsprogs"
+category = "System Utilities"
+language = "rust"
+inspirations = "e2fsprogs (Linux)"
+visibility = "public"
+depends_on = []
+provides = ["e2fsprogs", "mkfs.ext4", "fsck.ext4", "tune2fs", "sigmaos-e2fsprogs"]
+note = "Implemented locally with 5 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-file"
+description = "Magic-byte file type and MIME identifier for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-file.git"
+engine = "file"
+category = "Utilities"
+language = "rust"
+inspirations = "file / libmagic"
+visibility = "public"
+depends_on = []
+provides = ["file", "libmagic", "sigmaos-file"]
+note = "Implemented and published on GitHub with 5 offline tests."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-firewalld"
+description = "Dynamic zone-based firewall compiler over nftables for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-firewalld.git"
+engine = "firewalld"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-firewalld"]
+
+[[component]]
+name = "SigmaOS-flex"
+description = "Fast lexical analyzer generator (lex/flex) for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-flex.git"
+engine = "flex"
+category = "Developer Tools"
+language = "rust"
+inspirations = "flex (GNU/BSD)"
+visibility = "public"
+depends_on = []
+provides = ["flex", "lex", "sigmaos-flex"]
+note = "Implemented locally with 5 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-gawk"
+description = "Pattern-scanning and field-processing language CLI for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gawk.git"
+engine = "gawk"
+category = "Utilities"
+language = "rust"
+inspirations = "gawk (GNU)"
+visibility = "public"
+depends_on = []
+provides = ["gawk", "awk", "sigmaos-gawk"]
+note = "Implemented locally with 7 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-hardware-detection"
+description = "Hardware detection — PCI/USB/ACPI/platform sysfs modalias scan, kernel module resolution from modules.alias, device class classification for"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-detection.git"
+engine = "hardware_detection"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-hardware-detection"]
+
+[[component]]
+name = "SigmaOS-iana-etc"
+description = "Network services and protocols database (/etc/services, /etc/protocols) for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iana-etc.git"
+engine = "iana-etc"
+category = "System Services"
+language = "rust"
+inspirations = "iana-etc (LFS / IANA)"
+visibility = "public"
+depends_on = []
+provides = ["iana-etc", "services-db", "sigmaos-iana-etc"]
+note = "Implemented and published on GitHub with 6 offline tests."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-ilovepdf"
+description = "iLovePDF manipulation library"
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ilovepdf.git"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "iLovePDF"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-launch"
+archived = true
+provides = ["sigmaos-ilovepdf"]
+
+
+[[component]]
+name = "SigmaOS-init-s6"
+description = "s6 supervision service-directory generator and enable-state manager for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-init-s6.git"
+engine = "init_s6"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-init-s6"]
+
+[[component]]
+name = "SigmaOS-iproute2"
+description = "Network interface, routing, and socket inspection utility suite for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-iproute2.git"
+engine = "iproute2"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-iproute2"]
+
+[[component]]
+name = "SigmaOS-kmod"
+description = "Linux kernel module (.ko) inspection, dependency, and load planner for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kmod.git"
+engine = "kmod"
+category = "Kernel"
+language = "rust"
+inspirations = "kmod (Linux)"
+visibility = "public"
+depends_on = []
+provides = ["kmod", "modprobe", "lsmod", "sigmaos-kmod"]
+note = "Implemented locally with 6 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-nftables"
+description = "Declarative nftables packet-filtering ruleset compiler and validator for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-nftables.git"
+engine = "nftables"
+category = "Security"
+language = "rust"
+inspirations = "nftables (netfilter)"
+visibility = "public"
+depends_on = []
+provides = ["nftables", "nft", "sigmaos-nftables"]
+note = "Implemented locally with 5 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-pkgconf"
+description = "Package compiler and linker flag resolver (.pc) for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pkgconf.git"
+engine = "pkgconf"
+category = "Developer Tools"
+language = "rust"
+inspirations = "pkgconf (freedesktop)"
+visibility = "public"
+depends_on = []
+provides = ["pkgconf", "pkg-config", "sigmaos-pkgconf"]
+note = "Implemented and published on GitHub with 6 offline tests."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-procps"
+description = "Process, memory, and sysctl inspection utilities (procps-ng) for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-procps.git"
+engine = "procps"
+category = "System Utilities"
+language = "rust"
+inspirations = "procps-ng (Linux)"
+visibility = "public"
+depends_on = []
+provides = ["procps", "ps", "free", "sysctl", "sigmaos-procps"]
+note = "Implemented locally with 6 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-shadow"
+description = "Local user/group/shadow account database validator and manager for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shadow.git"
+engine = "shadow"
+category = "Security"
+language = "rust"
+inspirations = "shadow-utils (Linux)"
+visibility = "public"
+depends_on = []
+provides = ["shadow", "useradd", "passwd", "sigmaos-shadow"]
+note = "Implemented locally with 5 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-sudo"
+description = "Fail-closed privilege escalation policy evaluator and sudoers validator for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sudo.git"
+engine = "sudo"
+category = "Security"
+language = "rust"
+inspirations = "sudo"
+visibility = "public"
+depends_on = []
+provides = ["sudo", "sudoers", "sigmaos-sudo"]
+note = "Implemented locally with 5 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-sysklogd"
+description = "System and kernel log router, RFC 3164/5424 parser, and logrotate planner for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sysklogd.git"
+engine = "sysklogd"
+category = "System Services"
+language = "rust"
+inspirations = "sysklogd (Linux)"
+visibility = "public"
+depends_on = []
+provides = ["sysklogd", "syslogd", "klogd", "sigmaos-sysklogd"]
+note = "Implemented locally with 5 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-tar"
+description = "Safe POSIX ustar archive creator, lister, and extractor for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tar.git"
+engine = "tar"
+category = "System Utilities"
+language = "rust"
+inspirations = "tar (GNU)"
+visibility = "public"
+depends_on = []
+provides = ["tar", "sigmaos-tar"]
+note = "Implemented locally with 6 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-util-linux"
+description = "Essential Linux block, mount, and fstab utilities (lsblk/findmnt/mount planner) for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-util-linux.git"
+engine = "util-linux"
+category = "System Utilities"
+language = "rust"
+inspirations = "util-linux (Linux)"
+visibility = "public"
+depends_on = []
+provides = ["util-linux", "findmnt", "mount", "sigmaos-util-linux"]
+note = "Implemented locally with 5 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-zram-generator"
+description = "Declarative compressed swap-in-RAM device generator for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zram-generator.git"
+engine = "zram_generator"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-zram-generator"]
+
+[[component]]
+name = "SigmaOS-install"
+description = "Installer — Btrfs layout with selectable session, bootloader, kernel, display manager, and theme"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-install.git"
+engine = "installer"
+category = "Installer"
+language = "bash"
+inspirations = "Debian gdm3"
+visibility = "public"
+depends_on = []
+provides = ["os_installation"]
