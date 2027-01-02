@@ -22092,15 +22092,17 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-wireshark"
-description = "Wireshark network analyzer compatibility layer for SigmaOS"
+provides = ["packet-capture-analysis", "capture-file-parsing", "network-diagnostics"]
+description = "Offline packet-capture analysis for SigmaOS — pcap and pcapng parsing, protocol summaries, endpoint conversations, and JSON reporting"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-wireshark"
 engine = "app_integration"
-language = "unknown"
+language = "rust"
 visibility = "public"
 category = "Data Tools"
 inspirations = "Debian wireshark"
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+depends_on = []
+note = "Implemented locally under sigmaos-work/SigmaOS-wireshark (21 lib + 9 CLI tests, reproducible .deb); GitHub publication pending repo-create capacity."
+status = "implemented"
 
 [[component]]
 name = "SigmaOS-nmap"
