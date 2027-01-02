@@ -57835,3 +57835,30 @@ inspirations = "Debian"
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-kernel-memory-accounting"]
+[[component]]
+name = "SigmaOS-gawk"
+description = "Pattern-scanning and field-processing language CLI for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-gawk"
+engine = "gawk"
+category = "Utilities"
+language = "rust"
+inspirations = "gawk (GNU)"
+visibility = "public"
+depends_on = []
+provides = ["gawk", "awk", "sigmaos-gawk"]
+note = "Implemented locally with 7 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
+
+[[component]]
+name = "SigmaOS-tar"
+description = "Safe POSIX ustar archive creator, lister, and extractor for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tar"
+engine = "tar"
+category = "System Utilities"
+language = "rust"
+inspirations = "tar (GNU)"
+visibility = "public"
+depends_on = []
+provides = ["tar", "sigmaos-tar"]
+note = "Implemented locally with 6 offline tests; queued for GitHub repo creation (rate limit)."
+status = "implemented"
