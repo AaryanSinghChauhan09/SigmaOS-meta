@@ -58594,3 +58594,51 @@ inspirations = "Debian"
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-zram-generator"]
+
+[[component]]
+name = "SigmaOS-bzip2"
+description = "SigmaOS pure-Rust block-sorting compression and bzip2 stream inspector"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-bzip2"
+engine = "bzip2"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-bzip2"]
+
+[[component]]
+name = "SigmaOS-lz4"
+description = "SigmaOS pure-Rust LZ4 block and frame compression utility"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-lz4"
+engine = "lz4"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-lz4"]
+
+[[component]]
+name = "SigmaOS-zstd"
+description = "SigmaOS pure-Rust Zstandard frame codec, inspector, and CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zstd"
+engine = "zstd"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-zstd"]
+
+[[component]]
+name = "SigmaOS-pcre2"
+description = "SigmaOS pure-Rust Perl-compatible regular expression matcher and grep CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pcre2"
+engine = "pcre2"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-pcre2"]
