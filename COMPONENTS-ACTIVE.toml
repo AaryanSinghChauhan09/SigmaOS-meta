@@ -21989,3 +21989,53 @@ inspirations = "Debian VS Code"
 provides = ["vscode_launcher"]
 depends_on = []
 
+
+[[component]]
+name = "SigmaOS-epic-games"
+description = "Epic Games launcher (legendary/heroic)."
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-epic-games.git"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Epic Games launcher"
+visibility = "public"
+depends_on = []
+provides = ["epic_games_launcher"]
+
+[[component]]
+name = "SigmaOS-music-production-complete"
+description = "Music production suite manager."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-music-production-complete.git"
+engine = "media_player"
+category = "Multimedia"
+language = "bash"
+inspirations = "Ardour"
+visibility = "public"
+depends_on = []
+provides = ["music_suite"]
+
+[[component]]
+name = "SigmaOS-office-suites-complete"
+description = "Office suites manager."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-office-suites-complete.git"
+engine = "office"
+category = "Office"
+language = "bash"
+inspirations = "LibreOffice"
+visibility = "public"
+depends_on = []
+provides = ["office_suite"]
+
+[[component]]
+name = "SigmaOS-playnite"
+description = "Playnite game library launcher."
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-playnite.git"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Playnite frontend"
+visibility = "public"
+depends_on = []
+provides = ["playnite_launcher"]
