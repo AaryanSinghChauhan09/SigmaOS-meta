@@ -38,7 +38,22 @@ def is_stub_or_boilerplate(text: str) -> bool:
     return False
 
 
-def extract_readme_body(readme: str, max_chars: int = 3500) -> str:
+def rebase_repo_links(body: str, repo_dir: Path) -> str:
+    """Convert bare repo-root links like (LICENSE) or (README.md) to (../LICENSE)."""
+    def repl(m: re.Match) -> str:
+        prefix, target = m.group(1), m.group(2).strip()
+        if not target or target.startswith(("#", "http://", "https://", "mailto:", "../", "/")):
+            return m.group(0)
+        clean = target.lstrip("./")
+        base_target = clean.split("#", 1)[0]
+        if (repo_dir / base_target).exists():
+            return f"{prefix}(../{clean})"
+        return m.group(0)
+
+    return re.sub(r"(\[[^\]]*\])\(([^)]+)\)", repl, body)
+
+
+def extract_readme_body(readme: str, repo_dir: Path | None = None, max_chars: int = 3500) -> str:
     lines = readme.splitlines()
     out: list[str] = []
     started = False
@@ -57,11 +72,14 @@ def extract_readme_body(readme: str, max_chars: int = 3500) -> str:
     body = "\n".join(out).strip()
     if not body:
         return ""
+    if repo_dir is not None:
+        body = rebase_repo_links(body, repo_dir)
     if len(body) > max_chars:
         cut = body[:max_chars].rsplit("\n\n", 1)[0].rstrip() or body[:max_chars].rstrip()
         if cut.count("```") % 2 == 1:
             cut += "\n```"
-        body = cut + "\n\n*See `../README.md` for full documentation.*"
+        readme_note = "../README.md" if (repo_dir and (repo_dir / "README.md").is_file()) else "repository"
+        body = cut + f"\n\n*See `{readme_note}` for full documentation.*"
     return body
 
 
@@ -129,19 +147,31 @@ def build_home(repo_dir: Path) -> str:
     )
     has_see_also = False
     if readme_file:
-        body = extract_readme_body(readme_file.read_text(errors="replace"))
+        body = extract_readme_body(readme_file.read_text(errors="replace"), repo_dir)
         if body:
             if not body.lstrip().startswith("## "):
                 lines += ["## Overview", ""]
             lines += [body, ""]
             has_see_also = "## See Also" in body
+    elif (repo_dir / "STATUS.md").is_file():
+        body = extract_readme_body((repo_dir / "STATUS.md").read_text(errors="replace"), repo_dir, max_chars=2500)
+        if body:
+            lines += ["## Status & Overview", "", body, ""]
+
+    doc_links = []
+    for doc_name, label in (("README.md", "README"), ("STATUS.md", "STATUS"), ("AGENTS.md", "AGENTS"), ("COMPONENT.toml", "COMPONENT.toml")):
+        if (repo_dir / doc_name).is_file():
+            doc_links.append(f"[{label}](../{doc_name})")
 
     heading = "## Links" if has_see_also else "## See Also"
     lines += [
         heading,
         "",
         f"- [Repository](https://github.com/{OWNER}/{name})",
-        "- [README](../README.md) · [AGENTS](../AGENTS.md) · [COMPONENT.toml](../COMPONENT.toml)",
+    ]
+    if doc_links:
+        lines.append("- " + " · ".join(doc_links))
+    lines += [
         f"- [SigmaOS Fleet Registry](https://github.com/{OWNER}/SigmaOS)",
         f"- [SigmaOS Documentation](https://github.com/{OWNER}/SigmaOS/wiki)",
         "",
