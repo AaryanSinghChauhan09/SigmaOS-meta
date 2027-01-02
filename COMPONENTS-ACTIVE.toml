@@ -19907,3 +19907,695 @@ visibility = "public"
 depends_on = []
 consolidated_into = "SigmaOS-bi-analytics"
 archived = true
+
+[[component]]
+name = "SigmaOS-scikit-learn"
+provides = ["sigmaos-scikit-learn"]
+description = "scikit-learn ML pipeline management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-scikit-learn"
+engine = "data_engineering"
+category = "Data Engineering"
+language = "rust"
+inspirations = "Debian scikit-learn"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-sciter"
+description = "Sciter embeddable HTML/CSS/JS UI engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sciter"
+engine = "gui_toolkit"
+category = "GUI Frameworks"
+language = "rust"
+inspirations = "Sciter"
+visibility = "public"
+depends_on = []
+provides = ["sciter"]
+
+[[component]]
+name = "SigmaOS-screen-recording"
+description = "Screen capture/recording multicall CLI \u2014 dispatches to system backends (wf-recorder, ffmpeg, peek-class tools) found on PATH"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-screen-recording"
+engine = "desktop"
+category = "Desktop"
+language = "rust"
+inspirations = "Debian wf-recorder"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-screen-recording"]
+
+[[component]]
+name = "SigmaOS-sdl2"
+description = "SDL2 windowing/input layer integration — runtime detection and environment management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sdl2"
+engine = "gui_toolkit"
+category = "GUI Frameworks"
+language = "rust"
+inspirations = "SDL2"
+visibility = "public"
+depends_on = []
+provides = ["sdl2"]
+
+[[component]]
+name = "SigmaOS-seaborn"
+provides = ["sigmaos-seaborn"]
+description = "Seaborn statistical visualization management for SigmaOS"
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-seaborn"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Seaborn"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-security-monitor"
+description = "authentication-event analyzer"
+note = "Consolidated into SigmaOS-auditd"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-security-monitor"
+engine = "security_core"
+category = "Security"
+language = "rust"
+inspirations = "Debian Lynis"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-security-monitor"]
+
+[[component]]
+name = "SigmaOS-security-scripts"
+description = "sudoers security linter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-security-scripts"
+engine = "security_core"
+category = "Security"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-security-scripts"]
+
+[[component]]
+name = "SigmaOS-security-tools"
+description = "host security posture audit"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-security-tools"
+engine = "security_core"
+category = "Security"
+language = "rust"
+inspirations = "Debian security tools"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-security-tools"]
+
+[[component]]
+name = "SigmaOS-serenityos-kernel"
+description = "SerenityOS kernel compatibility layer for SigmaOS with kernel abstractions and system calls"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-serenityos-kernel"
+engine = "component"
+language = "rust"
+visibility = "public"
+category = "Kernel"
+inspirations = "SerenityOS"
+provides = ["SigmaOS-serenityos-kernel", "sigmaos-serenityos-kernel"]
+
+[[component]]
+name = "SigmaOS-server"
+description = "systemd service inventory and health report"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-server"
+engine = "common_lib"
+category = "Developer Tools"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["SigmaOS-server", "sigmaos-server"]
+
+[[component]]
+name = "SigmaOS-session-isolation"
+description = "session isolation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-session-isolation"
+engine = "user_management"
+category = "User Management"
+language = "rust"
+inspirations = "Debian systemd-logind"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-session-isolation"]
+
+[[component]]
+name = "SigmaOS-session-lifecycle"
+description = "session lifecycle"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-session-lifecycle"
+engine = "user_management"
+category = "User Management"
+language = "rust"
+inspirations = "Debian systemd-logind"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-session-lifecycle"]
+
+[[component]]
+name = "SigmaOS-settings-manager"
+provides = ["group-management", "schema-validation", "settings-registry", "sigmaos-settings-manager"]
+description = "System-wide settings management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-settings-manager"
+engine = "configurator"
+category = "System Services"
+language = "rust"
+inspirations = "Debian gnome-control-center"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-shell"
+description = "Desktop shell — Quickshell/QML bar, dock, launcher, and notification center with Rust IPC bindings"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shell"
+engine = "shell_config"
+category = "Developer Tools"
+language = "rust+qml"
+inspirations = "bash"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["desktop-shell-process", "wayland-panel", "app-launcher-widget", "notification-center", "qml-shell"]
+
+[[component]]
+name = "SigmaOS-shell-config"
+provides = ["sigmaos-shell-config"]
+description = "Shell configuration CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shell-config"
+engine = "shell"
+category = "Shell"
+language = "rust"
+inspirations = "GNU Stow"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-shiny"
+description = "Shiny interactive web app runtime"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-shiny"
+engine = "language_runtime"
+category = "Languages"
+language = "rust"
+inspirations = "Shiny"
+visibility = "public"
+depends_on = []
+provides = ["shiny"]
+
+[[component]]
+name = "SigmaOS-site"
+provides = ["sigmaos-site"]
+description = "Static site builder — builds a static site from a content directory: markdown-ish pages with template substitution, verbatim asset copying, and an index page"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-site"
+engine = "docs_site"
+category = "Documentation"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-skills"
+description = "Universal Agent Skill Registry and Execution Engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-skills"
+engine = "skills_registry"
+category = "Developer Tools"
+language = "rust"
+inspirations = "None"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-skills"]
+
+[[component]]
+name = "SigmaOS-skyvia"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
+description = "Skyvia cloud data integration and backup for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-skyvia"
+engine = "cloud_provider"
+category = "Cloud"
+language = "rust"
+inspirations = "Debian Deja Dup"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-bi-analytics"
+archived = true
+
+[[component]]
+name = "SigmaOS-snowflake"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
+description = "Snowflake cloud data platform integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-snowflake"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Snowflake CLI"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-bi-analytics"
+archived = true
+
+[[component]]
+name = "SigmaOS-software-center"
+description = "Application catalog with validated listings, exact ID lookup, title search, and Flatpak filtering; does not install applications"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-software-center"
+engine = "software_manager"
+category = "Package Management"
+language = "rust"
+inspirations = "Debian PackageKit"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["app-catalog", "application-title-search", "flatpak-listing-filter"]
+
+[[component]]
+name = "SigmaOS-sosreport"
+description = "System diagnostics and reporting tool for SigmaOS \u2014 collects system information, logs, and configuration for troubleshooting"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sosreport"
+engine = "diagnostics"
+category = "Diagnostics"
+language = "rust"
+inspirations = "Debian sosreport"
+visibility = "public"
+depends_on = []
+provides = ["sosreport", "sigmaos-sosreport"]
+note = "Published to GitHub."
+
+[[component]]
+name = "SigmaOS-speedtest"
+provides = ["sigmaos-speedtest"]
+description = "Network latency and throughput measurement — TCP connect latency and download throughput against a target host"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-speedtest"
+engine = "network_tool"
+category = "Network"
+language = "rust"
+inspirations = "Debian speedtest-cli"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-split"
+description = "split(1)-compatible file splitter"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-split"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["split"]
+
+[[component]]
+name = "SigmaOS-sql"
+provides = ["sigmaos-sql"]
+description = "SQL query engine and schema management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sql"
+engine = "database"
+category = "Databases"
+language = "rust"
+inspirations = "SQL"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-statsmodels"
+provides = ["sigmaos-statsmodels"]
+description = "Statsmodels statistical model management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-statsmodels"
+engine = "data_engineering"
+category = "Data Engineering"
+language = "rust"
+inspirations = "Debian statsmodels"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-stdbuf"
+description = "stdbuf(1)-compatible stdio buffering setup"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stdbuf"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["stdbuf"]
+
+[[component]]
+name = "SigmaOS-sticky-notes"
+description = "Sticky notes applet"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sticky-notes"
+engine = "sticky"
+category = "Utilities"
+language = "shell"
+inspirations = "Debian screenlets"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+
+[[component]]
+name = "SigmaOS-stream"
+description = "IPTV / m3u stream player"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-stream"
+engine = "stream_player"
+category = "Network"
+language = "shell"
+inspirations = "Debian mpv"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-player"
+archived = true
+
+[[component]]
+name = "SigmaOS-sync"
+description = "sync(1)-compatible filesystem operation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sync"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["sync"]
+
+[[component]]
+name = "SigmaOS-tableau"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
+description = "Tableau workbook and extract management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tableau"
+engine = "app_integration"
+language = "rust"
+visibility = "public"
+category = "Data Tools"
+inspirations = "Debian Tableau"
+consolidated_into = "SigmaOS-bi-analytics"
+archived = true
+
+[[component]]
+name = "SigmaOS-tailscale"
+description = "Tailscale CLI — thin front-end over the `SigmaOS-tailscale` library"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tailscale"
+engine = "vpn_manager"
+category = "Network"
+language = "toml"
+inspirations = "Debian Tailscale"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-vpn-manager"
+archived = true
+
+[[component]]
+name = "SigmaOS-talend"
+provides = ["sigmaos-talend"]
+description = "Front-end over the `SigmaOS_talend` integration library"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-talend"
+engine = "data_engineering"
+category = "Data Engineering"
+language = "toml"
+inspirations = "Talend"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-tauri"
+description = "Tauri desktop webview runtime — app discovery and toolchain management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tauri"
+engine = "component"
+language = "rust"
+visibility = "public"
+category = "Application Framework"
+inspirations = "Tauri"
+provides = ["tauri"]
+
+[[component]]
+name = "SigmaOS-teamspeak"
+description = "Voice chat server model"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-teamspeak"
+engine = "voice_chat"
+category = "Applications"
+language = "rust"
+inspirations = "TeamSpeak"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-teamspeak"]
+
+[[component]]
+name = "SigmaOS-tensorflow"
+provides = ["sigmaos-tensorflow"]
+description = "TensorFlow model lifecycle management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-tensorflow"
+engine = "ml_framework"
+category = "Science"
+language = "rust"
+inspirations = "TensorFlow"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-terminal-text-effects"
+description = "Terminal text effects engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-text-effects"
+engine = "tte"
+category = "Developer Tools"
+language = "shell"
+inspirations = "Debian cowsay"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-terminal-text-effects"]
+
+[[component]]
+name = "SigmaOS-terminal-themes"
+description = "terminal color theme parser/editor"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-themes"
+engine = "theme_engine"
+category = "Desktop/UI"
+language = "rust"
+inspirations = "Debian foot"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-terminal-themes"]
+
+[[component]]
+name = "SigmaOS-test"
+description = "test(1)/[ compatible conditional evaluator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-test"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["test"]
+
+[[component]]
+name = "SigmaOS-text-converter"
+description = "text-converter backend-dispatch wrapper - document conversion CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-text-converter"
+engine = "common_lib"
+category = "Developer Tools"
+language = "rust"
+inspirations = "Debian pandoc"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-text-converter"]
+
+[[component]]
+name = "SigmaOS-theme"
+provides = ["sigmaos-theme"]
+inspirations = "Debian mint-themes"
+description = "Theme manager: apply, list, and persist desktop themes (GTK, icons, cursors, Hyprland)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme"
+engine = "theme_engine"
+category = "Desktop"
+language = "rust"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-theme-color"
+description = "Palette / accent colour engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-color"
+engine = "theme_engine"
+category = "Desktop/UI"
+language = "shell"
+inspirations = "Debian GNOME Tweaks"
+visibility = "public"
+depends_on = []
+provides = ["palette-engine", "accent-color-harmonizer"]
+
+[[component]]
+name = "SigmaOS-theme-desktop-environment"
+provides = ["sigmaos-theme-desktop-environment"]
+description = "Desktop-shell theme (Cinnamon-style)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-desktop-environment"
+engine = "theme_engine"
+category = "Desktop/UI"
+language = "shell"
+inspirations = "Debian GNOME"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-theme-engine"
+description = "Theme Engine — theme rendering and color synthesis"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-engine"
+engine = "theme_engine"
+category = "Desktop/UI"
+language = "rust"
+inspirations = "Debian GTK"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-theme-engine"]
+
+[[component]]
+name = "SigmaOS-theme-icon"
+provides = ["sigmaos-theme-icon"]
+description = "Icon theme pack (mint-x/y/l)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-icon"
+engine = "theme_engine"
+category = "Desktop/UI"
+language = "shell"
+inspirations = "Debian hicolor-icon-theme"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-theme-manager"
+description = "Desktop theme management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-manager"
+engine = "theme_engine"
+category = "Desktop/UI"
+language = "rust"
+inspirations = "Debian lxappearance"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+
+[[component]]
+name = "SigmaOS-theme-pack"
+description = "Wallust-style dynamic theme engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-pack"
+engine = "theme_engine"
+category = "Desktop/UI"
+language = "rust"
+inspirations = "Debian lxappearance"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-theme-pack"]
+
+[[component]]
+name = "SigmaOS-theme-settings"
+description = "Mint theme settings port for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-settings"
+engine = "theme_settings"
+category = "Desktop/UI"
+language = "shell"
+inspirations = "Debian gnome-control-center"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-theme-settings"]
+
+[[component]]
+name = "SigmaOS-theme-y"
+provides = ["sigmaos-theme-y"]
+description = "Mint-Y GTK theme"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-y"
+engine = "theme_engine"
+category = "Desktop/UI"
+language = "shell"
+inspirations = "Linux Mint-Y GTK theme"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-themes-manager"
+description = "GTK/icon/cursor theme inventory"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-themes-manager"
+engine = "themes_manager"
+category = "Desktop/UI"
+language = "shell"
+inspirations = "systemsettings"
+visibility = "public"
+depends_on = []
+provides = ["SigmaOS-themes-manager", "sigmaos-themes-manager"]
+
+[[component]]
+name = "SigmaOS-thin-provisioning"
+description = "Thin provisioning — backend-dispatch library for SigmaOS storage components"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-thin-provisioning"
+engine = "filesystem"
+category = "Filesystem"
+language = "rust"
+inspirations = "LVM2"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-thin-provisioning"]
+
+[[component]]
+name = "SigmaOS-threadsanitizer"
+description = "threadsanitizer multicall CLI - backend dispatch over system tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-threadsanitizer"
+engine = "development"
+category = "Development"
+language = "rust"
+inspirations = "GCC"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-threadsanitizer"]
+
+[[component]]
+name = "SigmaOS-threejs"
+description = "Three.js graphics runtime compatibility layer for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-threejs"
+engine = "component"
+language = "rust"
+visibility = "public"
+category = "Runtime"
+inspirations = "Debian three.js"
+provides = ["sigmaos-threejs"]
+
+[[component]]
+name = "SigmaOS-thunderbird"
+provides = ["sigmaos-thunderbird"]
+description = "Thunderbird email client integration for SigmaOS"
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-thunderbird"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Debian thunderbird"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-translations"
+description = "Translation catalogue manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-translations"
+engine = "translations"
+category = "Documentation"
+language = "shell"
+inspirations = "Debian locales"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-locale-manager"
+archived = true
+
+[[component]]
+name = "SigmaOS-traveling-ruby"
+description = "traveling-ruby multicall CLI - backend dispatch over system tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-traveling-ruby"
+engine = "gui_toolkit"
+category = "Platform"
+language = "rust"
+inspirations = "Traveling Ruby"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-traveling-ruby"]
+
+[[component]]
+name = "SigmaOS-trino"
+provides = ["sigmaos-trino"]
+description = "Trino/Presto distributed SQL query federation client in Rust"
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-trino"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Trino query engine"
+visibility = "public"
+depends_on = []
