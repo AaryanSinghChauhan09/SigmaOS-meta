@@ -18935,3 +18935,975 @@ language = "shell"
 inspirations = "Debian gnome-software"
 visibility = "public"
 depends_on = ["SigmaOS-common", "SigmaOS-packages", "SigmaOS-system"]
+
+[[component]]
+name = "SigmaOS-pacstrap"
+provides = ["pacstrap", "sigmaos-pacstrap"]
+description = "Install packages to new system"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pacstrap"
+engine = "package_manager"
+category = "Userland"
+language = "rust"
+inspirations = "Debian pacstrap"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pandas"
+description = "Pandas — tabular data manipulation & analysis"
+note = "Consolidated into SigmaOS-data-wrangling"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pandas"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Pandas"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-data-wrangling"
+archived = true
+
+[[component]]
+name = "SigmaOS-panel"
+description = "Desktop panel/taskbar with app launcher, system tray, and workspace indicator"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-panel"
+engine = "panel"
+category = "Desktop/UI"
+language = "shell"
+inspirations = "xfce4-panel"
+visibility = "public"
+depends_on = ["SigmaOS-common", "SigmaOS-desktop", "SigmaOS-system"]
+consolidated_into = "SigmaOS-panels"
+archived = true
+
+[[component]]
+name = "SigmaOS-panels"
+description = "Panel layout and position config model"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-panels"
+engine = "panel"
+category = "Desktop"
+language = "rust"
+inspirations = "Debian xfce4-panel"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-panels"]
+
+[[component]]
+name = "SigmaOS-pantheon"
+description = "Consolidated into SigmaOS-desktop-environment (archived duplicate)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pantheon"
+engine = "desktop_env"
+category = "Desktop Environment"
+language = "rust"
+inspirations = "Debian Pantheon"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-pantheon"]
+consolidated_into = "SigmaOS-desktop-environment"
+archived = true
+
+[[component]]
+name = "SigmaOS-partimage"
+inspirations = "Debian partimage"
+description = "Writes a self-describing image file: a fixed header (magic, source size, MD5 digest of the payload) followed by the raw bytes. Restore verifies the digest before writing, and `verify` re-checks an image against a device without modifying it"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-partimage"
+engine = "image_graphics"
+category = "Graphics"
+language = "rust"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-partimage"]
+
+[[component]]
+name = "SigmaOS-partitioning"
+description = "Computes aligned partition layouts for a disk of a given size \u2014 the planning half of partitioning; SigmaOS-gpart performs the actual table edits"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-partitioning"
+engine = "filesystem"
+category = "Filesystems"
+language = "rust"
+inspirations = "GNU Parted"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-partitioning"]
+
+[[component]]
+name = "SigmaOS-photino"
+note = "Consolidated into SigmaOS-desktop-app-platform (scaffold stub; repo archived, reversible)."
+description = "Photino — web-based lightweight desktop shell"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-photino"
+engine = "gui_toolkit"
+category = "GUI Frameworks"
+language = "rust"
+inspirations = "Photino"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-desktop-app-platform"
+archived = true
+
+[[component]]
+name = "SigmaOS-photo-viewer"
+description = "Image viewer with fullscreen & EXIF"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-photo-viewer"
+engine = "media_player"
+category = "Creative"
+language = "shell"
+inspirations = "Debian gthumb"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+
+[[component]]
+name = "SigmaOS-platform"
+provides = ["sigmaos-platform"]
+description = "Hardware and platform capability detection — CPU, memory, GPU hints, init system, and session type via /proc, /sys, os-release"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-platform"
+engine = "hardware"
+category = "Hardware"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-player"
+description = "Video player (mpv-backed)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-player"
+engine = "media_player"
+category = "Creative"
+language = "shell"
+inspirations = "Debian mpv"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+
+[[component]]
+name = "SigmaOS-player-library"
+description = "Media playlist / metadata library"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-player-library"
+engine = "media_player"
+category = "Creative"
+language = "shell"
+inspirations = "Debian exiftool"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+
+[[component]]
+name = "SigmaOS-plotly"
+provides = ["sigmaos-plotly"]
+description = "Plotly interactive chart management for SigmaOS"
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plotly"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Plotly"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-plugin-marketplace"
+description = "Applet/desklet/extension marketplace"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace"
+engine = "plugin_marketplace"
+category = "Desktop/UI"
+language = "shell"
+inspirations = "Debian screenlets"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+
+[[component]]
+name = "SigmaOS-plugin-marketplace-assets"
+description = "Static assets for the SigmaOS plugin marketplace"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-assets"
+note = "Consolidated into SigmaOS-plugin-marketplace (empty scaffold stub archived 2026-12-08)"
+engine = "plugin_registry"
+category = "Utilities"
+language = "markdown"
+inspirations = "Debian screenlets"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-plugin-marketplace"
+archived = true
+
+[[component]]
+name = "SigmaOS-plymouth"
+description = "Boot splash / plymouth theme manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-plymouth"
+engine = "plymouth"
+category = "System Services"
+language = "shell"
+inspirations = "Debian plymouth"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+consolidated_into = "SigmaOS-theme-manager"
+archived = true
+
+[[component]]
+name = "SigmaOS-pockets"
+description = "Debian-style release pockets — packages in named pockets with apt-style pin priorities"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pockets"
+engine = "package_manager"
+category = "Package Management"
+language = "rust"
+inspirations = "local component"
+visibility = "public"
+depends_on = []
+provides = ["pockets"]
+
+[[component]]
+name = "SigmaOS-polars"
+provides = ["sigmaos-polars"]
+description = "Polars DataFrame pipeline management for SigmaOS"
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-polars"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Polars"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-policy"
+description = "Polkit-compatible capability and privilege policy management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-policy"
+engine = "meta_concept"
+category = "Documentation"
+language = "rust"
+inspirations = "Debian polkit"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-polkit"
+archived = true
+
+[[component]]
+name = "SigmaOS-portage"
+description = "Gentoo Portage package management compatibility layer with ebuild support, USE flags, and source-based compilation"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-portage"
+engine = "package_manager"
+category = "Package Management"
+language = "rust"
+inspirations = "Debian gentoo"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-portage"]
+
+[[component]]
+name = "SigmaOS-ports"
+provides = ["sigmaos-ports"]
+description = "BSD pkgsrc-style source ports tree — category index, dependency build plans, build-state tracking"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ports"
+engine = "package_manager"
+category = "Package Management"
+language = "rust"
+inspirations = "FreeBSD Ports"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ports-tree"
+description = "BSD-ports-style tree index of ported package metadata."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ports-tree"
+engine = "package_manager"
+category = "Package Management"
+language = "rust"
+inspirations = "FreeBSD Ports"
+visibility = "public"
+depends_on = []
+provides = ["ports-tree"]
+
+[[component]]
+name = "SigmaOS-postgresql"
+description = "PostgreSQL connection configuration manager and password-free DSN builder"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-postgresql"
+engine = "app_integration"
+language = "rust"
+visibility = "public"
+category = "Database"
+inspirations = "Debian postgresql"
+provides = ["postgresql_connection_config", "postgresql_dsn_builder"]
+
+[[component]]
+name = "SigmaOS-posthog"
+provides = ["sigmaos-posthog"]
+description = "PostHog product analytics management for SigmaOS"
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-posthog"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "PostHog"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-ppp"
+description = "PPP link management: pppd passthrough with option validation, chat script runner, live ppp interface status"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ppp"
+engine = "networking"
+category = "Networking"
+language = "rust"
+inspirations = "Debian ppp"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-ppp"]
+
+[[component]]
+name = "SigmaOS-pppoe"
+description = "PPPoE toolkit: RFC 2516 header/tag codec, access-concentrator discovery, session start/stop"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pppoe"
+engine = "networking"
+category = "Networking"
+language = "rust"
+inspirations = "Debian pppoe"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-pppoe"]
+
+[[component]]
+name = "SigmaOS-preload"
+description = "Component extracted from SigmaOS-system monolith"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-preload"
+engine = "common_lib"
+category = "System Services"
+language = "rust"
+inspirations = "Debian preload"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-procps-ng"
+description = "Procps output parsers (ps, free, uptime, w, pidof/pgrep)"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-procps-ng"
+engine = "system_utilities"
+category = "System Utilities"
+language = "rust"
+inspirations = "Debian procps"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-procps-ng"]
+
+[[component]]
+name = "SigmaOS-profile"
+description = "System profiling tool collecting CPU, memory, disk, OS, and hardware information"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-profile"
+engine = "component"
+category = "Components"
+language = "rust"
+inspirations = "Debian volatility3"
+visibility = "public"
+depends_on = []
+provides = ["system-profiling", "hardware-info", "system-metrics"]
+
+[[component]]
+name = "SigmaOS-prometheus"
+description = "Prometheus monitoring service manager."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-prometheus"
+engine = "monitoring"
+category = "System Services"
+language = "rust"
+inspirations = "Debian prometheus"
+visibility = "public"
+depends_on = []
+provides = ["prometheus_service"]
+
+[[component]]
+name = "SigmaOS-prometheus-node-exporter"
+description = "Prometheus node_exporter metrics endpoint — backend-dispatch library"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-prometheus-node-exporter"
+engine = "observability"
+category = "Observability"
+language = "rust"
+inspirations = "Debian prometheus-node-exporter"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-prometheus-node-exporter"]
+
+[[component]]
+name = "SigmaOS-proton"
+provides = ["sigmaos-proton"]
+description = "Proton/Steam Play integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-proton"
+engine = "game"
+category = "Games"
+language = "rust"
+inspirations = "Debian Proton"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-psmisc"
+description = "/proc-based process utilities (pstree, killall matching,"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-psmisc"
+engine = "system_utilities"
+category = "System Utilities"
+language = "rust"
+inspirations = "Debian psmisc"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-psmisc"]
+
+[[component]]
+name = "SigmaOS-puppet"
+description = "Puppet model — puppet.conf INI, manifest resource-subset parser"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-puppet"
+engine = "cloud"
+category = "Cloud"
+language = "rust"
+inspirations = "Debian puppet"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-puppet"]
+
+[[component]]
+name = "SigmaOS-pwd"
+description = "pwd(1)-compatible print working directory"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pwd"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["pwd"]
+
+[[component]]
+name = "SigmaOS-pyalpm"
+description = "ALPM package management interface with database sync, install, remove, and query"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pyalpm"
+engine = "package_manager"
+category = "Package Management"
+language = "rust"
+inspirations = "Debian pyalpm"
+visibility = "public"
+depends_on = []
+provides = ["package-management", "alpm-interface", "package-database"]
+
+[[component]]
+name = "SigmaOS-pyqt"
+description = "PyQt desktop application runtime"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pyqt"
+engine = "gui_toolkit"
+category = "GUI Frameworks"
+language = "rust"
+inspirations = "PyQt"
+visibility = "public"
+depends_on = []
+provides = ["pyqt"]
+
+[[component]]
+name = "SigmaOS-pyside"
+description = "Primary interpreter/launcher present"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pyside"
+engine = "gui_toolkit"
+category = "GUI Frameworks"
+language = "rust"
+inspirations = "Debian Python"
+visibility = "public"
+depends_on = []
+provides = ["pyside"]
+
+[[component]]
+name = "SigmaOS-python"
+note = "Consolidated into SigmaOS-dev-tools (scaffold stub; repo archived, reversible)."
+description = "Python — managed Python runtime & virtual environment bridge"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-python"
+engine = "component"
+category = "Components"
+language = "rust"
+inspirations = "Debian Python"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-dev-tools"
+archived = true
+
+[[component]]
+name = "SigmaOS-pytorch"
+provides = ["sigmaos-pytorch"]
+description = "PyTorch model lifecycle management for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pytorch"
+engine = "ml_framework"
+category = "Science"
+language = "rust"
+inspirations = "PyTorch"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-pywebview"
+description = "pywebview lightweight Python webview wrapper"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-pywebview"
+engine = "gui_toolkit"
+category = "GUI Frameworks"
+language = "rust"
+inspirations = "Debian Python"
+visibility = "public"
+depends_on = []
+provides = ["pywebview"]
+
+[[component]]
+name = "SigmaOS-qt"
+description = "Qt GUI toolkit integration — runtime detection and environment management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-qt"
+engine = "gui_toolkit"
+category = "GUI Frameworks"
+language = "rust"
+inspirations = "Debian Qt"
+visibility = "public"
+depends_on = []
+provides = ["qt"]
+
+[[component]]
+name = "SigmaOS-quick-launcher"
+description = "Application launcher"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-quick-launcher"
+engine = "network"
+category = "Networking"
+language = "rust"
+inspirations = "Debian rofi"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-quick-launcher"]
+
+[[component]]
+name = "SigmaOS-r"
+provides = ["sigmaos-r"]
+description = "R package management: DESCRIPTION parsing, library layout,"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-r"
+engine = "language_runtime"
+category = "Languages"
+language = "rust"
+inspirations = "R"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-r-lang"
+description = "R statistical computing environment for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-r-lang"
+engine = "language_runtime"
+category = "Languages"
+language = "rust"
+inspirations = "R"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-r"
+archived = true
+
+[[component]]
+name = "SigmaOS-radio-stream"
+description = "Internet radio streamer"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-radio-stream"
+engine = "stream_player"
+category = "Network"
+language = "shell"
+inspirations = "Debian Shortwave"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+
+[[component]]
+name = "SigmaOS-raven"
+note = "Consolidated into SigmaOS-desktop-app-platform (template stub; repo archived, reversible)."
+description = "Raven sandboxed application environment for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-raven"
+engine = "virtualization"
+category = "Virtualization"
+language = "rust"
+inspirations = "Debian CopyQ"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-desktop-app-platform"
+archived = true
+
+[[component]]
+name = "SigmaOS-rclone"
+description = "rclone backend-dispatch wrapper - cloud storage sync CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rclone"
+engine = "backup"
+category = "Backup"
+language = "rust"
+inspirations = "Debian rclone"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-rclone"]
+
+[[component]]
+name = "SigmaOS-rcu-sync"
+description = "RCU subsystem status"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rcu-sync"
+engine = "kernel_subsystem"
+category = "Kernel"
+language = "rust"
+inspirations = "Linux kernel"
+visibility = "public"
+depends_on = []
+provides = ["SigmaOS-rcu-sync", "sigmaos-rcu-sync"]
+
+[[component]]
+name = "SigmaOS-rdbms"
+provides = ["sigmaos-rdbms"]
+description = "Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms"
+engine = "component"
+language = "rust"
+visibility = "public"
+category = "Database"
+inspirations = "PostgreSQL"
+
+[[component]]
+name = "SigmaOS-rdbms-apache"
+description = "RDBMS Apache integrations library"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-apache"
+engine = "component"
+category = "Components"
+language = "rust"
+inspirations = "Apache Derby"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-sql"
+archived = true
+
+[[component]]
+name = "SigmaOS-rdbms-metabase"
+description = "RDBMS — Metabase BI on relational data"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-metabase"
+engine = "component"
+category = "Components"
+language = "rust"
+inspirations = "Debian Metabase"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-sql"
+archived = true
+
+[[component]]
+name = "SigmaOS-rdbms-postgresql"
+description = "PostgreSQL RDBMS integration - connection, query, and schema management"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-postgresql"
+engine = "component"
+category = "Components"
+language = "rust"
+inspirations = "Debian PostgreSQL"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-sql"
+archived = true
+
+[[component]]
+name = "SigmaOS-rdbms-superset"
+description = "RDBMS — Apache Superset BI on relational data"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-superset"
+engine = "component"
+category = "Components"
+language = "rust"
+inspirations = "Debian Apache Superset"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-sql"
+archived = true
+
+[[component]]
+name = "SigmaOS-rdp-client"
+description = "RDP model — TPKT/X.224/MCS/GCC negotiation, connection FSM"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rdp-client"
+engine = "cloud"
+category = "Cloud"
+language = "rust"
+inspirations = "Debian Remmina"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-rdp-client"]
+
+[[component]]
+name = "SigmaOS-react-native"
+description = "Cross-platform UI bridge: component tree model, style resolution, and native message protocol for SigmaOS applications"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-react-native"
+engine = "component"
+category = "Components"
+language = "rust"
+inspirations = "React Native"
+visibility = "public"
+depends_on = []
+provides = ["ui-framework", "component-model"]
+
+[[component]]
+name = "SigmaOS-reactos"
+note = "Consolidated into SigmaOS-userland (template stub; repo archived, reversible)."
+description = "ReactOS compatibility runtime for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-reactos"
+engine = "compatibility"
+category = "Compatibility"
+language = "rust"
+inspirations = "ReactOS"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-userland"
+archived = true
+
+[[component]]
+name = "SigmaOS-rebuild"
+provides = ["sigmaos-rebuild"]
+description = "Declarative system rebuild engine (NixOS-style) — profile standard/validate/describe/execute, kernel and saved-state records"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild"
+engine = "build_ci"
+category = "DevOps"
+language = "rust"
+inspirations = "Debian makepkg"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-rebuild-db"
+provides = ["sigmaos-rebuild-db"]
+description = "Rebuild-db - SigmaOS rebuild database tool for dependency tracking"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-db"
+engine = "database"
+category = "Databases"
+language = "rust"
+inspirations = "Debian mandb"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-rebuild-order"
+description = "Rebuild-order graph computation, ported from `archlinux/arch-rebuild-order`"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-order"
+engine = "build_ci"
+category = "DevOps"
+language = "rust"
+inspirations = "archlinux/arch-rebuild-order"
+visibility = "public"
+depends_on = []
+provides = ["rebuild-order", "syncdb-parser", "dep-graph"]
+
+[[component]]
+name = "SigmaOS-rebuilderd"
+description = "rebuilderd port \u2014 distributed build orchestration"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuilderd"
+engine = "build_system"
+category = "Developer Tools"
+language = "rust"
+inspirations = "Debian worker"
+visibility = "public"
+canonical_branch = "main"
+depends_on = ["SigmaOS-devtools"]
+provides = ["build-queue", "worker-model", "pkg-status"]
+
+[[component]]
+name = "SigmaOS-redash"
+provides = ["sigmaos-redash"]
+description = "Redash query and visualization management for SigmaOS"
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-redash"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Redash"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-regional-format-management"
+description = "Locale & regional format audit."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-regional-format-management"
+engine = "localization"
+category = "Localization"
+language = "rust"
+inspirations = "Debian systemd"
+visibility = "public"
+depends_on = []
+provides = ["SigmaOS-regional-format-management", "sigmaos-regional-format-management"]
+
+[[component]]
+name = "SigmaOS-remote-software-deployment"
+description = "Remote software deployment — backend-dispatch library for SigmaOS fleet tools"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-remote-software-deployment"
+engine = "cloud"
+category = "Cloud"
+language = "rust"
+inspirations = "Debian Ansible"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-remote-software-deployment"]
+
+[[component]]
+name = "SigmaOS-removable-media-management"
+description = "Removable media inventory."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-removable-media-management"
+engine = "filesystem"
+category = "Filesystem"
+language = "rust"
+inspirations = "udisks2"
+visibility = "public"
+depends_on = []
+provides = ["SigmaOS-removable-media-management", "sigmaos-removable-media-management"]
+
+[[component]]
+name = "SigmaOS-repo-conf"
+provides = ["repo-conf", "sigmaos-repo-conf"]
+description = "Add SigmaOS repositories to pacman.conf"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repo-conf"
+engine = "vcs"
+category = "Version Control"
+language = "rust"
+inspirations = "apt"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-repository-signing"
+description = "APT repository metadata signing."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repository-signing"
+engine = "package_infra"
+category = "Package Infrastructure"
+language = "rust"
+inspirations = "apt-secure"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-repository-signing"]
+
+[[component]]
+name = "SigmaOS-repository-synchronization"
+description = "Package-repository mirror sync."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-repository-synchronization"
+engine = "package_infra"
+category = "Package Infrastructure"
+language = "rust"
+inspirations = "apt"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-repository-synchronization"]
+
+[[component]]
+name = "SigmaOS-resource-monitor"
+description = "htop/btop-style system resource monitor \u2014 CPU, memory, swap, load, uptime, disk, network, temperature, and battery stats collected from /proc and /sys"
+note = "Consolidated into SigmaOS-perf-monitor"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-resource-monitor"
+engine = "resource_monitor"
+category = "Utilities"
+language = "shell"
+inspirations = "Debian arandr"
+visibility = "public"
+depends_on = ["SigmaOS-system"]
+provides = ["sigmaos-resource-monitor"]
+
+[[component]]
+name = "SigmaOS-rollback"
+description = "System rollback: BTRFS snapshot management, pre-update snapshots, restore on failure"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rollback"
+engine = "meta_concept"
+category = "Documentation"
+language = "rust"
+inspirations = "Snapper"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-rollback"]
+
+[[component]]
+name = "SigmaOS-rootkit-detection"
+description = "Rootkit detection — chkrootkit/rkhunter-style integrity checks"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rootkit-detection"
+engine = "security"
+category = "Security"
+language = "rust"
+inspirations = "Debian chkrootkit"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-rootkit-detection"]
+
+[[component]]
+name = "SigmaOS-rt-scheduler"
+description = "real-time scheduling policy inspector"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rt-scheduler"
+engine = "kernel_subsystem"
+category = "Kernel"
+language = "rust"
+inspirations = "PREEMPT_RT"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-rt-scheduler"]
+
+[[component]]
+name = "SigmaOS-runcon"
+description = "runcon(1)-compatible run command with SELinux context"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-runcon"
+engine = "system_tool"
+category = "System Utilities"
+language = "rust"
+inspirations = "coreutils"
+visibility = "public"
+depends_on = []
+provides = ["runcon"]
+
+[[component]]
+name = "SigmaOS-rust"
+description = "Rust toolchain manifest parsing, channel/profile/target resolution, and toolchain discovery for SigmaOS."
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rust"
+engine = "component"
+category = "Components"
+language = "rust"
+inspirations = "Debian Rust"
+visibility = "public"
+depends_on = []
+provides = ["rust-toolchain-manifest", "toolchain-resolution"]
+
+[[component]]
+name = "SigmaOS-rustdesk"
+provides = ["sigmaos-rustdesk"]
+description = "RustDesk remote desktop management for SigmaOS"
+note = "Consolidated into SigmaOS-launch"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rustdesk"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "SigmaOS-rustdesk"
+visibility = "public"
+depends_on = []
+
+[[component]]
+name = "SigmaOS-rwlocks"
+description = "writer-preferring reader/writer locks"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-rwlocks"
+engine = "kernel_subsystem"
+category = "Kernel"
+language = "rust"
+inspirations = "Debian pcsc-tools"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-rwlocks"]
+
+[[component]]
+name = "SigmaOS-s6-supervision"
+description = "S6/s6-rc service-directory model plus backend"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-s6-supervision"
+engine = "init_system"
+category = "Init System"
+language = "rust"
+inspirations = "Debian s6"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-s6-supervision"]
+
+[[component]]
+name = "SigmaOS-sas"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
+description = "SAS statistical analytics runtime bridge for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-sas"
+engine = "app_integration"
+language = "rust"
+visibility = "public"
+category = "Data Tools"
+inspirations = "SAS"
+consolidated_into = "SigmaOS-bi-analytics"
+archived = true
+
+[[component]]
+name = "SigmaOS-scala"
+note = "Consolidated into SigmaOS-bi-analytics (template stub; repo archived, reversible)."
+description = "Scala toolchain and build integration for SigmaOS"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-scala"
+engine = "app_integration"
+category = "Applications"
+language = "shell"
+inspirations = "Debian scala"
+visibility = "public"
+depends_on = []
+consolidated_into = "SigmaOS-bi-analytics"
+archived = true
