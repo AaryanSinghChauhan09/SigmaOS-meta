@@ -22087,3 +22087,87 @@ inspirations = "Debian"
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-pcre2"]
+
+[[component]]
+name = "SigmaOS-diffutils"
+description = "SigmaOS pure-Rust unified diff and cmp text comparison suite"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-diffutils.git"
+engine = "diffutils"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-diffutils"]
+
+[[component]]
+name = "SigmaOS-kbd"
+description = "SigmaOS pure-Rust Linux console keymap, font, and VT mode manager"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kbd.git"
+engine = "kbd"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-kbd"]
+
+[[component]]
+name = "SigmaOS-ncurses"
+description = "SigmaOS pure-Rust terminfo parser and ANSI/VT100 capability inspector"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ncurses.git"
+engine = "ncurses"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-ncurses"]
+
+[[component]]
+name = "SigmaOS-readline"
+description = "SigmaOS pure-Rust .inputrc parser, keybinding map, and line-editing history engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-readline.git"
+engine = "readline"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-readline"]
+
+[[component]]
+name = "SigmaOS-vim"
+description = "SigmaOS pure-Rust modal text editor buffer and Ex-command engine"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vim.git"
+engine = "vim"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-vim"]
+
+[[component]]
+name = "SigmaOS-xz"
+description = "SigmaOS pure-Rust XZ/LZMA2 stream header/footer validator and compression CLI"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xz.git"
+engine = "xz"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-xz"]
+
+[[component]]
+name = "SigmaOS-zlib"
+description = "SigmaOS pure-Rust RFC-1950 zlib/Adler-32 stream codec and inspector"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zlib.git"
+engine = "zlib"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-zlib"]

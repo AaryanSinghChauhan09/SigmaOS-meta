@@ -1375,17 +1375,16 @@ archived = true
 
 [[component]]
 name = "SigmaOS-vim"
-description = "Editor config (xed + lazyvim)"
-note = "Consolidated into SigmaOS-userland"
+description = "SigmaOS pure-Rust modal text editor buffer and Ex-command engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-vim"
-engine = "nvim_distro"
-category = "Developer Tools"
-language = "shell"
-inspirations = "Debian vim"
+engine = "vim"
+category = "system"
+language = "rust"
+inspirations = "Debian"
 visibility = "public"
-depends_on = ["SigmaOS-system"]
-consolidated_into = "SigmaOS-lazyvim"
-archived = true
+depends_on = []
+provides = ["sigmaos-vim"]
+
 
 [[component]]
 name = "SigmaOS-zsh"
@@ -23115,15 +23114,16 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-readline"
-description = "Readline library compatibility layer for SigmaOS"
+description = "SigmaOS pure-Rust .inputrc parser, keybinding map, and line-editing history engine"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-readline"
-engine = "component"
+engine = "readline"
+category = "system"
 language = "rust"
+inspirations = "Debian"
 visibility = "public"
-category = "Library"
-inspirations = "Debian readline"
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+depends_on = []
+provides = ["sigmaos-readline"]
+
 
 [[component]]
 name = "SigmaOS-glib"
@@ -27898,16 +27898,16 @@ note = "Implemented and published to GitHub."
 
 [[component]]
 name = "SigmaOS-kbd"
-description = "kbd integration for SigmaOS (Debian kbd inspired)"
+description = "SigmaOS pure-Rust Linux console keymap, font, and VT mode manager"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-kbd"
-engine = "component"
-category = "Components"
+engine = "kbd"
+category = "system"
 language = "rust"
-inspirations = "Debian kbd"
+inspirations = "Debian"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+provides = ["sigmaos-kbd"]
+
 
 [[component]]
 name = "SigmaOS-kernel-gnu"
@@ -29099,16 +29099,16 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-zlib"
-description = "zlib integration for SigmaOS (Debian zlib inspired)"
+description = "SigmaOS pure-Rust RFC-1950 zlib/Adler-32 stream codec and inspector"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-zlib"
-engine = "component"
-category = "Components"
+engine = "zlib"
+category = "system"
 language = "rust"
-inspirations = "Debian zlib"
+inspirations = "Debian"
 visibility = "public"
 depends_on = []
-note = "Declared component; repository not yet published to GitHub."
-status = "planned"
+provides = ["sigmaos-zlib"]
+
 
 [[component]]
 name = "SigmaOS-zoxide"
@@ -45757,16 +45757,16 @@ status = "planned"
 
 [[component]]
 name = "SigmaOS-xz"
-description = "Integration for XZ Utils: package management, config deployment, and CLI helpers."
-note = "Consolidated into SigmaOS-launch"
+description = "SigmaOS pure-Rust XZ/LZMA2 stream header/footer validator and compression CLI"
 repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-xz"
-engine = "app_integration"
-category = "Applications"
-language = "shell"
-inspirations = "XZ Utils"
+engine = "xz"
+category = "system"
+language = "rust"
+inspirations = "Debian"
 visibility = "public"
 depends_on = []
-status = "planned"
+provides = ["sigmaos-xz"]
+
 
 [[component]]
 name = "SigmaOS-yt-dlp"
@@ -58644,3 +58644,27 @@ inspirations = "Debian"
 visibility = "public"
 depends_on = []
 provides = ["sigmaos-pcre2"]
+
+[[component]]
+name = "SigmaOS-diffutils"
+description = "SigmaOS pure-Rust unified diff and cmp text comparison suite"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-diffutils"
+engine = "diffutils"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-diffutils"]
+
+[[component]]
+name = "SigmaOS-ncurses"
+description = "SigmaOS pure-Rust terminfo parser and ANSI/VT100 capability inspector"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-ncurses"
+engine = "ncurses"
+category = "system"
+language = "rust"
+inspirations = "Debian"
+visibility = "public"
+depends_on = []
+provides = ["sigmaos-ncurses"]
