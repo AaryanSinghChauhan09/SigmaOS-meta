@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [Components](Components.md) — SigmaOS component index
+- [Development-Plan](Development-Plan.md) — SigmaOS-meta — Development Plan
 - [meta_Wiki](meta_Wiki.md) — SigmaOS-meta Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-meta Regression Matrix
 
